@@ -151,3 +151,12 @@ Phase 9 采用保守的累计预算配对门禁，真实实验已在四次独立
 79.29%，完整排序 Top-5 与 MRR 未通过新离线启动门槛。批量查询、精确引用
 去重和图缓存已通过真实公开任务的离线复测。Phase 17 已登记实验计划，
 门禁阻止本轮新增真实模型会话。
+
+## AICFlow V1.1 — 第三轮离线 Phase 16A–16G
+
+[工程收口与复现入口](docs/v1.1/v1.1-closure-status.md) · [排序失败审计](docs/v1.1/phase16A-ranking-forensics.md) · [固定池消融](docs/v1.1/phase16F-ablation.md) · [证据选择](docs/v1.1/phase16E-evidence-selection.md) · [五项正式门槛](docs/v1.1/phase16G-offline-closure.md) · [Phase17 PLAN ONLY](docs/v1.1/phase17-revised-plan.md)
+
+第三轮固定 R9/E4 召回 79.29%、Top-5 1/6、MRR 0.0946；初始包命中1/6、
+初始召回4.17%、两次命中2/6，214/214 自动化测试通过。R8 同池实验
+Top-5 2/6、MRR 0.1057，保留全部负面结果。Phase17 启动门槛失败，
+本轮仅登记计划、未启动独立模型会话。

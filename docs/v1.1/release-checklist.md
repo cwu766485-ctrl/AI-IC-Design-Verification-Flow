@@ -23,7 +23,14 @@ V1.1 继续使用 `aicflow-v1.1-hardware-aware-rtl-debug` 开发分支，
 | 14 | 预算、增量证据、引用去重及结构化状态 | VERIFIED（本地工程效果） |
 | 15 | 批量高层查询、分页与可信图缓存 | VERIFIED（离线工具协议） |
 | 16 | 六任务两轮消融及固定排名上下文复测 | VERIFIED（实验完成；门槛 FAIL） |
-| 17 | 真模型优先级注册、预算及离线门禁 | BLOCKED（新模型实验 NOT_RUN） |
+| 16A | 原始候选分数、特征、同分与证据损失审计 | VERIFIED |
+| 16B | 固定候选池重排序对照 | VERIFIED |
+| 16C | R6 特异性与 R7 公开异常 | PARTIAL（R6 负面、R7 无正异常记录） |
+| 16D | R8 融合、R9 层次 | PARTIAL（R8 改善，R9 总体低于 R8） |
+| 16E | E0–E4 同预算、精确引用及重复审计 | PARTIAL（初始证据召回低） |
+| 16F | 六任务排序/证据消融、LOTO/LODO、合成合同 | VERIFIED |
+| 16G | 候选 R9/E4、214 项全量测试、五项原门槛 | VERIFIED（离线实验）；FAIL（2/5门槛未过） |
+| 17 | 真实实验预登记，PLAN ONLY | BLOCKED_OFFLINE_GATE（新模型实验 NOT_RUN） |
 
 测试、离线定位与基准资格细节见 [Phase 0–2](phase0-2-report.md)、
 [Phase 3–8](phase3-8-report.md) 以及 [Phase 9](experiment-results.md)。
@@ -38,3 +45,8 @@ Phase 9 的 189/189 测试和 4/4 历史候选完整独立回归仍为历史证�
 
 此仓库内容为公开框架及脱敏工程报告，私有 RTL、历史修复、答案、原始日志、
 候选代码和认证材料保存于可信评价环境。最终版本仍为工程候选版本。
+
+第三轮最终固定 R9/E4 相关 RTL Recall 79.29%，Top-5 1/6、MRR 0.0946，
+初始包命中 1/6、相关 RTL 召回4.17%，214/214 全量测试通过。
+原 R5 门槛独立保留，新候选正式门槛失败；实际新增模型用量0。
+详见 [V1.1 第三轮收口](v1.1-closure-status.md) 与 [16G](phase16G-offline-closure.md)。

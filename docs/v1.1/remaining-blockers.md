@@ -22,3 +22,16 @@
 Phase 17 启动门禁实际拒绝了当前离线结果。第二轮数据见 [Phase 10–17](phase10-17-report.md)。
 V1.2 后续研究建议见
 [失败分析](failure-analysis.md)。
+
+## 第三轮离线收口
+
+| 项目 | 状态 | 实际结果 |
+|---|---|---|
+| R9 正式 Top-5/MRR | BLOCKED_OFFLINE_GATE | 1/6 / 0.0946，原门槛4/6 / 0.40 |
+| R6/R7 | PARTIAL | R6 MRR 0.0252，R7 无可归属异常回退 R6 |
+| R8/R9 | PARTIAL | R8 MRR 0.1057、Top-5 2/6，R9 预登记不事后切换 |
+| 初始证据工程门槛 | PARTIAL | 1/6、4.17%，两次查询命中2/6 |
+| 真实模型 Phase17 | NOT_RUN | 本轮仅计划，预算与真实消耗均0 |
+| 真实跨设计泛化 | UNKNOWN | 原九个 held-out 未读取分析输入或评分，六个开发样本不足 |
+
+完整负面发现、下一轮可检验假设见 [第三轮收口](v1.1-closure-status.md)。
