@@ -25,7 +25,7 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def offline_gate(summary):
+def offline_gate(summary, ranking_mode=None):
     rows = summary["tasks"]
     if (
         len(rows) != 6
@@ -33,15 +33,105 @@ def offline_gate(summary):
         or summary.get("heldout_evaluated") != 0
     ):
         raise ValueError("offline gate requires six development tasks and no heldout scoring")
+    mode = ranking_mode or summary.get("candidate_policy", {}).get("ranking_mode", "R5")
+    if mode not in {f"R{i}" for i in range(10)}:
+        raise ValueError("invalid ranking mode")
     return {
-        "top5": sum(row["methods"]["R5"]["top_5"] for row in rows) >= 4,
-        "mrr": sum(row["methods"]["R5"]["reciprocal_rank"] for row in rows) / 6 >= 0.40,
-        "recall": sum(row["methods"]["R5"]["relevant_rtl_recall"] for row in rows) / 6 >= 0.70,
+        "top5": sum(row["methods"][mode]["top_5"] for row in rows) >= 4,
+        "mrr": sum(row["methods"][mode]["reciprocal_rank"] for row in rows) / 6 >= 0.40,
+        "recall": sum(row["methods"][mode]["relevant_rtl_recall"] for row in rows) / 6 >= 0.70,
         "log_compression": next(
             row["compression"]["compression_ratio"] for row in rows if row["task"] == "task02"
         )
         >= 0.95,
         "exact_citations": all(row["citation_failures"] == 0 for row in rows),
+    }
+
+
+def verify_frozen_files(directory, hashes):
+    for name, expected in hashes.items():
+        path = directory / name
+        if not path.resolve().is_relative_to(directory.resolve()) or sha(path) != expected:
+            raise ValueError("frozen artifact digest mismatch")
+
+
+def verify_phase16g(catalog_path, offline_path, summary, freeze):
+    from runtime.localization.advanced_ranking import POLICY
+    from runtime.phase16f import canonical_sha, code_hashes
+
+    directory = offline_path.parent
+    verify_frozen_files(directory, freeze["sha256"])
+    generation_path = directory / "generation-freeze.json"
+    if sha(generation_path) != summary["generation_freeze_sha256"]:
+        raise ValueError("generation/evaluation binding mismatch")
+    generation = read(generation_path)
+    if summary["candidate_policy"] != POLICY or generation["policy"] != POLICY:
+        raise ValueError("candidate policy differs from preregistration")
+    if generation["catalog_sha256"] != sha(catalog_path):
+        raise ValueError("catalog changed after ranking generation")
+    verify_frozen_files(directory, generation["sha256"])
+    repo = Path(__file__).resolve().parents[1]
+    # The plan-only gate was added after the offline run. All actual runtime
+    # analysis, graph, evidence and evaluator code must retain exact bytes.
+    analysis_hashes = {
+        name: value for name, value in generation["code_hashes"].items() if name != "runtime/phase17.py"
+    }
+    if analysis_hashes != {
+        name: value for name, value in code_hashes().items() if name != "runtime/phase17.py"
+    }:
+        raise ValueError("analysis implementation differs from frozen evaluation")
+    verify_frozen_files(repo, analysis_hashes)
+    tasks = {t["challenge_id"]: t for t in read(catalog_path) if t["split"] == "development"}
+    rows = {r["task"]: r for r in summary["tasks"]}
+    if set(tasks) != set(generation["tasks"]) or set(tasks) != set(rows) or len(tasks) != 6:
+        raise ValueError("candidate must cover exactly the sealed development split")
+    if set(generation["sha256"]) != {f"{name}.json" for name in tasks}:
+        raise ValueError("incomplete ranking artifact seal")
+    configurations = {}
+    candidate_ranks = {}
+    for name, task in tasks.items():
+        source = Path(task["hardware_config"])
+        if sha(source) != task["hardware_config_sha256"]:
+            raise ValueError("sealed source configuration changed")
+        expected = canonical_sha({**read(source), **POLICY})
+        raw = read(directory / f"{name}.json")
+        if (
+            raw["policy"] != POLICY
+            or raw["analysis_config_sha256"] != expected
+            or rows[name]["analysis_config_sha256"] != expected
+            or raw["packet_sha256"] != task["packet_sha256"]
+        ):
+            raise ValueError("evaluated and runtime configuration mismatch")
+        mode = POLICY["ranking_mode"]
+        ranking = raw["rankings"][mode]
+        baseline = raw["rankings"]["R5"]
+
+        def identities(values):
+            return {(r["path"], r["start_line"], r["end_line"]) for r in values}
+
+        if (
+            len(ranking) != len(baseline)
+            or len(identities(ranking)) != len(ranking)
+            or identities(ranking) != identities(baseline)
+        ):
+            raise ValueError("candidate ranking differs from frozen pool")
+        if rows[name]["methods"][mode]["candidate_pool_size"] != len(ranking):
+            raise ValueError("candidate metric denominator mismatch")
+        candidate_ranks[name] = canonical_sha(ranking)
+        configurations[name] = expected
+    if offline_gate(summary) != summary["gate"]:
+        raise ValueError("candidate gate summary inconsistent")
+    return {
+        "ranking_mode": POLICY["ranking_mode"],
+        "evidence_mode": POLICY["evidence_mode"],
+        "runtime_policy": POLICY,
+        "development_analysis_config_sha256": configurations,
+        "ranking_artifact_sha256": generation["sha256"],
+        "candidate_ranking_sha256": candidate_ranks,
+        "generation_freeze_sha256": sha(generation_path),
+        "analysis_code_sha256": analysis_hashes,
+        "original_R5_gate": offline_gate(summary, "R5"),
+        "plan_only": True,
     }
 
 
@@ -90,6 +180,11 @@ def make_plan(catalog_path, history_path, offline_path, phase9_path):
     freeze = read(offline_path.parent / "freeze.json")
     if freeze["sha256"].get(offline_path.name) != sha(offline_path):
         raise ValueError("offline summary is not frozen")
+    binding = (
+        verify_phase16g(catalog_path, offline_path, offline, freeze)
+        if offline.get("schema") == "phase16G"
+        else {"ranking_mode": "R5", "plan_only": False}
+    )
     checks = offline_gate(offline)
     dev = ["task03", "task02", "task06"]
     projects = {row["challenge_id"]: row for row in catalog}
@@ -126,6 +221,7 @@ def make_plan(catalog_path, history_path, offline_path, phase9_path):
         )
     return {
         "design": "phase17-four-arm",
+        **binding,
         "model": MODEL,
         "effort": EFFORT,
         "gate": checks,
@@ -169,6 +265,8 @@ def main():
         return
     if not plan["eligible"]:
         parser.error("Phase 16 numerical gate failed; no model launched")
+    if plan.get("plan_only"):
+        parser.error("Phase 16G registration is plan-only; no model launched")
     if (
         not args.key_dir
         or not args.stage
