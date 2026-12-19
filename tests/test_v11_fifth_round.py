@@ -73,3 +73,165 @@ def test_new_gate():
         {"task":f"task{i:02}","methods":{"R11":row},"compression":{"compression_ratio":0.99},
          "citation_failures":0} for i in range(1,7)]}
     assert not offline_gate(summary)["top5"]
+
+
+def test_local_update_actual_elaboration_and_wave(tmp_path):
+    pytest.importorskip("pyslang")
+    from runtime.hardware.compile_manifest import CompileManifest
+    from runtime.hardware.rtl_ast import compile_rtl
+    from runtime.hardware.signal_dependency import build
+    from runtime.waveform.vcd_reader import read_vcd
+    from runtime.waveform.clock_mapper import ClockMapper
+    from runtime.waveform.observability import inspect_contracts
+    from runtime.localization.temporal_slice import TemporalSlicer
+    from runtime.localization.transaction_contrast import contrast_suite
+    from runtime.evidence.evidence_store import EvidenceStore
+
+    source=tmp_path/"source"
+    source.mkdir()
+    (source/"counter.sv").write_text("module counter(input logic clk,en, output logic [1:0] q);\nalways_ff @(posedge clk) if(en) q <= q + 2;\nendmodule\n")
+    (tmp_path/"public_spec.md").write_text("On each enabled positive edge increment q by one.\n")
+    manifest=CompileManifest.from_vcs(source,["vcs","counter.sv"],"counter",rtl_files=["counter.sv"])
+    driver,comp,report=compile_rtl(source,manifest)
+    assert report["errors"]==0
+    graph=build(comp,driver.sourceManager,source)
+    vcd=tmp_path/"wave.vcd"
+    vcd.write_text("""$timescale 1 ns $end
+$scope module counter $end
+$var wire 1 ! clk $end
+$var wire 1 " en $end
+$var wire 2 # q [1:0] $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+1"
+b00 #
+#5
+1!
+b10 #
+#10
+0!
+#15
+1!
+b00 #
+""")
+    wave=read_vcd(vcd)
+    clocks=ClockMapper(wave,{"clk":{"signal":"counter.clk"}})
+    contract={"kind":"update","domain":"clk","signal":"counter.q","enable":"counter.en","delta":1,
+              "evidence":{"path":"public_spec.md","start_line":1,"end_line":1}}
+    _,violations,_=inspect_contracts(wave,clocks,[],[contract],15_000_000)
+    assignment=next(a for a in graph.constructs if a["kind"]=="ASSIGNMENT")
+    row={**assignment["source"],"rank":1,"score":0.2}
+    other={"path":"counter.sv","start_line":1,"end_line":1,"rank":1,"score":0.5}
+    rank=[other,{**row,"rank":2}]
+    debug=SimpleNamespace(wave=wave,clocks=clocks,graph=graph,aliases={},slicer=TemporalSlicer(graph,wave,clocks),
+       config={"compile":{"rtl_files":["counter.sv"]},"waveform":{"path":"wave.vcd","domains":{"clk":{"signal":"counter.clk"}}},
+               "anomaly_contracts":[contract]},
+       observed_failure_time_fs=15_000_000,contract_violations=violations,
+       ranking_suite={"R5":rank,"single_temporal":rank},failure={"event_id":"EVT_1"},
+       store=EvidenceStore(tmp_path,[],{}))
+    result=contrast_suite(debug,{"anchors":[{"signal":"counter.q","basis":"checker predicate"}]})
+    assert result["R11"][0]["start_line"]==2
+    assert debug.contrast_audit["R11"]["eligible"][0]["tier"]=="LOCAL"
+    assert debug.contrast_audit["R11"]["prefix_size"]==1
+    assert result["R11_contrast"]==rank
+
+
+def test_contrast_from_elaborated_stall_guard(tmp_path):
+    pytest.importorskip("pyslang")
+    from runtime.hardware.compile_manifest import CompileManifest
+    from runtime.hardware.rtl_ast import compile_rtl
+    from runtime.hardware.signal_dependency import build
+    from runtime.waveform.vcd_reader import read_vcd
+    from runtime.waveform.clock_mapper import ClockMapper
+    from runtime.localization.temporal_slice import TemporalSlicer
+    from runtime.localization.transaction_contrast import contrast_suite
+    from runtime.evidence.evidence_store import EvidenceStore
+    src=tmp_path/"source"
+    src.mkdir()
+    (src/"stream.sv").write_text("module stream(input logic clk, en, output logic data);\nalways_ff @(posedge clk) if(en) data <= ~data;\nendmodule\n")
+    (tmp_path/"public_spec.md").write_text("Payload shall remain stable during a stalled transfer.\n")
+    manifest=CompileManifest.from_vcs(src,["vcs","stream.sv"],"stream",rtl_files=["stream.sv"])
+    driver,comp,report=compile_rtl(src,manifest)
+    assert report["errors"]==0
+    graph=build(comp,driver.sourceManager,src)
+    path=tmp_path/"wave.vcd"
+    path.write_text("""$timescale 1 ns $end
+$scope module stream $end
+$var wire 1 ! clk $end
+$var wire 1 " en $end
+$var wire 1 # data $end
+$var wire 1 $ valid $end
+$var wire 1 % ready $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+0"
+0#
+1$
+0%
+#5
+1!
+#10
+0!
+1%
+#15
+1!
+#20
+0!
+0%
+#25
+1!
+#30
+0!
+1%
+#35
+1!
+#40
+0!
+0%
+1"
+#45
+1!
+1#
+#50
+0!
+1%
+#55
+1!
+""")
+    wave=read_vcd(path)
+    clocks=ClockMapper(wave,{"clk":{"signal":"stream.clk"}})
+    contract={"kind":"handshake","domain":"clk","valid":"stream.valid","ready":"stream.ready","payload":["stream.data"]}
+    assignment=next(a for a in graph.constructs if a["kind"]=="ASSIGNMENT")
+    row={**assignment["source"],"rank":2,"score":0.1}
+    rank=[{"path":"stream.sv","start_line":1,"end_line":1,"rank":1,"score":0.9},row]
+    store=EvidenceStore(tmp_path,[],{})
+    ref=store.add_span("public_spec.md",1,1)
+    debug=SimpleNamespace(wave=wave,clocks=clocks,graph=graph,aliases={},slicer=TemporalSlicer(graph,wave,clocks),
+        config={"waveform":{"domains":{"clk":{"signal":"stream.clk"}},"contracts":[contract]}},
+        observed_failure_time_fs=55_000_000,ranking_suite={"R5":rank,"single_temporal":rank},
+        failure={"event_id":"EVT_1"},store=store)
+    result=contrast_suite(debug,{"anchors":[{"signal":"stream.data","basis":"checker predicate","evidence_id":ref}]})
+    assert result["R11"][0]["start_line"]==2
+    eligible=debug.contrast_audit["R11"]["eligible"]
+    assert eligible[0]["tier"]=="CONTRAST" and eligible[0]["ochiai"]==1
+    assert debug.contrast_audit["R11"]["pass_count"]==2
+
+
+def test_unknown_schema_cannot_fall_back_to_r5(tmp_path):
+    import json
+    from runtime.phase17 import make_plan, sha
+    catalog=tmp_path/"catalog.json"
+    history=tmp_path/"history.json"
+    phase9=tmp_path/"phase9.json"
+    offline=tmp_path/"summary.json"
+    catalog.write_text("[]")
+    history.write_text('{"rows":[]}')
+    phase9.write_text('{"rows":[]}')
+    offline.write_text('{"schema":"future_unknown"}')
+    (tmp_path/"freeze.json").write_text(json.dumps({"sha256":{"summary.json":sha(offline)}}))
+    with pytest.raises(ValueError,match="unknown offline schema"):
+        make_plan(catalog,history,offline,phase9)

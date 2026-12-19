@@ -166,3 +166,9 @@ Top-5 2/6、MRR 0.1057，保留全部负面结果。Phase17 启动门槛失败�
 [第四轮预登记](docs/v1.1/phase16H-L-preregistration.md) · [实际实验和验收结果](docs/v1.1/phase16H-L-report.md)
 
 R10/E4-trace 接入公开 Checker、事务身份、位差和局部反事实，修复异常投影、时间关联及融合元数据传递。六个开发任务同池实验 Top-5 1/6、MRR 0.0800、RTL recall 79.29%，初始证据命中2/6、召回20.83%，两次查询命中3/6，全量226项测试通过。Phase17 仍 **BLOCKED_OFFLINE_GATE**，本轮实际新模型会话0。
+
+## AICFlow V1.1 — 第五轮离线 Phase 16M–16Q
+
+[预登记](docs/v1.1/phase16M-Q-preregistration.md) · [冻结评价](docs/v1.1/phase16M-Q-report.md) · [观测缺口](docs/v1.1/phase16O-observability-gaps.md)
+
+R11/E1 采用公开局部证据与事务对照的分级晋级，无合格证据时精确回退 single-temporal。六题 Top-5 2/6、MRR 0.1487、RTL Recall 79.29%，初包3/6、24.17%，全部239项自动化测试通过。真实六题没有合格晋级证据，乐观上界仍低于门槛，Phase17 维持 BLOCKED_OFFLINE_GATE。

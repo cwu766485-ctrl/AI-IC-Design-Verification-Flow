@@ -64,3 +64,17 @@ Phase 9 的 189/189 测试和 4/4 历史候选完整独立回归仍为历史证�
 | 18 | 最终研究验收 | DEFERRED |
 
 [完整第四轮实验结果](phase16H-L-report.md)。
+
+## 第五轮
+
+| Phase | 状态 |
+|---|---|
+| 16M | VERIFIED：六题旧排名和历史 query 完整一致 |
+| 16N | VERIFIED：四态数值、事务身份、归属与隔离回归 |
+| 16O | PARTIAL：局部与握手窗口合成正例通过，真实观测不足；复杂事务绑定待验证 |
+| 16P | VERIFIED：固定池 R11/E1 完全回退 single-temporal |
+| 16Q | VERIFIED：六题一次冻结评价，原五项门槛3/5通过 |
+| 17 | BLOCKED_OFFLINE_GATE |
+| 18 | DEFERRED |
+
+[第五轮实际评价与停止条件](phase16M-Q-report.md)。

@@ -27,3 +27,7 @@ C/D 阶段内部优先 Task03 → Task02 → Task06；之后才考虑 A/D、B/D�
 冻结候选 R10/E4-trace，配置、排名文件和代码哈希由第四轮 Phase16L 门禁核验。Top-5 1/6、MRR 0.0800，两项未过，原五项门槛不变。全部阶段维持 BLOCKED_OFFLINE_GATE；首个 Task03 C/D 历史保守预留仍为 2,174,946 Token，实际批准和新增消耗为 0。可信计划文件 `/var/tmp/aicflow-v11-phase17-fourth-round-plan.json`，SHA-256 `803e9a609ad4ee3c170d452480a291ff008813c47e5b59711e0cb6bd3c53bcc9`。
 
 [第四轮门禁逐项验收](phase16H-L-report.md)。
+
+## 第五轮补充
+
+phase16Q 独立生成及评价封签通过版本绑定检查；R11/E1 数值门槛仍为3/5，所有对照阶段 BLOCKED_OFFLINE_GATE。首配对历史保守预留 2,174,946 Token，实际新模型会话0。计划文件 `/var/tmp/aicflow-v11-phase17-round5-plan.json` SHA-256 `1f8e012c7ce2a19e2a384c2b293b22226e886ab48c6bd727e2057cf26edd6c83`。
