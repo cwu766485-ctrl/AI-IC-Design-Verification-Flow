@@ -237,3 +237,82 @@ def test_v1_freeze_diagnosis_without_patch_and_reject_bad_citation(tmp_path):
     path.write_text(json.dumps(diagnosis))
     assert benchmark.freeze(config, root, response, "A", attestation)["status"] == "PASS"
     assert benchmark.validate(config, root, "A")["status"] == "NOT_RUN"
+
+
+def test_campaign_statistics_matched_and_defect_level():
+    from runtime.campaign_statistics import summarize, sign_test
+    common = {"cohort":"p", "challenge_id":"t", "origin":"historical", "repeat":1,
+              "model_identifier":"m", "reasoning_effort":"medium", "budget":{"tokens":100},
+              "packet_sha256":"p", "regression_plan_sha256":"r",
+              "independent_execution":"PASS", "isolation_status":"PASS",
+              "input_tokens":10, "output_tokens":2, "tool_calls":1, "simulation_count":1,
+              "wall_clock_seconds":10, "eda_runtime_seconds":1,
+              "semantic_root_cause":"PASS", "strict_root_cause":"FAIL",
+              "verified_repair":"PASS", "regression_outcome":"PASS"}
+    a={**common,"arm":"A","session_id":"1"}
+    b={**common,"arm":"B","session_id":"2","input_tokens":20}
+    c={**a,"repeat":2,"session_id":"3"}
+    d={**b,"repeat":2,"session_id":"4","input_tokens":30}
+    report=summarize([a,b,c,d])
+    assert report["strata"]["p/historical"]["distinct_matched_defects"]==1
+    assert report["strata"]["p/historical"]["defect_level_deltas"]["input_tokens"]["median_B_minus_A"]==15
+    assert sign_test([1,1,1])==.25
+    assert sign_test([0])=="UNKNOWN"
+    assert summarize([a,{**b,"independent_execution":"BLOCKED"}])["pairs"][0]["status"]=="NOT_COMPARABLE"
+
+
+def test_semantic_rubric_receipt_is_pinned(tmp_path):
+    from runtime.semantic_score import anonymize, record_judgment, join_judgments, CRITERIA, digest
+    diagnosis=tmp_path/"diagnosis.json"
+    diagnosis.write_text(json.dumps({"challenge_id":"x","root_cause_class":"logic","primary_module":"m",
+        "primary_signal":"s","causal_facts":["fact"],"patch_invariants":["inv"],"diagnosis_details":details()}))
+    rubric=tmp_path/"rubric.json"; rubric.write_text(json.dumps({"tasks":{"x":{}}}))
+    result=anonymize([{"diagnosis":str(diagnosis),"arm":"A"}],rubric,tmp_path/"neutral")
+    rid=next(iter(result["records"]))
+    neutral=tmp_path/"neutral"/f"{rid}.json"
+    assert "arm" not in json.loads(neutral.read_text())
+    receipt=record_judgment(neutral,rubric,dict.fromkeys(CRITERIA,"PASS"),dict.fromkeys(CRITERIA,"supported"),
+        "reviewer",rubric_sha256=result["rubric_sha256"])
+    assert receipt["neutral_sha256"]==digest(neutral)
+    judgments = tmp_path / "judgments"
+    judgments.mkdir()
+    judgment = judgments / neutral.name
+    judgment.write_text(json.dumps(receipt))
+    assert join_judgments(result, neutral.parent, judgments, rubric)[0]["status"] == "REVIEWED"
+    receipt["challenge_id"] = "unrelated"
+    judgment.write_text(json.dumps(receipt))
+    with pytest.raises(ValueError, match="disagrees"):
+        join_judgments(result, neutral.parent, judgments, rubric)
+    rubric.write_text("{}")
+    with pytest.raises(ValueError,match="rubric changed"):
+        record_judgment(neutral,rubric,dict.fromkeys(CRITERIA,"PASS"),dict.fromkeys(CRITERIA,"supported"),
+            "reviewer",rubric_sha256=result["rubric_sha256"])
+
+
+def test_cached_validation_integrity(tmp_path):
+    from runtime.campaign_evaluator import verify_cached
+    (tmp_path/"candidate").mkdir()
+    src=tmp_path/"candidate"/"rtl.sv"
+    src.write_text("module m; endmodule")
+    log=tmp_path/"compile.log"
+    log.write_text("PASS")
+    report=tmp_path/"validation.json"
+    expected={"rtl.sv":benchmark.sha(src)}
+    report.write_text(json.dumps({"status":"PASS","candidate_source_hashes":expected,
+        "stages":[{"name":"compile","status":"PASS","log_sha256":benchmark.sha(log)}]}))
+    assert verify_cached(report,expected)["status"]=="PASS"
+    log.write_text("changed")
+    with pytest.raises(ValueError,match="evidence changed"):
+        verify_cached(report,expected)
+
+
+def test_campaign_rejects_unmatched_plan_before_launch(tmp_path):
+    from runtime.campaign import run
+
+    root = tmp_path / "campaign"
+    common = {"challenge_id": "task", "repeat": 1, "model": "m", "reasoning_effort": "medium",
+              "budget": {"tokens": 100}, "packet_sha256": "input", "regression_plan_sha256": "plan"}
+    trials = [{**common, "arm": "A"}, {**common, "arm": "B", "budget": {"tokens": 200}}]
+    with pytest.raises(ValueError, match="unmatched experiment conditions"):
+        run(root, {"trials": trials}, [{"challenge_id": "task"}], tmp_path, 1)
+    assert not root.exists()

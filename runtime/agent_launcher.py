@@ -37,12 +37,15 @@ for i in range(1, 100):
 else:
     sys.exit("request limit exceeded")
 reply = root / ("reply-%d.json" % i)
-for _ in range(600):
+for _ in range(3000):
     if reply.exists():
         result = json.loads(reply.read_text())
         print(json.dumps(result))
         log = root / ("simulation-%d.log" % i)
-        if log.exists(): print(log.read_text())
+        if log.exists():
+            lines = log.read_text(errors="replace").splitlines()
+            print("\n".join(lines[-150:]))
+            print("Full raw replay log:", log)
         sys.exit(0 if result["status"] == "PASS" else 1)
     time.sleep(.2)
 sys.exit("reproduction request timed out")

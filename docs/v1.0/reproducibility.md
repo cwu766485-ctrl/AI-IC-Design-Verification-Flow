@@ -24,3 +24,20 @@ ChatGPT 登录及 VCS V-2023.12-SP1_Full64。
 用已知合法认证与预算进行。不需要购买额外服务；未确认账户
 额度或费用时不要启用新模型批量执行。现有 M4 CLI 的
 score/validate 必须在两个正式独立响应冻结后执行。
+
+## 六任务矩阵复现
+
+在可信侧准备私有任务目录清单（每个条目包括 challenge_id、origin、config、source_trial、packet_sha256、regression_plan_sha256），以 `runtime.experiment_plan` 生成完整匹配计划。随后执行以下命令，所有参数中的输入和输出路径均应位于可信侧工作区之外。
+
+```bash
+python -m runtime.campaign --root "$campaign_root" --plan "$plan_json" \
+  --tasks "$private_task_catalog" --key-dir "$private_key_dir" --concurrency 2
+python -m runtime.evaluate_campaign --root "$campaign_root" \
+  --key-dir "$private_key_dir" --cache "$private_validation_cache" --concurrency 2
+python -m runtime.campaign_results "$campaign_root" \
+  --output "$private_normalized_results"
+```
+
+评审者另行使用 `runtime.semantic_score.anonymize`、`record_judgment` 和 `join_judgments` 固化语义评价；`campaign_results` 可通过 `--review-batch` 和 `--rubric` 导入受信任的评审收据。`--include-budget-exceeded` 仅针对探索性评价，执行资格仍保持 BLOCKED。评价器的缓存与封签、验证计划、仿真器指纹及候选源码绑定。
+
+本轮实际运行保存在可信侧 `aicflow-v10-campaign`、`aicflow-v10-supplement`、`aicflow-v10-supplement-repeat`、`aicflow-v10-retry`、`aicflow-v10-retry-cache` 私有目录。产品回归原始记录位于 `aicflow-v10-product` 及专用 Ubuntu 私有快照目录。运行时产生的私有原始数据、答案和源码没有加入 Git。

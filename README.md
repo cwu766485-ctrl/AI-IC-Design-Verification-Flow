@@ -99,11 +99,13 @@ license and do not count as Synopsys tool validation.
 The V1.0 development branch adds a local independent Codex execution adapter
 on top of the M4.1 evaluator contract. It uses isolated fresh sessions,
 profile probes, a controlled original-seed VCS gateway, structured diagnosis
-and frozen candidate records. The first matched historical-defect pilot has
-real model and VCS evidence; full release gates remain open.
+and frozen candidate records. The matched pilot and subsequent six-task campaign have real independent
+model and VCS evidence. The campaign also records budget failures, semantic
+review receipts, and product regression qualification.
 
 See the Chinese [Phase 1–2 report](docs/v1.0/phase1-2-report.md) and
-[Phase 0–7 release gate](docs/v1.0/release-report.md). Run
+[Phase 0–7 release gate](docs/v1.0/release-report.md), and the
+[six-task repeated campaign](docs/v1.0/campaign-report.md). Run
 `python -m runtime.agent_launcher --help` for the local subscription-backed
 launcher and `python -m runtime.experiment_plan --help` for the offline
 matched-run planner. Private source, model transcripts, auth and answer

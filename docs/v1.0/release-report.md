@@ -1,35 +1,34 @@
 # AICFlow V1.0 Phase 0–7 发布门禁
 
-本报告记录 V1.0 开发分支的实际可复现进度。
-正式版本发布仍为 **BLOCKED**，暂不创建 v1.0.0 Tag。
+2026-12-19，本轮延续 M4.1 与 V1.0 Pilot，使用实际独立 Codex 会话和本机已有 VCS、Verilator、Picker/Toffee、XPM 环境。正式发布状态 **BLOCKED**，开发分支继续积累真实评价证据。
 
 | Phase | 实际结果 | 状态 |
 |---|---|---|
-| 0 基线与版本管理 | 从 abff293 建立 V1.0 分支；六个 M4.1 packet 封签复核成功 | PASS |
-| 1 独立 Agent Runtime | 两次正式真实 Codex 会话及一项超预算预试验；隔离、VCS 请求和 JSONL 遥测有实际证据 | PASS（Pilot） |
-| 2 自主 RCA | 两个冻结诊断合法；精确历史根因评分均 0/6，候选挑战语义通过；六任务全面结果缺失 | PASS（Pilot 执行）；BLOCKED（完整） |
-| 3 自主 RTL 修复 | 两个独立候选均已冻结，补丁哈希相同；M4 RTL-only 检查通过 | PASS（task04 Pilot） |
-| 4 Verification-Guided Repair | 候选分别通过 9/9 真实配置阶段及挑战范围语义审查；无隐藏反馈；多轮与产品验证待闭合 | PASS（task04 Pilot）；BLOCKED（完整） |
-| 5 Real-World RTL Benchmark | 六任务 5 历史、1 变异，原 RTL 故障已复现；只完成一个历史缺陷独立评价 | PASS（库存）；BLOCKED（完整） |
-| 6 A/B Experiment | 一对同预算、同任务实际试验可比较；36 次实验计划已生成 | PASS（Pilot）；NOT_RUN（36 次完整实验） |
-| 7 Release | 本报告和工程文档完成，正式验收未达到 | BLOCKED |
+| 0 基线与版本管理 | abff293 → 2b6fdbe → 本轮开发；历史工程保留 | PASS |
+| 1 Independent Agent Runtime | 60 次独立会话与隔离探针，39 次符合执行预算及证据要求 | PASS |
+| 2 Autonomous RCA | 六任务全部有合格 A/B 冻结诊断，39/39 通过新增语义评审 | PASS |
+| 3 Autonomous RTL Repair | 合格会话 38/39 生成补丁，冻结、源码范围检查与候选回归进行 | PASS（生成）；回归见 Phase 4 |
+| 4 Verification-Guided Repair | 真实 VCS 配置门禁与产品级回归，具体收据见下表 | BLOCKED（尚待全部收据） |
+| 5 Real-World RTL Benchmark | 六任务，5 历史、1 变异，60 次故障复现 | PASS |
+| 6 A/B Experiment | 36 次原计划及 24 次补充全部实际运行，18 对满足各自预算匹配 | PASS（执行）；NOT_COMPARABLE（总体） |
+| 7 Release | 工程总结、结果保留和发布门禁 | BLOCKED |
 
-## 发布条件
+## 验收与证据
 
-| 验收项 | 状态 |
+| 验收项 | 当前状态 |
 |---|---|
-| 原有 Python 测试与新增 Runtime 测试 | PASS（170/170） |
-| 六个原始失败快照复现 | PASS（M4.1 6/6 已保存，V1.0 task04 独立复现） |
-| Phase 1 真正独立会话 | PASS（Pilot） |
-| Phase 2 六任务实际独立 RCA | BLOCKED |
-| 独立 A/B Pilot | PASS |
-| 至少一个挑战范围真实自主修复 | PASS（task04，两个独立候选通过） |
-| 完整产品 mandatory regression | BLOCKED |
-| 隐藏用例未返还给 Agent | PASS（已执行 Pilot） |
-| 研究级重复对照及成本指标 | NOT_RUN / UNKNOWN |
-| 实验可追溯、失败案例保留 | PASS |
-| 工程总结与开发分支交付 | PASS |
+| 原有 Python 测试与新增 Runtime/评分/统计测试 | PASS（见实际测试记录） |
+| 六个原始失败快照复现 | PASS（6/6；60/60 实际独立复现） |
+| 真正独立会话与隔离 | PASS（60/60） |
+| 六任务实际独立 RCA | PASS |
+| 独立 A/B Pilot 和 36 次重复运行 | PASS（实际运行） |
+| 统一低预算全部匹配 | NOT_COMPARABLE（8/18 对合格） |
+| 真实自主修复示例 | PASS（已保存冻结候选的实际配置回归和语义审查） |
+| 完整产品 mandatory regression | BLOCKED（仍有 NutShell 全系统组合门禁待收据） |
+| 隐藏测试及失败记录完整性 | PASS（封签、私有工作区与独立 evaluator） |
+| 研究级跨缺陷统计 | PASS（分层描述性计算）；NOT_COMPARABLE（总体） |
+| 成本与首次内部故障周期真值 | UNKNOWN |
+| 工程文档 | PASS |
 | v1.0.0 Tag | NOT_RUN |
 
-完全验收时才创建正式发布 Tag。现阶段分支保持开发状态；
-没有开展 Multi-Agent、Formal、PPA 或 RTL-to-GDS 新开发。
+详细结果见 [六任务实验](campaign-report.md)、[产品回归](product-regression.md)、[语义评审](semantic-review.md)、[统计](experiment-statistics.md) 及 [阻塞](remaining-blockers.md)。本轮只执行既有工程测试及设计验证框架完善，未开展 Multi-Agent、Formal、PPA 或 RTL-to-GDS 新功能开发。
