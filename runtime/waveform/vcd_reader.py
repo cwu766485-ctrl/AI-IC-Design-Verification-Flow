@@ -18,7 +18,7 @@ def bits(value, width):
     return value.rjust(width, pad)[-width:]
 
 
-def read_vcd(path, *, signals=None, start_fs=0, end_fs=None):
+def read_vcd(path, *, signals=None, start_fs=0, end_fs=None, allow_missing=False):
     from vcd.reader import tokenize
     if start_fs < 0 or (end_fs is not None and end_fs < start_fs):
         raise ValueError("invalid VCD bounds")
@@ -80,7 +80,12 @@ def read_vcd(path, *, signals=None, start_fs=0, end_fs=None):
                     codes = set(widths)
                 else:
                     access = WaveformIndex(declarations, {}, scale, 0, 0, "")
-                    codes = {access._access(name)[0].code for name in signals}
+                    for name in signals:
+                        try:
+                            codes.add(access._access(name)[0].code)
+                        except KeyError:
+                            if not allow_missing:
+                                raise
             elif kind == "CHANGE_TIME":
                 if scale is None:
                     raise ValueError("VCD timescale missing")

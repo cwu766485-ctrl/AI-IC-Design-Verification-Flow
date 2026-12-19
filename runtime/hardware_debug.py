@@ -155,7 +155,8 @@ class HardwareDebug:
                 return focused + [bit, *[name for name in ordered if name not in focused]]
         return ordered
 
-    def bind_wave_ids(self, path, candidates=None):
+    def bind_wave_ids(self, path, candidates=None, wave=None):
+        wave = self.wave if wave is None else wave
         for item in self.candidates if candidates is None else candidates:
             if item["kind"] not in {"WAVE", "WAVE_SAMPLE"}:
                 continue
@@ -175,16 +176,16 @@ class HardwareDebug:
                     sample_times.append(event["previous_time_fs"])
                 for time in sample_times:
                     try:
-                        span = self.wave.citation(name, time, before=before)
+                        span = wave.citation(name, time, before=before)
                     except KeyError:
                         continue
                     if span:
-                        refs.append(self.store.register_reference({"path": path, "sha256": self.wave.sha256,
+                        refs.append(self.store.register_reference({"path": path, "sha256": wave.sha256,
                                                                   "start_line": span[0], "end_line": span[1]}))
             if refs:
                 self.wave_references[item["id"]] = sorted(set(refs))
 
-    def deliver(self, candidates, level, budget=None):
+    def deliver(self, candidates, level, budget=None, *, wave=None):
         limit = LEVEL_BUDGETS[level] if budget is None else budget
         if self.max_total_estimate is not None:
             limit = min(limit, self.max_total_estimate - self.total_estimate)
@@ -197,7 +198,7 @@ class HardwareDebug:
                 raise EvidenceBudgetExceeded(str(exc)) from exc
             raise
         if self.wave:
-            self.bind_wave_ids(self.config["waveform"]["path"], result["items"])
+            self.bind_wave_ids(self.config["waveform"]["path"], result["items"], wave=wave)
         identifiers = {item["id"] for item in result["items"]}
         self.sent.update(item_id(item["kind"], item["content"]) for item in result["items"])
         self.delivered.update(identifiers)
@@ -246,14 +247,47 @@ class HardwareDebug:
         elif method in {"get_waveform_window", "get_register_history"}:
             if not self.wave:
                 return {"status": "NO_WAVEFORM", "fallback": "log and static dependency graph"}
-            window = self.wave.window(args["signals"][:16], args["start_fs"], args["end_fs"], max_changes=100)
-            candidates = [candidate("WAVE_SAMPLE", row, 1) for row in window["changes"]]
+            return self.waveform_query(args)
         elif method == "get_protocol_context":
             candidates = [candidate("WAVE", event, 1) for event in self.protocol_events
                           if args["start_fs"] <= event["time_fs"] <= args["end_fs"]][:100]
         else:
             raise ValueError("unknown evidence query")
         return self.deliver(candidates, "L2")
+
+    def waveform_query(self, args):
+        from runtime.waveform import read_vcd
+
+        names = list(dict.fromkeys(self.aliases.get(name, name) for name in args["signals"][:16]))
+        start, end = args["start_fs"], args["end_fs"]
+        if not self.wave.start_fs <= start <= end <= self.wave.end_fs:
+            raise ValueError("waveform window outside capture")
+
+        def available(index):
+            present = []
+            for name in names:
+                try:
+                    index._access(name)
+                except KeyError:
+                    continue
+                present.append(name)
+            return present
+
+        wave = self.wave
+        if len(available(wave)) != len(names):
+            # Lazily scan the sealed public VCD for signals outside the initial projection.
+            path = self.store.public_path(self.config["waveform"]["path"])
+            wave = read_vcd(path, signals=names, start_fs=start, end_fs=end, allow_missing=True)
+            if wave.sha256 != self.wave.sha256:
+                raise ValueError("waveform seal changed")
+        present = available(wave)
+        window = wave.window(present, start, end, max_changes=100)
+        candidates = [candidate("WAVE_SAMPLE", row, 1) for row in window["changes"]]
+        unavailable = [name for name in names if name not in present]
+        if unavailable or window["truncated"]:
+            candidates.append(candidate("WAVE_QUERY_STATUS", {"unavailable_signals": unavailable,
+                                        "window_truncated": window["truncated"]}, 1, mandatory=True))
+        return self.deliver(candidates, "L2", wave=wave)
 
     def materialize(self, diagnosis):
         if diagnosis.get("challenge_id") != self.challenge["challenge_id"]:
