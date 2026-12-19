@@ -137,6 +137,7 @@ class HardwareDebug:
         self.slices = [self.slicer.slice(row["signal"],row["time_fs"],**self.slice_limits) for row in self.seed_records]
         static_slicer = TemporalSlicer(self.graph)
         self.static_slices = [static_slicer.slice(row["signal"],**self.slice_limits) for row in self.seed_records] if self.wave else self.slices
+        from runtime.localization.obligation_trace import MODES as obligation_modes
         self.ranking_mode = config.get("ranking_mode","R5")
         if self.ranking_mode == "R0":
             from runtime.phase9_offline import keyword_ranking
@@ -150,19 +151,22 @@ class HardwareDebug:
             legacy_slices = [self.slicer.slice(signal,self.time_fs,**self.slice_limits) for signal in self.legacy_seeds]
             self.ranking = rank(legacy_slices,failure_signals=self.legacy_seeds,protocol_events=protocol,
                                 differences=[row["signal"] for row in differences])
-        elif self.ranking_mode in {"R6","R7","R8","R9","R10","R11","R11_local","R11_contrast","single_temporal","R10_fixed_no_transaction","R10_fixed_no_checker"}:
+        elif self.ranking_mode in obligation_modes or self.ranking_mode in {"R6","R7","R8","R9","R10","R11","R11_local","R11_contrast","single_temporal","R10_fixed_no_transaction","R10_fixed_no_checker"}:
             from runtime.localization.advanced_ranking import ranking_suite
             self.ranking_suite,self.anomalies,self.ranking_groups=ranking_suite(self)
-            if self.ranking_mode.startswith("R10") or self.ranking_mode.startswith("R11"):
+            if self.ranking_mode.startswith(("R10","R11")) or self.ranking_mode in obligation_modes:
                 from runtime.localization.evidence_guided import evidence_rankings
                 fixed = evidence_rankings(self,transaction_enabled=self.ranking_mode!="R10_fixed_no_transaction",
                                           checker_enabled=self.ranking_mode!="R10_fixed_no_checker")
                 self.ranking_suite.update(fixed)
                 if self.ranking_mode.startswith("R10_fixed_"):
                     self.ranking_suite[self.ranking_mode]=fixed["R10"]
-                if self.ranking_mode.startswith("R11"):
+                if self.ranking_mode.startswith("R11") or self.ranking_mode in obligation_modes:
                     from runtime.localization.transaction_contrast import contrast_suite
                     self.ranking_suite.update(contrast_suite(self,self.checker_analysis))
+                if self.ranking_mode in obligation_modes:
+                    from runtime.localization.obligation_trace import obligation_suite
+                    self.ranking_suite.update(obligation_suite(self))
             self.ranking=self.ranking_suite[self.ranking_mode]
         else:
             self.ranking = causal_rank(self.slices,self.seed_records,mode=self.ranking_mode,

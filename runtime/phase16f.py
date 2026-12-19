@@ -268,7 +268,7 @@ def packet_metrics(data, labels, total):
 
 
 def grouped_checks(rows, groups, ranking_mode="R9"):
-    options = [f"R{i}" for i in range(12 if ranking_mode=="R11" else 11 if ranking_mode=="R10" else 10)]
+    options = [f"R{i}" for i in range(13 if ranking_mode=="R12" else 12 if ranking_mode=="R11" else 11 if ranking_mode=="R10" else 10)]
     folds = []
     for name, held in groups.items():
         training = [row for row in rows if row["task"] not in held]

@@ -1,4 +1,4 @@
-"""Plan and gate real model experiments for the second V1.1 round.
+"""Plan and gate real model experiments for V1.1.
 
 Planning consumes no model quota. Launch requires a passing frozen offline
 report and explicitly registered new campaign limits.
@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from statistics import mean
 import subprocess
 
 from runtime.phase9 import gate as phase9_gate, reserve, run, usage
@@ -15,6 +16,7 @@ from runtime.telemetry import Budget
 
 MODEL = "gpt-6.2-sol"
 EFFORT = "medium"
+PLAN_ONLY_SCHEMAS = {"phase16G", "phase16L", "phase16Q", "phase16R"}
 
 
 def read(path):
@@ -34,12 +36,19 @@ def offline_gate(summary, ranking_mode=None):
     ):
         raise ValueError("offline gate requires six development tasks and no heldout scoring")
     mode = ranking_mode or summary.get("candidate_policy", {}).get("ranking_mode", "R5")
-    if mode not in {f"R{i}" for i in range(12)}:
+    if mode not in {f"R{i}" for i in range(13)}:
         raise ValueError("invalid ranking mode")
+    if summary.get("schema") == "phase16R":
+        from runtime.phase16r import POLICY
+
+        if summary.get("candidate_policy") != POLICY or mode not in {"R5", POLICY["ranking_mode"]}:
+            raise ValueError("phase16R requires the registered candidate or the original R5 control")
+    elif mode == "R12":
+        raise ValueError("R12 requires the phase16R schema")
     return {
         "top5": sum(row["methods"][mode]["top_5"] for row in rows) >= 4,
-        "mrr": sum(row["methods"][mode]["reciprocal_rank"] for row in rows) / 6 >= 0.40,
-        "recall": sum(row["methods"][mode]["relevant_rtl_recall"] for row in rows) / 6 >= 0.70,
+        "mrr": mean(row["methods"][mode]["reciprocal_rank"] for row in rows) >= 0.40,
+        "recall": mean(row["methods"][mode]["relevant_rtl_recall"] for row in rows) >= 0.70,
         "log_compression": next(
             row["compression"]["compression_ratio"] for row in rows if row["task"] == "task02"
         )
@@ -55,37 +64,93 @@ def verify_frozen_files(directory, hashes):
             raise ValueError("frozen artifact digest mismatch")
 
 
+def verify_phase16r_task(task, raw, row, policy):
+    """Check the frozen generator and runtime agree, without opening annotations."""
+    mode = policy["ranking_mode"]
+    label = f"{mode}/{policy['evidence_mode']}"
+    if (
+        raw["task"] != task["challenge_id"]
+        or raw["hardware_config_sha256"] != task["hardware_config_sha256"]
+        or row["hardware_config_sha256"] != raw["hardware_config_sha256"]
+        or row["packet_sha256"] != raw["packet_sha256"]
+        or row["compression"] != raw["compression"]
+    ):
+        raise ValueError("phase16R task or public input mismatch")
+    for method in ("R5", mode):
+        ranking = raw["rankings"][method]
+        metrics = row["methods"][method]
+        first = metrics["first_rank"]
+        if (
+            any(item.get("rank") != rank for rank, item in enumerate(ranking, 1))
+            or metrics["candidate_pool_size"] != len(ranking)
+            or (first is not None and (type(first) is not int or not 1 <= first <= len(ranking)))
+            or metrics["top_5"] is not (first is not None and first <= 5)
+            or metrics["reciprocal_rank"] != (1 / first if first else 0)
+            or not 0 <= metrics["relevant_rtl_recall"] <= 1
+            or metrics["relevant_rtl_recall"] != row["methods"]["R5"]["relevant_rtl_recall"]
+        ):
+            raise ValueError("phase16R ranking or metric inconsistent")
+    packets = raw["packets"]
+    shared, fresh = packets.get(label), packets.get("independent/" + label)
+    if (
+        not shared or not fresh
+        or shared["candidate_limit"] != 200 or fresh["candidate_limit"] != 200
+        or len(shared["queries"]) != 3 or shared["queries"] != fresh["queries"]
+        or any(
+            not 0 < query["bytes"] <= budget
+            or not query.get("reply_sha256") or not query.get("state_sha256")
+            for query, budget in zip(shared["queries"], (12000, 16000, 16000))
+        )
+    ):
+        raise ValueError("phase16R runtime replay or evidence budget mismatch")
+    failures = sum(q["citation_failures"] for packet in packets.values() for q in packet["queries"])
+    if failures != row["citation_failures"]:
+        raise ValueError("phase16R citation totals differ from frozen packets")
+
+
 def verify_phase16g(catalog_path, offline_path, summary, freeze):
-    if summary.get("schema") == "phase16Q":
+    schema = summary.get("schema")
+    if schema == "phase16R":
+        from runtime.phase16r import POLICY, BASELINE_SHA
+    elif schema == "phase16Q":
         from runtime.localization.transaction_contrast import POLICY
-    elif summary.get("schema") == "phase16L":
+    elif schema == "phase16L":
         from runtime.localization.evidence_guided import POLICY
-    else:
+    elif schema in {None, "phase16G"}:
         from runtime.localization.advanced_ranking import POLICY
+    else:
+        raise ValueError("unknown offline schema")
     from runtime.phase16f import canonical_sha, code_hashes
 
     directory = offline_path.parent
     verify_frozen_files(directory, freeze["sha256"])
-    if summary.get("schema") == "phase16Q":
+    if schema in {"phase16Q", "phase16R"}:
         directory = Path(summary["generation_dir"]).resolve()
     generation_path = directory / "generation-freeze.json"
     if sha(generation_path) != summary["generation_freeze_sha256"]:
         raise ValueError("generation/evaluation binding mismatch")
     generation = read(generation_path)
+    if schema == "phase16R" and (
+        summary.get("new_model_sessions") != 0
+        or directory == offline_path.parent.resolve()
+        or generation["commit"] != freeze["commit"]
+        or generation.get("baseline_freeze_sha256") != BASELINE_SHA
+        or len(generation["tasks"]) != 6
+    ):
+        raise ValueError("phase16R requires separate offline seals at the same code revision")
     if summary["candidate_policy"] != POLICY or generation["policy"] != POLICY:
         raise ValueError("candidate policy differs from preregistration")
     if generation["catalog_sha256"] != sha(catalog_path):
         raise ValueError("catalog changed after ranking generation")
     verify_frozen_files(directory, generation["sha256"])
     repo = Path(__file__).resolve().parents[1]
-    # The plan-only gate was added after the offline run. All actual runtime
-    # analysis, graph, evidence and evaluator code must retain exact bytes.
-    analysis_hashes = {
-        name: value for name, value in generation["code_hashes"].items() if name != "runtime/phase17.py"
-    }
-    if analysis_hashes != {
-        name: value for name, value in code_hashes().items() if name != "runtime/phase17.py"
-    }:
+    # Older runs predate their gate implementation. New runs also seal the gate.
+    analysis_hashes = generation["code_hashes"].copy()
+    current_hashes = code_hashes()
+    if schema != "phase16R":
+        analysis_hashes.pop("runtime/phase17.py", None)
+        current_hashes.pop("runtime/phase17.py", None)
+    if analysis_hashes != current_hashes:
         raise ValueError("analysis implementation differs from frozen evaluation")
     verify_frozen_files(repo, analysis_hashes)
     tasks = {t["challenge_id"]: t for t in read(catalog_path) if t["split"] == "development"}
@@ -124,6 +189,8 @@ def verify_phase16g(catalog_path, offline_path, summary, freeze):
             raise ValueError("candidate ranking differs from frozen pool")
         if rows[name]["methods"][mode]["candidate_pool_size"] != len(ranking):
             raise ValueError("candidate metric denominator mismatch")
+        if schema == "phase16R":
+            verify_phase16r_task(task, raw, rows[name], POLICY)
         candidate_ranks[name] = canonical_sha(ranking)
         configurations[name] = expected
     if offline_gate(summary) != summary["gate"]:
@@ -187,11 +254,17 @@ def make_plan(catalog_path, history_path, offline_path, phase9_path):
     freeze = read(offline_path.parent / "freeze.json")
     if freeze["sha256"].get(offline_path.name) != sha(offline_path):
         raise ValueError("offline summary is not frozen")
-    if offline.get("schema") not in {None,"phase16G","phase16L","phase16Q"}:
+    schema = offline.get("schema")
+    if schema not in PLAN_ONLY_SCHEMAS and (
+        schema is not None
+        or not {"source_freeze_sha256", "weights", "static_adaptive_weights"} <= offline.keys()
+        or {"candidate_policy", "generation_freeze_sha256", "generation_dir"} & offline.keys()
+        or any("R12" in row["methods"] for row in offline.get("tasks", []))
+    ):
         raise ValueError("unknown offline schema")
     binding = (
         verify_phase16g(catalog_path, offline_path, offline, freeze)
-        if offline.get("schema") in {"phase16G", "phase16L", "phase16Q"}
+        if schema in PLAN_ONLY_SCHEMAS
         else {"ranking_mode": "R5", "plan_only": False}
     )
     checks = offline_gate(offline)
