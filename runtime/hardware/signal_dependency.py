@@ -100,6 +100,7 @@ class Builder:
         self.graph = DependencyGraph()
         self.manager = manager
         self.root = Path(root).resolve()
+        self.process = None
 
     def span(self, node):
         return source_span(self.manager, self.root, node)
@@ -125,6 +126,7 @@ class Builder:
         assignment_id = len(self.graph.constructs)
         self.graph.constructs.append({"kind": "ASSIGNMENT", "id": assignment_id, "source": self.span(node),
                                       "targets": [name for name, _ in targets], "sequential": timed,
+                                      "process": self.process,
                                       "target_accesses": targets, "reads": sources, "clocks": clocks,
                                       "guards": [{"expression": guard_expression(guard), "polarity": polarity,
                                                   "reads": references(guard),
@@ -284,13 +286,17 @@ class Builder:
             if isinstance(node, ast.InstanceSymbol):
                 self.ports(node)
             elif isinstance(node, ast.ContinuousAssignSymbol):
+                self.process = len(self.graph.constructs)
                 self.graph.constructs.append({"kind": "CONTINUOUS_ASSIGN", "source": self.span(node)})
                 self.statement(node.assignment)
+                self.process = None
                 return ast.VisitAction.Skip
             elif isinstance(node, ast.ProceduralBlockSymbol):
                 kind = str(node.procedureKind).split(".")[-1]
+                self.process = len(self.graph.constructs)
                 self.graph.constructs.append({"kind": kind, "source": self.span(node)})
                 self.statement(node.body, sequential=kind == "AlwaysFF")
+                self.process = None
                 return ast.VisitAction.Skip
         root.visit(visit)
         for construct in self.graph.constructs:

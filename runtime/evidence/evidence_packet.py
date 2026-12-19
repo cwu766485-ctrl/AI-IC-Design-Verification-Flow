@@ -93,10 +93,13 @@ def rtl_candidates(store,ranking):
                                 features=[*row["signals"][:8], path]))
     return result
 
-def packet(candidates, level, *, already=(), budget=None, ranked_head=False):
+def packet(candidates, level, *, already=(), budget=None, ranked_head=False, evidence_mode="E0", ranking=(), groups=None, prior_ranges=()):
     if level not in LEVEL_BUDGETS:
         raise ValueError("invalid evidence level")
     limit=LEVEL_BUDGETS[level] if budget is None else budget
+    if evidence_mode != "E0":
+        from runtime.evidence.selection_modes import select_mode
+        return select_mode(candidates,limit,already,evidence_mode,ranking=ranking,groups=groups,prior_ranges=prior_ranges)
     if ranked_head and level in {"L1","L2"}:
         # Reserve a bounded first-pass share for up to five high-ranked RTL
         # excerpts. Fill the remaining budget using the existing redundancy-

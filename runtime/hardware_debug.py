@@ -125,6 +125,10 @@ class HardwareDebug:
             legacy_slices = [self.slicer.slice(signal,self.time_fs,**self.slice_limits) for signal in self.legacy_seeds]
             self.ranking = rank(legacy_slices,failure_signals=self.legacy_seeds,protocol_events=protocol,
                                 differences=[row["signal"] for row in differences])
+        elif self.ranking_mode in {"R6","R7","R8","R9"}:
+            from runtime.localization.advanced_ranking import ranking_suite
+            self.ranking_suite,self.anomalies,self.ranking_groups=ranking_suite(self)
+            self.ranking=self.ranking_suite[self.ranking_mode]
         else:
             self.ranking = causal_rank(self.slices,self.seed_records,mode=self.ranking_mode,
                                        wave_available=self.wave is not None,recovery=self.static_slices)
@@ -257,7 +261,9 @@ class HardwareDebug:
 
         candidates=[item for item in candidates if not covered(item)]
         try:
-            result = packet(candidates, level, already=self.sent | self.exact_delivered, budget=limit,ranked_head=True)
+            result = packet(candidates, level, already=self.sent | self.exact_delivered, budget=limit,ranked_head=True,
+                            evidence_mode=self.config.get("evidence_mode","E0"),ranking=self.ranking,
+                            groups=getattr(self,"ranking_groups",{}),prior_ranges=self.exact_ranges)
         except ValueError as exc:
             if "budget" in str(exc):
                 raise EvidenceBudgetExceeded(str(exc)) from exc
@@ -343,7 +349,7 @@ class HardwareDebug:
                     "first_observed_protocol_violation": first_violation,
                     "internal_fault_cycle": None, "waveform_available": self.wave is not None,
                     "seeds": self.seeds[:8], "seed_count":len(self.seeds), "ranking_mode":getattr(self,"ranking_mode","basic"),
-                    "ranked_spans": len(self.ranking),
+                    "ranked_spans": len(self.ranking), "evidence_mode":self.config.get("evidence_mode","E0"),
                     "packet": self.deliver(self.candidates, "L0")}
         if action == "evidence":
             return self.deliver(self.candidates, query.get("level", "L1"))
