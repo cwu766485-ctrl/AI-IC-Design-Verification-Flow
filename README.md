@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.1 当前进展 · 2026-12-20
+
+[第六轮预登记](docs/v1.1/phase16R-preregistration.md) · [六题结果与消融](docs/v1.1/phase16R-report.md) · [Phase 17 计划](docs/v1.1/phase17-revised-plan.md)
+
+R12/E5 在六个已见开发任务上通过全部五项离线门槛和五项工程目标。Top-1 和 Top-5 均为 5/6，MRR 0.8336，全池 RTL 召回 79.29%。首包命中 5/6，召回 32.26%，两包召回 38.81%。281 项自动化测试通过。缺波形的 Task02 仍排第 681。Phase 17 当前为 **WAITING_BUDGET_APPROVAL**，未启动新模型或九题盲测。以下实验按各轮当时的结论保留。
+
 ## Skills
 
 ### `organize-chip-project`
