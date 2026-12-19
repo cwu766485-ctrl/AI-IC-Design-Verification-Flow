@@ -121,3 +121,8 @@ V1.0 已完成六项独立缺陷、78 次真实独立模型会话及统一高预
 - [V1.1 技术可行性（设计提案）](docs/v1.0/v1.1-feasibility.md)
 
 复核既有实验使用 `python -m runtime.integrity_audit --help`，无需新建模型会话。
+
+## AICFlow V1.1 Hardware-Aware RTL Debugging — Phase 0–2
+
+离线 Profiling、确定性日志证据抽取与 pyslang RTL AST / Signal Dependency Graph
+的实现入口和实际六任务验收见 [Phase 0–2 报告](docs/v1.1/phase0-2-report.md)。

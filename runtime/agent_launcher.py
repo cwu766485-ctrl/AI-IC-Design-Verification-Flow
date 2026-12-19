@@ -16,6 +16,7 @@ from runtime.diagnosis import validate_details
 from runtime.isolation import clean_environment, fresh_home, sandbox_probe
 from runtime.model_adapter import command, codex_version, discover_codex, login_is_chatgpt
 from runtime.telemetry import Budget, Telemetry, UNKNOWN
+from runtime.profiling import Profile
 
 # The M4 evaluator owns package creation, hashing, freeze and score semantics.
 SCRIPTS = Path(__file__).resolve().parents[1] / "skills/rtl-ppa-optimization/scripts"
@@ -190,6 +191,7 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
     cli = discover_codex()
     version = codex_version(cli)
     telemetry = Telemetry(budget)
+    profile = Profile(workspace / "bundle/input")
     start = time.monotonic()
     result = {"status": "BLOCKED", "arm": arm, "model_identifier": model,
               "reasoning_effort": effort, "budget": vars(budget), "cli_version": version,
@@ -250,7 +252,9 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
                 events.write(line)
                 events.flush()
                 try:
-                    telemetry.consume(json.loads(line))
+                    event = json.loads(line)
+                    telemetry.consume(event)
+                    profile.consume(event)
                 except (ValueError, TypeError):
                     telemetry.failed = True
                 if not telemetry.violation and process.poll() is None:
@@ -311,6 +315,8 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
             path = private / name
             if path.is_file():
                 result[name + "_sha256"] = benchmark.sha(path)
+        benchmark.write(private / "profile.json", profile.record())
+        result["profile.json_sha256"] = benchmark.sha(private / "profile.json")
         benchmark.write(private / "experiment.json", result)
     return result
 
