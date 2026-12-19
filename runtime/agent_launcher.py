@@ -274,7 +274,7 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
         if hardware_config is not None:
             prompt_text = prompt("A").replace(
                 "Read design_spec.md, challenge.json, failure.log and the RTL/testbench in source/.\nUse shell tools to inspect the files.",
-                "Start with ./aicflow analyze and ./aicflow evidence. Request targeted additional public evidence with ./aicflow expand using a JSON argument. Read public source directly when needed.")
+                "Start with ./aicflow investigate for the combined failure and evidence packet. Request related public evidence together with ./aicflow batch or targeted ./aicflow expand. Read public source directly when needed.")
             prompt_text = prompt_text.replace(
                 "supporting_evidence (array of objects with\npath relative to bundle/input, start_line, end_line, excerpt exactly appearing\nin those lines)",
                 "evidence_ids (array of delivered evidence IDs)")
@@ -282,6 +282,8 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
                                               "For a repair submission, write output/candidate.diff")
             prompt_text += """
 Use ./aicflow evidence '{"level":"L2"}' for additional evidence.
+Batch: ./aicflow batch '{"queries":[{"action":"expand","method":"get_failure_event","args":{"event_id":"EVT_000001"}},{"action":"evidence","level":"L1"}]}'.
+Use ./aicflow state for compact confirmed evidence/validation status and observed budget usage.
 Expand methods: get_failure_event (event_id), get_rtl_span (path,start_line,end_line),
 expand_signal_dependency or get_driver_cone (signal,depth), get_waveform_window or
 get_register_history (signals,start_fs,end_fs), get_protocol_context (start_fs,end_fs).

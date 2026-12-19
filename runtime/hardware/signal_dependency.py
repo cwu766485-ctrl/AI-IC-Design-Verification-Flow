@@ -11,7 +11,10 @@ from runtime.hardware.symbol_index import index_symbol
 def selection(expr):
     if isinstance(expr, ast.ElementSelectExpression):
         const = expr.selector.constant
-        return {"kind": "element", "index": str(const) if const is not None else None}
+        result = {"kind": "element", "index": str(const) if const is not None else None}
+        if const is None:
+            result["index_expression"] = guard_expression(expr.selector)
+        return result
     if isinstance(expr, ast.RangeSelectExpression):
         return {"kind": str(expr.selectionKind).split(".")[-1],
                 "left": str(expr.left.constant) if expr.left.constant is not None else None,
@@ -124,7 +127,8 @@ class Builder:
                                       "targets": [name for name, _ in targets], "sequential": timed,
                                       "target_accesses": targets, "reads": sources, "clocks": clocks,
                                       "guards": [{"expression": guard_expression(guard), "polarity": polarity,
-                                                  "reads": references(guard)} for guard, polarity in guards],
+                                                  "reads": references(guard),
+                                                  "source": self.span(guard[0] if isinstance(guard, tuple) else guard) if guard is not None else None} for guard, polarity in guards],
                                       "nonblocking": node.isNonBlocking})
         if (not timed and len(targets) == 1 and targets[0][1] is None
                 and isinstance(node.right, ast.ConcatenationExpression)
@@ -142,6 +146,14 @@ class Builder:
                 offset = end + step
         else:
             self.connect(sources, targets, "DATA", node, assignment=assignment_id)
+        if not sources and targets and not timed:
+            if node.right.constant is not None:
+                for target, select in targets:
+                    name = f"{target}::<constant:{assignment_id}>"
+                    self.graph.nodes[name] = {"id": name, "kind": "CONSTANT"}
+                    self.connect([(name,None)], [(target,select)], "DATA", node, assignment=assignment_id)
+            else:
+                self.unknown(targets,node,"unresolved RHS without symbol references")
         if timed:
             self.connect(sources, targets, "SEQUENTIAL", node, clocks=clocks, assignment=assignment_id)
             for name, _ in targets:
@@ -192,7 +204,10 @@ class Builder:
                 self.graph.constructs.append({"kind": "CONDITIONAL", "source": self.span(node)})
                 conditions = tuple((condition.expr, True) for condition in node.conditions)
                 self.statement(node.ifTrue, (*guards, *conditions), clocks, sequential)
-                self.statement(node.ifFalse, (*guards, *((expr, False) for expr, _ in conditions)), clocks, sequential)
+                # The negation of a multi-condition conjunction is not a
+                # conjunction of the negations. Keep its control conservative.
+                false_guard = tuple((expr, False if len(conditions)==1 else None) for expr, _ in conditions)
+                self.statement(node.ifFalse, (*guards, *false_guard), clocks, sequential)
                 return ast.VisitAction.Skip
             if isinstance(node, ast.CaseStatement):
                 self.graph.constructs.append({"kind": "CASE", "source": self.span(node),

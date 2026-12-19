@@ -28,9 +28,10 @@ def selected_name(name, select):
 
 
 class TemporalSlicer:
-    def __init__(self, graph, wave=None, clocks=None, aliases=None):
+    def __init__(self, graph, wave=None, clocks=None, aliases=None, *, dynamic_control=True):
         self.graph, self.wave, self.clocks = graph, wave, clocks
         self.aliases = aliases or {}
+        self.dynamic_control = dynamic_control
         self.incoming = defaultdict(list)
         self.assignments = defaultdict(list)
         for edge in graph.edges:
@@ -86,6 +87,8 @@ class TemporalSlicer:
         return None if result is None else "1" if result else "0"
 
     def assignment_active(self, assignment, time, before=True):
+        if not self.dynamic_control and assignment["guards"]:
+            return None
         outcomes = []
         for guard in assignment["guards"]:
             value = truth(self.evaluate(guard["expression"], time, before=before))
@@ -94,6 +97,13 @@ class TemporalSlicer:
         if False in outcomes:
             return False
         return None if None in outcomes else True
+
+    def resolve_selection(self, selection, time, before):
+        if selection and selection.get("kind") == "element" and selection.get("index") is None:
+            value = self.evaluate(selection.get("index_expression"), time, before=before)
+            if value is not None and set(value) <= {"0","1"}:
+                return {"kind":"element", "index":str(int(value,2))}
+        return selection
 
     def trigger(self, assignment, time, before):
         if not self.clocks or time is None:
@@ -186,8 +196,38 @@ class TemporalSlicer:
                 truncated = True
                 continue
 
+            def record_location(location, src, kind, reason, uncertain, source_time):
+                if not location:
+                    return
+                loc_key = (location["path"], location["start_line"], location["end_line"])
+                row = locations.setdefault(loc_key, {**location, "depth": depth, "reasons": [],
+                    "signals": [], "kinds": [], "temporal": False, "uncertain": False,
+                    "observations": 0, "certain_arcs": 0, "arcs": 0, "active_writes": 0,
+                    "holds": 0, "first_time_fs": None, "last_time_fs": None})
+                row["depth"] = min(row["depth"], depth)
+                row["temporal"] |= source_time is not None and not uncertain and kind in {"SEQUENTIAL", "HOLD", "CONSTANT_WRITE", "MEMORY_RAW"}
+                row["arcs"] += 1
+                row["certain_arcs"] += int(not uncertain)
+                row["observations"] += int(source_time is not None and nodes[key]["value"] is not None)
+                row["active_writes"] += int(reason == "active write" or reason == "active memory write")
+                row["holds"] += int(kind == "HOLD" and not uncertain)
+                if source_time is not None:
+                    row["first_time_fs"] = source_time if row["first_time_fs"] is None else min(row["first_time_fs"], source_time)
+                    row["last_time_fs"] = source_time if row["last_time_fs"] is None else max(row["last_time_fs"], source_time)
+                if kind not in row["kinds"]:
+                    row["kinds"].append(kind)
+                row["uncertain"] |= uncertain
+                if reason not in row["reasons"]:
+                    row["reasons"].append(reason)
+                for item in (src, name):
+                    if item not in row["signals"]:
+                        row["signals"].append(item)
+
             def add(src, source_select, source_time, source_before, source_domain, kind, location, reason, uncertain=False):
                 nonlocal truncated
+                # A driving source location remains relevant even when traversal
+                # has reached its node/edge cap. Record the frontier explicitly.
+                record_location(location, src, kind, reason, uncertain, source_time)
                 if len(arcs) >= max_edges:
                     truncated = True
                     return
@@ -197,20 +237,11 @@ class TemporalSlicer:
                     return
                 arcs.append({"source": source_key, "target": key, "kind": kind,
                              "location": location, "reason": reason, "uncertain": uncertain})
-                if location:
-                    loc_key = (location["path"], location["start_line"], location["end_line"])
-                    row = locations.setdefault(loc_key, {**location, "depth": depth, "reasons": [],
-                                                         "signals": [], "kinds": [], "temporal": False, "uncertain": False})
-                    row["depth"] = min(row["depth"], depth)
-                    row["temporal"] |= source_time is not None and not uncertain and kind in {"SEQUENTIAL", "HOLD", "CONSTANT_WRITE"}
-                    if kind not in row["kinds"]:
-                        row["kinds"].append(kind)
-                    row["uncertain"] |= uncertain
-                    if reason not in row["reasons"]:
-                        row["reasons"].append(reason)
-                    for item in (src, name):
-                        if item not in row["signals"]:
-                            row["signals"].append(item)
+
+            # Declarations are indexed separately from executable assignments.
+            node = self.graph.nodes.get(name,{})
+            if node.get("source") and node.get("kind") in {"SIGNAL","PORT","MEMORY"}:
+                record_location(node["source"],name,"DECLARATION","reachable signal declaration",True,None)
 
             assignments = [(a, s) for a, s in self.assignments[name] if overlap(s, sel)]
             sequential = [(a, s) for a, s in assignments if a["sequential"]]
@@ -223,17 +254,31 @@ class TemporalSlicer:
                 if domain and source_domain and domain != source_domain:
                     uncertainty = "cross-clock dependency; CDC ordering unknown"
                 active = self.assignment_active(assignment, edge, sample_before) if edge is not None else None
+                if node.get("kind") == "MEMORY":
+                    target_sel = self.resolve_selection(target_sel, edge, sample_before)
+                    if len(sequential)>1:
+                        uncertainty = uncertainty or "possible competing memory writers"
+                    if not overlap(target_sel, sel):
+                        active = False
+                    elif fixed_interval(target_sel) is None or fixed_interval(sel) is None:
+                        uncertainty = "unresolved memory address"
+                        active = None if active is not False else False
                 active_states.append((active, edge, source_domain, assignment, target_sel))
                 for guard in assignment["guards"]:
                     for source, select in guard["reads"]:
                         add(source, select, edge, sample_before, source_domain, "CONTROL", assignment["source"],
                             "sampled update condition", active is None or uncertainty is not None)
+                        record_location(guard.get("source"),source,"CONTROL","update guard expression",active is None or uncertainty is not None,edge)
                 if active is not False:
                     for source, select in assignment["reads"]:
-                        kind = "MEMORY" if self.graph.nodes.get(source, {}).get("kind") == "MEMORY" else "SEQUENTIAL"
-                        add(source, select, edge if kind != "MEMORY" else None, True, source_domain, kind,
-                            assignment["source"], uncertainty or ("possible write" if active is None else "active write"),
-                            uncertainty is not None or active is None or kind == "MEMORY")
+                        memory_read = self.graph.nodes.get(source, {}).get("kind") == "MEMORY"
+                        if memory_read:
+                            select = self.resolve_selection(select, edge, sample_before)
+                        resolved = not memory_read or fixed_interval(select) is not None
+                        kind = "MEMORY_RAW" if memory_read and resolved and edge is not None else "MEMORY" if memory_read else "SEQUENTIAL"
+                        add(source, select, edge if resolved else None, sample_before, source_domain, kind,
+                            assignment["source"], uncertainty or ("possible write" if active is None else "active memory write" if node.get("kind")=="MEMORY" else "active write"),
+                            uncertainty is not None or active is None or not resolved)
                     if not assignment["reads"] and assignment["source"]:
                         add("<constant-or-unresolved>", None, edge, True, source_domain, "CONSTANT_WRITE", assignment["source"],
                             "constant or unresolved write", active is None or uncertainty is not None)
@@ -258,10 +303,20 @@ class TemporalSlicer:
                 kind = edge["kind"]
                 uncertain = kind in {"UNKNOWN", "MEMORY", "SEQUENTIAL"}
                 # Legacy graph edges lack assignment metadata. Preserve unknown timing.
-                if kind == "DATA" and sequential:
-                    continue
-                add(edge["source"], edge.get("source_select"), None if uncertain else time, before, domain,
-                    kind, edge.get("location"), "unresolved timing or driver" if uncertain else "static dependency", uncertain)
+                assignment_id = edge.get("assignment")
+                assignment = self.graph.constructs[assignment_id] if assignment_id is not None else None
+                active = None
+                if assignment is not None and assignment.get("guards") and time is not None:
+                    active = self.assignment_active(assignment,time,before)
+                    if kind == "CONTROL":
+                        for guard in assignment["guards"]:
+                            if any(ref[0] == edge["source"] for ref in guard["reads"]):
+                                record_location(guard.get("source"),edge["source"],kind,"combinational guard expression",active is None,time)
+                    elif kind == "DATA" and active is False:
+                        continue
+                    uncertain |= active is None
+                add(edge["source"], edge.get("source_select"), None if kind in {"UNKNOWN","MEMORY","SEQUENTIAL"} else time, before, domain,
+                    kind, edge.get("location"), "active write" if active is True else "unresolved timing or driver" if uncertain else "static dependency", uncertain)
         return {"seed": {"signal": signal, "time_fs": time_fs, "select": selection},
                 "nodes": list(nodes.values()), "edges": arcs, "locations": list(locations.values()),
                 "truncated": truncated, "waveform_sha256": self.wave.sha256 if self.wave else None}

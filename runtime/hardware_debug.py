@@ -6,8 +6,8 @@ import re
 import time
 from decimal import Decimal
 
-from runtime.evidence.context_budget import item_id, LEVEL_BUDGETS
-from runtime.evidence.evidence_packet import build_candidates, candidate, packet
+from runtime.evidence.context_budget import item_id, LEVEL_BUDGETS, cost
+from runtime.evidence.evidence_packet import build_candidates, rtl_candidates, candidate, packet
 from runtime.evidence.evidence_store import EvidenceStore
 from runtime.evidence.log_compactor import FAILURES
 from runtime.evidence.excerpt_resolver import materialize_details
@@ -15,7 +15,8 @@ from runtime.diagnosis import validate_details
 from runtime.hardware.compile_manifest import CompileManifest
 from runtime.hardware.rtl_ast import compile_rtl
 from runtime.localization.temporal_slice import TemporalSlicer
-from runtime.localization.suspicious_rtl import rank
+from runtime.localization.suspicious_rtl import rank, causal_rank
+from runtime.localization.fault_seeds import select_seeds
 
 class EvidenceBudgetExceeded(ValueError):
     pass
@@ -67,12 +68,8 @@ class HardwareDebug:
         self.time_fs = int(Decimal(str(first["time_ns"])) * 1000000) if first["time_ns"] is not None else None
         if self.wave and self.time_fs is not None and not self.wave.start_fs <= self.time_fs <= self.wave.end_fs:
             self.time_fs = None
-        seeds = config.get("signals") or self.infer_seeds()
-        self.seeds = seeds[:8]
-        self.slice_limits = {"max_depth": 12, "max_nodes": 600, "max_edges": 3000}
-        slices = [self.slicer.slice(signal, self.time_fs, **self.slice_limits)
-                  for signal in self.seeds]
-        self.slices = slices
+        legacy = config.get("signals") or self.infer_seeds()
+        self.legacy_seeds = legacy[:8]
         reverse_aliases = {value: key for key, value in self.aliases.items()}
         protocol = [{**event, "signals": [reverse_aliases.get(s, s) for s in event["signals"]]}
                     for event in self.protocol_events]
@@ -84,16 +81,50 @@ class HardwareDebug:
             from runtime.waveform.protocol_checker import compare_sampled
             passing = read_vcd(self.store.public_path(comparison["path"]))
             passing_clocks = ClockMapper(passing, waveform["domains"])
-            differences = [reverse_aliases.get(row["signal"], row["signal"]) for row in compare_sampled(
-                self.wave, passing, self.clocks, passing_clocks, comparison["domain"], comparison["signals"])]
-        self.ranking = rank(slices, failure_signals=self.seeds, protocol_events=protocol, differences=differences)
+            for row in compare_sampled(self.wave, passing, self.clocks, passing_clocks, comparison["domain"], comparison["signals"]):
+                differences.append({**row,"signal":reverse_aliases.get(row["signal"],row["signal"]),
+                                    "time_fs":self.clocks.edges[comparison["domain"]][row["cycle"]-1]})
+        self.differences = differences
+        self.seed_records = select_seeds(self.graph, self.failure, self.store.events, self.aliases, legacy,
+            wave=self.wave,time_fs=self.time_fs,protocol_events=protocol,divergences=differences)
+        if not self.seed_records:
+            raise ValueError("no fault seed could be resolved")
+        self.seeds = [row["signal"] for row in self.seed_records]
+        self.slice_limits = {"max_depth": 20, "max_nodes": 1200, "max_edges": 6000}
+        self.slices = [self.slicer.slice(row["signal"],row["time_fs"],**self.slice_limits) for row in self.seed_records]
+        static_slicer = TemporalSlicer(self.graph)
+        self.static_slices = [static_slicer.slice(row["signal"],**self.slice_limits) for row in self.seed_records] if self.wave else self.slices
+        self.ranking_mode = config.get("ranking_mode","R5")
+        if self.ranking_mode == "R0":
+            from runtime.phase9_offline import keyword_ranking
+            self.ranking = [{**row,"rank":i,"signals":[],"reasons":["public log keyword overlap"]}
+                            for i,row in enumerate(keyword_ranking(self.root,config,self.failure),1)]
+            largest = max((row["score"] for row in self.ranking),default=1)
+            for row in self.ranking: row["score"] /= largest
+        elif self.ranking_mode == "R1":
+            self.ranking = rank(self.static_slices,weights={"D":1,"T":0,"A":0,"F":0,"P":0})
+        elif self.ranking_mode == "R2":
+            legacy_slices = [self.slicer.slice(signal,self.time_fs,**self.slice_limits) for signal in self.legacy_seeds]
+            self.ranking = rank(legacy_slices,failure_signals=self.legacy_seeds,protocol_events=protocol,
+                                differences=[row["signal"] for row in differences])
+        else:
+            self.ranking = causal_rank(self.slices,self.seed_records,mode=self.ranking_mode,
+                                       wave_available=self.wave is not None,recovery=self.static_slices)
         self.analysis_breakdown["slicing_ranking_seconds"] = round(time.monotonic()-slicing_start, 3)
-        self.candidates = build_candidates(self.store, self.ranking[:100], self.protocol_events)
+        self.candidates = build_candidates(self.store, self.ranking[:200], self.protocol_events)
+        self.init_delivery_state()
+
+    def init_delivery_state(self):
         self.wave_references = {}
         self.sent = set()
         self.delivered = set()
+        self.exact_delivered = set()
+        self.exact_ranges = []
         self.total_estimate = 0
         self.max_total_estimate = None
+        self._reply_limit = None
+        self.last_validation = None
+        self.query_count = 0
 
     def verify(self):
         for name, digest in self.challenge["inputs"].items():
@@ -130,7 +161,7 @@ class HardwareDebug:
         if not engine:
             opcode = re.search(r"\bop[= ]+(0x[0-9a-f]+)", text)
             if opcode:
-                for event in reversed(self.store.events[:self.failure["start_line"]]):
+                for event in reversed([row for row in self.store.events if row["start_line"] < self.failure["start_line"]]):
                     message = event["message"].lower()
                     if opcode[1] in message and ("launch" in (event["tag"] or "").lower()):
                         engine = re.search(r"\beng=(\d+)\b", message)
@@ -187,12 +218,26 @@ class HardwareDebug:
 
     def deliver(self, candidates, level, budget=None, *, wave=None):
         limit = LEVEL_BUDGETS[level] if budget is None else budget
+        if self._reply_limit is not None:
+            limit = min(limit,self._reply_limit)
         if self.max_total_estimate is not None:
             limit = min(limit, self.max_total_estimate - self.total_estimate)
         if limit <= 0:
             raise EvidenceBudgetExceeded("evidence budget exhausted")
+        def reference(item):
+            content=item["content"]
+            return content.get("citation",content) if isinstance(content,dict) else {}
+
+        def covered(item):
+            if item["kind"] not in {"RTL","SPEC"} or item["mandatory"]:
+                return False
+            ref=reference(item)
+            return any(ref.get("path")==path and start<=ref.get("start_line",0)<=ref.get("end_line",0)<=end
+                       for path,start,end in self.exact_ranges)
+
+        candidates=[item for item in candidates if not covered(item)]
         try:
-            result = packet(candidates, level, already=self.sent, budget=limit)
+            result = packet(candidates, level, already=self.sent | self.exact_delivered, budget=limit)
         except ValueError as exc:
             if "budget" in str(exc):
                 raise EvidenceBudgetExceeded(str(exc)) from exc
@@ -202,17 +247,81 @@ class HardwareDebug:
         identifiers = {item["id"] for item in result["items"]}
         self.sent.update(item_id(item["kind"], item["content"]) for item in result["items"])
         self.delivered.update(identifiers)
+        for item in result["items"]:
+            ref=reference(item)
+            if all(key in ref for key in ("path","start_line","end_line","excerpt")) and not ref.get("display_truncated"):
+                self.exact_delivered.add(item["id"])
+                self.exact_ranges.append((ref["path"],ref["start_line"],ref["end_line"]))
         self.total_estimate += result["estimated_tokens"]
         return result
 
     def query(self, query):
+        # Commit delivery state only when the full serialized reply fits. A
+        # failed batch must not mark evidence as delivered to the model.
+        before = self.total_estimate
+        snapshot = (self.sent.copy(), self.delivered.copy(), self.exact_delivered.copy(),
+                    self.exact_ranges[:], self.wave_references.copy())
+        try:
+            result = self._query(query)
+            actual = cost(result)
+            if self.max_total_estimate is not None and before+actual>self.max_total_estimate:
+                raise EvidenceBudgetExceeded("session evidence budget exhausted")
+        except Exception:
+            self.sent,self.delivered,self.exact_delivered,self.exact_ranges,self.wave_references=snapshot
+            self.total_estimate=before
+            raise
+        finally:
+            self._reply_limit=None
+        self.total_estimate=before+actual
+        self.query_count+=1
+        return result
+
+    def batch(self, queries, budget):
+        if type(budget) is not int or not 1024<=budget<=LEVEL_BUDGETS["L2"] or not 1<=len(queries)<=8:
+            raise ValueError("invalid batch budget or query count")
+        if any(not isinstance(q,dict) or q.get("action") not in {"analyze","evidence","expand"} for q in queries):
+            raise ValueError("batch accepts evidence retrieval only")
+        if self.max_total_estimate is not None:
+            budget=min(budget,self.max_total_estimate-self.total_estimate)
+        replies=[]
+        for index,query in enumerate(queries):
+            remaining=budget-cost({"replies":replies})-256*(len(queries)-index)
+            if remaining<=0:
+                raise EvidenceBudgetExceeded("batch evidence budget exhausted")
+            # Keep capacity for later queries, but allow the standard L0/L1
+            # caps to consume less and return their unused space to the batch.
+            self._reply_limit=remaining//(len(queries)-index)
+            replies.append(self._query(query))
+        result={"replies":replies,"budget":budget}
+        if cost(result)>budget:
+            raise EvidenceBudgetExceeded("batch envelope exceeds budget")
+        return result
+
+    def _query(self, query):
         action = query["action"]
+        if action == "investigate":
+            return self.batch([{"action":"analyze"},{"action":"evidence","level":"L1"}],query.get("budget",12000))
+        if action == "batch":
+            return self.batch(query["queries"],query.get("budget",12000))
+        if action == "state":
+            return {"failure_event_id":self.failure["event_id"],"delivered_count":len(self.delivered),
+                    "resolved_reference_count":len(self.exact_delivered),"query_count":self.query_count,
+                    "local_context_bytes":self.total_estimate,"local_budget":self.max_total_estimate,
+                    "last_public_validation":self.last_validation,"ranked_spans":len(self.ranking),
+                    "known_evidence_ids":sorted(self.exact_delivered)[:12]}
+        if action == "estimate":
+            level=query.get("level","L1")
+            limit=LEVEL_BUDGETS[level]
+            remaining=None if self.max_total_estimate is None else max(0,self.max_total_estimate-self.total_estimate)
+            return {"local_reply_upper_bound":min(limit,remaining) if remaining is not None else limit,
+                    "local_remaining":remaining,"provider_request_tokens":"UNKNOWN"}
         if action == "analyze":
             first_violation = next((event for event in self.protocol_events if "VIOLATION" in event["type"]), None)
             return {"failure_event_id": self.failure["event_id"], "observed_failure_time_ns": self.failure["time_ns"],
                     "first_observed_protocol_violation": first_violation,
                     "internal_fault_cycle": None, "waveform_available": self.wave is not None,
-                    "seeds": self.seeds, "ranked_spans": len(self.ranking),
+                    "seeds": self.seeds[:8], "seed_count":len(self.seeds), "ranking_mode":getattr(self,"ranking_mode","basic"),
+                    "ranked_spans": len(self.ranking),
                     "packet": self.deliver(self.candidates, "L0")}
         if action == "evidence":
             return self.deliver(self.candidates, query.get("level", "L1"))
@@ -238,7 +347,7 @@ class HardwareDebug:
             sliced = self.slicer.slice(signal, args.get("time_fs", self.time_fs),
                                       max_depth=min(12, args.get("depth", 4)), max_nodes=200, max_edges=800)
             ranking = rank([sliced])
-            candidates = [item for item in build_candidates(self.store, ranking[:30], []) if item["kind"] == "RTL"]
+            candidates = rtl_candidates(self.store,ranking[:30])
             for edge in sliced["edges"][:40]:
                 candidates.append(candidate("DEPENDENCY", edge, .7,
                                             features=[edge["source"][0], edge["target"][0]]))

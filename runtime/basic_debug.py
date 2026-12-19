@@ -32,13 +32,9 @@ class BasicDebug(HardwareDebug):
         self.ranking = []
         self.protocol_events = []
         self.candidates = build_candidates(self.store, [], [])
-        self.wave_references = {}
-        self.sent = set()
-        self.delivered = set()
-        self.total_estimate = 0
-        self.max_total_estimate = None
+        self.init_delivery_state()
 
-    def query(self, query):
+    def _query(self, query):
         if query["action"] == "expand" and query.get("method") not in {"get_failure_event", "get_rtl_span"}:
             raise ValueError("method unavailable in basic context arm")
-        return super().query(query)
+        return super()._query(query)

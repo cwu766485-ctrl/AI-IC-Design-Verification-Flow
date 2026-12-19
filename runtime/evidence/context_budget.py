@@ -35,41 +35,50 @@ def select(candidates, budget, *, already=(), redundancy=.2):
                 raise ValueError("evidence ID collision")
             if not existing or item["mandatory"] or item["utility"] > existing["utility"]:
                 available[item["id"]] = item
-    # Budget includes the entire serialized evidence list and the overhead of
-    # all IDs, explanations and metadata represented in it.
-    def envelope(items, omitted):
-        result = {"items": items, "estimated_tokens": 0, "budget": budget,
-                  "estimator": "UTF8 bytes, conservative local estimate", "omitted": omitted}
-        previous = -1
-        while previous != result["estimated_tokens"]:
-            previous = result["estimated_tokens"]
-            result["estimated_tokens"] = cost(result)
-        return result
+    # Exact compact JSON lengths are additive for list elements. Cache item
+    # bytes and marginal redundancy once, instead of serializing the complete
+    # selected list and recomputing pairwise overlap for every trial item.
+    sizes = {identifier:cost(item) for identifier,item in available.items()}
+    feature_sets = {identifier:set(item.get("features",[])) for identifier,item in available.items()}
+    marginal = {identifier:item["utility"] for identifier,item in available.items()}
+    selected_bytes=0
 
-    def fits(item):
-        return envelope([*selected, item], len(available))["estimated_tokens"] <= budget
-    for item in sorted(available.values(), key=lambda x: x["id"]):
-        if item["mandatory"]:
-            if not fits(item):
+    def envelope_size(count, payload_bytes, omitted):
+        result={"items":[],"estimated_tokens":0,"budget":budget,
+                "estimator":"UTF8 bytes, conservative local estimate","omitted":omitted}
+        previous=-1
+        while previous!=result["estimated_tokens"]:
+            previous=result["estimated_tokens"]
+            result["estimated_tokens"]=cost(result)+payload_bytes+max(0,count-1)
+        return result["estimated_tokens"]
+
+    def fits(identifier):
+        return envelope_size(len(selected)+1,selected_bytes+sizes[identifier],len(available))<=budget
+
+    def choose(identifier):
+        nonlocal selected_bytes
+        selected.append(available.pop(identifier))
+        selected_bytes+=sizes[identifier]
+        chosen=feature_sets[identifier]
+        for other in available:
+            features=feature_sets[other]
+            if chosen or features:
+                marginal[other]-=redundancy*len(chosen & features)/len(chosen | features)
+
+    for identifier in sorted(available):
+        if available[identifier]["mandatory"]:
+            if not fits(identifier):
                 raise ValueError("mandatory evidence exceeds context budget")
-            selected.append(item)
-            del available[item["id"]]
-
-    def similarity(a, b):
-        x, y = set(a.get("features", [])), set(b.get("features", []))
-        return len(x & y) / len(x | y) if x or y else 0
-
+            choose(identifier)
     while available:
-        priorities = []
-        for item in available.values():
-            marginal = item["utility"] - redundancy * sum(similarity(item, other) for other in selected)
-            if marginal > 0 and fits(item):
-                priorities.append((marginal / max(1, cost(item)), item["id"]))
+        priorities=[(marginal[identifier]/max(1,sizes[identifier]),identifier) for identifier in available
+                    if marginal[identifier]>0 and fits(identifier)]
         if not priorities:
             break
-        _, identifier = min(priorities, key=lambda pair: (-pair[0], pair[1]))
-        selected.append(available.pop(identifier))
-    result = envelope(selected, len(available))
-    if result["estimated_tokens"] > budget:
+        _,identifier=min(priorities,key=lambda pair:(-pair[0],pair[1]))
+        choose(identifier)
+    result={"items":selected,"estimated_tokens":envelope_size(len(selected),selected_bytes,len(available)),
+            "budget":budget,"estimator":"UTF8 bytes, conservative local estimate","omitted":len(available)}
+    if cost(result)!=result["estimated_tokens"] or result["estimated_tokens"]>budget:
         raise ValueError("evidence envelope exceeds context budget")
     return result

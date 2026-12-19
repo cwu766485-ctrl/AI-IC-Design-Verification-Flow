@@ -98,6 +98,58 @@ def fifo(wave, clocks, config):
     return events
 
 
+
+def fifo_occupancy(wave, clocks, config):
+    """Track accepted pushes/pops with explicit initial occupancy or reset.
+
+    Independent domains may have simultaneous edges; report occupancy after
+    the entire observed time group and keep unknown flags conservative.
+    """
+    from collections import defaultdict
+    capacity = config.get("capacity")
+    initial = config.get("initial_occupancy")
+    if type(capacity) is not int or capacity < 1 or (initial is not None and
+            (type(initial) is not int or not 0 <= initial <= capacity)):
+        raise ValueError("invalid FIFO occupancy contract")
+    edges = defaultdict(list)
+    for side,domain,flag in (("push",config["write_domain"],"full"),("pop",config["read_domain"],"empty")):
+        for time in clocks.edges[domain]:
+            edges[time].append((side,domain,flag))
+    occupancy = initial
+    events=[]
+    signals=[config[key] for key in ("push","pop","full","empty")]
+    for time, group in sorted(edges.items()):
+        reset=config.get("reset")
+        if reset:
+            value=wave.value(reset,time,before=True)
+            if value==config.get("reset_active","0"):
+                occupancy=0
+                continue
+            if value not in {"0","1"}:
+                occupancy=None
+                continue
+        delta=0; uncertain=False
+        for side,domain,flag in group:
+            transfer=wave.value(config[side],time,before=True)
+            blocked=wave.value(config[flag],time,before=True)
+            if transfer not in {"0","1"} or (transfer=="1" and blocked not in {"0","1"}):
+                uncertain=True
+            elif transfer=="1" and blocked=="0":
+                delta += 1 if side=="push" else -1
+        if uncertain:
+            occupancy=None
+        if occupancy is None or not delta:
+            continue
+        occupancy+=delta
+        violation=not 0<=occupancy<=capacity
+        events.append({"type":"FIFO_OCCUPANCY_VIOLATION" if violation else "FIFO_OCCUPANCY",
+                       "time_fs":time,"domain":None,"cycle":None,"signals":signals,
+                       "occupancy":occupancy,"capacity":capacity,"delta":delta,
+                       "same_time_domains":len({domain for _,domain,_ in group})>1})
+        if violation:
+            occupancy=None
+    return events
+
 def analyze(wave, clocks, contracts):
     events = []
     for config in contracts:
@@ -108,6 +160,8 @@ def analyze(wave, clocks, contracts):
             events.extend(pipeline(wave, clocks, config))
         elif kind == "fifo":
             events.extend(fifo(wave, clocks, config))
+            if "capacity" in config:
+                events.extend(fifo_occupancy(wave,clocks,config))
         elif kind == "transition":
             events.extend(transitions(wave, clocks, config.get("transition", config)))
         else:

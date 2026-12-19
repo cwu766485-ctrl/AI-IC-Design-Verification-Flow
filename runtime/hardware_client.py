@@ -9,8 +9,8 @@ import uuid
 
 
 def main():
-    if len(sys.argv) < 2 or sys.argv[1] not in {"analyze", "evidence", "expand", "validate", "submit"}:
-        sys.exit("usage: aicflow analyze|evidence|expand|validate|submit [JSON arguments]")
+    if len(sys.argv) < 2 or sys.argv[1] not in {"analyze", "evidence", "expand", "validate", "submit", "investigate", "batch", "state", "estimate"}:
+        sys.exit("usage: aicflow investigate|batch|state|estimate|analyze|evidence|expand|validate|submit [JSON arguments]")
     root = Path(__file__).resolve().parent / "exchange"
     action = sys.argv[1]
     request = json.loads(sys.argv[2]) if len(sys.argv) > 2 else {}

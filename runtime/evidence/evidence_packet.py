@@ -44,7 +44,16 @@ def build_candidates(store, ranking, protocol_events, *, spec_path="design_spec.
     from runtime.evidence.log_compactor import compact
     by_id = {event["event_id"]: event for event in store.events}
     grouped = compact(store)["groups"]
-    for group in grouped:
+    def proximity(group):
+        last = by_id[group["last_id"]]
+        first_event = group["first"]
+        return (last["start_line"] > first["start_line"],
+                min(abs(last["start_line"]-first["start_line"]),abs(first_event["start_line"]-first["start_line"])),
+                last["start_line"])
+    # Preserve the full indexed log and failure groups; bound optional context
+    # by proximity to the observable failure.
+    optional = [group for group in grouped if by_id[group["last_id"]]["event_type"] not in FAILURES]
+    for group in sorted(optional,key=proximity)[:32]:
         event = by_id[group["last_id"]]
         if event["event_type"] in FAILURES:
             continue
@@ -54,6 +63,16 @@ def build_candidates(store, ranking, protocol_events, *, spec_path="design_spec.
                    "first_event_id": group["first"]["event_id"]}
         result.append(candidate("LOG_CONTEXT", payload, .9 if event["start_line"] < first["start_line"] else .5,
                                 identifier=event["event_id"], features=[str(event["tag"])]))
+    result.extend(rtl_candidates(store,ranking))
+    for event in protocol_events:
+        if "VIOLATION" in event["type"]:
+            result.append(candidate("WAVE", event, .95, features=event["signals"]))
+    return result
+
+
+
+def rtl_candidates(store,ranking):
+    result = []
     indexed = set()
     for row in ranking:
         path = "source/" + row["path"]
@@ -70,13 +89,9 @@ def build_candidates(store, ranking, protocol_events, *, spec_path="design_spec.
             continue
         indexed.add(identifier)
         result.append(candidate("RTL", {"citation": span, "rank": row["rank"], "score": row["score"],
-                                         "reasons": row["reasons"][:4]}, row["score"], identifier=identifier,
+                                         "reasons": row["reasons"][:4]}, row["score"] * (1 + 1/(1+row["rank"]/8)), identifier=identifier,
                                 features=[*row["signals"][:8], path]))
-    for event in protocol_events:
-        if "VIOLATION" in event["type"]:
-            result.append(candidate("WAVE", event, .95, features=event["signals"]))
     return result
-
 
 def packet(candidates, level, *, already=(), budget=None):
     if level not in LEVEL_BUDGETS:

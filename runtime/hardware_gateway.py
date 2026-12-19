@@ -130,12 +130,19 @@ class HardwareGateway:
                 action = request["action"]
                 if action == "validate":
                     response = self.public_validate(remaining)
+                    if self.mode != "manual":
+                        self.debug.last_validation = {"status":response["status"],"scope":"public_original_seed"}
                 elif self.mode == "manual":
                     raise ValueError("manual arm provides public validation only")
                 elif action == "submit":
                     response = self.submit(request)
                 else:
                     response = self.debug.query(request)
+                    if action == "state":
+                        response["provider_usage"] = {key:getattr(self.telemetry,key) for key in
+                            ("input_tokens","cached_input_tokens","output_tokens")}
+                        response["provider_token_budget"] = self.telemetry.budget.tokens
+                        response["budget_enforcement"] = "post_turn"
             except EvidenceBudgetExceeded:
                 response = {"status": "BUDGET_EXCEEDED"}
             except (ValueError, TypeError, KeyError, OSError, subprocess.SubprocessError) as exc:
