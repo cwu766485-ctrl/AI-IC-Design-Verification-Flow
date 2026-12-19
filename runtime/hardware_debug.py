@@ -150,12 +150,19 @@ class HardwareDebug:
             legacy_slices = [self.slicer.slice(signal,self.time_fs,**self.slice_limits) for signal in self.legacy_seeds]
             self.ranking = rank(legacy_slices,failure_signals=self.legacy_seeds,protocol_events=protocol,
                                 differences=[row["signal"] for row in differences])
-        elif self.ranking_mode in {"R6","R7","R8","R9","R10"}:
+        elif self.ranking_mode in {"R6","R7","R8","R9","R10","R11","R11_local","R11_contrast","single_temporal","R10_fixed_no_transaction","R10_fixed_no_checker"}:
             from runtime.localization.advanced_ranking import ranking_suite
             self.ranking_suite,self.anomalies,self.ranking_groups=ranking_suite(self)
-            if self.ranking_mode == "R10":
+            if self.ranking_mode.startswith("R10") or self.ranking_mode.startswith("R11"):
                 from runtime.localization.evidence_guided import evidence_rankings
-                self.ranking_suite.update(evidence_rankings(self))
+                fixed = evidence_rankings(self,transaction_enabled=self.ranking_mode!="R10_fixed_no_transaction",
+                                          checker_enabled=self.ranking_mode!="R10_fixed_no_checker")
+                self.ranking_suite.update(fixed)
+                if self.ranking_mode.startswith("R10_fixed_"):
+                    self.ranking_suite[self.ranking_mode]=fixed["R10"]
+                if self.ranking_mode.startswith("R11"):
+                    from runtime.localization.transaction_contrast import contrast_suite
+                    self.ranking_suite.update(contrast_suite(self,self.checker_analysis))
             self.ranking=self.ranking_suite[self.ranking_mode]
         else:
             self.ranking = causal_rank(self.slices,self.seed_records,mode=self.ranking_mode,
@@ -164,7 +171,7 @@ class HardwareDebug:
         evidence_events = [event for event in self.protocol_events
                            if self.observed_failure_time_fs is None or event["time_fs"] <= self.observed_failure_time_fs]
         self.candidates = build_candidates(self.store, self.ranking[:200], evidence_events)
-        if self.ranking_mode == "R10":
+        if self.ranking_mode.startswith("R10"):
             self.candidates.extend(self.trace_candidates)
         self.init_delivery_state()
 

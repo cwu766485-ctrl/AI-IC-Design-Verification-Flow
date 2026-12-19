@@ -1,18 +1,33 @@
 """Conservative extraction from sealed public checker source and failure logs."""
 import re
 
-LITERAL = r"[0-9]+\s*'[bBdDhH][0-9a-fA-F_]+"
+LITERAL = r"[0-9]+\s*'[bBdDhH][0-9a-fA-FxXzZ?_]+"
+TOKEN = r"[^\s,;()\]]+"
 
 
 def integer(text, base=10):
-    text = text.replace("_", "").replace(" ", "")
-    match = re.fullmatch(r"\d+'([bBdDhH])([0-9a-fA-F]+)", text)
-    try:
-        if match:
-            return int(match[2], {"b": 2, "d": 10, "h": 16}[match[1].lower()])
-        return int(text, 16 if text.lower().startswith("0x") else base)
-    except ValueError:
+    """Parse one complete known literal, respecting explicit SV width."""
+    text = text.strip()
+    match = re.fullmatch(r"(\d+)\s*'([bBdDhH])([0-9a-fA-FxXzZ?_]+)", text)
+    width = None
+    if match:
+        width = int(match[1])
+        if not 1 <= width <= 65536:
+            return None
+        base = {"b": 2, "d": 10, "h": 16}[match[2].lower()]
+        text = match[3]
+    elif text.lower().startswith("0x"):
+        base, text = 16, text[2:]
+    digits = {2:"01", 10:"0123456789", 16:"0123456789abcdefABCDEF"}[base]
+    if not re.fullmatch(f"[{digits}]+(?:_+[{digits}]+)*", text):
         return None
+    value = int(text.replace("_", ""), base)
+    return value if width is None else value & ((1 << width) - 1)
+
+
+def single_field(pattern, message):
+    values = re.findall(pattern, message, re.I)
+    return values[0] if len(values) == 1 else None
 
 
 def guards(text):
@@ -38,19 +53,25 @@ def bindings(text, ports):
 
 def comparison_values(message, context, expression):
     """Known values only. Bare hex requires an explicit public printf format."""
-    expected = re.search(r"\bexpected\s*=?\s*(0x[0-9a-f]+)", message, re.I)
-    actual = re.search(r"(?:\b(?:actual|observed|got)\s*=?\s*|\]\s*=\s*)(0x[0-9a-f]+)", message, re.I)
-    if expected and actual:
-        mask = re.search(r"\bstrb\s+([01]+)", message)
-        a, b = integer(expected[1]), integer(actual[1])
+    expected = single_field(r"\bexpected\s*=?\s*(" + TOKEN + ")", message)
+    actual = single_field(r"(?:\b(?:actual|observed|got)\s*=?\s*|\]\s*=\s*)(" + TOKEN + ")", message)
+    if expected is not None and actual is not None and (expected.lower().startswith("0x") or actual.lower().startswith("0x")):
+        a, b = integer(expected), integer(actual)
+        if a is None or b is None:
+            return a, b, None
         bits = a ^ b
-        if mask:
-            bits &= sum(255 << (8*i) for i,c in enumerate(reversed(mask[1])) if c == "1")
+        masks = re.findall(r"\bstrb\s+(" + TOKEN + ")", message, re.I)
+        if masks:
+            if len(masks) != 1 or not re.fullmatch(r"[01]+", masks[0]):
+                return a, b, None
+            bits &= sum(255 << (8*i) for i,c in enumerate(reversed(masks[0])) if c == "1")
         return a, b, bits
     match = re.search(r"\b(\w+)\s*(?:!==|!=)\s*\(?\s*(" + LITERAL + r")(?:\s*\+\s*(\w+))?", expression)
     if not match:
         return None, None, None
     a = integer(match[2])
+    if a is None:
+        return None, None, None
     if match[3]:
         # Map the decimal printf argument to its named log field.
         fmt = re.search(r'"([^"]+)"\s*,\s*([^;\n]+)', context)
@@ -60,12 +81,15 @@ def comparison_values(message, context, expression):
         args = [arg.strip().rstrip(")") for arg in fmt[2].split(",")]
         variables = dict(zip(args, formats))
         field = variables.get(match[3])
-        index = re.search(r"\b" + re.escape(field) + r"=(\d+)", message) if field else None
+        index = single_field(r"\b" + re.escape(field) + r"=(" + TOKEN + ")", message) if field else None
         if not index:
             return None, None, None
-        a += int(index[1])
-    observed = re.search(r"\b(?:observed|actual|got)=([0-9a-f]+)", message, re.I)
-    b = integer(observed[1], 16) if observed and re.search(r"(?:observed|actual|got)=%\d*[hx]", context) else None
+        number = integer(index)
+        if number is None:
+            return None, None, None
+        a += number
+    observed = single_field(r"\b(?:observed|actual|got)=("+TOKEN+")", message)
+    b = integer(observed, 16) if observed and re.search(r"(?:observed|actual|got)=%\d*[hx]", context) else None
     return a, b, a ^ b if a is not None and b is not None else None
 
 
@@ -74,12 +98,12 @@ def checker_trace(debug):
     source, line = failure.get("source"), failure.get("line")
     paths = [p for p in debug.challenge["inputs"] if source and (p == source or p.endswith("/"+source))]
     if len(paths) != 1 or not line:
-        return {"status": "NO_CHECKER_SOURCE", "anchors": []}
+        return {"status": "NO_CHECKER_SOURCE", "anchors": [], "expected": None, "actual": None, "xor_mask": None, "event_id": failure["event_id"]}
     path = paths[0]
     text = debug.store.public_path(path).read_text(errors="replace")
     lines = text.splitlines()
     if not 1 <= line <= len(lines):
-        return {"status": "NO_CHECKER_SOURCE", "anchors": []}
+        return {"status": "NO_CHECKER_SOURCE", "anchors": [], "expected": None, "actual": None, "xor_mask": None, "event_id": failure["event_id"]}
     start = max(1, line - 40)
     context = "\n".join(lines[start-1:min(len(lines), line+3)])
     prefix = "\n".join(lines[start-1:line])

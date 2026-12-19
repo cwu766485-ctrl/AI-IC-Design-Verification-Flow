@@ -13,7 +13,7 @@ def main(argv=None):
     parser.add_argument("config", type=Path)
     parser.add_argument("--requests", type=Path, help="JSON array of high-level evidence queries")
     parser.add_argument("--output", type=Path, help="new file for compact replies")
-    parser.add_argument("--ranking-mode",choices=[f"R{i}" for i in range(11)])
+    parser.add_argument("--ranking-mode",choices=[f"R{i}" for i in range(12)]+["single_temporal","R11_local","R11_contrast","R10_fixed_no_transaction","R10_fixed_no_checker"])
     parser.add_argument("--graph-cache",type=Path)
     parser.add_argument("--evidence-mode",choices=[f"E{i}" for i in range(5)]+["E4-trace"])
     parser.add_argument("--seed-limit",type=int,choices=range(1,25))

@@ -34,7 +34,7 @@ def offline_gate(summary, ranking_mode=None):
     ):
         raise ValueError("offline gate requires six development tasks and no heldout scoring")
     mode = ranking_mode or summary.get("candidate_policy", {}).get("ranking_mode", "R5")
-    if mode not in {f"R{i}" for i in range(11)}:
+    if mode not in {f"R{i}" for i in range(12)}:
         raise ValueError("invalid ranking mode")
     return {
         "top5": sum(row["methods"][mode]["top_5"] for row in rows) >= 4,
@@ -56,7 +56,9 @@ def verify_frozen_files(directory, hashes):
 
 
 def verify_phase16g(catalog_path, offline_path, summary, freeze):
-    if summary.get("schema") == "phase16L":
+    if summary.get("schema") == "phase16Q":
+        from runtime.localization.transaction_contrast import POLICY
+    elif summary.get("schema") == "phase16L":
         from runtime.localization.evidence_guided import POLICY
     else:
         from runtime.localization.advanced_ranking import POLICY
@@ -64,6 +66,8 @@ def verify_phase16g(catalog_path, offline_path, summary, freeze):
 
     directory = offline_path.parent
     verify_frozen_files(directory, freeze["sha256"])
+    if summary.get("schema") == "phase16Q":
+        directory = Path(summary["generation_dir"]).resolve()
     generation_path = directory / "generation-freeze.json"
     if sha(generation_path) != summary["generation_freeze_sha256"]:
         raise ValueError("generation/evaluation binding mismatch")
@@ -183,9 +187,11 @@ def make_plan(catalog_path, history_path, offline_path, phase9_path):
     freeze = read(offline_path.parent / "freeze.json")
     if freeze["sha256"].get(offline_path.name) != sha(offline_path):
         raise ValueError("offline summary is not frozen")
+    if offline.get("schema") not in {None,"phase16G","phase16L","phase16Q"}:
+        raise ValueError("unknown offline schema")
     binding = (
         verify_phase16g(catalog_path, offline_path, offline, freeze)
-        if offline.get("schema") in {"phase16G", "phase16L"}
+        if offline.get("schema") in {"phase16G", "phase16L", "phase16Q"}
         else {"ranking_mode": "R5", "plan_only": False}
     )
     checks = offline_gate(offline)

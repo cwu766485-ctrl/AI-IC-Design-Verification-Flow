@@ -85,7 +85,7 @@ def protocol_checks(wave, clocks, contract, cutoff):
         # The existing checker emits only non-idle valid and mismatch rows.
         lat=contract['latency'];times=edges[contract['domain']]
         for index in range(lat,len(times)):
-            if all(sample(name,t)=='1' for name in contract.get('enables',[]) for t in times[index-lat:index+1]) and known(sample(contract['input_valid'],times[index-lat])) and known(sample(contract['output_valid'],times[index])):count+=1
+            if all(reset_known(t) for t in times[index-lat:index+1]) and all(sample(name,t)=='1' for name in contract.get('enables',[]) for t in times[index-lat:index+1]) and known(sample(contract['input_valid'],times[index-lat])) and known(sample(contract['output_valid'],times[index])):count+=1
     elif kind=='fifo':
         for action,flag,domain in [('push','full','write_domain'),('pop','empty','read_domain')]:
             count+=sum(sample(contract[action],time)=='1' and known(sample(contract[flag],time)) for time in edges[contract[domain]])
@@ -119,3 +119,41 @@ def inspect_contracts(wave,clocks,protocols,anomalies,cutoff):
                 violations.extend({**event,'contract_category':category,'contract_index':index} for event in found)
             reports.append(row)
     return reports, sorted(violations,key=lambda row:(row['time_fs'],row['type'])),sorted(full_protocol,key=lambda row:(row['time_fs'],row['type']))
+
+
+def sample_audit(wave, clocks, protocols, anomalies, cutoff):
+    """Per-domain counts of observable, reset, unknown and trigger samples."""
+    from collections import Counter
+    results = []
+    for category, contracts in (("protocol", protocols), ("anomaly", anomalies)):
+        for index, contract in enumerate(contracts):
+            signals, domains = requirements(contract)
+            for domain in sorted(domains):
+                counts = Counter()
+                if wave is None:
+                    results.append({"category":category,"index":index,"domain":domain,"status":"NO_WAVEFORM"})
+                    continue
+                times = clocks.edges.get(domain, [])
+                missing = sorted(name for name in signals if not captured(wave,name))
+                for time in times:
+                    if cutoff is not None and time > cutoff:
+                        counts["after_failure"] += 1
+                        continue
+                    if missing:
+                        counts["missing_signal"] += 1
+                        continue
+                    values = {name:wave.value(name,time,before=True) for name in signals}
+                    if any(not known(value) for value in values.values()):
+                        counts["unknown_value"] += 1
+                        continue
+                    if contract.get("reset") and values[contract["reset"]] == contract.get("reset_active","0"):
+                        counts["reset"] += 1
+                        continue
+                    counts["known_nonreset"] += 1
+                    if contract["kind"]=="handshake":
+                        counts["stall" if values[contract["valid"]]=="1" and values[contract["ready"]]=="0"
+                               else "transfer" if values[contract["valid"]]=="1" else "no_trigger"] += 1
+                results.append({"category":category,"index":index,"kind":contract["kind"],"domain":domain,
+                                "edges":len(times),"uncertain_edges":len(clocks.uncertain.get(domain,[])),
+                                "counts":dict(counts),"missing_count":len(missing)})
+    return results

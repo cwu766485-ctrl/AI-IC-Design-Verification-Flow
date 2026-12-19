@@ -69,6 +69,8 @@ def pipeline(wave, clocks, config):
     edges = clocks.edges[domain]
     events = []
     for i in range(latency, len(edges)):
+        if config.get("reset") and any(wave.value(config["reset"], t, before=True) != ("1" if config.get("reset_active","0")=="0" else "0") for t in edges[i-latency:i+1]):
+            continue
         time, origin = edges[i], edges[i-latency]
         # Explicit contract is valid only across uninterrupted enabled edges.
         if any(wave.value(name, t, before=True) != "1"
@@ -89,6 +91,8 @@ def fifo(wave, clocks, config):
     for operation, flag, action, domain in (("push", "full", "OVERFLOW", config["write_domain"]),
                                             ("pop", "empty", "UNDERFLOW", config["read_domain"])):
         for time in clocks.edges[domain]:
+            if config.get("reset") and wave.value(config["reset"],time,before=True) != ("1" if config.get("reset_active","0")=="0" else "0"):
+                continue
             a = wave.value(config[operation], time, before=True)
             b = wave.value(config[flag], time, before=True)
             if a == "1":

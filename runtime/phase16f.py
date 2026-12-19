@@ -268,7 +268,7 @@ def packet_metrics(data, labels, total):
 
 
 def grouped_checks(rows, groups, ranking_mode="R9"):
-    options = [f"R{i}" for i in range(11 if ranking_mode=="R10" else 10)]
+    options = [f"R{i}" for i in range(12 if ranking_mode=="R11" else 11 if ranking_mode=="R10" else 10)]
     folds = []
     for name, held in groups.items():
         training = [row for row in rows if row["task"] not in held]
@@ -293,7 +293,7 @@ def grouped_checks(rows, groups, ranking_mode="R9"):
     return folds
 
 
-def evaluate(output, annotations, designs, *, policy=POLICY, schema="phase16G"):
+def evaluate(output, annotations, designs, *, policy=POLICY, schema="phase16G", evaluation_dir=None):
     ranking_mode = policy["ranking_mode"]
     packet_mode = ranking_mode + "/" + policy["evidence_mode"]
     freeze = read(output / "generation-freeze.json")
@@ -408,10 +408,11 @@ def evaluate(output, annotations, designs, *, policy=POLICY, schema="phase16G"):
         "loto": grouped_checks(rows, {name: [name] for name in labels}, ranking_mode),
         "lodo": grouped_checks(rows, groups, ranking_mode),
     }
-    (output / "summary.json").write_text(json.dumps(result, indent=2))
-    (output / "freeze.json").write_text(
+    destination = evaluation_dir or output
+    (destination / "summary.json").write_text(json.dumps(result, indent=2))
+    (destination / "freeze.json").write_text(
         json.dumps(
-            {"commit": freeze["commit"], "sha256": {p.name: digest(p) for p in output.glob("*.json")}},
+            {"commit": freeze["commit"], "sha256": {p.name: digest(p) for p in destination.glob("*.json")}},
             indent=2,
         )
     )

@@ -93,24 +93,26 @@ def trace_locations(debug, anchor):
                 score*=0.85
             span=key(loc)
             row={**anchor,"score":score,"depth":loc["depth"],"kinds":loc["kinds"],
-                 "trace_time_fs":time,"observed_time_fs":loc["last_time_fs"],"uncertain":loc["uncertain"]}
+                 "trace_time_fs":time,"observed_time_fs":None,"observed_time_range_fs":[loc["first_time_fs"],loc["last_time_fs"]],"uncertain":loc["uncertain"]}
             if span not in result or score>result[span]["score"]:
                 result[span]=row
     return list(result.items())
 
 
-def evidence_rankings(debug):
+def evidence_rankings(debug, *, transaction_enabled=True, checker_enabled=True):
     checker=checker_trace(debug)
+    checker["check_time_fs"]=debug.observed_failure_time_fs
     tx=trace_transaction(debug.store.events,debug.failure)
     anchors=defaultdict(list)
-    anchors["checker"]=checker["anchors"]
-    anchors["checker"].extend(masked_checker_anchors(debug,checker,tx))
+    anchors["checker"]=list(checker["anchors"]) if checker_enabled else []
+    if checker_enabled and transaction_enabled:
+        anchors["checker"].extend(masked_checker_anchors(debug,checker,tx))
     if anchors["checker"]:
         checker["status"]="MAPPED"
     # When a public checker masks a status vector by opcode, specialize the
     # seed using only an explicitly interpretable public mask function.
     for anchor in anchors["checker"]:
-        if anchor.get("mask_evidence_id"):
+        if not transaction_enabled or anchor.get("mask_evidence_id"):
             continue
         excerpt=debug.store.resolve(anchor["evidence_id"])["excerpt"]
         for expression in re.findall(r"while\s*\(([^\n]+)",excerpt):
@@ -121,12 +123,8 @@ def evidence_rankings(debug):
                 anchor["wrong_bits"],anchor["mask_evidence_id"]=mask
                 anchor["basis"]="checker predicate with public opcode mask"
                 break
-    if tx["status"] in {"MATCHED_ID","MATCHED_LATEST_LAUNCH"}:
-        for record in debug.seed_records:
-            if record["group"]=="symptom":
-                anchors["transaction"].append({"signal":record["signal"],"strength":0.65*record["strength"],
-                    "basis":"matched transaction producer association","time_fs":debug.observed_failure_time_fs,
-                    "event_id":tx["observations"][-1]["event_id"]})
+    # Public lifecycle identity alone does not establish a producer write or
+    # a sampling phase. Keep it available for retrieval, without blanket boosts.
     for event in debug.anomalies:
         for signal in event["signals"]:
             resolved=resolve_signal(debug.graph,debug.aliases,signal)
@@ -152,7 +150,7 @@ def evidence_rankings(debug):
             available={k:v for k,v in traces[span].items() if k!=excluded}
             support=max((r["score"] for r in available.values()),default=0)
             base_score=0.5*base[span]["score"]+0.5*single[span]["score"]
-            hypothesis=hypothesis_map.get(span) if excluded!="counterfactual" else None
+            hypothesis=hypothesis_map.get(span) if excluded not in {"counterfactual","checker"} else None
             score=BASE_WEIGHT*base_score+TRACE_WEIGHT*support if any(anchors.values()) else base_score
             scores[span]=min(1.0,score+(COUNTERFACTUAL_BONUS if hypothesis else 0))
             features[span]={**base[span]["ranking_features"],"base_score":base_score,
@@ -165,7 +163,7 @@ def evidence_rankings(debug):
     debug.transaction_analysis=tx
     debug.counterfactual_analysis=hypotheses
     debug.trace_candidates=[]
-    citations={checker.get("evidence_id")}
+    citations={checker.get("evidence_id")} if checker_enabled else set()
     citations.update(a.get(field) for a in anchors["checker"] for field in ("mask_evidence_id","binding_evidence_id"))
     citations.discard(None)
     for identifier in sorted(citations):

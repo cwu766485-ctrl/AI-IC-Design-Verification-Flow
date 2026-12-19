@@ -7,52 +7,87 @@ from runtime.evidence.checker_trace import integer
 def identity(message):
     fields = {}
     for key,pattern in {
-        "opcode":r"\b(?:op|opcode)\s*[= ]\s*(0x[0-9a-f]+|\d+)",
-        "engine":r"\b(?:eng|engine)\s*[= ]\s*(\d+)",
-        "id":r"\b(?:txn_id|transaction_id|request_id)\s*[=:]\s*(\w+)",
+        "opcode":r"\b(?:op|opcode)\s*[= ]\s*([^\s,;:)]+)",
+        "engine":r"\b(?:eng|engine)\s*[= ]\s*([^\s,;:)]+)",
+        "id":r"\b(?:txn_id|transaction_id|request_id)\s*[=:]\s*([^\s,;:)]+)",
+        "port":r"\b(?:port|interface)\s*[=:]\s*([^\s,;:)]+)",
     }.items():
-        match = re.search(pattern,message,re.I)
-        if match:
-            fields[key]=match[1].lower()
+        values = re.findall(pattern,message,re.I)
+        if len(values) != 1:
+            continue
+        value = values[0].lower()
+        if key in {"opcode","engine"}:
+            parsed = integer(value)
+            if parsed is None:
+                continue
+            value = hex(parsed) if key == "opcode" else str(parsed)
+        elif not re.fullmatch(r"[a-z0-9_]+",value):
+            continue
+        fields[key]=value
     return fields
 
 
 def stage(event):
     tag = (event.get("tag") or "").lower()
-    if re.search(r"(?:^|_)(launch|accept|dispatch|request)(?:_|$)", tag):
-        return "LAUNCH"
-    if re.search(r"(?:^|_)(done|complete|response|retire|check)(?:_|$)", tag):
-        return "COMPLETION"
-    if re.search(r"(?:^|_)(read|write|compute|progress)(?:_|$)", tag):
-        return "PROGRESS"
+    for label, pattern in (
+        ("RESET","reset"), ("CANCEL","cancel|abort"), ("LAUNCH","launch|accept|dispatch|request"),
+        ("COMPLETION","done|complete|response|retire|check"), ("PROGRESS","read|write|compute|progress"),
+    ):
+        if re.search(r"(?:^|_)(?:"+pattern+r")(?:_|$)",tag):
+            return label
     return None
 
 
 def trace_transaction(events, failure):
     target = identity(failure["message"])
+    result = {"status":"UNKNOWN_IDENTITY","anchors":[],"observations":[],
+              "identity":target,"failure_identity":target,"failure_event_id":failure["event_id"],
+              "failure_time_ns":failure.get("time_ns"),"next_stage_status":"UNKNOWN"}
     if not target:
-        return {"status":"UNKNOWN_IDENTITY","anchors":[],"observations":[]}
-    history = [e for e in events if e["start_line"] < failure["start_line"]]
-    def matches(event):
-        fields = identity(event["message"])
-        return all(fields.get(k)==v for k,v in target.items())
-    launches = [e for e in history if stage(e)=="LAUNCH" and matches(e)]
-    if not launches:
-        return {"status":"NO_MATCHED_LAUNCH","anchors":[],"observations":[]}
-    launch=launches[-1]
-    full=identity(launch["message"])
-    observations=[{"stage":"LAUNCH","event_id":launch["event_id"],"time_ns":launch["time_ns"]}]
+        return result
+    live=[]
+    completed=[]
+    ambiguous=0
+    history=sorted((e for e in events if e["start_line"]<failure["start_line"]),key=lambda e:e["start_line"])
     for e in history:
-        if e["start_line"]<=launch["start_line"] or not matches(e) or not stage(e):
-            continue
+        kind=stage(e)
         fields=identity(e["message"])
-        if any(k in fields and fields[k]!=v for k,v in full.items()):
-            continue
-        observations.append({"stage":stage(e),"event_id":e["event_id"],"time_ns":e["time_ns"]})
-    return {"status":"MATCHED_ID" if "id" in full else "MATCHED_LATEST_LAUNCH",
-            "identity":full,"observations":observations,"failure_event_id":failure["event_id"],
-            "last_observed_stage":observations[-1]["stage"],"next_stage_status":"UNKNOWN",
-            "anchors":[]}
+        observation={"stage":kind,"event_id":e["event_id"],"time_ns":e["time_ns"]}
+        if kind=="RESET":
+            live.clear()
+            completed.clear()
+        elif kind=="LAUNCH":
+            live.append({"identity":fields,"observations":[observation]})
+        elif kind in {"COMPLETION","CANCEL","PROGRESS"}:
+            # A completion may omit opcode when it carries the transaction ID.
+            # Without a unique explicit ID we cannot retire a live transaction.
+            matches=[row for row in live if "id" in fields and row["identity"].get("id")==fields["id"]
+                     and all(row["identity"].get(k)==v for k,v in fields.items())]
+            if len(matches)==1:
+                row=matches[0]
+                row["observations"].append(observation)
+                if kind in {"COMPLETION","CANCEL"}:
+                    live.remove(row)
+                    completed.append(row)
+            elif matches:
+                ambiguous+=1
+    timeout=bool(re.search(r"timed?\s*out|timeout|did not finish",failure["message"],re.I))
+    matches=[row for row in (live if timeout else live+completed)
+             if all(row["identity"].get(k)==v for k,v in target.items())]
+    if not matches:
+        result["status"]="NO_MATCHED_LAUNCH"
+        return result
+    selected=matches[-1]
+    result.update(observations=selected["observations"],last_observed_stage=selected["observations"][-1]["stage"],
+                  inferred_identity=selected["identity"],matching_transactions=len(matches),
+                  ambiguous_events=ambiguous)
+    # Incomplete public logs do not prove uniqueness of live operations.
+    # Explicit IDs with multiple epochs or missing port identity remain uncertain.
+    if "id" in target and len(matches)==1 and not ambiguous:
+        result["status"]="MATCHED_ID"
+    else:
+        result["status"]="MATCHED_LATEST_LAUNCH" if len(matches)==1 and "id" not in target else "AMBIGUOUS_IDENTITY"
+    return result
 
 
 def static_mask(debug, expression, transaction):
