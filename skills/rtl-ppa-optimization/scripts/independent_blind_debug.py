@@ -6,6 +6,7 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import time
 from pathlib import Path
 
@@ -110,11 +111,11 @@ def outcome(exit_code, log, required, *, uvm=False, expected_diagnostics=()):
     return "PASS" if required and all(re.search(marker, log, re.M) for marker in required) else "FAIL"
 
 
-def execute(work, stage, log):
+def execute(work, stage, log, *, env=None):
     started = time.monotonic()
     with Path(log).open("x") as stream:
         try:
-            rc = subprocess.run(stage["argv"], cwd=work, stdout=stream,
+            rc = subprocess.run(stage["argv"], cwd=work, env=env, stdout=stream,
                                 stderr=subprocess.STDOUT,
                                 timeout=stage.get("timeout", 300)).returncode
         except (OSError, subprocess.TimeoutExpired) as error:
@@ -250,12 +251,21 @@ def freeze(config, destination, response, arm, attestation):
             evidence.get("reasoning_effort", UNKNOWN) != settings["reasoning_effort"]):
         raise BenchmarkInputError("trusted evaluator session evidence is incomplete or unmatched")
     diagnosis = read(response / "diagnosis.json")
-    fields = {k: v for k, v in diagnosis.items() if k not in {"schema_version", "challenge_id"}}
+    fields = {k: v for k, v in diagnosis.items() if k not in {"schema_version", "challenge_id", "diagnosis_details"}}
     _validate_expected(fields)
+    if "diagnosis_details" in diagnosis:
+        # V1 extensions are validated without changing M4's scoring fields.
+        # Legacy skill-only installations can still freeze v1 responses.
+        sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+        from runtime.diagnosis import validate_details
+        validate_details(diagnosis["diagnosis_details"], root / "packet")
     if diagnosis.get("challenge_id") != cfg["challenge_id"] or diagnosis.get("schema_version") != 1:
         raise BenchmarkInputError("diagnosis identity mismatch")
     target = root / "evaluator" / arm
-    copy_snapshot(response, target, ["diagnosis.json", "candidate.diff"])
+    files = ["diagnosis.json"]
+    if (response / "candidate.diff").exists() or not evidence.get("diagnosis_only", False):
+        files.append("candidate.diff")
+    copy_snapshot(response, target, files)
     shutil.copyfile(attestation, target / "session-evidence.json")
     write(target / "frozen.json", inventory(target))
     seal(target)
@@ -301,6 +311,8 @@ def validate(config, destination, arm):
         raise BenchmarkInputError("evaluator config changed")
     check_tree(root / "packet", receipt["files"])
     response = frozen_response(root, arm)
+    if not (response / "candidate.diff").is_file():
+        return {"status": "NOT_RUN", "reason": "independent session returned diagnosis only"}
     stages = cfg["stages"]
     if (set(stage["kind"] for stage in stages) != STAGES or
             len({s["name"] for s in stages}) != len(stages) or
@@ -357,13 +369,14 @@ def telemetry(session=None, stages=(), regression=UNKNOWN):
     return record
 
 
-def comparison(a, b):
+def comparison(a, b, *, diagnosis_only=False):
     """Compare only matched, independently executed, fully reviewed trials."""
     match = ("challenge_id", "packet_sha256", "model_identifier", "reasoning_effort",
              "budget", "scoring_sha256", "regression_plan_sha256")
     metrics = ("input_tokens", "output_tokens", "tool_calls", "simulation_count",
                "wall_clock_seconds", "eda_runtime_seconds")
-    outcomes = ("diagnosis_accuracy", "patch_correctness", "regression_outcome")
+    outcomes = (("diagnosis_accuracy",) if diagnosis_only else
+                ("diagnosis_accuracy", "patch_correctness", "regression_outcome"))
     if (a.get("arm") != "A" or b.get("arm") != "B" or
             any(a.get(field, UNKNOWN) == UNKNOWN or a.get(field) != b.get(field)
                 for field in match) or

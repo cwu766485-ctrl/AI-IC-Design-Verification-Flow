@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - "skills/rtl-ppa-optimization/**"
+      - "runtime/**"
+      - "docs/v1.0/**"
       - "tests/rtl_ppa/**"
       - "skills/eda-tool-engineering/**"
       - "skills/verification-closure/**"
@@ -23,6 +25,8 @@ on:
   push:
     paths:
       - "skills/rtl-ppa-optimization/**"
+      - "runtime/**"
+      - "docs/v1.0/**"
       - "tests/rtl_ppa/**"
       - "skills/eda-tool-engineering/**"
       - "skills/verification-closure/**"

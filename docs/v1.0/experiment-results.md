@@ -1,0 +1,25 @@
+# Phase 6 已完成实验数据
+
+正式 Pilot 的独立任务数为 1，独立合格运行数为 2，
+额外超预算预试验数为 1（不纳入对照）。
+实际 A/B 详尽资源与哈希见 [Pilot 结果](pilot-experiment.md)。
+
+| 指标（仅合格 task04 Pilot） | A | B |
+|---|---:|---:|
+| Reproduction Rate | 1/1 | 1/1 |
+| Root Cause Accuracy（历史精确类别） | 0/1 | 0/1 |
+| Module / Signal Localization Accuracy（严格命中） | 0/1、0/1 | 0/1、0/1 |
+| First Failure Cycle Accuracy | UNKNOWN | UNKNOWN |
+| Patch Generation Rate | 1/1 | 1/1 |
+| Verified Repair Rate（配置挑战范围） | 1/1 | 1/1 |
+| First-Pass Success | 1/1 | 1/1 |
+| Regression Failure Rate（配置测试） | 0/1 | 0/1 |
+| Token Consumption（总数） | 90,497 | 118,711 |
+| Agent Simulation Count | 1 | 1 |
+| Agent Wall-clock | 77.039 s | 91.169 s |
+| Cost per Verified Fix | UNKNOWN | UNKNOWN |
+
+该对照满足匹配条件，helper 返回 PASS（可比较）。
+两组同样获得有效替代修复，B 组在此样本消耗更多可观测资源。
+未开展其他五任务的独立试验，也未执行全 36 次重复实验，
+因此研究级整体比较结论为 NOT_COMPARABLE。
