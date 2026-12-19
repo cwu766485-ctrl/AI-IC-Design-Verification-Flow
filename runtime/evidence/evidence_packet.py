@@ -1,5 +1,5 @@
 """Compose a bounded public evidence packet from deterministic analysis."""
-from runtime.evidence.context_budget import item_id, select, LEVEL_BUDGETS
+from runtime.evidence.context_budget import item_id, select, LEVEL_BUDGETS, cost
 from runtime.evidence.log_compactor import FAILURES
 
 
@@ -93,7 +93,23 @@ def rtl_candidates(store,ranking):
                                 features=[*row["signals"][:8], path]))
     return result
 
-def packet(candidates, level, *, already=(), budget=None):
+def packet(candidates, level, *, already=(), budget=None, ranked_head=False):
     if level not in LEVEL_BUDGETS:
         raise ValueError("invalid evidence level")
-    return select(candidates, LEVEL_BUDGETS[level] if budget is None else budget, already=already)
+    limit=LEVEL_BUDGETS[level] if budget is None else budget
+    if ranked_head and level in {"L1","L2"}:
+        # Reserve a bounded first-pass share for up to five high-ranked RTL
+        # excerpts. Fill the remaining budget using the existing redundancy-
+        # aware selector, and release unused capacity when RTL is unavailable.
+        mandatory=[item for item in candidates if item['mandatory'] and item['id'] not in already
+                   and item_id(item['kind'],item['content']) not in already]
+        rtl=sorted((item for item in candidates if item['kind']=='RTL' and item['id'] not in already
+                    and item_id(item['kind'],item['content']) not in already),key=lambda item:item['content']['rank'])
+        used=cost(mandatory)+256
+        promoted=set()
+        for item in rtl[:5]:
+            amount=cost(item)+1
+            if used+amount<=limit and sum(cost(row)+1 for row in rtl[:5] if row['id'] in promoted)+amount<=limit*.6:
+                promoted.add(item['id']);used+=amount
+        candidates=[{**item,'mandatory':True} if item['id'] in promoted else item for item in candidates]
+    return select(candidates,limit,already=already)

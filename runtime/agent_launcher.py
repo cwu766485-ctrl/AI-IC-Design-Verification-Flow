@@ -286,7 +286,7 @@ Batch: ./aicflow batch '{"queries":[{"action":"expand","method":"get_failure_eve
 Use ./aicflow state for compact confirmed evidence/validation status and observed budget usage.
 Expand methods: get_failure_event (event_id), get_rtl_span (path,start_line,end_line),
 expand_signal_dependency or get_driver_cone (signal,depth), get_waveform_window or
-get_register_history (signals,start_fs,end_fs), get_protocol_context (start_fs,end_fs).
+get_register_history (signals,start_fs,end_fs), get_protocol_context (start_fs,end_fs), get_ranked_suspects (offset,limit).
 Example: ./aicflow expand '{"method":"get_failure_event","args":{"event_id":"EVT_000001"}}'.
 Write output/diagnosis.json and output/candidate.diff, then use ./aicflow validate
 for public original-seed validation. Submit exactly one terminal status via
@@ -296,7 +296,7 @@ A diagnosis alone is not a submitted repair. Hidden evaluation is independent.
 """
         if phase9 and arm == "C":
             prompt_text = prompt_text.replace(
-                "expand_signal_dependency or get_driver_cone (signal,depth), get_waveform_window or\nget_register_history (signals,start_fs,end_fs), get_protocol_context (start_fs,end_fs).",
+                "expand_signal_dependency or get_driver_cone (signal,depth), get_waveform_window or\nget_register_history (signals,start_fs,end_fs), get_protocol_context (start_fs,end_fs), get_ranked_suspects (offset,limit).",
                 "Only generic log and source-span queries are available.")
         if repair_mode and hardware_config is None:
             if phase9:

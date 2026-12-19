@@ -22,7 +22,7 @@ class HardwareGateway:
         elif mode == "basic":
             self.debug = BasicDebug(packet, analysis_config)
         elif mode == "hardware":
-            self.debug = HardwareDebug(packet, analysis_config)
+            self.debug = HardwareDebug(packet, analysis_config, cache_dir=Path(private).parent.parent / "trusted-analysis-cache")
         else:
             raise ValueError("unknown evidence mode")
         if mode != "manual":
@@ -137,12 +137,10 @@ class HardwareGateway:
                 elif action == "submit":
                     response = self.submit(request)
                 else:
+                    self.debug.provider_usage = {key:getattr(self.telemetry,key) for key in
+                        ("input_tokens","cached_input_tokens","output_tokens")}
+                    self.debug.provider_token_budget = self.telemetry.budget.tokens
                     response = self.debug.query(request)
-                    if action == "state":
-                        response["provider_usage"] = {key:getattr(self.telemetry,key) for key in
-                            ("input_tokens","cached_input_tokens","output_tokens")}
-                        response["provider_token_budget"] = self.telemetry.budget.tokens
-                        response["budget_enforcement"] = "post_turn"
             except EvidenceBudgetExceeded:
                 response = {"status": "BUDGET_EXCEEDED"}
             except (ValueError, TypeError, KeyError, OSError, subprocess.SubprocessError) as exc:

@@ -26,7 +26,7 @@ STATUSES = {"PATCH_SUBMITTED", "NO_VALID_PATCH", "INSUFFICIENT_EVIDENCE", "BUDGE
 
 
 class HardwareDebug:
-    def __init__(self, root, config):
+    def __init__(self, root, config, *, cache_dir=None):
         self.root = Path(root).resolve()
         self.config = config
         challenge = json.loads((self.root / "challenge.json").read_text())
@@ -37,13 +37,18 @@ class HardwareDebug:
         manifest = CompileManifest.from_vcs(self.root / "source", **config["compile"])
         if manifest.files and challenge["commands"][0] != config["compile"]["argv"]:
             raise ValueError("compile command differs from public challenge")
-        driver, compilation, report = compile_rtl(self.root / "source", manifest)
-        if report["errors"]:
-            raise ValueError("RTL elaboration failed")
-        from runtime.hardware.signal_dependency import build
-        self.graph = build(compilation, driver.sourceManager, self.root / "source")
+        if cache_dir is not None:
+            from runtime.hardware.graph_cache import load_or_build
+            self.graph,report,cache_hit=load_or_build(self.root/"source",config["compile"],cache_dir)
+        else:
+            driver, compilation, report = compile_rtl(self.root / "source", manifest)
+            if report["errors"]:
+                raise ValueError("RTL elaboration failed")
+            from runtime.hardware.signal_dependency import build
+            self.graph = build(compilation, driver.sourceManager, self.root / "source")
+            cache_hit=False
         self.compile_report = report
-        self.analysis_breakdown = {"ast_graph_seconds": round(time.monotonic()-ast_start, 3)}
+        self.analysis_breakdown = {"ast_graph_seconds": round(time.monotonic()-ast_start, 3),"ast_graph_cache_hit":cache_hit}
         first = next((event for event in self.store.events if event["event_type"] in FAILURES), None)
         if first is None:
             raise ValueError("no public failure event")
@@ -74,7 +79,8 @@ class HardwareDebug:
             self.protocol_events = analyze(self.wave, self.clocks, waveform.get("contracts", []))
         self.analysis_breakdown["waveform_analysis_seconds"] = round(time.monotonic()-waveform_start, 3) if self.wave else 0
         slicing_start = time.monotonic()
-        self.slicer = TemporalSlicer(self.graph, self.wave, self.clocks, self.aliases)
+        self.slicer = TemporalSlicer(self.graph, self.wave, self.clocks, self.aliases,
+                                     dynamic_control=config.get("dynamic_control", True))
         if self.wave and self.time_fs is not None and not self.wave.start_fs <= self.time_fs <= self.wave.end_fs:
             self.time_fs = None
         self.fsm_events = observed_fsm_transitions(self.graph,self.wave,self.aliases,self.time_fs)
@@ -95,6 +101,10 @@ class HardwareDebug:
         self.differences = differences
         self.seed_records = select_seeds(self.graph, self.failure, self.store.events, self.aliases, legacy,
             wave=self.wave,time_fs=self.time_fs,protocol_events=protocol,divergences=differences,fsm_events=self.fsm_events)
+        seed_limit=config.get("seed_limit",24)
+        if type(seed_limit) is not int or not 1<=seed_limit<=24:
+            raise ValueError("seed limit must be between 1 and 24")
+        self.seed_records=self.seed_records[:seed_limit]
         if not self.seed_records:
             raise ValueError("no fault seed could be resolved")
         self.seeds = [row["signal"] for row in self.seed_records]
@@ -133,6 +143,8 @@ class HardwareDebug:
         self._reply_limit = None
         self.last_validation = None
         self.query_count = 0
+        self.provider_usage = {key:"UNKNOWN" for key in ("input_tokens","cached_input_tokens","output_tokens")}
+        self.provider_token_budget = None
 
     def verify(self):
         for name, digest in self.challenge["inputs"].items():
@@ -245,7 +257,7 @@ class HardwareDebug:
 
         candidates=[item for item in candidates if not covered(item)]
         try:
-            result = packet(candidates, level, already=self.sent | self.exact_delivered, budget=limit)
+            result = packet(candidates, level, already=self.sent | self.exact_delivered, budget=limit,ranked_head=True)
         except ValueError as exc:
             if "budget" in str(exc):
                 raise EvidenceBudgetExceeded(str(exc)) from exc
@@ -316,6 +328,8 @@ class HardwareDebug:
                     "resolved_reference_count":len(self.exact_delivered),"query_count":self.query_count,
                     "local_context_bytes":self.total_estimate,"local_budget":self.max_total_estimate,
                     "last_public_validation":self.last_validation,"ranked_spans":len(self.ranking),
+                    "provider_usage":self.provider_usage,"provider_token_budget":self.provider_token_budget,
+                    "budget_enforcement":"post_turn",
                     "known_evidence_ids":sorted(self.exact_delivered)[:12]}
         if action == "estimate":
             level=query.get("level","L1")
@@ -360,7 +374,10 @@ class HardwareDebug:
                 candidates.append(candidate("DEPENDENCY", edge, .7,
                                             features=[edge["source"][0], edge["target"][0]]))
         elif method == "get_ranked_suspects":
-            candidates = [item for item in self.candidates if item["kind"] == "RTL"]
+            offset,limit=args.get("offset",0),args.get("limit",30)
+            if type(offset) is not int or type(limit) is not int or offset<0 or not 1<=limit<=100:
+                raise ValueError("invalid ranking page")
+            candidates=rtl_candidates(self.store,self.ranking[offset:offset+limit])
         elif method in {"get_waveform_window", "get_register_history"}:
             if not self.wave:
                 return {"status": "NO_WAVEFORM", "fallback": "log and static dependency graph"}

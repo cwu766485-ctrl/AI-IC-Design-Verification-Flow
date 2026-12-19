@@ -13,10 +13,18 @@ def main(argv=None):
     parser.add_argument("config", type=Path)
     parser.add_argument("--requests", type=Path, help="JSON array of high-level evidence queries")
     parser.add_argument("--output", type=Path, help="new file for compact replies")
+    parser.add_argument("--ranking-mode",choices=[f"R{i}" for i in range(6)])
+    parser.add_argument("--graph-cache",type=Path)
+    parser.add_argument("--seed-limit",type=int,choices=range(1,25))
+    parser.add_argument("--no-dynamic-control",action="store_true")
     args = parser.parse_args(argv)
-    session = HardwareDebug(args.packet, json.loads(args.config.read_text()))
+    config=json.loads(args.config.read_text())
+    if args.ranking_mode:config["ranking_mode"]=args.ranking_mode
+    if args.seed_limit:config["seed_limit"]=args.seed_limit
+    if args.no_dynamic_control:config["dynamic_control"]=False
+    session = HardwareDebug(args.packet, config, cache_dir=args.graph_cache)
     requests = json.loads(args.requests.read_text()) if args.requests else [
-        {"action": "analyze"}, {"action": "evidence", "level": "L1"}]
+        {"action": "investigate"}]
     replies = [session.query(request) for request in requests]
     if args.output:
         with args.output.open("x") as stream:
