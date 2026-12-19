@@ -21,3 +21,9 @@ C/D 阶段内部优先 Task03 → Task02 → Task06；之后才考虑 A/D、B/D�
 可信预登记文件 `/var/tmp/aicflow-v11-phase17-revised-plan.json`，SHA-256：`c52b5c71f920044b5201039a843a9d87a4e26827d4feb428eea8b801397796f2`。文件记录候选算法和证据模式、排名文件与实际候选排名 hash、开发任务派生配置 hash、分析代码 hash、独立原 R5 gate、原阈值和计划状态。当前 Phase16G 路径显式限制为 plan-only。
 
 未来如固定方案达到五项正式门槛，另行申请和登记新实际预算，按上述配对顺序执行；九项 held-out 仍未用于开发或排序。不得以开发集最优方法替换预登记策略来绕过本轮门禁。
+
+## 第四轮补充预登记
+
+冻结候选 R10/E4-trace，配置、排名文件和代码哈希由第四轮 Phase16L 门禁核验。Top-5 1/6、MRR 0.0800，两项未过，原五项门槛不变。全部阶段维持 BLOCKED_OFFLINE_GATE；首个 Task03 C/D 历史保守预留仍为 2,174,946 Token，实际批准和新增消耗为 0。可信计划文件 `/var/tmp/aicflow-v11-phase17-fourth-round-plan.json`，SHA-256 `803e9a609ad4ee3c170d452480a291ff008813c47e5b59711e0cb6bd3c53bcc9`。
+
+[第四轮门禁逐项验收](phase16H-L-report.md)。

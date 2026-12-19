@@ -50,3 +50,17 @@ Phase 9 的 189/189 测试和 4/4 历史候选完整独立回归仍为历史证�
 初始包命中 1/6、相关 RTL 召回4.17%，214/214 全量测试通过。
 原 R5 门槛独立保留，新候选正式门槛失败；实际新增模型用量0。
 详见 [V1.1 第三轮收口](v1.1-closure-status.md) 与 [16G](phase16G-offline-closure.md)。
+
+## 第四轮 16H–16L
+
+| Phase | 工作 | 状态 |
+|---|---|---|
+| 16H | 基线复现、异常特征传播及事件时间归属 | VERIFIED |
+| 16I | 契约投影、可观测状态及真实检查 | VERIFIED（真实确认异常证据不足） |
+| 16J | Checker、事务分析、局部 MUX 反事实、R10 | IMPLEMENTED；真实反事实 UNKNOWN |
+| 16K | 固定候选池 R0–R10、E0–E4 与 E4-trace、LOTO/LODO | VERIFIED（部分指标退化） |
+| 16L | 226 项测试、冻结配置、离线数值门禁 | 3/5 PASS，BLOCKED_OFFLINE_GATE |
+| 17 | 修订预登记及历史成本预留 | PLAN ONLY |
+| 18 | 最终研究验收 | DEFERRED |
+
+[完整第四轮实验结果](phase16H-L-report.md)。

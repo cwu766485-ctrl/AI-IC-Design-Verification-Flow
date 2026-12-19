@@ -130,3 +130,67 @@ def test_r10_policy_gate():
          "citation_failures":0} for i in range(1,7)]}
     assert not offline_gate(summary)["mrr"]
     assert all(offline_gate(summary,"R5").values())
+
+
+def test_mux_counterfactual_elaborated_rtl_and_wave(tmp_path):
+    pytest.importorskip("pyslang")
+    from runtime.hardware.compile_manifest import CompileManifest
+    from runtime.hardware.rtl_ast import compile_rtl
+    from runtime.hardware.signal_dependency import build
+    from runtime.localization.temporal_slice import TemporalSlicer
+    from runtime.localization.evidence_guided import counterfactual
+    source=tmp_path/"source"
+    source.mkdir()
+    (source/"mux.sv").write_text("module mux(input logic sel, input logic [4:0] a,b, output logic [4:0] result);\nassign result = sel ? a : b;\nendmodule\n")
+    manifest=CompileManifest.from_vcs(source,["vcs","mux.sv"],"mux",rtl_files=["mux.sv"])
+    driver,comp,report=compile_rtl(source,manifest)
+    assert report["errors"]==0
+    graph=build(comp,driver.sourceManager,source)
+    wavefile=tmp_path/"wave.vcd"
+    wavefile.write_text("""$timescale 1 ns $end
+$scope module mux $end
+$var wire 1 ! sel $end
+$var wire 5 " a [4:0] $end
+$var wire 5 # b [4:0] $end
+$var wire 5 $ result [4:0] $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+b11000 "
+b10000 #
+b10000 $
+#5
+""")
+    wave=read_vcd(wavefile)
+    debug=SimpleNamespace(wave=wave,graph=graph,slicer=TemporalSlicer(graph,wave),
+                          challenge={"inputs":{"source/mux.sv":"sealed"}},
+                          store=EvidenceStore(tmp_path,[],{}))
+    observed=counterfactual(debug,[{"signal":"mux.result","time_fs":5_000_000}],
+                            {"expected":24,"actual":16,"event_id":"EVT_1"})
+    assert len(observed)==1
+    assert observed[0]["selector"]=="mux.sel"
+    assert observed[0]["status"]=="LOCAL_HYPOTHESIS"
+    assert debug.store.resolve(observed[0]["evidence_id"])["start_line"]==2
+
+
+def test_public_opcode_mask_and_vector_binding(tmp_path):
+    from runtime.evidence.transaction_trace import masked_checker_anchors
+    (tmp_path/"bench.sv").write_text("""module bench;
+dut_top u ();
+assign iface.flags = {u.first, u.second};
+function automatic bit [1:0] field_mask(bit [7:0] code);
+if (code == 8'h10) return 2'b10;
+return 2'b01;
+endfunction
+endmodule
+""")
+    graph=SimpleNamespace(nodes={"dut_top.first":{"direction":"Out","width":1},
+                                 "dut_top.second":{"direction":"Out","width":1}})
+    debug=SimpleNamespace(challenge={"inputs":{"bench.sv":"sealed"}},config={"compile":{"rtl_files":[]}},
+                          graph=graph,store=EvidenceStore(tmp_path,[],{}),observed_failure_time_fs=100)
+    checker={"guard_expressions":["|(vif.flags & field_mask(it.op))"],"event_id":"E1","evidence_id":"S1"}
+    result=masked_checker_anchors(debug,checker,{"identity":{"opcode":"0x10"}})
+    assert [row["signal"] for row in result]==["dut_top.first"]
+    assert result[0]["binding_evidence_id"] in debug.store.references
+    assert result[0]["mask_evidence_id"] in debug.store.references
