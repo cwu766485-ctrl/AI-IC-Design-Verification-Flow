@@ -1,5 +1,6 @@
 """Replay and summarize an efficiency campaign without exporting private material."""
 import argparse
+from collections import Counter
 import json
 from pathlib import Path
 import re
@@ -13,6 +14,7 @@ from tools.phase17_cd import check_response
 def evidence(private, exchange, queries):
     wire = delivery(private, exchange, queries, [])
     stats = {k: wire[k] for k in ("receipts", "wire_bytes")}
+    stats["budget_rejections"] = sum(q["status"] == "BUDGET_EXCEEDED" for q in queries)
     stats["tool_failures"] = sum(q["status"] == "TOOL_FAILURE" for q in queries)
     stats["observed_command_bytes"] = exposure(private)["command_output_bytes"]
     stats["actions"] = {name: sum(q["request"].get("action")==name for q in queries)
@@ -26,9 +28,25 @@ def evidence(private, exchange, queries):
         if (private / "hardware-submitted/diagnosis-with-ids.json").is_file() else []
     ranked = re.findall(r"^(E\d+) hypothesis #(\d+)\b", text, re.M)
     brief = set(re.findall(r"^(E\d+) ", text, re.M))
-    outputs = [json.loads(line).get("item", {}) for line in (private / "events.jsonl").read_text().splitlines()
-               if json.loads(line)["type"] == "item.completed"]
-    seen = any(text in (r.get("aggregated_output") or "") for r in outputs if r.get("type")=="command_execution")
+    commands, output_bytes = Counter(), Counter()
+    seen = False
+    for line in (private / "events.jsonl").read_text().splitlines():
+        event = json.loads(line)
+        item = event.get("item", {})
+        if event.get("type") != "item.completed" or item.get("type") != "command_execution":
+            continue
+        # The category names are fixed. Never export model-generated commands,
+        # paths or text. A composite shell call belongs to its first client verb.
+        match = re.search(r"\./aicflow (start|lines|find|finish|patch|submit|expand|state|validate|estimate)\b",
+                          item.get("command") or "")
+        label = match[1] if match else "other"
+        commands[label] += 1
+        output = item.get("aggregated_output")
+        if isinstance(output, str):
+            output_bytes[label] += len(output.encode())
+            seen |= text in output
+    stats["observed_shell_commands_by_first_verb"] = dict(commands)
+    stats["observed_bytes_by_first_verb"] = dict(output_bytes)
     return {**stats, "initial_bytes": response.stat().st_size,
             "whole_brief_in_observed_stdout": seen, "cited_ids": len(set(ids)),
             "cited_from_initial": len(set(ids)&brief), "initial_rank_count": len(ranked),
@@ -81,6 +99,8 @@ def audit(root, approval, preflight):
         if (info.get("brief_sha256") != stamp[mode]["brief_sha256"]
                 or any(perf[k] != stamp[mode][k] for k in ("ranking_sha256","initial_sha256"))):
             raise ValueError("evidence or ranking drift")
+        if record.get("submitted_status") == "PATCH_SUBMITTED" and not (pair/"binding.json").is_file():
+            raise ValueError("missing submitted pair binding")
         if (pair/"binding.json").exists():
             binding = read(pair/"binding.json")[arm]
             if (binding["measurement"] != sha(private/"experiment.json")

@@ -21,7 +21,7 @@ def delivery(tmp_path):
     response = write(private/"evidence-responses"/(key+".json"),payload)
     write(private/"hardware-submitted/diagnosis-with-ids.json",{"diagnosis_details":{"evidence_ids":["E2","E3","E9"]}})
     write(private/"events.jsonl", {"type":"item.completed","item":{"type":"command_execution",
-          "aggregated_output":"replay PASS\n"+payload["text"]}})
+          "command":"./aicflow start && ./aicflow find PRIVATE", "aggregated_output":"replay PASS\n"+payload["text"]}})
     return private, exchange, [{"id":key,"reply_sha256":sha(response),"request":request,"status":"PASS"}]
 
 
@@ -30,6 +30,8 @@ def test_citation_vs_displayed_context(delivery):
     assert stats["cited_initial_ranks"] == [1]
     assert stats["cited_from_initial"] == 2 and stats["cited_ids"] == 3
     assert stats["whole_brief_in_observed_stdout"]
+    assert stats["observed_shell_commands_by_first_verb"] == {"start": 1}
+    assert "PRIVATE" not in json.dumps(stats)
     (delivery[0]/"events.jsonl").write_text("")
     assert not evidence(*delivery)["whole_brief_in_observed_stdout"]
 
