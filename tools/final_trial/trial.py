@@ -30,7 +30,7 @@ def authorized_stage(root, plan, path, preflight, commit, stage_id):
     # The approval is external. Neither this module nor the probe issues it.
     grant = read(path)
     stages = plan["stages"]
-    limits = {"CD": (6, 9489284), "all": (54, 108857334)}
+    limits = {"first_pair": (2, 2178846), "CD": (6, 9489284), "all": (54, 108857334)}
     scope = grant.get("scope")
     require(scope in limits, "no approved scope")
     attempts, tokens = limits[scope]
@@ -45,12 +45,16 @@ def authorized_stage(root, plan, path, preflight, commit, stage_id):
     for stage in allowed:
         if stage["id"] == stage_id:
             reserves = previous.RESERVES if stage["split"] == "development" else stage["reserves"]
-            amount = sum(reserves[k] for k in stage["tasks"]) * len(stage["arms"])
-            require(stage["planned_attempts"] <= attempts and amount <= tokens, "approval exhausted")
+            # Keep the full registered denominator even under a single-pair
+            # authorization. phase9 stops before the first unapproved attempt.
+            selected = stage["tasks"][:1] if scope == "first_pair" else stage["tasks"]
+            count = len(selected) * len(stage["arms"])
+            amount = sum(reserves[k] for k in selected) * len(stage["arms"])
+            require(count <= attempts and amount <= tokens, "approval exhausted")
             return stage, dict(protocol=PROTOCOL, authorization="APPROVED", registration=REGISTRATION,
                                campaign=str(root / stage_id), commit=commit, approval_sha256=sha(path),
                                preflight_sha256=sha(preflight), stop_on_failed_pair=True, reserves=reserves,
-                               max_attempts=stage["planned_attempts"], soft_total_tokens=amount), sessions
+                               max_attempts=count, soft_total_tokens=amount), sessions
         require(consumed.read_text() == sha(path), "missing original spend receipt")
         prior = read(root / (stage["id"] + "-preregistered") / "receipt.json")
         require(prior["approval_sha256"] == sha(path) and prior["commit"] == commit

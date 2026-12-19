@@ -127,3 +127,14 @@ def test_pair_cost_failure_cannot_reach_independent_or_next_pair(data, monkeypat
     assert calls == ["private-c", "private-d"]
     summary = read(root / "CD/campaign-summary.json")
     assert summary["stop_reason"] and summary["known_actual_tokens"] == 264 and summary["not_started"] == 4
+
+
+def test_first_pair_authorization_retains_the_full_denominator(data):
+    path = data[2]
+    put(path, {**read(path), "scope": "first_pair", "max_attempts": 2, "soft_total_tokens": 2178846})
+    stage, grant, _ = trial.authorized_stage(*data, "CD")
+    assert stage["planned_attempts"] == 6 and len(stage["tasks"]) == 3
+    assert grant["max_attempts"] == 2
+    assert grant["soft_total_tokens"] == 2 * grant["reserves"][stage["tasks"][0]]
+    with pytest.raises(ValueError, match="outside approved scope"):
+        trial.authorized_stage(*data, "AD")
