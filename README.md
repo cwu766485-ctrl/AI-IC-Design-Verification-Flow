@@ -129,3 +129,15 @@ V1.0 已完成六项独立缺陷、78 次真实独立模型会话及统一高预
 
 V1.1 波形智能、跨周期回溯、预算选择、轻量 Agent 接口和 15 项基准扩展
 见 [Phase 3–8 验收报告](docs/v1.1/phase3-8-report.md)。
+
+## AICFlow V1.1 — Phase 9 工程候选
+
+- [技术架构与算法](docs/v1.1/architecture.md)
+- [历史 Token Profiling](docs/v1.1/token-profiling.md)
+- [受控实验设计及复现命令](docs/v1.1/experiment-design.md)
+- [Phase 9 实际实验结果](docs/v1.1/experiment-results.md)
+- [离线定位与消融](docs/v1.1/ablation-study.md)
+- [失败分析](docs/v1.1/failure-analysis.md) · [剩余阻塞](docs/v1.1/remaining-blockers.md) · [工程验收](docs/v1.1/release-checklist.md)
+
+Phase 9 采用保守的累计预算配对门禁，真实实验已在四次独立会话后停止。
+结果与研究目标逐项报告，V1.1 保持工程候选状态。
