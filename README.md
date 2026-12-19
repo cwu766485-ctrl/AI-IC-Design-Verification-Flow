@@ -4,6 +4,14 @@ Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, 
 
 ## AICFlow V1.1 当前进展 · 2026-12-20
 
+[Phase 17–18 最终验收](docs/v1.1/phase17-18-acceptance.md) · [脱敏回执复核](docs/v1.1/phase18-verdict.json) · [复现实验规程](docs/v1.1/phase17-final-protocol.md)
+
+**工程验收通过。Phase 17 正式配对与 Phase 18 研究验收仍为 BLOCKED。** 原 R12/E5 保持冻结。本地及 GitHub Actions 均为 451/451。两轮四次历史会话只覆盖一个缺陷，只有第二轮 D 在预算内完成验证修复，没有合规配对。全池召回 79.29%，低于研究目标 85%。
+
+Task03 的 21 次历史源码查询在相同行次全覆盖下，复用引用让两组累计打印字节减少 33.65%，源码网关请求由 32 次降到 22 次。新方案未启动真实模型，实际 Token 收益未知。
+
+### 历史记录 · 离线验收及第二次配对
+
 [第六轮预登记](docs/v1.1/phase16R-preregistration.md) · [六题结果与消融](docs/v1.1/phase16R-report.md) · [措辞敏感性](docs/v1.1/phase16R-sensitivity.md) · [Phase 17 实测](docs/v1.1/phase17-cd-results.md)
 
 R12/E5 在六个已见开发任务上通过全部五项离线门槛和五项工程目标。Top-1 和 Top-5 均为 5/6，MRR 0.8336，全池 RTL 召回 79.29%。首包命中 5/6，召回 32.26%，两包召回 38.81%。缺波形的 Task02 仍排第 681。

@@ -1,0 +1,838 @@
+{
+  "registration": "294379ee0a456574007b045d0c72341a506b209e53c25b290ea3b0c843277078",
+  "ranking_mode": "R12",
+  "offline_gate": {
+    "top5": true,
+    "mrr": true,
+    "recall": true,
+    "log_compression": true,
+    "exact_citations": true
+  },
+  "localization_research": {
+    "status": "FAIL",
+    "sha256": "44a95353e849b68f174d9a800a83bdb488a4cdef006c0b52b388b78a60f59b4e",
+    "development_tasks": 6,
+    "targets": {
+      "top5": 0.8,
+      "mrr": 0.6,
+      "recall": 0.85,
+      "log_compression": 0.95,
+      "citation_failures": 0
+    },
+    "measured": {
+      "top5": 0.8333333333333334,
+      "mrr": 0.833578071463534,
+      "recall": 0.7928571428571428,
+      "log_compression": 0.994346801024267,
+      "citation_failures": 0
+    },
+    "passed": {
+      "top5": true,
+      "mrr": true,
+      "recall": false,
+      "log_compression": true,
+      "citation_failures": true
+    }
+  },
+  "reported_tests": {
+    "status": "PASS",
+    "passed": 451,
+    "total": 451
+  },
+  "engineering": "PASS",
+  "phase17": "BLOCKED",
+  "phase18": "BLOCKED",
+  "first_incomplete_stage": "CD",
+  "research_reduction_targets": {
+    "input_tokens": 0.4,
+    "uncached_input_tokens": 0.25,
+    "tool_calls": 0.3,
+    "end_to_end_wall_seconds": 0.2
+  },
+  "stages": [
+    {
+      "stage": "CD",
+      "status": "NOT_RUN",
+      "planned": 6,
+      "attempts": 0,
+      "not_started": 6,
+      "pairs": [],
+      "by_arm": {
+        "C": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        },
+        "D": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        }
+      },
+      "observed_reduction": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      },
+      "repair_non_regression": "UNKNOWN",
+      "research_goals": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      }
+    },
+    {
+      "stage": "AD",
+      "status": "NOT_RUN",
+      "planned": 6,
+      "attempts": 0,
+      "not_started": 6,
+      "pairs": [],
+      "by_arm": {
+        "A": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        },
+        "D": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        }
+      },
+      "observed_reduction": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      },
+      "repair_non_regression": "UNKNOWN",
+      "research_goals": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      }
+    },
+    {
+      "stage": "BD",
+      "status": "NOT_RUN",
+      "planned": 6,
+      "attempts": 0,
+      "not_started": 6,
+      "pairs": [],
+      "by_arm": {
+        "B": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        },
+        "D": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        }
+      },
+      "observed_reduction": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      },
+      "repair_non_regression": "UNKNOWN",
+      "research_goals": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      }
+    },
+    {
+      "stage": "budget100K",
+      "status": "NOT_RUN",
+      "planned": 6,
+      "attempts": 0,
+      "not_started": 6,
+      "pairs": [],
+      "by_arm": {
+        "C": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        },
+        "D": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        }
+      },
+      "observed_reduction": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      },
+      "repair_non_regression": "UNKNOWN",
+      "research_goals": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      }
+    },
+    {
+      "stage": "budget250K",
+      "status": "NOT_RUN",
+      "planned": 6,
+      "attempts": 0,
+      "not_started": 6,
+      "pairs": [],
+      "by_arm": {
+        "C": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        },
+        "D": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        }
+      },
+      "observed_reduction": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      },
+      "repair_non_regression": "UNKNOWN",
+      "research_goals": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      }
+    },
+    {
+      "stage": "budget1M",
+      "status": "NOT_RUN",
+      "planned": 6,
+      "attempts": 0,
+      "not_started": 6,
+      "pairs": [],
+      "by_arm": {
+        "C": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        },
+        "D": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        }
+      },
+      "observed_reduction": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      },
+      "repair_non_regression": "UNKNOWN",
+      "research_goals": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      }
+    },
+    {
+      "stage": "heldout",
+      "status": "NOT_RUN",
+      "planned": 18,
+      "attempts": 0,
+      "not_started": 18,
+      "pairs": [],
+      "by_arm": {
+        "A": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        },
+        "D": {
+          "attempts": 0,
+          "qualified": 0,
+          "verified_repairs": 0,
+          "qualified_verified_repairs": 0,
+          "repair_rate": "UNKNOWN",
+          "totals": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        }
+      },
+      "observed_reduction": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      },
+      "repair_non_regression": "UNKNOWN",
+      "research_goals": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      }
+    }
+  ],
+  "history": [
+    {
+      "stage": "CD",
+      "status": "INELIGIBLE",
+      "planned": 6,
+      "attempts": 2,
+      "not_started": 4,
+      "pairs": [
+        {
+          "index": 1,
+          "arms": [
+            {
+              "arm": "C",
+              "qualified": false,
+              "review": "PASS",
+              "citation": "PASS",
+              "total_tokens": 1089423,
+              "input_tokens": 1082677,
+              "cached_input_tokens": 1012678,
+              "output_tokens": 6746,
+              "tool_calls": 22,
+              "simulation_count": 2,
+              "wall_clock_seconds": 223.912,
+              "end_to_end_wall_seconds": 224.436,
+              "uncached_input_tokens": 69999,
+              "status": "INELIGIBLE",
+              "experiment_sha256": "4769320a3e0c88e691a89a4ed9c245b8e4b9628cc13be07e893f13eea797243a"
+            },
+            {
+              "arm": "D",
+              "qualified": false,
+              "review": "PASS",
+              "citation": "PASS",
+              "total_tokens": 1000781,
+              "input_tokens": 994067,
+              "cached_input_tokens": 939625,
+              "output_tokens": 6714,
+              "tool_calls": 21,
+              "simulation_count": 2,
+              "wall_clock_seconds": 223.299,
+              "end_to_end_wall_seconds": 323.691,
+              "uncached_input_tokens": 54442,
+              "status": "INELIGIBLE",
+              "experiment_sha256": "8758b5a561f0bb6e2563971b9f7ee3c05c75b6a2dabd402b0770fe5d30225633"
+            }
+          ],
+          "task": "task03",
+          "status": "INELIGIBLE",
+          "trial_gate": "FAIL",
+          "recorded_gate": "FAIL",
+          "observed_reduction": {
+            "input_tokens": 0.08184343068154214,
+            "uncached_input_tokens": 0.22224603208617266,
+            "tool_calls": 0.045454545454545456,
+            "end_to_end_wall_seconds": -0.44224188632839634
+          }
+        }
+      ],
+      "by_arm": {
+        "C": {
+          "attempts": 1,
+          "qualified": 0,
+          "verified_repairs": 1,
+          "qualified_verified_repairs": 0,
+          "repair_rate": 0.0,
+          "totals": {
+            "input_tokens": 1082677,
+            "uncached_input_tokens": 69999,
+            "tool_calls": 22,
+            "end_to_end_wall_seconds": 224.436,
+            "cached_input_tokens": 1012678,
+            "output_tokens": 6746,
+            "total_tokens": 1089423
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        },
+        "D": {
+          "attempts": 1,
+          "qualified": 0,
+          "verified_repairs": 1,
+          "qualified_verified_repairs": 0,
+          "repair_rate": 0.0,
+          "totals": {
+            "input_tokens": 994067,
+            "uncached_input_tokens": 54442,
+            "tool_calls": 21,
+            "end_to_end_wall_seconds": 323.691,
+            "cached_input_tokens": 939625,
+            "output_tokens": 6714,
+            "total_tokens": 1000781
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        }
+      },
+      "observed_reduction": {
+        "input_tokens": 0.08184343068154214,
+        "uncached_input_tokens": 0.22224603208617266,
+        "tool_calls": 0.045454545454545456,
+        "end_to_end_wall_seconds": -0.44224188632839634
+      },
+      "repair_non_regression": "UNKNOWN",
+      "research_goals": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      },
+      "registration_sha256": "e077d07835c3f70e1f9c93465d22fd12bb12f5d781e184473de4766db9fb6eb8",
+      "campaign_sha256": "bc4efde53c9b8be5566aaa31b7e6cb51f3975372080d07df5c7ecf3e454d6996",
+      "known_tokens": 2090204,
+      "unknown_usage": 0,
+      "stopped": true
+    },
+    {
+      "stage": "CD",
+      "status": "INELIGIBLE",
+      "planned": 6,
+      "attempts": 2,
+      "not_started": 4,
+      "pairs": [
+        {
+          "index": 1,
+          "arms": [
+            {
+              "arm": "C",
+              "qualified": false,
+              "review": "PASS",
+              "citation": "PASS",
+              "total_tokens": 692695,
+              "input_tokens": 688949,
+              "cached_input_tokens": 661408,
+              "output_tokens": 3746,
+              "tool_calls": 25,
+              "simulation_count": 2,
+              "wall_clock_seconds": 174.269,
+              "end_to_end_wall_seconds": 176.181,
+              "uncached_input_tokens": 27541,
+              "status": "INELIGIBLE",
+              "experiment_sha256": "f91dc587a13cdf748f0b898ffc8a94b36f836d760b84dd787364c183db69fb8f"
+            },
+            {
+              "arm": "D",
+              "qualified": true,
+              "review": "PASS",
+              "citation": "PASS",
+              "total_tokens": 337055,
+              "input_tokens": 333878,
+              "cached_input_tokens": 310751,
+              "output_tokens": 3177,
+              "tool_calls": 11,
+              "simulation_count": 2,
+              "wall_clock_seconds": 137.473,
+              "end_to_end_wall_seconds": 137.794,
+              "uncached_input_tokens": 23127,
+              "status": "QUALIFIED",
+              "experiment_sha256": "387bdc8d6a72cd66521920193a165eeee980f5c8c4eb11151bfac4340e8925f3"
+            }
+          ],
+          "task": "task03",
+          "status": "INELIGIBLE",
+          "trial_gate": "FAIL",
+          "recorded_gate": "FAIL",
+          "observed_reduction": {
+            "input_tokens": 0.5153806740411845,
+            "uncached_input_tokens": 0.16027014269634363,
+            "tool_calls": 0.56,
+            "end_to_end_wall_seconds": 0.2178838807816961
+          }
+        }
+      ],
+      "by_arm": {
+        "C": {
+          "attempts": 1,
+          "qualified": 0,
+          "verified_repairs": 1,
+          "qualified_verified_repairs": 0,
+          "repair_rate": 0.0,
+          "totals": {
+            "input_tokens": 688949,
+            "uncached_input_tokens": 27541,
+            "tool_calls": 25,
+            "end_to_end_wall_seconds": 176.181,
+            "cached_input_tokens": 661408,
+            "output_tokens": 3746,
+            "total_tokens": 692695
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": "UNKNOWN",
+            "uncached_input_tokens": "UNKNOWN",
+            "tool_calls": "UNKNOWN",
+            "end_to_end_wall_seconds": "UNKNOWN",
+            "cached_input_tokens": "UNKNOWN",
+            "output_tokens": "UNKNOWN",
+            "total_tokens": "UNKNOWN"
+          }
+        },
+        "D": {
+          "attempts": 1,
+          "qualified": 1,
+          "verified_repairs": 1,
+          "qualified_verified_repairs": 1,
+          "repair_rate": 1.0,
+          "totals": {
+            "input_tokens": 333878,
+            "uncached_input_tokens": 23127,
+            "tool_calls": 11,
+            "end_to_end_wall_seconds": 137.794,
+            "cached_input_tokens": 310751,
+            "output_tokens": 3177,
+            "total_tokens": 337055
+          },
+          "cost_per_qualified_repair": {
+            "input_tokens": 333878.0,
+            "uncached_input_tokens": 23127.0,
+            "tool_calls": 11.0,
+            "end_to_end_wall_seconds": 137.794,
+            "cached_input_tokens": 310751.0,
+            "output_tokens": 3177.0,
+            "total_tokens": 337055.0
+          }
+        }
+      },
+      "observed_reduction": {
+        "input_tokens": 0.5153806740411845,
+        "uncached_input_tokens": 0.16027014269634363,
+        "tool_calls": 0.56,
+        "end_to_end_wall_seconds": 0.2178838807816961
+      },
+      "repair_non_regression": "UNKNOWN",
+      "research_goals": {
+        "input_tokens": "UNKNOWN",
+        "uncached_input_tokens": "UNKNOWN",
+        "tool_calls": "UNKNOWN",
+        "end_to_end_wall_seconds": "UNKNOWN"
+      },
+      "registration_sha256": "704e2be0a753792e21162a0b57d55105f9fca704faebc5ba383f45d936d4c8f8",
+      "campaign_sha256": "f34dd4046b8f3c88280f80d5769f54a1e92ba0f11362a4c5ed45fa73d0320c7f",
+      "known_tokens": 1029750,
+      "unknown_usage": 0,
+      "stopped": true
+    }
+  ],
+  "current_coverage": {
+    "attempts": 0,
+    "pairs_passed": 0,
+    "distinct_development_defects": 0,
+    "distinct_blind_defects": 0
+  },
+  "coverage_including_history": {
+    "attempts": 4,
+    "pairs_passed": 0,
+    "distinct_development_defects": 1,
+    "distinct_blind_defects": 0
+  },
+  "known_tokens_all_attempts": 3119954,
+  "unknown_usage_all_attempts": 0,
+  "actual_cost_currency": "UNKNOWN"
+}
