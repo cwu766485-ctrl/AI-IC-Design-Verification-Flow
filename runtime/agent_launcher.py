@@ -196,8 +196,25 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
         settings["repair_mode"] = True
     if hardware_config is not None:
         settings["hardware_config_sha256"] = benchmark.sha(hardware_config)
+    runtime_override = None
+    if phase9 and arm == "B":
+        # Use the exact V1.0 runtime bundle. The corrected shared replay and
+        # public validation clients are experiment interfaces outside it.
+        source = private / "v10-runtime"
+        source.mkdir(mode=0o700)
+        template = benchmark.read(config_path).get("runtime") or benchmark.default_runtime()
+        baseline = "cb47841d08ab9547e8778662a5e729685fef5d9e"
+        project = Path(__file__).resolve().parents[1]
+        for name in template["files"]:
+            target = source / name
+            if not target.resolve().is_relative_to(source.resolve()):
+                raise ValueError("invalid baseline runtime path")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(subprocess.check_output(["git", "-C", str(project), "show", f"{baseline}:{name}"]))
+        runtime_override = {"source": str(source), "files": template["files"]}
+        settings["baseline_runtime_commit"] = baseline
     handoff = benchmark.handoff(config_path, trial, workspace / "bundle", arm, settings,
-                                lightweight=hardware_config is not None)
+                                lightweight=hardware_config is not None, runtime_override=runtime_override)
     replay_client = CLIENT
     if phase9 and arm in {"C", "D"}:
         replay_client = CLIENT.replace('print("\\n".join(lines[-150:]))', 'print("Use aicflow analyze for the sealed failure summary.")')

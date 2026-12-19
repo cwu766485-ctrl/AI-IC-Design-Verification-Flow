@@ -201,7 +201,7 @@ def default_runtime():
     return {"source": str(root), "files": files}
 
 
-def handoff(config, destination, export, arm, settings=None, *, lightweight=False):
+def handoff(config, destination, export, arm, settings=None, *, lightweight=False, runtime_override=None):
     """Export to an external fresh session. No process is launched on this host."""
     cfg = read(config)
     root = Path(destination)
@@ -217,7 +217,7 @@ def handoff(config, destination, export, arm, settings=None, *, lightweight=Fals
     export.mkdir(mode=0o700)
     shutil.copytree(root / "packet", export / "input")
     if arm == "B" and not lightweight:
-        runtime = cfg.get("runtime", default_runtime())
+        runtime = runtime_override or cfg.get("runtime", default_runtime())
         copy_snapshot(runtime["source"], export / "runtime", runtime["files"])
     settings = settings or {"model": cfg["model"], "budget": cfg["budget"],
                             "reasoning_effort": cfg.get("reasoning_effort", UNKNOWN)}
