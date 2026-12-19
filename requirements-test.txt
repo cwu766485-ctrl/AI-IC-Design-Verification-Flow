@@ -1,3 +1,4 @@
 pytest
 PyYAML
 jsonschema
+-r requirements-hardware.txt
