@@ -22,6 +22,9 @@ def selection(expr):
 def references(expression, *, destinations=False):
     """Return symbol identities and access selections. Dynamic indexes are reads."""
     result = []
+    if isinstance(expression, tuple):
+        selector, patterns, _ = expression
+        return references(selector) + [ref for pattern in patterns for ref in references(pattern)]
     if expression is None:
         return result
 
@@ -47,6 +50,46 @@ def references(expression, *, destinations=False):
 
     expression.visit(visit)
     return result
+
+
+def guard_expression(expr):
+    """Represent a conservative subset of elaborated four-state guards."""
+    if expr is None:
+        return None
+    if isinstance(expr, tuple):
+        selector, patterns, normal = expr
+        if not normal:
+            return None
+        return {"op": "CaseMatch", "args": [guard_expression(selector),
+                                             *[guard_expression(pattern) for pattern in patterns]]}
+    constant = expr.constant
+    if constant is not None and expr.type.isIntegral and not constant.hasUnknown():
+        try:
+            value = int(constant.convertToInt().value)
+            return {"constant": format(value & ((1 << expr.type.bitWidth) - 1), f"0{expr.type.bitWidth}b")}
+        except (AttributeError, ValueError, TypeError, OverflowError):
+            pass
+    if isinstance(expr, ast.ConversionExpression):
+        operand = expr.operand
+        if (expr.type.isIntegral and operand.type.isIntegral and
+                expr.type.isSigned == operand.type.isSigned):
+            return {"op": "Resize", "args": [guard_expression(operand)],
+                    "width": expr.type.bitWidth, "signed": expr.type.isSigned}
+        return None
+    if isinstance(expr, (ast.NamedValueExpression, ast.HierarchicalValueExpression,
+                         ast.ElementSelectExpression, ast.RangeSelectExpression)):
+        refs = references(expr, destinations=True)
+        if len(refs) == 1:
+            name, select = refs[0]
+            return {"signal": name, "select": select}
+    if isinstance(expr, ast.UnaryExpression) and expr.op.name == "LogicalNot":
+        return {"op": "LogicalNot", "args": [guard_expression(expr.operand)]}
+    if isinstance(expr, ast.BinaryExpression) and expr.op.name in {"LogicalAnd", "LogicalOr", "Equality",
+                                                                      "Inequality", "CaseEquality", "CaseInequality"}:
+        if expr.op.name not in {"LogicalAnd", "LogicalOr"} and expr.left.type.bitWidth != expr.right.type.bitWidth:
+            return None
+        return {"op": expr.op.name, "args": [guard_expression(expr.left), guard_expression(expr.right)]}
+    return None
 
 
 class Builder:
@@ -76,23 +119,43 @@ class Builder:
         targets = references(node.left, destinations=True)
         sources = references(node.right)
         timed = sequential or node.isNonBlocking
-        self.graph.constructs.append({"kind": "ASSIGNMENT", "source": self.span(node),
-                                      "targets": [name for name, _ in targets], "sequential": timed})
-        self.connect(sources, targets, "DATA", node)
+        assignment_id = len(self.graph.constructs)
+        self.graph.constructs.append({"kind": "ASSIGNMENT", "id": assignment_id, "source": self.span(node),
+                                      "targets": [name for name, _ in targets], "sequential": timed,
+                                      "target_accesses": targets, "reads": sources, "clocks": clocks,
+                                      "guards": [{"expression": guard_expression(guard), "polarity": polarity,
+                                                  "reads": references(guard)} for guard, polarity in guards],
+                                      "nonblocking": node.isNonBlocking})
+        if (not timed and len(targets) == 1 and targets[0][1] is None
+                and isinstance(node.right, ast.ConcatenationExpression)
+                and node.left.type.hasFixedRange and node.left.type.bitWidth == node.right.type.bitWidth):
+            # Concatenation positions give exact target bit ranges. This
+            # retains per-engine vector identity across a top-level bus.
+            bounds = node.left.type.fixedRange
+            offset = bounds.left
+            step = -1 if bounds.isDescending else 1
+            for operand in node.right.operands:
+                width = operand.type.bitWidth
+                end = offset + step * (width - 1)
+                select = {"kind": "Simple", "left": str(offset), "right": str(end)}
+                self.connect(references(operand), [(targets[0][0], select)], "DATA", node, assignment=assignment_id)
+                offset = end + step
+        else:
+            self.connect(sources, targets, "DATA", node, assignment=assignment_id)
         if timed:
-            self.connect(sources, targets, "SEQUENTIAL", node, clocks=clocks)
+            self.connect(sources, targets, "SEQUENTIAL", node, clocks=clocks, assignment=assignment_id)
             for name, _ in targets:
                 self.graph.nodes.setdefault(name, {"id": name, "kind": "UNKNOWN"}).update(register=True)
             if guards:
-                self.connect(targets, targets, "SEQUENTIAL", node, clocks=clocks, conditional_hold="possible")
+                self.connect(targets, targets, "SEQUENTIAL", node, clocks=clocks, conditional_hold="possible", assignment=assignment_id)
         for guard, polarity in guards:
             refs = references(guard)
-            self.connect(refs, targets, "CONTROL", node, polarity=polarity)
+            self.connect(refs, targets, "CONTROL", node, polarity=polarity, assignment=assignment_id)
             if timed:
                 for ref in refs:
                     # Reset identification is explicitly heuristic.
                     kind = "RESET" if any(x in ref[0].lower().split(".")[-1] for x in ("rst", "reset")) else "ENABLE"
-                    self.connect([ref], targets, kind, node, polarity=polarity, inferred=True)
+                    self.connect([ref], targets, kind, node, polarity=polarity, inferred=True, assignment=assignment_id)
         for src in sources:
             if self.graph.nodes.get(src[0], {}).get("kind") == "MEMORY":
                 self.connect([src], targets, "MEMORY", node)
@@ -134,10 +197,14 @@ class Builder:
             if isinstance(node, ast.CaseStatement):
                 self.graph.constructs.append({"kind": "CASE", "source": self.span(node),
                                               "signals": [name for name, _ in references(node.expr)]})
+                normal = node.condition.name == "Normal"
+                preceding = []
                 for item in node.items:
-                    self.statement(item.stmt, (*guards, (node.expr, None),
-                                               *((expr, None) for expr in item.expressions)), clocks, sequential)
-                self.statement(node.defaultCase, (*guards, (node.expr, None)), clocks, sequential)
+                    match = (node.expr, item.expressions, normal)
+                    self.statement(item.stmt, (*guards, *((case, False) for case in preceding),
+                                               (match, True)), clocks, sequential)
+                    preceding.append(match)
+                self.statement(node.defaultCase, (*guards, *((case, False) for case in preceding)), clocks, sequential)
                 return ast.VisitAction.Skip
             if isinstance(node, (ast.ForLoopStatement, ast.WhileLoopStatement,
                                  ast.DoWhileLoopStatement, ast.RepeatLoopStatement,

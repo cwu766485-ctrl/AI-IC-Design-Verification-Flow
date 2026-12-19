@@ -175,7 +175,7 @@ def stop_process(process):
         process.wait()
 
 
-def run_trial(config_path, trial, workspace, private, arm, model, effort, budget, auth, denied):
+def run_trial(config_path, trial, workspace, private, arm, model, effort, budget, auth, denied, hardware_config=None, repair_mode=False):
     workspace = Path(workspace).resolve()
     private = Path(private).resolve()
     if workspace.is_relative_to(private) or private.is_relative_to(workspace):
@@ -185,8 +185,19 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
     for name in ("output", "exchange"):
         (workspace / name).mkdir(mode=0o700)
     settings = {"model": model, "reasoning_effort": effort, "budget": vars(budget)}
-    handoff = benchmark.handoff(config_path, trial, workspace / "bundle", arm, settings)
+    if hardware_config is not None and arm != "B":
+        raise ValueError("hardware-aware execution uses the B arm")
+    if repair_mode or hardware_config is not None:
+        settings["repair_mode"] = True
+    if hardware_config is not None:
+        settings["hardware_config_sha256"] = benchmark.sha(hardware_config)
+    handoff = benchmark.handoff(config_path, trial, workspace / "bundle", arm, settings,
+                                lightweight=hardware_config is not None)
     (workspace / "reproduce.py").write_text(CLIENT)
+    if hardware_config is not None:
+        client = workspace / "aicflow"
+        client.write_bytes(Path(__file__).with_name("hardware_client.py").read_bytes())
+        client.chmod(0o700)
     input_hashes = handoff["sha256_manifest"]
     cli = discover_codex()
     version = codex_version(cli)
@@ -215,12 +226,50 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
                                 private, workspace / "exchange", telemetry)
         # Store a digest of the prompt; do not share transcript with the other arm.
         prompt_text = prompt(arm)
+        if hardware_config is not None:
+            from runtime.hardware_gateway import HardwareGateway
+            analysis_start = time.monotonic()
+            gateway = HardwareGateway(Path(trial) / "packet", benchmark.read(hardware_config),
+                                      benchmark.read(config_path), workspace, private, telemetry, gateway)
+            result["hardware_analysis_seconds"] = round(time.monotonic() - analysis_start, 3)
+            result["hardware_client_sha256"] = benchmark.sha(workspace / "aicflow")
+            result["hardware_config_sha256"] = benchmark.sha(hardware_config)
+            prompt_text = prompt("A").replace(
+                "Read design_spec.md, challenge.json, failure.log and the RTL/testbench in source/.\nUse shell tools to inspect the files.",
+                "Start with ./aicflow analyze and ./aicflow evidence. Request targeted additional public evidence with ./aicflow expand using a JSON argument. Read public source directly when needed.")
+            prompt_text = prompt_text.replace(
+                "supporting_evidence (array of objects with\npath relative to bundle/input, start_line, end_line, excerpt exactly appearing\nin those lines)",
+                "evidence_ids (array of delivered evidence IDs)")
+            prompt_text = prompt_text.replace("If you can propose a concrete repair, optionally write output/candidate.diff",
+                                              "For a repair submission, write output/candidate.diff")
+            prompt_text += """
+Use ./aicflow evidence '{"level":"L2"}' for additional evidence.
+Expand methods: get_failure_event (event_id), get_rtl_span (path,start_line,end_line),
+expand_signal_dependency or get_driver_cone (signal,depth), get_waveform_window or
+get_register_history (signals,start_fs,end_fs), get_protocol_context (start_fs,end_fs).
+Example: ./aicflow expand '{"method":"get_failure_event","args":{"event_id":"EVT_000001"}}'.
+Write output/diagnosis.json and output/candidate.diff, then use ./aicflow validate
+for public original-seed validation. Submit exactly one terminal status via
+./aicflow submit '{"status":"PATCH_SUBMITTED"}' if a concrete patch exists,
+or NO_VALID_PATCH, INSUFFICIENT_EVIDENCE, BUDGET_EXCEEDED, TOOL_FAILURE.
+A diagnosis alone is not a submitted repair. Hidden evaluation is independent.
+"""
+        if repair_mode and hardware_config is None:
+            prompt_text = prompt_text.replace("If you can propose a concrete repair, optionally write output/candidate.diff",
+                                              "For a repair submission, write output/candidate.diff")
+            prompt_text += """
+Write output/submission.json with a terminal status PATCH_SUBMITTED, NO_VALID_PATCH,
+INSUFFICIENT_EVIDENCE, BUDGET_EXCEEDED or TOOL_FAILURE. PATCH_SUBMITTED requires a
+concrete nonempty candidate.diff. A diagnosis alone is not a submitted repair.
+"""
         exclusive_write(private / "prompt.txt", prompt_text)
         benchmark.write(private / "launch.json", {"cli_version": version, **settings,
                                                    "prompt_sha256": benchmark.sha(private / "prompt.txt"),
                                                    "auth_mode": "chatgpt", "fresh": True,
                                                    "profile_sha256": benchmark.sha(codex_home / "config.toml"),
-                                                   "replay_client_sha256": benchmark.sha(workspace / "reproduce.py")})
+                                                   "replay_client_sha256": benchmark.sha(workspace / "reproduce.py"),
+                                                   **({"hardware_client_sha256": benchmark.sha(workspace / "aicflow")}
+                                                      if hardware_config is not None else {})})
         start = time.monotonic()
         lines = queue.Queue()
         with (private / "stderr.log").open("x") as stderr, (private / "events.jsonl").open("x") as events:
@@ -264,10 +313,26 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
         result["auth_mode"] = "chatgpt"
         benchmark.check_tree(workspace / "bundle", input_hashes)
         result["artifact_integrity"] = "PASS"
-        if (result["exit_code"] == 0 and telemetry.session_id and telemetry.completed
+        hardware_ready = hardware_config is None or gateway.submission == "PATCH_SUBMITTED"
+        if hardware_config is not None:
+            result["repair_status"] = gateway.submission or ("BUDGET_EXCEEDED" if telemetry.violation else "NO_VALID_PATCH")
+        elif repair_mode:
+            from runtime.hardware_debug import STATUSES
+            submission = workspace / "output/submission.json"
+            submitted = None
+            if submission.is_file() and not submission.is_symlink():
+                record = benchmark.read(submission)
+                submitted = record.get("status") if isinstance(record, dict) else None
+            if not isinstance(submitted, str) or submitted not in STATUSES:
+                submitted = "TOOL_FAILURE"
+            result["submitted_status"] = submitted
+            patch = workspace / "output/candidate.diff"
+            hardware_ready = submitted == "PATCH_SUBMITTED" and patch.is_file() and not patch.is_symlink() and bool(patch.stat().st_size)
+            result["repair_status"] = submitted if hardware_ready or submitted != "PATCH_SUBMITTED" else "NO_VALID_PATCH"
+        if (hardware_ready and result["exit_code"] == 0 and telemetry.session_id and telemetry.completed
                 and not telemetry.failed and not telemetry.violation
                 and any(record["status"] == "PASS" for record in gateway.records)):
-            output = workspace / "output"
+            output = private / "hardware-submitted" if hardware_config is not None else workspace / "output"
             path = output / "diagnosis.json"
             if path.is_symlink() or not path.is_file():
                 raise ValueError("independent diagnosis missing")
@@ -279,7 +344,7 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
                 raise ValueError("diagnosis challenge mismatch")
             attestation = {**settings, **telemetry.record(time.monotonic() - start),
                            "challenge_id": diagnosis["challenge_id"], "arm": arm,
-                           "isolation_review": "PASS", "diagnosis_only": True,
+                           "isolation_review": "PASS", "diagnosis_only": hardware_config is None and not repair_mode,
                            "handoff_sha256": benchmark.sha(Path(trial) / "evaluator" / f"{arm}-handoff.json")}
             benchmark.write(private / "attestation.json", attestation)
             result["freeze"] = benchmark.freeze(config_path, trial, output, arm, private / "attestation.json")
@@ -297,8 +362,9 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
             auth_copy = codex_home / "auth.json"
             auth_copy.unlink(missing_ok=True)
         # Preserve every returned artifact, including failed/budget-exceeded runs.
-        output = workspace / "output"
-        returned = [name for name in ("diagnosis.json", "candidate.diff", "evidence.json")
+        output = (private / "hardware-submitted" if hardware_config is not None and
+                  (private / "hardware-submitted").is_dir() else workspace / "output")
+        returned = [name for name in ("diagnosis.json", "candidate.diff", "evidence.json", "submission.json")
                     if (output / name).is_file() and not (output / name).is_symlink()]
         if returned:
             recorded = private / "returned"
@@ -311,6 +377,22 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
         result.update(telemetry.record(time.monotonic() - start))
         if gateway:
             result["stages"] = gateway.records
+            if hardware_config is not None and hasattr(gateway, "receipts"):
+                benchmark.write(private / "hardware-queries.json", gateway.receipts)
+                result["submitted_status"] = gateway.submission
+                if telemetry.violation:
+                    result["repair_status"] = "BUDGET_EXCEEDED" if telemetry.violation.endswith("BUDGET") or telemetry.violation == "WALL_TIMEOUT" else "TOOL_FAILURE"
+                elif result["status"] != "PASS" and gateway.submission == "PATCH_SUBMITTED":
+                    result["repair_status"] = "TOOL_FAILURE"
+                else:
+                    result["repair_status"] = gateway.submission or "NO_VALID_PATCH"
+                result["hardware-queries.json_sha256"] = benchmark.sha(private / "hardware-queries.json")
+        if hardware_config is not None or repair_mode:
+            result.setdefault("repair_status", "TOOL_FAILURE")
+            if telemetry.violation:
+                result["repair_status"] = "BUDGET_EXCEEDED" if telemetry.violation.endswith("BUDGET") or telemetry.violation == "WALL_TIMEOUT" else "TOOL_FAILURE"
+            elif result["status"] != "PASS" and result["repair_status"] == "PATCH_SUBMITTED":
+                result["repair_status"] = "TOOL_FAILURE"
         for name in ("events.jsonl", "stderr.log", "launch.json", "isolation.json"):
             path = private / name
             if path.is_file():
@@ -332,11 +414,13 @@ def main():
     parser.add_argument("--effort", choices=("low", "medium", "high"), required=True)
     parser.add_argument("--budget", type=Path, required=True)
     parser.add_argument("--auth", type=Path, default=Path.home() / ".codex/auth.json")
+    parser.add_argument("--repair-mode", action="store_true")
+    parser.add_argument("--hardware-config", type=Path, help="trusted V1.1 public analysis configuration")
     parser.add_argument("--deny-probe", type=Path, action="append", required=True)
     args = parser.parse_args()
     result = run_trial(args.config, args.trial, args.workspace, args.private, args.arm,
                        args.model, args.effort, Budget(**benchmark.read(args.budget)),
-                       args.auth, args.deny_probe)
+                       args.auth, args.deny_probe, args.hardware_config, args.repair_mode)
     print(json.dumps({k: v for k, v in result.items() if k != "bundle_hashes"}, indent=2))
     return 0 if result["status"] == "PASS" else 1
 

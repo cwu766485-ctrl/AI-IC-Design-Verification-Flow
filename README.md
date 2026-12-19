@@ -126,3 +126,6 @@ V1.0 已完成六项独立缺陷、78 次真实独立模型会话及统一高预
 
 离线 Profiling、确定性日志证据抽取与 pyslang RTL AST / Signal Dependency Graph
 的实现入口和实际六任务验收见 [Phase 0–2 报告](docs/v1.1/phase0-2-report.md)。
+
+V1.1 波形智能、跨周期回溯、预算选择、轻量 Agent 接口和 15 项基准扩展
+见 [Phase 3–8 验收报告](docs/v1.1/phase3-8-report.md)。

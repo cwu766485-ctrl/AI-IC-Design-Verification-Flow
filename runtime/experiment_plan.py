@@ -25,6 +25,8 @@ def plan(tasks, model, effort, budget, repeats=3):
                                    "packet_sha256": task.get("packet_sha256", UNKNOWN),
                                    "regression_plan_sha256": task.get("regression_plan_sha256", UNKNOWN),
                                    "status": "NOT_RUN"})
+                if task.get("hardware_config_sha256"):
+                    trial_rows[-1]["hardware_config_sha256"] = task["hardware_config_sha256"]
     return {"distinct_tasks": len(tasks), "planned_runs": len(trial_rows),
             "repeats": repeats, "trials": trial_rows}
 

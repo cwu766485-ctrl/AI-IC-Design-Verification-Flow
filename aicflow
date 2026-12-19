@@ -7,4 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "skills/eda-tool-engine
 from eda import main
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "analyze":
+        from runtime.hardware_session import main as analyze
+        sys.exit(analyze(sys.argv[2:]))
     sys.exit(main())

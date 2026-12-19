@@ -48,6 +48,13 @@ def run_pair(root, task, entries, evaluator_canary, key_dir, project):
                 item["reasoning_effort"], "--budget", str(budget),
                 "--deny-probe", str(evaluator_canary), "--deny-probe",
                 str(key_dir / f"{task_id}.json"), "--deny-probe", str(project / ".git/HEAD")]
+        if task.get("hardware_config"):
+            argv.append("--repair-mode")
+        if arm == "B" and task.get("hardware_config"):
+            hardware_config = Path(task["hardware_config"])
+            if benchmark.sha(hardware_config) != item.get("hardware_config_sha256"):
+                raise ValueError("hardware analysis config differs from registered plan")
+            argv += ["--hardware-config", str(hardware_config)]
         other_output = pair / f"arm-{other.lower()}/output/diagnosis.json"
         if other_output.is_file():
             argv += ["--deny-probe", str(other_output)]
@@ -83,6 +90,9 @@ def run(root, plan, tasks, key_dir, concurrency):
                 raise ValueError("unmatched experiment conditions")
         if task_id not in task_map:
             raise ValueError("missing task catalog entry")
+        hardware_digest = task_map[task_id].get("hardware_config_sha256")
+        if any(entry.get("hardware_config_sha256") != hardware_digest for entry in entries):
+            raise ValueError("unmatched hardware analysis configuration")
     root.mkdir(mode=0o700)
     benchmark.write(root / "plan.json", plan)
     benchmark.write(root / "tasks.json", tasks)

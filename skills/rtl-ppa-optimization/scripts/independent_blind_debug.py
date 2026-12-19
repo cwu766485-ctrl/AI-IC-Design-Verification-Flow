@@ -162,10 +162,17 @@ def prepare(config, destination):
     write(private / "baseline.json", {"status": status, "stages": results})
     if status != "PASS":
         return {"status": status, "phase": "failure_reproduction"}
+    if cfg.get("public_waveform"):
+        wave_name = Path(cfg["public_waveform"])
+        source = baseline / wave_name
+        if (wave_name.is_absolute() or ".." in wave_name.parts or wave_name.suffix.lower() != ".vcd"
+                or source.is_symlink() or not source.resolve().is_relative_to(baseline.resolve()) or not source.is_file()):
+            raise BenchmarkInputError("public waveform missing or invalid")
+        shutil.copyfile(source, packet / "waveform.vcd")
     forbidden = cfg.get("forbidden_fragments", [])
     for path in packet.rglob("*"):
-        if path.is_file() and any(fragment and fragment in path.read_text(errors="replace")
-                                  for fragment in forbidden):
+        if path.is_file() and forbidden and any(fragment and fragment in path.read_text(errors="replace")
+                                                for fragment in forbidden):
             raise BenchmarkInputError("curator-designated answer material in packet")
     public = {"schema_version": 1, "challenge_id": cfg["challenge_id"],
               "seed": cfg["seed"], "commands": [compile_stage["argv"], fail_stage["argv"]],
@@ -194,7 +201,7 @@ def default_runtime():
     return {"source": str(root), "files": files}
 
 
-def handoff(config, destination, export, arm, settings=None):
+def handoff(config, destination, export, arm, settings=None, *, lightweight=False):
     """Export to an external fresh session. No process is launched on this host."""
     cfg = read(config)
     root = Path(destination)
@@ -209,7 +216,7 @@ def handoff(config, destination, export, arm, settings=None):
         raise BenchmarkInputError("handoff must be new and outside evaluator workspace")
     export.mkdir(mode=0o700)
     shutil.copytree(root / "packet", export / "input")
-    if arm == "B":
+    if arm == "B" and not lightweight:
         runtime = cfg.get("runtime", default_runtime())
         copy_snapshot(runtime["source"], export / "runtime", runtime["files"])
     settings = settings or {"model": cfg["model"], "budget": cfg["budget"],

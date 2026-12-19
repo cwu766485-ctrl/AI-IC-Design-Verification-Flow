@@ -35,6 +35,13 @@ class EvidenceStore:
         digest = hashlib.sha256(self.public_path(path).read_bytes()).hexdigest()
         reference = {"path": str(path), "sha256": digest, "start_line": start, "end_line": end}
         resolve(self.root, reference)
+        return self.register_reference(reference)
+
+    def register_reference(self, reference):
+        """Register an exact span previously indexed from verified public data."""
+        self.public_path(reference["path"])
+        if not 1 <= reference["start_line"] <= reference["end_line"]:
+            raise ValueError("invalid evidence span")
         identifier = "SRC_" + hashlib.sha256(json.dumps(reference, sort_keys=True).encode()).hexdigest()
         self.references[identifier] = reference
         return identifier
