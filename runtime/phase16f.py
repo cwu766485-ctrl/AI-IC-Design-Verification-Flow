@@ -68,7 +68,9 @@ def exact_delivery(debug, reply):
         elif identifier in debug.store.references:
             checks += 1
             try:
-                debug.store.resolve(identifier)
+                ref = debug.store.resolve(identifier)
+                if kind == "CITATION" and ref != item["content"]:
+                    raise ValueError("nonexact source citation")
             except (KeyError, ValueError, OSError):
                 errors += 1
         elif kind in {"FAILURE", "SPEC", "LOG_CONTEXT", "CITATION"}:
@@ -265,8 +267,8 @@ def packet_metrics(data, labels, total):
     }
 
 
-def grouped_checks(rows, groups):
-    options = [f"R{i}" for i in range(10)]
+def grouped_checks(rows, groups, ranking_mode="R9"):
+    options = [f"R{i}" for i in range(11 if ranking_mode=="R10" else 10)]
     folds = []
     for name, held in groups.items():
         training = [row for row in rows if row["task"] not in held]
@@ -282,8 +284,8 @@ def grouped_checks(rows, groups):
                 "training": [r["task"] for r in training],
                 "test": held,
                 "diagnostic_selected": select,
-                "fixed_r9_mrr": mean(r["methods"]["R9"]["reciprocal_rank"] for r in test),
-                "fixed_r9_top5": mean(r["methods"]["R9"]["top_5"] for r in test),
+                f"fixed_{ranking_mode.lower()}_mrr": mean(r["methods"][ranking_mode]["reciprocal_rank"] for r in test),
+                f"fixed_{ranking_mode.lower()}_top5": mean(r["methods"][ranking_mode]["top_5"] for r in test),
                 "selected_test_mrr": mean(r["methods"][select]["reciprocal_rank"] for r in test),
                 "selected_test_top5": mean(r["methods"][select]["top_5"] for r in test),
             }
@@ -291,9 +293,11 @@ def grouped_checks(rows, groups):
     return folds
 
 
-def evaluate(output, annotations, designs):
+def evaluate(output, annotations, designs, *, policy=POLICY, schema="phase16G"):
+    ranking_mode = policy["ranking_mode"]
+    packet_mode = ranking_mode + "/" + policy["evidence_mode"]
     freeze = read(output / "generation-freeze.json")
-    if freeze["policy"] != POLICY or freeze["code_hashes"] != code_hashes():
+    if freeze["policy"] != policy or freeze["code_hashes"] != code_hashes():
         raise ValueError("algorithm or policy changed")
     for name, sha in freeze["sha256"].items():
         if digest(output / name) != sha:
@@ -368,11 +372,11 @@ def evaluate(output, annotations, designs):
         }
         for method in rows[0]["packets"]
     }
-    r = aggregate["R9"]
-    e = packet_aggregate["R9/E4"]
+    r = aggregate[ranking_mode]
+    e = packet_aggregate[packet_mode]
     all_checks = sum(row["citation_failures"] for row in rows)
     gate = {
-        "top5": sum(row["methods"]["R9"]["top_5"] for row in rows) >= 4,
+        "top5": sum(row["methods"][ranking_mode]["top_5"] for row in rows) >= 4,
         "mrr": r["reciprocal_rank"] >= 0.4,
         "recall": r["relevant_rtl_recall"] >= 0.7,
         "log_compression": next(
@@ -382,15 +386,15 @@ def evaluate(output, annotations, designs):
         "exact_citations": all_checks == 0,
     }
     extra = {
-        "top1": sum(row["methods"]["R9"]["top_1"] for row in rows) >= 2,
-        "initial_hit": sum(row["packets"]["R9/E4"]["initial_hit"] for row in rows) >= 4,
+        "top1": sum(row["methods"][ranking_mode]["top_1"] for row in rows) >= 2,
+        "initial_hit": sum(row["packets"][packet_mode]["initial_hit"] for row in rows) >= 4,
         "initial_recall": e["initial_recall"] >= 0.3,
-        "within_two": sum(row["packets"]["R9/E4"]["hit_within_two"] for row in rows) >= 5,
+        "within_two": sum(row["packets"][packet_mode]["hit_within_two"] for row in rows) >= 5,
         "redundancy": e["redundancy"] <= 0.1,
     }
     result = {
-        "schema": "phase16G",
-        "candidate_policy": POLICY,
+        "schema": schema,
+        "candidate_policy": policy,
         "generation_freeze_sha256": digest(output / "generation-freeze.json"),
         "annotations_sha256": digest(annotations),
         "design_groups_sha256": digest(designs),
@@ -401,8 +405,8 @@ def evaluate(output, annotations, designs):
         "extra": extra,
         "heldout_evaluated": 0,
         "new_model_sessions": 0,
-        "loto": grouped_checks(rows, {name: [name] for name in labels}),
-        "lodo": grouped_checks(rows, groups),
+        "loto": grouped_checks(rows, {name: [name] for name in labels}, ranking_mode),
+        "lodo": grouped_checks(rows, groups, ranking_mode),
     }
     (output / "summary.json").write_text(json.dumps(result, indent=2))
     (output / "freeze.json").write_text(

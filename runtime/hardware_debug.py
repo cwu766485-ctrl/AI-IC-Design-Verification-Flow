@@ -54,6 +54,7 @@ class HardwareDebug:
             raise ValueError("no public failure event")
         self.failure = first
         self.time_fs = int(Decimal(str(first["time_ns"])) * 1000000) if first["time_ns"] is not None else None
+        self.observed_failure_time_fs = self.time_fs
         waveform_start = time.monotonic()
         self.wave = self.clocks = None
         self.protocol_events = []
@@ -63,20 +64,34 @@ class HardwareDebug:
         self.legacy_seeds = legacy[:8]
         self.log_seed_records = select_seeds(self.graph,self.failure,self.store.events,self.aliases,legacy,time_fs=self.time_fs)
         self.extra_projection_count = 0
+        from runtime.waveform.observability import projection_requirements, inspect_contracts
+        contract_signals, domains, protocols, anomalies = projection_requirements(config)
         if waveform is not None:
             if waveform["path"] not in challenge["inputs"]:
                 raise ValueError("waveform is not sealed public evidence")
             from runtime.waveform import read_vcd
             from runtime.waveform.clock_mapper import ClockMapper
-            from runtime.waveform.protocol_checker import analyze
             required = waveform.get("signals")
-            projection = None if required is None else list(dict.fromkeys([*required,*waveform_projection(self.graph,self.aliases,self.log_seed_records)]))
+            projection = None if required is None else list(dict.fromkeys([*required,*contract_signals,*waveform_projection(self.graph,self.aliases,self.log_seed_records)]))
             self.wave = read_vcd(self.store.public_path(waveform["path"]), signals=projection, allow_missing=True)
-            for signal in required or ():
-                self.wave._access(signal)  # Required original protocol/clock projection must exist.
             self.extra_projection_count = sum(name in self.wave.signals for name in (projection or ()) if name not in (required or ()))
-            self.clocks = ClockMapper(self.wave, waveform.get("domains", {}))
-            self.protocol_events = analyze(self.wave, self.clocks, waveform.get("contracts", []))
+            self.clocks = ClockMapper(self.wave, domains, allow_missing=True)
+        self.contract_reports, self.contract_violations, self.protocol_events = inspect_contracts(
+            self.wave, self.clocks, protocols, anomalies, self.observed_failure_time_fs)
+        for contract in config.get("anomaly_contracts", []):
+            anchor = contract["evidence"]
+            if anchor["path"] not in challenge["inputs"]:
+                raise ValueError("anomaly contract requires sealed public evidence")
+            self.store.add_span(anchor["path"], anchor["start_line"], anchor["end_line"])
+        from runtime.localization.fault_seeds import resolve_signal
+        for report in self.contract_reports:
+            if report["status"] == "VIOLATION":
+                events = [event for event in self.contract_violations
+                          if event["contract_category"] == report["category"] and event["contract_index"] == report["index"]]
+                report["mapped_signals"] = sorted({resolved for event in events for signal in event["signals"]
+                                                   if (resolved := resolve_signal(self.graph,self.aliases,signal))})
+                if not report["mapped_signals"]:
+                    report["status"] = "UNMAPPED"
         self.analysis_breakdown["waveform_analysis_seconds"] = round(time.monotonic()-waveform_start, 3) if self.wave else 0
         slicing_start = time.monotonic()
         self.slicer = TemporalSlicer(self.graph, self.wave, self.clocks, self.aliases,
@@ -93,11 +108,21 @@ class HardwareDebug:
             if comparison["path"] not in challenge["inputs"]:
                 raise ValueError("passing waveform is not sealed public input")
             from runtime.waveform.protocol_checker import compare_sampled
+            from runtime.waveform.observability import wave_name, captured
             passing = read_vcd(self.store.public_path(comparison["path"]))
-            passing_clocks = ClockMapper(passing, waveform["domains"])
-            for row in compare_sampled(self.wave, passing, self.clocks, passing_clocks, comparison["domain"], comparison["signals"]):
-                differences.append({**row,"signal":reverse_aliases.get(row["signal"],row["signal"]),
-                                    "time_fs":self.clocks.edges[comparison["domain"]][row["cycle"]-1]})
+            passing_clocks = ClockMapper(passing, domains, allow_missing=True)
+            names = [wave_name(name,self.aliases) for name in comparison["signals"]]
+            domain = comparison["domain"]
+            if any(not captured(wave,name) for wave in (self.wave,passing) for name in names):
+                self.contract_reports.append({"category":"reference","status":"MISSING_SIGNAL"})
+            elif any(not clocks.edges.get(domain) or clocks.uncertain.get(domain) for clocks in (self.clocks,passing_clocks)):
+                self.contract_reports.append({"category":"reference","status":"UNKNOWN_CLOCK"})
+            else:
+                for row in compare_sampled(self.wave, passing, self.clocks, passing_clocks, domain, names):
+                    time_fs = self.clocks.edges[domain][row["cycle"]-1]
+                    if self.observed_failure_time_fs is None or time_fs <= self.observed_failure_time_fs:
+                        differences.append({**row,"signal":reverse_aliases.get(row["signal"],row["signal"]),"time_fs":time_fs})
+                self.contract_reports.append({"category":"reference","status":"VIOLATION" if differences else "NO_CONFIRMED_DIVERGENCE"})
         self.differences = differences
         self.seed_records = select_seeds(self.graph, self.failure, self.store.events, self.aliases, legacy,
             wave=self.wave,time_fs=self.time_fs,protocol_events=protocol,divergences=differences,fsm_events=self.fsm_events)
@@ -125,15 +150,22 @@ class HardwareDebug:
             legacy_slices = [self.slicer.slice(signal,self.time_fs,**self.slice_limits) for signal in self.legacy_seeds]
             self.ranking = rank(legacy_slices,failure_signals=self.legacy_seeds,protocol_events=protocol,
                                 differences=[row["signal"] for row in differences])
-        elif self.ranking_mode in {"R6","R7","R8","R9"}:
+        elif self.ranking_mode in {"R6","R7","R8","R9","R10"}:
             from runtime.localization.advanced_ranking import ranking_suite
             self.ranking_suite,self.anomalies,self.ranking_groups=ranking_suite(self)
+            if self.ranking_mode == "R10":
+                from runtime.localization.evidence_guided import evidence_rankings
+                self.ranking_suite.update(evidence_rankings(self))
             self.ranking=self.ranking_suite[self.ranking_mode]
         else:
             self.ranking = causal_rank(self.slices,self.seed_records,mode=self.ranking_mode,
                                        wave_available=self.wave is not None,recovery=self.static_slices)
         self.analysis_breakdown["slicing_ranking_seconds"] = round(time.monotonic()-slicing_start, 3)
-        self.candidates = build_candidates(self.store, self.ranking[:200], self.protocol_events)
+        evidence_events = [event for event in self.protocol_events
+                           if self.observed_failure_time_fs is None or event["time_fs"] <= self.observed_failure_time_fs]
+        self.candidates = build_candidates(self.store, self.ranking[:200], evidence_events)
+        if self.ranking_mode == "R10":
+            self.candidates.extend(self.trace_candidates)
         self.init_delivery_state()
 
     def init_delivery_state(self):
@@ -344,7 +376,9 @@ class HardwareDebug:
             return {"local_reply_upper_bound":min(limit,remaining) if remaining is not None else limit,
                     "local_remaining":remaining,"provider_request_tokens":"UNKNOWN"}
         if action == "analyze":
-            first_violation = next((event for event in self.protocol_events if "VIOLATION" in event["type"]), None)
+            first_violation = next((event for event in self.protocol_events if "VIOLATION" in event["type"]
+                                    and (getattr(self,"observed_failure_time_fs",None) is None
+                                         or event["time_fs"] <= self.observed_failure_time_fs)), None)
             return {"failure_event_id": self.failure["event_id"], "observed_failure_time_ns": self.failure["time_ns"],
                     "first_observed_protocol_violation": first_violation,
                     "internal_fault_cycle": None, "waveform_available": self.wave is not None,
@@ -358,11 +392,17 @@ class HardwareDebug:
         method = query["method"]
         args = query.get("args", {})
         candidates = []
-        if method in {"get_failure_event", "get_rtl_span"}:
+        if method in {"get_failure_event", "get_rtl_span", "get_trace_source"}:
             if method == "get_failure_event":
                 identifier = args["event_id"]
                 if not identifier.startswith("EVT_"):
                     raise ValueError("expected an event ID")
+            elif method == "get_trace_source":
+                identifier = args["evidence_id"]
+                if not identifier.startswith("SRC_") or identifier not in self.store.references:
+                    raise ValueError("expected an indexed source evidence ID")
+                if self.store.references[identifier]["path"] not in self.challenge["inputs"]:
+                    raise ValueError("source evidence is not sealed")
             else:
                 path = args["path"]
                 start, end = args["start_line"], args["end_line"]

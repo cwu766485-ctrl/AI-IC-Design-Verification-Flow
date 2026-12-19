@@ -3,19 +3,28 @@ from bisect import bisect_left, bisect_right
 
 
 class ClockMapper:
-    def __init__(self, wave, domains):
+    def __init__(self, wave, domains, *, allow_missing=False):
         self.wave = wave
         self.domains = domains
         self.edges = {}
         self.uncertain = {}
+        self.missing = set()
         for domain, config in domains.items():
             clock = config["signal"]
             edge = config.get("edge", "posedge")
             if edge not in {"posedge", "negedge"}:
                 raise ValueError("unsupported clock edge")
-            old = wave.value(clock, wave.start_fs, before=True)
+            try:
+                old = wave.value(clock, wave.start_fs, before=True)
+                samples = wave.transitions(clock)
+            except KeyError:
+                if not allow_missing:
+                    raise
+                self.missing.add(domain)
+                self.edges[domain] = []
+                self.uncertain[domain] = []
+                continue
             times, unknown = [], []
-            samples = wave.transitions(clock)
             for index, (time, value) in enumerate(samples):
                 if (index and samples[index-1][0] == time) or (index+1 < len(samples) and samples[index+1][0] == time):
                     unknown.append(time)

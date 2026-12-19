@@ -88,8 +88,13 @@ def rtl_candidates(store,ranking):
         if identifier in indexed:
             continue
         indexed.add(identifier)
-        result.append(candidate("RTL", {"citation": span, "rank": row["rank"], "score": row["score"],
-                                         "reasons": row["reasons"][:4]}, row["score"] * (1 + 1/(1+row["rank"]/8)), identifier=identifier,
+        payload = {"citation": span, "rank": row["rank"], "score": row["score"], "reasons": row["reasons"][:4]}
+        traces = row.get("ranking_features", {}).get("traces", {})
+        if traces:
+            payload["traces"] = {kind: {field: trace[field] for field in
+                ("signal","basis","event_id","evidence_id","mask_evidence_id","binding_evidence_id","trace_time_fs","uncertain")
+                if field in trace} for kind, trace in traces.items()}
+        result.append(candidate("RTL", payload, row["score"] * (1 + 1/(1+row["rank"]/8)), identifier=identifier,
                                 features=[*row["signals"][:8], path]))
     return result
 

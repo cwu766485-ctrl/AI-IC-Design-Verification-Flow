@@ -3,7 +3,7 @@
 from collections import Counter
 from runtime.evidence.context_budget import cost, item_id, select
 
-MODES = {f"E{i}" for i in range(5)}
+MODES = {f"E{i}" for i in range(5)} | {"E4-trace"}
 
 
 def covered_lines(item):
@@ -79,6 +79,10 @@ def select_mode(candidates, budget, already, mode, *, ranking=(), groups=None, p
                 if mode == "E2"
                 else 0.75 * base + 0.15 * causal.get("confidence", 0) + 0.10 * confirmed
             )
+            if mode == "E4-trace":
+                trace = row.get("ranking_features", {}).get("trace_score", 0)
+                value = 0.75 * base + 0.25 * trace
+                return value * novelty / (1 + 0.15 * counts[group_keys[item["id"]]])
             return value * novelty / (1 + counts[group_keys[item["id"]]])
 
         fitting = [

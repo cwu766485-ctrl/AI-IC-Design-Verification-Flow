@@ -106,10 +106,11 @@ def observed_anomalies(debug):
     """Use only actual violation events, aligned differences and public failure associations."""
     reverse = {value: name for name, value in debug.aliases.items()}
     events = []
+    cutoff = getattr(debug, "observed_failure_time_fs", debug.time_fs)
     for event in debug.protocol_events:
         if "VIOLATION" not in event["type"]:
             continue
-        if debug.time_fs is not None and event["time_fs"] > debug.time_fs:
+        if cutoff is not None and event["time_fs"] > cutoff:
             continue
         events.append(
             {
@@ -120,7 +121,7 @@ def observed_anomalies(debug):
             }
         )
     for diff in debug.differences:
-        if debug.time_fs is None or diff["time_fs"] <= debug.time_fs:
+        if cutoff is None or diff["time_fs"] <= cutoff:
             events.append(
                 {
                     "type": "FIRST_DIVERGENCE",
@@ -159,6 +160,7 @@ def anomaly_rows(pool, r6, events, slices, records):
         for name in event["signals"]:
             anomaly_by_signal[name].append(event)
     spans_by_seed = []
+    locations_by_seed = [{key(loc): loc for loc in sliced["locations"]} for sliced in slices]
     for sliced in slices:
         times = [
             value
@@ -179,16 +181,22 @@ def anomaly_rows(pool, r6, events, slices, records):
             (event["time_fs"] for event in matched + linked if event["time_fs"] is not None),
             default=None,
         )
-        observed = row.get("first_observed_time_fs")
-        # Keep temporal confidence zero when no time is available. Distances use
-        # the linked slice's observed span, never the absolute simulation epoch.
         temporal = 0.0
         distance_fs = None
-        if earliest is not None and observed is not None and observed <= earliest:
-            distance_fs = earliest - observed
-            scale = max((spans_by_seed[i] for i in row["seed_indices"]), default=0)
-            if scale:
-                temporal = 1 / (1 + distance_fs / scale)
+        # Attribute the time only to a slice seeded at this particular event.
+        for i in row["seed_indices"]:
+            loc = locations_by_seed[i].get(span, {})
+            for event in anomaly_by_signal[records[i]["signal"]]:
+                at = event["time_fs"]
+                observed = loc.get("last_time_fs")
+                if at is None or records[i].get("time_fs") != at or observed is None or observed > at:
+                    continue
+                scale = spans_by_seed[i]
+                distance = at - observed
+                confidence = 1 / (1 + distance / scale) if scale else float(distance == 0)
+                if confidence > temporal:
+                    temporal, distance_fs = confidence, distance
+                    earliest = at
         direct = float(bool(matched))
         path = float(bool(linked))
         evidence = max(direct, 0.5 * path)
@@ -219,7 +227,12 @@ def anomaly_rows(pool, r6, events, slices, records):
 def fuse(pool, rankings):
     scores = defaultdict(float)
     seen = set()
+    evidence = {}
     for ranking in rankings:
+        for row in ranking:
+            f = row.get("ranking_features", {})
+            if f.get("evidence_status") == "OBSERVED":
+                evidence[key(row)] = f
         # Identical fallback rankings are one information source, not two.
         # This matters when R7 has no grounded anomaly and equals R6.
         signature = tuple(key(row) for row in ranking if key(row) in pool)
@@ -230,7 +243,7 @@ def fuse(pool, rankings):
             scores[span] += 1 / (RRF_K + index)
     scale = len(seen) / (RRF_K + 1) if seen else 1
     details = {
-        span: {"reciprocal_rank_sum": value, "distinct_component_count": len(seen)}
+        span: {**evidence.get(span, {}), "reciprocal_rank_sum": value, "distinct_component_count": len(seen)}
         for span, value in scores.items()
     }
     return sorted_rows(pool, {span: value / scale for span, value in scores.items()}, details)
@@ -286,6 +299,7 @@ def hierarchical(pool, fused, owners):
                 "score": score,
                 "rank": len(result) + 1,
                 "ranking_features": {
+                    **row.get("ranking_features", {}),
                     "fused_score": row["score"],
                     "module_score": module_scores[module],
                     "block_score": block_scores[block],

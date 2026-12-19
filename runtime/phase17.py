@@ -34,7 +34,7 @@ def offline_gate(summary, ranking_mode=None):
     ):
         raise ValueError("offline gate requires six development tasks and no heldout scoring")
     mode = ranking_mode or summary.get("candidate_policy", {}).get("ranking_mode", "R5")
-    if mode not in {f"R{i}" for i in range(10)}:
+    if mode not in {f"R{i}" for i in range(11)}:
         raise ValueError("invalid ranking mode")
     return {
         "top5": sum(row["methods"][mode]["top_5"] for row in rows) >= 4,
@@ -56,7 +56,10 @@ def verify_frozen_files(directory, hashes):
 
 
 def verify_phase16g(catalog_path, offline_path, summary, freeze):
-    from runtime.localization.advanced_ranking import POLICY
+    if summary.get("schema") == "phase16L":
+        from runtime.localization.evidence_guided import POLICY
+    else:
+        from runtime.localization.advanced_ranking import POLICY
     from runtime.phase16f import canonical_sha, code_hashes
 
     directory = offline_path.parent
@@ -182,7 +185,7 @@ def make_plan(catalog_path, history_path, offline_path, phase9_path):
         raise ValueError("offline summary is not frozen")
     binding = (
         verify_phase16g(catalog_path, offline_path, offline, freeze)
-        if offline.get("schema") == "phase16G"
+        if offline.get("schema") in {"phase16G", "phase16L"}
         else {"ranking_mode": "R5", "plan_only": False}
     )
     checks = offline_gate(offline)
@@ -266,7 +269,7 @@ def main():
     if not plan["eligible"]:
         parser.error("Phase 16 numerical gate failed; no model launched")
     if plan.get("plan_only"):
-        parser.error("Phase 16G registration is plan-only; no model launched")
+        parser.error("Offline registration is plan-only; no model launched")
     if (
         not args.key_dir
         or not args.stage

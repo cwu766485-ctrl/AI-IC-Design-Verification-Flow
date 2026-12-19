@@ -158,7 +158,7 @@ class TemporalSlicer:
             return edge, None, "asynchronous update; delta order unknown", False
         return edge, domain, None, True
 
-    def slice(self, signal, time_fs=None, *, selection=None, max_depth=12, max_nodes=1000, max_edges=5000):
+    def slice(self, signal, time_fs=None, *, selection=None, sample_before=False, max_depth=12, max_nodes=1000, max_edges=5000):
         if signal not in self.graph.nodes:
             import re
             match = re.fullmatch(r"(.+)\[(-?\d+)(?::(-?\d+))?\]", signal)
@@ -168,7 +168,7 @@ class TemporalSlicer:
         if signal not in self.graph.nodes or min(max_depth, max_nodes, max_edges) < 1:
             raise ValueError("invalid slice seed or bounds")
         nodes, arcs, locations = {}, [], {}
-        pending = deque([(signal, selection, time_fs, False, None, 0)])
+        pending = deque([(signal, selection, time_fs, sample_before, None, 0)])
         scheduled = set()
         truncated = False
 
@@ -185,7 +185,7 @@ class TemporalSlicer:
                 pending.append((name, sel, time, before, domain, depth))
             return key
 
-        scheduled.add(identity(signal, selection, time_fs, False, None))
+        scheduled.add(identity(signal, selection, time_fs, sample_before, None))
         while pending:
             name, sel, time, before, domain, depth = pending.popleft()
             key = identity(name, sel, time, before, domain)

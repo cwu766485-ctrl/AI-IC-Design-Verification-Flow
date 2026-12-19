@@ -12,13 +12,16 @@ def known(value):
     return isinstance(value, str) and bool(value) and set(value) <= {"0", "1"}
 
 
-def check_contract(wave, clocks, contract):
+def check_contract(wave, clocks, contract, *, diagnostics=None, until_fs=None):
     kind = contract["kind"]
     domain = contract["domain"]
     if domain not in clocks.edges or clocks.uncertain.get(domain):
         return []
-    edges = clocks.edges[domain]
+    edges = [edge for edge in clocks.edges[domain] if until_fs is None or edge <= until_fs]
     events = []
+    def checked():
+        if diagnostics is not None:
+            diagnostics["valid_checks"] = diagnostics.get("valid_checks", 0) + 1
 
     def sample(signal, time):
         try:
@@ -52,7 +55,9 @@ def check_contract(wave, clocks, contract):
                 continue
             if rst:
                 expected = contract.get("reset_value")
-                if known(expected) and new != expected:
+                if known(expected) and len(expected) == len(new):
+                    checked()
+                if known(expected) and len(expected) == len(new) and new != expected:
                     event(
                         "RESET_VIOLATION",
                         time,
@@ -64,6 +69,7 @@ def check_contract(wave, clocks, contract):
             if not known(old):
                 continue
             if kind == "fsm":
+                checked()
                 if (old, new) not in {tuple(pair) for pair in contract["allowed"]}:
                     event("FSM_TRANSITION_VIOLATION", time, [signal], previous=old, actual=new)
                 continue
@@ -76,6 +82,8 @@ def check_contract(wave, clocks, contract):
                 expected = sample(contract["source"], old_time)
             else:
                 expected = format((int(old, 2) + contract["delta"]) % (1 << len(old)), f"0{len(old)}b")
+            if known(expected) and len(expected) == len(new):
+                checked()
             if known(expected) and len(expected) == len(new) and new != expected:
                 event(
                     "MISSING_UPDATE_VIOLATION" if new == old else "UNEXPECTED_UPDATE_VIOLATION",
@@ -100,10 +108,13 @@ def check_contract(wave, clocks, contract):
                 start = None
                 continue
             if b == "1" or (kind == "stall" and a == "0"):
+                if start is not None and b == "1":
+                    checked()
                 start = None
             elif a == "1" and start is None:
                 start = cycle
             if start is not None and cycle - start == maximum:
+                checked()
                 event(
                     "PROGRESS_VIOLATION" if kind == "progress" else "STALL_BOUND_VIOLATION",
                     time,
@@ -128,7 +139,9 @@ def check_contract(wave, clocks, contract):
                 continue
             for address, expected in pending.pop(i, []):
                 actual = sample(contract["read_data"], time)
-                if known(actual) and actual != expected:
+                if known(actual) and len(actual) == len(expected):
+                    checked()
+                if known(actual) and len(actual) == len(expected) and actual != expected:
                     event(
                         "MEMORY_RAW_VIOLATION",
                         time,
@@ -165,14 +178,20 @@ def configured_anomalies(debug):
     if not debug.wave:
         return []
     result = []
-    for contract in debug.config.get("anomaly_contracts", []):
+    for index, contract in enumerate(debug.config.get("anomaly_contracts", [])):
         anchor = contract["evidence"]
         if anchor["path"] not in debug.challenge["inputs"]:
             raise ValueError("anomaly contract requires sealed public evidence")
         identifier = debug.store.add_span(anchor["path"], anchor["start_line"], anchor["end_line"])
         reverse = {v: k for k, v in debug.aliases.items()}
-        for row in check_contract(debug.wave, debug.clocks, contract):
-            if debug.time_fs is not None and row["time_fs"] > debug.time_fs:
+        rows = (getattr(debug, "contract_violations", None))
+        if rows is None:
+            rows = check_contract(debug.wave, debug.clocks, contract)
+        else:
+            rows = [r for r in rows if r["contract_category"] == "anomaly" and r["contract_index"] == index]
+        for row in rows:
+            cutoff = getattr(debug, "observed_failure_time_fs", debug.time_fs)
+            if cutoff is not None and row["time_fs"] > cutoff:
                 continue
             result.append(
                 {
