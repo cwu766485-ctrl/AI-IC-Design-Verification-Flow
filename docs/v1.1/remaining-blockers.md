@@ -10,11 +10,15 @@
 | 硬件独立贡献（D/C） | UNKNOWN | C 组无新真实会话 |
 | 预算内修复成本 | UNKNOWN | 合格验证修复数为零 |
 | 累计 Token 硬截断 | BLOCKED | 当前 CLI 无逐请求 Token 截断接口，采用事后资格与保守配对预留 |
-| 完整 Top-5 ≥80% | PARTIAL | 开发集实际 16.67% |
+| 完整 Top-5 / MRR | PARTIAL | Phase 9 16.67% / 0.1148；第二轮 R5 为 0% / 0.0398 |
+| 相关 RTL 召回 | VERIFIED（试验门槛） | 第二轮 R5 79.29%，高于 70% 门槛，仍低于正式 85% 目标 |
+| Phase 17 新 C/D 等对照 | BLOCKED | Top-5 与 MRR 离线门槛失败，新额度未批准或消耗 |
+| 初始证据范围 | PARTIAL | 新 R5 的初始证据包标注召回为 0%，需继续改进排序 |
 | 全量真实模型可见日志/RTL、实际货币费用 | UNKNOWN | Provider 不暴露完整可见上下文及精确归属费用 |
 | 正式 V1.1 发布 | PARTIAL | 工程候选可复现，研究目标与对照覆盖不足 |
 
 现有 15 项任务的 EDA 封签、原故障复现及固定参考回归资格见
 [Phase 3–8](phase3-8-report.md)，与真实 Agent 修复实验状态独立。
-Phase 9 不继续消耗模型额度。V1.2 后续研究建议见
+Phase 17 启动门禁实际拒绝了当前离线结果。第二轮数据见 [Phase 10–17](phase10-17-report.md)。
+V1.2 后续研究建议见
 [失败分析](failure-analysis.md)。
