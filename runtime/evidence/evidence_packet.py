@@ -39,6 +39,21 @@ def build_candidates(store, ranking, protocol_events, *, spec_path="design_spec.
                     snippet = {**snippet, "excerpt": snippet["excerpt"][:320], "display_truncated": True}
                 result.append(candidate("SPEC", snippet, .8, identifier=identifier, mandatory=start == 0,
                                         features=[spec_path]))
+    # Compact grouped log context, including the last transaction before
+    # failure. A group is anchored to an actual event rather than invented text.
+    from runtime.evidence.log_compactor import compact
+    by_id = {event["event_id"]: event for event in store.events}
+    grouped = compact(store)["groups"]
+    for group in grouped:
+        event = by_id[group["last_id"]]
+        if event["event_type"] in FAILURES:
+            continue
+        payload = {"event_id": event["event_id"], "tag": event["tag"],
+                   "type": event["event_type"], "message": event["message"][:300],
+                   "time_ns": event["time_ns"], "occurrences": group["occurrences"],
+                   "first_event_id": group["first"]["event_id"]}
+        result.append(candidate("LOG_CONTEXT", payload, .9 if event["start_line"] < first["start_line"] else .5,
+                                identifier=event["event_id"], features=[str(event["tag"])]))
     indexed = set()
     for row in ranking:
         path = "source/" + row["path"]

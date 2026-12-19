@@ -13,9 +13,20 @@ from runtime.campaign_evaluator import UNSAFE_ADDITION, benchmark
 
 
 class HardwareGateway:
-    def __init__(self, packet, analysis_config, regression, workspace, private, telemetry, replay):
-        self.debug = HardwareDebug(packet, analysis_config)
-        self.debug.max_total_estimate = telemetry.budget.tokens
+    def __init__(self, packet, analysis_config, regression, workspace, private, telemetry, replay,
+                 *, mode="hardware"):
+        from runtime.basic_debug import BasicDebug, PublicInputs
+        self.mode = mode
+        if mode == "manual":
+            self.debug = PublicInputs(packet)
+        elif mode == "basic":
+            self.debug = BasicDebug(packet, analysis_config)
+        elif mode == "hardware":
+            self.debug = HardwareDebug(packet, analysis_config)
+        else:
+            raise ValueError("unknown evidence mode")
+        if mode != "manual":
+            self.debug.max_total_estimate = telemetry.budget.tokens
         self.regression, self.workspace, self.private = regression, Path(workspace), Path(private)
         self.telemetry, self.replay = telemetry, replay
         self.exchange = self.workspace / "exchange"
@@ -119,6 +130,8 @@ class HardwareGateway:
                 action = request["action"]
                 if action == "validate":
                     response = self.public_validate(remaining)
+                elif self.mode == "manual":
+                    raise ValueError("manual arm provides public validation only")
                 elif action == "submit":
                     response = self.submit(request)
                 else:

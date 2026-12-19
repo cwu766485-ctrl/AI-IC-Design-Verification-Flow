@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import time
 from decimal import Decimal
 
 from runtime.evidence.context_budget import item_id, LEVEL_BUDGETS
@@ -31,6 +32,7 @@ class HardwareDebug:
         self.challenge = challenge
         self.verify()
         self.store = EvidenceStore.from_log(self.root, "failure.log", uvm_time_unit=config.get("uvm_time_unit"))
+        ast_start = time.monotonic()
         manifest = CompileManifest.from_vcs(self.root / "source", **config["compile"])
         if manifest.files and challenge["commands"][0] != config["compile"]["argv"]:
             raise ValueError("compile command differs from public challenge")
@@ -40,6 +42,8 @@ class HardwareDebug:
         from runtime.hardware.signal_dependency import build
         self.graph = build(compilation, driver.sourceManager, self.root / "source")
         self.compile_report = report
+        self.analysis_breakdown = {"ast_graph_seconds": round(time.monotonic()-ast_start, 3)}
+        waveform_start = time.monotonic()
         self.wave = self.clocks = None
         self.protocol_events = []
         waveform = config.get("waveform")
@@ -53,6 +57,8 @@ class HardwareDebug:
             self.wave = read_vcd(self.store.public_path(waveform["path"]), signals=waveform.get("signals"))
             self.clocks = ClockMapper(self.wave, waveform.get("domains", {}))
             self.protocol_events = analyze(self.wave, self.clocks, waveform.get("contracts", []))
+        self.analysis_breakdown["waveform_analysis_seconds"] = round(time.monotonic()-waveform_start, 3) if self.wave else 0
+        slicing_start = time.monotonic()
         self.slicer = TemporalSlicer(self.graph, self.wave, self.clocks, self.aliases)
         first = next((event for event in self.store.events if event["event_type"] in FAILURES), None)
         if first is None:
@@ -81,6 +87,7 @@ class HardwareDebug:
             differences = [reverse_aliases.get(row["signal"], row["signal"]) for row in compare_sampled(
                 self.wave, passing, self.clocks, passing_clocks, comparison["domain"], comparison["signals"])]
         self.ranking = rank(slices, failure_signals=self.seeds, protocol_events=protocol, differences=differences)
+        self.analysis_breakdown["slicing_ranking_seconds"] = round(time.monotonic()-slicing_start, 3)
         self.candidates = build_candidates(self.store, self.ranking[:100], self.protocol_events)
         self.wave_references = {}
         self.sent = set()
@@ -225,7 +232,7 @@ class HardwareDebug:
                     raise ValueError("invalid source span")
                 identifier = self.store.add_span(path, start, end)
             candidates = [candidate("CITATION", self.store.resolve(identifier), 1, identifier=identifier, mandatory=True)]
-        elif method in {"expand_signal_dependency", "get_driver_cone"}:
+        elif method in {"expand_signal_dependency", "get_driver_cone", "get_dependency_path"}:
             signal = args["signal"]
             sliced = self.slicer.slice(signal, args.get("time_fs", self.time_fs),
                                       max_depth=min(12, args.get("depth", 4)), max_nodes=200, max_edges=800)
@@ -234,6 +241,8 @@ class HardwareDebug:
             for edge in sliced["edges"][:40]:
                 candidates.append(candidate("DEPENDENCY", edge, .7,
                                             features=[edge["source"][0], edge["target"][0]]))
+        elif method == "get_ranked_suspects":
+            candidates = [item for item in self.candidates if item["kind"] == "RTL"]
         elif method in {"get_waveform_window", "get_register_history"}:
             if not self.wave:
                 return {"status": "NO_WAVEFORM", "fallback": "log and static dependency graph"}

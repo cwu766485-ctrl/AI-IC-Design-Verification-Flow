@@ -115,7 +115,7 @@ class ReplayGateway:
             if not stat.S_ISREG(request.lstat().st_mode):
                 self.telemetry.violation = "INVALID_REPLAY_REQUEST"
                 return
-            if len(self.handled) > self.telemetry.budget.simulations or remaining <= 1:
+            if self.telemetry.simulations >= self.telemetry.budget.simulations or remaining <= 1:
                 self.telemetry.violation = "SIMULATION_BUDGET"
                 return
             # The model cannot choose a command or source. Use the separately sealed original.
@@ -175,7 +175,7 @@ def stop_process(process):
         process.wait()
 
 
-def run_trial(config_path, trial, workspace, private, arm, model, effort, budget, auth, denied, hardware_config=None, repair_mode=False):
+def run_trial(config_path, trial, workspace, private, arm, model, effort, budget, auth, denied, hardware_config=None, repair_mode=False, phase9=False):
     workspace = Path(workspace).resolve()
     private = Path(private).resolve()
     if workspace.is_relative_to(private) or private.is_relative_to(workspace):
@@ -185,16 +185,24 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
     for name in ("output", "exchange"):
         (workspace / name).mkdir(mode=0o700)
     settings = {"model": model, "reasoning_effort": effort, "budget": vars(budget)}
-    if hardware_config is not None and arm != "B":
-        raise ValueError("hardware-aware execution uses the B arm")
+    if phase9 and ((arm in {"C", "D"}) != (hardware_config is not None)):
+        raise ValueError("Phase 9 requires analysis config only for C/D")
+    if not phase9 and hardware_config is not None and arm != "B":
+        raise ValueError("legacy hardware-aware execution uses the B arm")
+    if phase9:
+        repair_mode = True
+        settings["experiment_design"] = "phase9-four-arm"
     if repair_mode or hardware_config is not None:
         settings["repair_mode"] = True
     if hardware_config is not None:
         settings["hardware_config_sha256"] = benchmark.sha(hardware_config)
     handoff = benchmark.handoff(config_path, trial, workspace / "bundle", arm, settings,
                                 lightweight=hardware_config is not None)
-    (workspace / "reproduce.py").write_text(CLIENT)
-    if hardware_config is not None:
+    replay_client = CLIENT
+    if phase9 and arm in {"C", "D"}:
+        replay_client = CLIENT.replace('print("\\n".join(lines[-150:]))', 'print("Use aicflow analyze for the sealed failure summary.")')
+    (workspace / "reproduce.py").write_text(replay_client)
+    if hardware_config is not None or phase9:
         client = workspace / "aicflow"
         client.write_bytes(Path(__file__).with_name("hardware_client.py").read_bytes())
         client.chmod(0o700)
@@ -204,6 +212,10 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
     telemetry = Telemetry(budget)
     profile = Profile(workspace / "bundle/input")
     start = time.monotonic()
+    end_to_end_start = start
+    import resource
+    cpu_start = time.process_time()
+    child_start = resource.getrusage(resource.RUSAGE_CHILDREN)
     result = {"status": "BLOCKED", "arm": arm, "model_identifier": model,
               "reasoning_effort": effort, "budget": vars(budget), "cli_version": version,
               "packet_sha256": benchmark.sha(Path(trial) / "packet/challenge.json"),
@@ -226,14 +238,23 @@ def run_trial(config_path, trial, workspace, private, arm, model, effort, budget
                                 private, workspace / "exchange", telemetry)
         # Store a digest of the prompt; do not share transcript with the other arm.
         prompt_text = prompt(arm)
-        if hardware_config is not None:
+        if hardware_config is not None or phase9:
             from runtime.hardware_gateway import HardwareGateway
             analysis_start = time.monotonic()
-            gateway = HardwareGateway(Path(trial) / "packet", benchmark.read(hardware_config),
-                                      benchmark.read(config_path), workspace, private, telemetry, gateway)
+            analysis_cpu = time.process_time()
+            analysis_config = benchmark.read(hardware_config) if hardware_config is not None else {}
+            mode = ("basic" if phase9 and arm == "C" else "hardware") if hardware_config is not None else "manual"
+            gateway = HardwareGateway(Path(trial) / "packet", analysis_config,
+                                      benchmark.read(config_path), workspace, private, telemetry, gateway, mode=mode)
             result["hardware_analysis_seconds"] = round(time.monotonic() - analysis_start, 3)
+            result["hardware_analysis_cpu_seconds"] = round(time.process_time() - analysis_cpu, 3)
+            result["hardware_analysis_peak_rss_kib"] = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+            result["analysis_breakdown"] = getattr(gateway.debug, "analysis_breakdown", {})
             result["hardware_client_sha256"] = benchmark.sha(workspace / "aicflow")
-            result["hardware_config_sha256"] = benchmark.sha(hardware_config)
+            if hardware_config is not None:
+                result["hardware_config_sha256"] = benchmark.sha(hardware_config)
+                result["evidence_mode"] = mode
+        if hardware_config is not None:
             prompt_text = prompt("A").replace(
                 "Read design_spec.md, challenge.json, failure.log and the RTL/testbench in source/.\nUse shell tools to inspect the files.",
                 "Start with ./aicflow analyze and ./aicflow evidence. Request targeted additional public evidence with ./aicflow expand using a JSON argument. Read public source directly when needed.")
@@ -254,7 +275,13 @@ for public original-seed validation. Submit exactly one terminal status via
 or NO_VALID_PATCH, INSUFFICIENT_EVIDENCE, BUDGET_EXCEEDED, TOOL_FAILURE.
 A diagnosis alone is not a submitted repair. Hidden evaluation is independent.
 """
+        if phase9 and arm == "C":
+            prompt_text = prompt_text.replace(
+                "expand_signal_dependency or get_driver_cone (signal,depth), get_waveform_window or\nget_register_history (signals,start_fs,end_fs), get_protocol_context (start_fs,end_fs).",
+                "Only generic log and source-span queries are available.")
         if repair_mode and hardware_config is None:
+            if phase9:
+                prompt_text += "\nYou may run ./aicflow validate to test a candidate against the same public original seed, within the shared simulation limit.\n"
             prompt_text = prompt_text.replace("If you can propose a concrete repair, optionally write output/candidate.diff",
                                               "For a repair submission, write output/candidate.diff")
             prompt_text += """
@@ -262,6 +289,8 @@ Write output/submission.json with a terminal status PATCH_SUBMITTED, NO_VALID_PA
 INSUFFICIENT_EVIDENCE, BUDGET_EXCEEDED or TOOL_FAILURE. PATCH_SUBMITTED requires a
 concrete nonempty candidate.diff. A diagnosis alone is not a submitted repair.
 """
+        if phase9:
+            prompt_text += f"\nMatched budget: {budget.tokens} cumulative input plus output tokens (post-session qualification), {budget.tool_calls} tool calls, {budget.simulations} public simulations and {budget.wall_seconds} seconds. Keep output focused; use targeted reads and avoid flooding context.\n"
         exclusive_write(private / "prompt.txt", prompt_text)
         benchmark.write(private / "launch.json", {"cli_version": version, **settings,
                                                    "prompt_sha256": benchmark.sha(private / "prompt.txt"),
@@ -269,10 +298,11 @@ concrete nonempty candidate.diff. A diagnosis alone is not a submitted repair.
                                                    "profile_sha256": benchmark.sha(codex_home / "config.toml"),
                                                    "replay_client_sha256": benchmark.sha(workspace / "reproduce.py"),
                                                    **({"hardware_client_sha256": benchmark.sha(workspace / "aicflow")}
-                                                      if hardware_config is not None else {})})
+                                                      if hardware_config is not None or phase9 else {})})
         start = time.monotonic()
         lines = queue.Queue()
         with (private / "stderr.log").open("x") as stderr, (private / "events.jsonl").open("x") as events:
+            benchmark.write(private / "model-attempt.json", {"attempted": True})
             process = subprocess.Popen(command(cli, workspace, model, effort, prompt_text),
                                        stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=stderr, env=env,
                                        text=True, errors="replace", start_new_session=True, bufsize=1)
@@ -285,7 +315,7 @@ concrete nonempty candidate.diff. A diagnosis alone is not a submitted repair.
             reader = threading.Thread(target=read_lines, daemon=True)
             reader.start()
             while True:
-                remaining = budget.wall_seconds - (time.monotonic() - start)
+                remaining = budget.wall_seconds - (time.monotonic() - (end_to_end_start if phase9 else start))
                 if remaining <= 0:
                     telemetry.violation = "WALL_TIMEOUT"
                 if telemetry.violation and not (telemetry.violation == "TOKEN_BUDGET" and telemetry.completed):
@@ -375,10 +405,19 @@ concrete nonempty candidate.diff. A diagnosis alone is not a submitted repair.
             except (OSError, ValueError) as error:
                 result.update(status="BLOCKED", reason=f"artifact preservation failed: {error}")
         result.update(telemetry.record(time.monotonic() - start))
+        result["end_to_end_wall_seconds"] = round(time.monotonic() - end_to_end_start, 3)
+        result["model_attempted"] = (private / "model-attempt.json").is_file()
+        child_end = resource.getrusage(resource.RUSAGE_CHILDREN)
+        result["host_cpu_seconds"] = round(time.process_time() - cpu_start, 3)
+        result["child_cpu_seconds"] = round(child_end.ru_utime + child_end.ru_stime - child_start.ru_utime - child_start.ru_stime, 3)
+        result["host_peak_rss_kib"] = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        result["child_peak_rss_kib"] = child_end.ru_maxrss
         if gateway:
             result["stages"] = gateway.records
-            if hardware_config is not None and hasattr(gateway, "receipts"):
+            if (hardware_config is not None or phase9) and hasattr(gateway, "receipts"):
                 benchmark.write(private / "hardware-queries.json", gateway.receipts)
+                result["hardware-queries.json_sha256"] = benchmark.sha(private / "hardware-queries.json")
+            if hardware_config is not None and hasattr(gateway, "receipts"):
                 result["submitted_status"] = gateway.submission
                 if telemetry.violation:
                     result["repair_status"] = "BUDGET_EXCEEDED" if telemetry.violation.endswith("BUDGET") or telemetry.violation == "WALL_TIMEOUT" else "TOOL_FAILURE"
@@ -409,18 +448,19 @@ def main():
     parser.add_argument("--trial", type=Path, required=True)
     parser.add_argument("--workspace", type=Path, required=True)
     parser.add_argument("--private", type=Path, required=True)
-    parser.add_argument("--arm", choices=("A", "B"), required=True)
+    parser.add_argument("--arm", choices=("A", "B", "C", "D"), required=True)
     parser.add_argument("--model", required=True)
     parser.add_argument("--effort", choices=("low", "medium", "high"), required=True)
     parser.add_argument("--budget", type=Path, required=True)
     parser.add_argument("--auth", type=Path, default=Path.home() / ".codex/auth.json")
     parser.add_argument("--repair-mode", action="store_true")
+    parser.add_argument("--phase9", action="store_true")
     parser.add_argument("--hardware-config", type=Path, help="trusted V1.1 public analysis configuration")
     parser.add_argument("--deny-probe", type=Path, action="append", required=True)
     args = parser.parse_args()
     result = run_trial(args.config, args.trial, args.workspace, args.private, args.arm,
                        args.model, args.effort, Budget(**benchmark.read(args.budget)),
-                       args.auth, args.deny_probe, args.hardware_config, args.repair_mode)
+                       args.auth, args.deny_probe, args.hardware_config, args.repair_mode, args.phase9)
     print(json.dumps({k: v for k, v in result.items() if k != "bundle_hashes"}, indent=2))
     return 0 if result["status"] == "PASS" else 1
 
