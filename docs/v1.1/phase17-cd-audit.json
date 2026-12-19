@@ -1,0 +1,75 @@
+{
+  "registration_sha256": "e077d07835c3f70e1f9c93465d22fd12bb12f5d781e184473de4766db9fb6eb8",
+  "campaign_sha256": "bc4efde53c9b8be5566aaa31b7e6cb51f3975372080d07df5c7ecf3e454d6996",
+  "known_tokens": 2090204,
+  "unknown_usage": 0,
+  "not_started": 4,
+  "attempts": [
+    {
+      "task": "task03",
+      "arm": "C",
+      "total_tokens": 1089423,
+      "experiment_sha256": "4769320a3e0c88e691a89a4ed9c245b8e4b9628cc13be07e893f13eea797243a",
+      "receipts": 8,
+      "wire_bytes": 18995,
+      "matched_standard_prefix": 1,
+      "first_rtl_count": 0,
+      "rank_one_delivered": false,
+      "rank_one_id_in_submission": "NOT_OBSERVED",
+      "command_output_bytes": 168101,
+      "exact_gateway_stdout_bytes": 19003,
+      "exact_gateway_outputs": 8,
+      "unmeasured_outputs": 0
+    },
+    {
+      "task": "task03",
+      "arm": "D",
+      "total_tokens": 1000781,
+      "experiment_sha256": "8758b5a561f0bb6e2563971b9f7ee3c05c75b6a2dabd402b0770fe5d30225633",
+      "receipts": 7,
+      "wire_bytes": 30503,
+      "matched_standard_prefix": 1,
+      "first_rtl_count": 22,
+      "rank_one_delivered": true,
+      "rank_one_id_in_submission": false,
+      "command_output_bytes": 173504,
+      "exact_gateway_stdout_bytes": 29326,
+      "exact_gateway_outputs": 6,
+      "unmeasured_outputs": 0
+    }
+  ],
+  "cited_overlapping_D_initial_ranks": {
+    "task03": {
+      "C": {
+        "overlap_ranks": [
+          1,
+          2,
+          3,
+          20,
+          21,
+          22
+        ],
+        "directly_cited_ranks": [],
+        "first_top_overlap_query": 5,
+        "first_cited_top_overlap_query": 5
+      },
+      "D": {
+        "overlap_ranks": [
+          1,
+          2,
+          3,
+          9,
+          20,
+          21,
+          22
+        ],
+        "directly_cited_ranks": [
+          2,
+          9
+        ],
+        "first_top_overlap_query": 1,
+        "first_cited_top_overlap_query": 3
+      }
+    }
+  }
+}

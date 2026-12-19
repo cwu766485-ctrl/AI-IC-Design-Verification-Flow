@@ -4,9 +4,11 @@ Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, 
 
 ## AICFlow V1.1 当前进展 · 2026-12-20
 
-[第六轮预登记](docs/v1.1/phase16R-preregistration.md) · [六题结果与消融](docs/v1.1/phase16R-report.md) · [Phase 17 计划](docs/v1.1/phase17-revised-plan.md)
+[第六轮预登记](docs/v1.1/phase16R-preregistration.md) · [六题结果与消融](docs/v1.1/phase16R-report.md) · [措辞敏感性](docs/v1.1/phase16R-sensitivity.md) · [Phase 17 实测](docs/v1.1/phase17-cd-results.md)
 
-R12/E5 在六个已见开发任务上通过全部五项离线门槛和五项工程目标。Top-1 和 Top-5 均为 5/6，MRR 0.8336，全池 RTL 召回 79.29%。首包命中 5/6，召回 32.26%，两包召回 38.81%。281 项自动化测试通过。缺波形的 Task02 仍排第 681。Phase 17 当前为 **WAITING_BUDGET_APPROVAL**，未启动新模型或九题盲测。以下实验按各轮当时的结论保留。
+R12/E5 在六个已见开发任务上通过全部五项离线门槛和五项工程目标。Top-1 和 Top-5 均为 5/6，MRR 0.8336，全池 RTL 召回 79.29%。首包命中 5/6，召回 32.26%，两包召回 38.81%。缺波形的 Task02 仍排第 681。
+
+**Phase 17 首对早停，V1.1 保持工程候选。** Task03 两组共用 2,090,204 Token，两份补丁均通过 124/124 独立 VCS 阶段，均超出单次 500,000 Token 资格线。D 相对 C 输入降低 8.18%，端到端耗时增加 44.22%。Task02、Task06 及九题盲测未启动。自动化测试 296/296 通过。以下历史结论保留。
 
 ## Skills
 
@@ -160,7 +162,7 @@ Phase 9 采用保守的累计预算配对门禁，真实实验已在四次独立
 
 ## AICFlow V1.1 — 第三轮离线 Phase 16A–16G
 
-[工程收口与复现入口](docs/v1.1/v1.1-closure-status.md) · [排序失败审计](docs/v1.1/phase16A-ranking-forensics.md) · [固定池消融](docs/v1.1/phase16F-ablation.md) · [证据选择](docs/v1.1/phase16E-evidence-selection.md) · [五项正式门槛](docs/v1.1/phase16G-offline-closure.md) · [Phase17 PLAN ONLY](docs/v1.1/phase17-revised-plan.md)
+[工程收口与复现入口](docs/v1.1/v1.1-closure-status.md) · [排序失败审计](docs/v1.1/phase16A-ranking-forensics.md) · [固定池消融](docs/v1.1/phase16F-ablation.md) · [证据选择](docs/v1.1/phase16E-evidence-selection.md) · [五项正式门槛](docs/v1.1/phase16G-offline-closure.md) · [Phase 17 历史预登记](docs/v1.1/phase17-revised-plan.md)
 
 第三轮固定 R9/E4 召回 79.29%、Top-5 1/6、MRR 0.0946；初始包命中1/6、
 初始召回4.17%、两次命中2/6，214/214 自动化测试通过。R8 同池实验
