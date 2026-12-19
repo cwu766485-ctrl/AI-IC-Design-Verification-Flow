@@ -1,5 +1,7 @@
 # Phase 6 已完成实验数据
 
+> 本页保留相应早期阶段及 Pilot 历史记录。当前 V1.0 收口结果见 [最终发布清单](final-release-checklist.md)、[实验完整性审计](experimental-integrity-audit.md) 和 [产品回归](product-regression.md)。
+
 正式 Pilot 的独立任务数为 1，独立合格运行数为 2，
 额外超预算预试验数为 1（不纳入对照）。
 实际 A/B 详尽资源与哈希见 [Pilot 结果](pilot-experiment.md)。

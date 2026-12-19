@@ -1,5 +1,7 @@
 # Phase 6 实验设计
 
+> 本页保留相应早期阶段及 Pilot 历史记录。当前 V1.0 收口结果见 [最终发布清单](final-release-checklist.md)、[实验完整性审计](experimental-integrity-audit.md) 和 [产品回归](product-regression.md)。
+
 研究问题是在同模型、推理强度、RTL 输入、仿真环境、预算和评分下，
 额外的 AICFlow skills、Stage Runtime、确定性证据收集对 RTL
 自主调试的正确性和成本有什么影响。

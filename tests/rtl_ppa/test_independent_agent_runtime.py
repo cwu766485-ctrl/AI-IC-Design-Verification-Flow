@@ -10,6 +10,27 @@ from runtime.telemetry import Budget, Telemetry, UNKNOWN
 from runtime.agent_launcher import ReplayGateway, benchmark
 
 
+def test_generated_replay_client_prints_log_tail(tmp_path):
+    import subprocess
+    import sys
+
+    from runtime.agent_launcher import CLIENT
+
+    exchange = tmp_path / "exchange"
+    exchange.mkdir()
+    (exchange / "reply-1.json").write_text(json.dumps({"status": "PASS"}))
+    log = exchange / "simulation-1.log"
+    log.write_text("\n".join(f"LINE_{i:03d}" for i in range(160)))
+    client = tmp_path / "reproduce.py"
+    client.write_text(CLIENT)
+    result = subprocess.run([sys.executable, str(client)], capture_output=True,
+                            text=True, check=True, timeout=5)
+    assert (exchange / "request-1").is_file()
+    assert "LINE_009" not in result.stdout
+    assert "LINE_010\n" in result.stdout and "LINE_159" in result.stdout
+    assert str(log) in result.stdout
+
+
 def details():
     return {"first_failure_cycle": "UNKNOWN", "failure_time": {"value": 35, "unit": "ns"},
             "root_cause": "state changes unexpectedly", "causal_propagation": ["state to output"],
@@ -321,3 +342,36 @@ def test_campaign_rejects_unmatched_plan_before_launch(tmp_path):
     with pytest.raises(ValueError, match="unmatched experiment conditions"):
         run(root, {"trials": trials}, [{"challenge_id": "task"}], tmp_path, 1)
     assert not root.exists()
+
+
+def test_integrity_audit_aggregates_commands_without_raw_data():
+    from runtime.integrity_audit import command_metrics
+
+    def event(command, output='', code=0):
+        return {'type': 'item.completed', 'item': {'type': 'command_execution',
+                'command': command, 'aggregated_output': output, 'exit_code': code}}
+
+    events = [event('cat bundle/input/source/rtl/example.sv', 'private-output'),
+              event('rg pattern bundle/input/source/rtl/example.sv', 'result'),
+              event('python3 reproduce.py', 'SyntaxError: unterminated string literal', 1),
+              event('python bundle/runtime/optimization_readiness.py capture')]
+    result = command_metrics(events)
+    assert result['completed_commands'] == 4
+    assert result['repeat_literal_input_references'] == 1
+    assert result['replay_client_syntax_errors'] == 1
+    assert result['successful_evidence_capture_commands'] == 1
+    assert 'private-output' not in json.dumps(result)
+    assert 'example.sv' not in json.dumps(result)
+
+
+def test_integrity_audit_preserves_exact_citation_rule(tmp_path):
+    from runtime.integrity_audit import citation_issue_counts
+
+    (tmp_path / 'log.txt').write_text('first\n  second\nthird\n')
+    diagnosis = {'diagnosis_details': {'supporting_evidence': [
+        {'path': 'log.txt', 'start_line': 1, 'end_line': 2, 'excerpt': 'first\nsecond'},
+        {'path': 'log.txt', 'start_line': 1, 'end_line': 1, 'excerpt': 'first'},
+        {'path': 'log.txt', 'start_line': 3, 'end_line': 3, 'excerpt': 'first'},
+    ]}}
+    assert citation_issue_counts(diagnosis, tmp_path) == {
+        'whitespace_normalized_only': 1, 'exact': 1, 'exact_elsewhere': 1}

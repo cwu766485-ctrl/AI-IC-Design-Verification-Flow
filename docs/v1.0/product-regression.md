@@ -76,10 +76,22 @@ MUM 与全系统 coverage 首次单独执行时产品证据回调依赖历史 Gi
 
 上述组合入口的各实际门禁均有完成证据；组合单次超时单独保留。候选 RTL SHA-256 `6e655b4e78a99245b1ae99e30f0d940a868dc8429e4dd7a7a633ecfabf43817c` 与六项合格独立运行的同一冻结候选文件及补丁一致。可信侧临时证据提交分别为 `1196919d1097d42b625596147213578414fb53c1`（候选）与 `52d1a99b62cf9642a1c8cc7ce75ea1d74e937bdc`（参考），是本地评价绑定提交。私有证据归档文件清单 SHA-256 `8b0759140abeeedfd4e877b3024018a254cf005978e18ed0fc9ecbff9e204279`。
 
-## 最终产品门禁判断
+## a2dd285 历史产品门禁判断
 
 | 产品 | 实际产品验收 | 说明 |
 |---|---|---|
 | NMAForge | FAIL | 已复现干净参考与三个冻结候选均为 80% 的历史覆盖 gate 缺口；其他已运行顶层门禁通过 |
 | DSM TX | PASS | generic 与真实 XPM 的既有 UVM、reset release 和 AXI-Lite 全部通过 |
 | NutShell Cache | PASS（分阶段） | 所有原配置目标通过，全系统独立证据 gate 53/53、37/37；整套单次运行超时记录保留 |
+
+## Phase 8 最终产品验收更新
+
+历史覆盖 FAIL 如上原样保留。本轮在四份新私有 `23715fde` 产品快照上应用完全相同的合法 DV 补丁，恢复 monitor 的观测链并加入实际 Matrix/CNM parity-owner、completion queue 满状态与释放的真实事务。Reference 和三个冻结候选在三 seed 共 12/12 达到原 100% focused compute 门禁，UVM ERROR/FATAL/WARNING 为零，URG assertion failure/incomplete 为零，36/36 原有产品目标通过。三份代表性挑战候选另行重新执行 372/372 配置阶段，所有通过收据保留。
+
+| 产品 | V1.0 发布验收 |
+|---|---|
+| NMAForge | PASS（四份快照，12/12 focused seed，36/36 产品入口） |
+| DSM TX | PASS（generic + 真 XPM，保留原 DV 资格历史） |
+| NutShell Cache | PASS（分阶段，组合超时保留） |
+
+产品验证范围绑定代表性候选及精确同源 RTL，具体 32/55 合格修复的产品绑定见 [完整性审计](experimental-integrity-audit.md)。详见 [NMAForge 覆盖关闭](nmaforge-coverage-closure.md)。

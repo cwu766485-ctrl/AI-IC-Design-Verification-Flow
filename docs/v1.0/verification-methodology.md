@@ -1,5 +1,7 @@
 # Phase 3–4 验证引导修复方法
 
+> 本页保留相应早期阶段及 Pilot 历史记录。当前 V1.0 收口结果见 [最终发布清单](final-release-checklist.md)、[实验完整性审计](experimental-integrity-audit.md) 和 [产品回归](product-regression.md)。
+
 | Gate | 判定 | 本次 task04 A/B |
 |---|---|---|
 | 0 | 冻结 patch、apply、允许 RTL 范围和文件集合完整性 | PASS / PASS |

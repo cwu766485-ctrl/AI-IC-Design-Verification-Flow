@@ -1,5 +1,7 @@
 # AICFlow V1.0 架构
 
+> 本页保留相应早期阶段及 Pilot 历史记录。当前 V1.0 收口结果见 [最终发布清单](final-release-checklist.md)、[实验完整性审计](experimental-integrity-audit.md) 和 [产品回归](product-regression.md)。
+
 ## Phase 0–2 执行架构
 
 ```mermaid

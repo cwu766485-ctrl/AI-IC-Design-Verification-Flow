@@ -1,5 +1,7 @@
 # Phase 1–6 Pilot A/B 真实实验
 
+> 本页保留相应早期阶段及 Pilot 历史记录。当前 V1.0 收口结果见 [最终发布清单](final-release-checklist.md)、[实验完整性审计](experimental-integrity-audit.md) 和 [产品回归](product-regression.md)。
+
 ## 预登记条件
 
 选择已在 M4.1 复现并完成 block 回归计划资格验证的 task04，

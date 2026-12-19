@@ -94,7 +94,7 @@ python3 -m pytest -q tests
 These tests use fake EDA executables where needed; they do not require a
 license and do not count as Synopsys tool validation.
 
-## AICFlow V1.0 independent RTL debug development
+## AICFlow V1.0 Autonomous RTL Debugging — 正式工程收口
 
 The V1.0 development branch adds a local independent Codex execution adapter
 on top of the M4.1 evaluator contract. It uses isolated fresh sessions,
@@ -104,9 +104,20 @@ model and VCS evidence. The campaign also records budget failures, semantic
 review receipts, and product regression qualification.
 
 See the Chinese [Phase 1–2 report](docs/v1.0/phase1-2-report.md) and
-[Phase 0–7 release gate](docs/v1.0/release-report.md), and the
+[Phase 0–10 release gate](docs/v1.0/release-report.md), and the
 [six-task repeated campaign](docs/v1.0/campaign-report.md). Run
 `python -m runtime.agent_launcher --help` for the local subscription-backed
 launcher and `python -m runtime.experiment_plan --help` for the offline
 matched-run planner. Private source, model transcripts, auth and answer
 keys belong outside the repository.
+
+V1.0 已完成六项独立缺陷、78 次真实独立模型会话及统一高预算 36 次有效 A/B 对照。Phase 8 的 NMAForge 四份产品快照三 seed 全部达到原 100% applicable compute coverage，36 项产品目标与 372 个挑战重新验证阶段实际通过；DSM 和 NutShell 代表性候选产品配置通过。Phase 9 对原会话、原始复现与候选收据重新审计。Python 自动化测试 177/177，正式发布门禁 PASS。
+
+- [最终发布清单](docs/v1.0/final-release-checklist.md)
+- [NMAForge 覆盖闭合](docs/v1.0/nmaforge-coverage-closure.md)
+- [实验完整性审计](docs/v1.0/experimental-integrity-audit.md)
+- [Token 分析](docs/v1.0/token-cost-analysis.md)
+- [失败案例与复现客户端修复](docs/v1.0/failure-case-analysis.md)
+- [V1.1 技术可行性（设计提案）](docs/v1.0/v1.1-feasibility.md)
+
+复核既有实验使用 `python -m runtime.integrity_audit --help`，无需新建模型会话。

@@ -1,5 +1,7 @@
 # V1.0 Phase 0 基线审计
 
+> 本页保留相应早期阶段及 Pilot 历史记录。当前 V1.0 收口结果见 [最终发布清单](final-release-checklist.md)、[实验完整性审计](experimental-integrity-audit.md) 和 [产品回归](product-regression.md)。
+
 审计日期为 2026-12-19。V1.0 开发分支为
 `aicflow-v1.0-autonomous-rtl-debug`，起点为已推送的
 `feature/m4-independent-blind-debug-closure`（完整提交

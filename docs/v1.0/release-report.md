@@ -1,6 +1,6 @@
-# AICFlow V1.0 Phase 0–7 发布门禁
+# AICFlow V1.0 Phase 0–10 发布门禁
 
-2026-12-19，本轮延续 M4.1 与 V1.0 Pilot，使用实际独立 Codex 会话和本机已有 VCS、Verilator、Picker/Toffee、XPM 环境。正式发布状态 **BLOCKED**，开发分支已完成本轮真实评价并保留历史产品覆盖缺口。
+2026-12-19，本轮延续 M4.1 与 V1.0 Pilot，使用实际独立 Codex 会话和本机已有 VCS、Verilator、Picker/Toffee、XPM 环境。`a2dd285` 的正式发布状态当时为 BLOCKED。Phase 8–10 已完成后续实际产品覆盖闭合与实验审计，正式 V1.0 发布判定 **PASS**。下表保留 a2dd285 时的阶段历史。
 
 | Phase | 实际结果 | 状态 |
 |---|---|---|
@@ -13,7 +13,7 @@
 | 6 A/B Experiment | 36 次原计划及 42 次统一高预算补充全部实际运行，统一高预算 18 对覆盖六任务三重复 | PASS（执行）；NOT_COMPARABLE（总体） |
 | 7 Release | 工程总结、结果保留和发布门禁 | BLOCKED |
 
-## 验收与证据
+## a2dd285 历史验收与证据
 
 | 验收项 | 当前状态 |
 |---|---|
@@ -32,3 +32,13 @@
 | v1.0.0 Tag | NOT_RUN |
 
 详细结果见 [六任务实验](campaign-report.md)、[产品回归](product-regression.md)、[语义评审](semantic-review.md)、[统计](experiment-statistics.md) 及 [阻塞](remaining-blockers.md)。本轮只执行既有工程测试及设计验证框架完善，未开展 Multi-Agent、Formal、PPA 或 RTL-to-GDS 新功能开发。
+
+## Phase 8–10 最终验收
+
+| Phase | 实际结果 | 状态 |
+|---|---|---|
+| 8 Product Coverage Closure | NMAForge 原 80% 缺口通过合法 DV 修复及真实事务闭合；四快照三 seed 12/12 为 100%，36/36 原产品命令、372/372 重新验证阶段通过 | PASS |
+| 9 Experimental Integrity Audit | 78 原始会话及同源复现、40 真实/34 复用配置收据重新核验；保留 22 资格失败及无补丁结果；修复复现客户端转义 | PASS |
+| 10 Final Release | 177 Python 自动化测试通过，三个产品代表性候选验证及所有正式发布条件齐全 | PASS |
+
+详细 [最终发布清单](final-release-checklist.md)。研究结论仍保留原低预算部分对照不可比较、逐请求 Token 硬限不可用、首次错误周期与货币成本 UNKNOWN 等限制；已登记的执行资格正确强制，统一高预算同条件 36 次有效匹配完成。本次发布条件不要求可证明跨模型/跨项目优越性或全部未来研究功能。

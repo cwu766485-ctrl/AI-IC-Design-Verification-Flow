@@ -44,7 +44,7 @@ for _ in range(3000):
         log = root / ("simulation-%d.log" % i)
         if log.exists():
             lines = log.read_text(errors="replace").splitlines()
-            print("\n".join(lines[-150:]))
+            print("\\n".join(lines[-150:]))
             print("Full raw replay log:", log)
         sys.exit(0 if result["status"] == "PASS" else 1)
     time.sleep(.2)

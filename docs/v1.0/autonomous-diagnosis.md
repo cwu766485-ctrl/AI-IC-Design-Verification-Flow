@@ -1,5 +1,7 @@
 # Phase 2 自主根因诊断
 
+> 本页保留相应早期阶段及 Pilot 历史记录。当前 V1.0 收口结果见 [最终发布清单](final-release-checklist.md)、[实验完整性审计](experimental-integrity-audit.md) 和 [产品回归](product-regression.md)。
+
 ## 标准化输出合同
 
 保留 M4 的结构化精确评分字段：
