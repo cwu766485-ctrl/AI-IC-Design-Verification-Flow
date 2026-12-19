@@ -158,15 +158,15 @@ def score_response(answer_key_path, prediction_path):
         raise BenchmarkInputError("unsupported answer or prediction schema")
     if answer.get("challenge_id") != prediction.get("challenge_id"):
         raise BenchmarkInputError("prediction challenge_id does not match answer key")
-    expected = answer.get("expected", {})
+    expected = _validate_expected(answer.get("expected", {}))
     exact_fields = ("root_cause_class", "primary_module", "primary_signal")
     detail = {field: prediction.get(field) == expected.get(field) for field in exact_fields}
     set_fields = ("causal_facts", "patch_invariants", "revalidation_stages")
     for field in set_fields:
-        actual = prediction.get(field, [])
-        if not isinstance(actual, list):
-            actual = []
-        detail[field] = sorted(set(actual)) == sorted(set(expected.get(field, [])))
+        actual = prediction.get(field)
+        detail[field] = (isinstance(actual, list) and
+                         all(isinstance(item, str) and item for item in actual) and
+                         set(actual) == set(expected[field]))
     return {"schema_version": 1, "challenge_id": answer["challenge_id"],
             "status": "SCORED", "exact_match": all(detail.values()),
             "criteria": detail,

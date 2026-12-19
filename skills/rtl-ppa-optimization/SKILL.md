@@ -140,3 +140,15 @@ agent, validate an RTL patch, or run regression. The evidence workflow only
 parses logs and emits a deterministic next-action policy; it does not produce
 or score a root-cause diagnosis. Keep proprietary design inputs and answer
 keys outside this public repository.
+
+## M4.1 independent evaluation
+
+Use [independent_blind_debug.py](scripts/independent_blind_debug.py) in the
+trusted evaluator environment for licensed reproduction, hash-sealed
+handoff, response freezing, scoring and candidate regression. The
+[benchmark methodology](../../docs/milestone4/benchmark-methodology.md)
+defines the matched A/B session boundary and private validation plans.
+The evaluator requires externally verified session provenance before
+accepting a diagnosis. Successful known-reference replays and mock tests
+have their own evidence records. Independent model execution is BLOCKED
+until an isolated session has been established.
