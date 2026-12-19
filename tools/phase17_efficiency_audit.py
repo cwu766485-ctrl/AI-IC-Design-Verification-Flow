@@ -37,7 +37,7 @@ def evidence(private, exchange, queries):
             continue
         # The category names are fixed. Never export model-generated commands,
         # paths or text. A composite shell call belongs to its first client verb.
-        match = re.search(r"\./aicflow (start|lines|find|finish|patch|submit|expand|state|validate|estimate)\b",
+        match = re.search(r"\./aicflow (start|lines|find|focus|repair|finish|patch|submit|expand|state|validate|estimate)\b",
                           item.get("command") or "")
         label = match[1] if match else "other"
         commands[label] += 1
