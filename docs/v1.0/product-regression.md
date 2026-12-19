@@ -35,7 +35,7 @@ CCL 每个候选另行执行原失败 seed、定向、隐藏随机和 mandatory 
 
 基于产品历史 `91ff093` 完整归档，参考使用受信任历史修订，候选使用已冻结的真实独立补丁。候选补丁 SHA 与合格高预算会话中产生的补丁一致，使用相同源码结果进行证据绑定。实际采用已安装的 Ubuntu WSL Native OSS CAD Suite Verilator 5.053、Picker 0.9.0-HEAD-c100874、Toffee 环境。为启动合法本地工具恢复 WSLInterop 的运行期 binfmt 注册。两份私有产品快照使用更小 C++ 输出分组的 Verilator 编译参数降低内存峰值，原 RTL、断言、验证用例保留。第一次内存压力过高的编译中止记录保留。
 
-已完成参考与候选原生构建（各 538 秒）以及 `coherence_regression`（253/254 秒），原有六次仿真、目录 MSHR 验证与合并 coverage 通过。其余原产品目标的实际状态随最终收据更新。
+已完成参考与候选原生构建（各 538 秒）以及 `coherence_regression`（253/254 秒），原有六次仿真、目录 MSHR 验证与合并 coverage 通过。其余原产品目标已分阶段完成，详见下方最终门禁收据。
 
 ### NMAForge 扩展产品门禁
 
@@ -52,3 +52,34 @@ CCL 每个候选另行执行原失败 seed、定向、隐藏随机和 mandatory 
 | `uvm_compute_cluster_regress` | FAIL | FAIL | FAIL | FAIL |
 
 最后一项在 seed 20261025 获得相同的 80.0% applicable compute coverage，UVM ERROR/FATAL 均为 0，原有 100% 覆盖 gate 返回非零。NMAForge 历史 `PRODUCT_BASELINE.md` 已记录该 gate 在 V1.7/V1.7.1 的相同既有问题（`matrix_banked_fault_cancel` 与 `cplq_full` 未命中）。此次使用同一干净 `23715fde` 参考复现，归类为产品基线覆盖缺口，产品级全面验收保持 FAIL；需要在原产品验证中补充真实合法覆盖激励。未修改门禁或降低覆盖阈值。
+
+### NutShell 完整产品门禁收据
+
+候选与可信参考均执行原 `coherence_full_system_verify` 组合入口。各运行达到 1500 秒的总超时（exit 124），已经依次完成模块、总线、AXI lint/e2e/backpressure、既有 formal、原生 coherence regression、Python/AXI/stress 和 mutation 阶段。剩余原始目标按独立命令执行，保留整套组合超时记录。
+
+MUM 与全系统 coverage 首次单独执行时产品证据回调依赖历史 Git 源码身份，归档快照缺少 Git 元数据。可信侧先附加真实 `91ff093` 浅层 Git 对象，MUM 11/11 通过；全系统 81 项测试通过，但旧证据门禁另有硬编码 `workspace/nutshell_cache` 的历史 monorepo 路径。随后在完全独立的可信评价目录恢复该原始目录层次，并提交实际已测试源码至本地临时仓库，保持原证据门禁逻辑、RTL、检查器及测试不变。为了降低内存占用与重复编译，实际已编译的 Verilator 主程序和 Picker wrapper 由可信 Makefile 构建入口核对源文件与二进制哈希后复用，测试命令照常执行。原始失败与恢复路径均保留。
+
+| 原有目标 | 真实候选 | 可信参考 |
+|---|---|---|
+| 原生编译 | PASS | PASS |
+| coherence modules/bus blocks/AXI lint/e2e/backpressure | PASS | PASS |
+| 既有 coherence formal | PASS | PASS |
+| coherence regression | PASS | PASS |
+| coherence Python verify / AXI Python | PASS | PASS |
+| stress / dense set stress | PASS | PASS |
+| RTL mutation | PASS | PASS |
+| benchmark v4 | PASS（24 rows） | PASS（24 rows） |
+| MUM contract | PASS（11/11；5s） | PASS（11/11；5s） |
+| Full system coverage + evidence gate | PASS（81 passed, 1 skipped；43s） | PASS（81 passed, 1 skipped；44s） |
+| Required bins / crosses | 53/53、37/37 | 53/53、37/37 |
+| 原完整组合单次运行 | BLOCKED（1500s timeout） | BLOCKED（1500s timeout） |
+
+上述组合入口的各实际门禁均有完成证据；组合单次超时单独保留。候选 RTL SHA-256 `6e655b4e78a99245b1ae99e30f0d940a868dc8429e4dd7a7a633ecfabf43817c` 与六项合格独立运行的同一冻结候选文件及补丁一致。可信侧临时证据提交分别为 `1196919d1097d42b625596147213578414fb53c1`（候选）与 `52d1a99b62cf9642a1c8cc7ce75ea1d74e937bdc`（参考），是本地评价绑定提交。私有证据归档文件清单 SHA-256 `8b0759140abeeedfd4e877b3024018a254cf005978e18ed0fc9ecbff9e204279`。
+
+## 最终产品门禁判断
+
+| 产品 | 实际产品验收 | 说明 |
+|---|---|---|
+| NMAForge | FAIL | 已复现干净参考与三个冻结候选均为 80% 的历史覆盖 gate 缺口；其他已运行顶层门禁通过 |
+| DSM TX | PASS | generic 与真实 XPM 的既有 UVM、reset release 和 AXI-Lite 全部通过 |
+| NutShell Cache | PASS（分阶段） | 所有原配置目标通过，全系统独立证据 gate 53/53、37/37；整套单次运行超时记录保留 |

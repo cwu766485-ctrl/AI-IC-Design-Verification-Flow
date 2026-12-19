@@ -1,6 +1,6 @@
 # AICFlow V1.0 Phase 0–7 发布门禁
 
-2026-12-19，本轮延续 M4.1 与 V1.0 Pilot，使用实际独立 Codex 会话和本机已有 VCS、Verilator、Picker/Toffee、XPM 环境。正式发布状态 **BLOCKED**，开发分支继续积累真实评价证据。
+2026-12-19，本轮延续 M4.1 与 V1.0 Pilot，使用实际独立 Codex 会话和本机已有 VCS、Verilator、Picker/Toffee、XPM 环境。正式发布状态 **BLOCKED**，开发分支已完成本轮真实评价并保留历史产品覆盖缺口。
 
 | Phase | 实际结果 | 状态 |
 |---|---|---|
@@ -24,7 +24,7 @@
 | 独立 A/B Pilot 和 36 次重复运行 | PASS（统一高预算有效匹配 36 次） |
 | 统一低预算全部匹配 | NOT_COMPARABLE（8/18 对合格） |
 | 真实自主修复示例 | PASS（六任务，55/56 合格会话） |
-| 完整产品 mandatory regression | FAIL（NMAForge 历史 80% coverage gate；NutShell 全系统组合门禁待收据） |
+| 完整产品 mandatory regression | FAIL（NMAForge 历史 80% coverage gate；DSM 与 NutShell 分阶段产品门禁 PASS） |
 | 隐藏测试及失败记录完整性 | PASS（封签、私有工作区与独立 evaluator） |
 | 研究级跨缺陷统计 | PASS（分层描述性计算）；NOT_COMPARABLE（总体） |
 | 成本与首次内部故障周期真值 | UNKNOWN |

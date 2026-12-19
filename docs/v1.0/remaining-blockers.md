@@ -12,10 +12,10 @@
 | 完整候选验证 | PASS（挑战范围） | 六任务 55/56 合格执行获得实际回归与语义审查通过，另有一项只诊断未生成补丁 |
 | NMAForge 顶层产品回归 | FAIL（历史 coverage gate） | 三候选通过顶层 smoke、随机、CNM、预检查、非 CNM、DMA、aggregate UVM 与 X-prop；干净参考和候选均在既有 focused compute 覆盖门禁得到 80%，需补充真实测试激励 |
 | DSM TX UVM / XPM | PASS | 产品参考与候选在原有 generic/XPM 套件、reset release、AXI-Lite 全部通过，历史 DV 资格修订及失败均留存 |
-| NutShell 全产品门禁 | 进行中 | 原生 Verilator、coherence regression、Picker/Toffee、AXI Python 回归及 stress 已通过，完整组合门禁尚待收据 |
+| NutShell 全产品门禁 | PASS（分阶段） | 原产品目标全部完成；全系统 81 passed、1 skipped，53/53 bins、37/37 crosses，原组合入口 1500s 超时保留 |
 | 首次内部错误周期准确度、成本 | UNKNOWN | 缺乏可信周期真值与实际货币成本遥测 |
 | 多轮 3/5 修复上限效果、15 个 Extended 任务 | NOT_RUN | 保留现有六任务基准，新任务与多轮效果研究需单独设计 |
 | 研究结论 | NOT_COMPARABLE（总体） | 六个独立缺陷，原低预算部分超限，高预算 18 对支持描述性对照，无组别优越性结论 |
-| 正式 Release / v1.0.0 Tag | BLOCKED | 结合实际 EDA 评价收据与完整发布条件判定 |
+| 正式 Release / v1.0.0 Tag | BLOCKED | NMAForge 原有 100% coverage gate 在可信参考同样失败，需先补齐合法覆盖激励并重新验收 |
 
 语义等价评审由可信工程评价者完成，后续可开展独立复核和周期真值标注。保留失败、超预算、无补丁和证据引用错误记录。原始答案、RTL、候选与详细日志仅在私有工件目录保存。
