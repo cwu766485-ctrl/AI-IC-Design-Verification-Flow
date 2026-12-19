@@ -118,6 +118,7 @@ def run_task(task, output, old_dir):
     data={'task':identifier,'ranks':ranks,'graph':graph,'total_lines':total,'budget_sweep':budget_sweep,'limit_sweep':limit_sweep,
           'candidate_limit_ranks':{str(limit):r5[:limit] for limit in (30,100,200,500)},
           'seeds':records,'log_seed_count':len(log_seeds),'waveform':bool(debug.wave),
+          'extra_projection_count':debug.extra_projection_count,'fsm_observations':len(debug.fsm_events),
           'slice_nodes':sum(len(row['nodes']) for row in debug.slices),'slice_edges':sum(len(row['edges']) for row in debug.slices),
           'truncated_slices':sum(row['truncated'] for row in debug.slices),'analysis_seconds':debug.analysis_breakdown,
           'runtime_seconds':time.monotonic()-started,'citations_checked':checks,'citation_failures':errors,

@@ -76,6 +76,8 @@ def causal_rank(slices, seed_records, *, mode='R5', wave_available=True, recover
     pool = {}
     for index,sliced in enumerate(slices):
         seed = seed_records[index]
+        seen_times = [loc.get('first_time_fs') for loc in sliced['locations'] if loc.get('first_time_fs') is not None]
+        observation_span = max(1,seed['time_fs']-min(seen_times)) if seed.get('time_fs') is not None and seen_times else None
         for loc in sliced['locations']:
             key=(loc['path'],loc['start_line'],loc['end_line'])
             row=pool.setdefault(key,{'path':key[0],'start_line':key[1],'end_line':key[2],
@@ -90,10 +92,17 @@ def causal_rank(slices, seed_records, *, mode='R5', wave_available=True, recover
             if observed is not None:
                 row['first_observed_time_fs']=observed if row['first_observed_time_fs'] is None else min(observed,row['first_observed_time_fs'])
             execution=min(1.,(loc.get('active_writes',0)+loc.get('holds',0))/arcs) if observations else 0.
+            temporal=float(loc['temporal'] and observations>0)
+            # For a genuine observed anomaly, prefer the measured portion of
+            # its causal path near the anomaly, scaled by this slice's time span.
+            if seed['group'] in {'protocol','divergence'} and observation_span and loc.get('last_time_fs') is not None:
+                distance=abs(seed['time_fs']-loc['last_time_fs'])/observation_span
+                temporal*=.5+.5/(1+distance)
+            control_value=float(control) if not wave_available else float(control)*(.5+.5*float(observations>0 and loc['certain_arcs']>0))
             features={'distance':1/(1+loc['depth']), 'execution':execution,
                       'confidence':loc.get('certain_arcs',0)/arcs if observations else 0.,
-                      'temporal':float(loc['temporal'] and observations>0),
-                      'control':float(control), 'seed':seed['strength']}
+                      'temporal':temporal,
+                      'control':control_value, 'seed':seed['strength']}
             for name,value in features.items():row['features'][name]=max(row['features'][name],value)
     # Use a static cone to recover candidate locations cut by uncertain CDC,
     # guards, temporal depth or missing wave samples. A recovered path is weaker.

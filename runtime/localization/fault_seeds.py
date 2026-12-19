@@ -53,7 +53,7 @@ def producer_scopes(graph, seeds):
 
 
 def select_seeds(graph, failure, events, aliases, legacy, *, wave=None, time_fs=None,
-                 protocol_events=(), divergences=(), limit=24):
+                 protocol_events=(), divergences=(), fsm_events=(), limit=24):
     text = (failure['message']+' '+(failure.get('tag') or '')).lower()
     before = [event for event in events if event['start_line'] <= failure['start_line']]
     # The latest matching transaction carries public command/engine context.
@@ -111,6 +111,10 @@ def select_seeds(graph, failure, events, aliases, legacy, *, wave=None, time_fs=
     if stalled and timeout:
         for name in stalled[-1]['signals'][:3]:
             add(name,stalled[-1]['time_fs'],.72,'observed backpressure before failure','protocol')
+    relevant_fsm = [event for event in fsm_events if not owners or
+                    any(event['signal'].startswith(scope+'.') for scope in owners | transitions)]
+    for event in relevant_fsm[:4]:
+        add(event['signal'],event['time_fs'],.78,'last observed FSM transition','fsm')
     for event in divergences[:4]:
         add(event['signal'],event.get('time_fs',time_fs),.99,'first aligned waveform divergence','divergence')
     # Select across roles so one wide interface cannot occupy all seed slots.
@@ -162,3 +166,47 @@ def select_seeds(graph, failure, events, aliases, legacy, *, wave=None, time_fs=
         if not changed:
             break
     return base
+
+
+def waveform_projection(graph, aliases, seeds, *, limit=96):
+    """Bound extra public VCD projection to seeds and their nearby controls."""
+    candidates={}
+    def consider(name,priority):
+        actual=aliases.get(name)
+        if actual is None:
+            match=re.fullmatch(r'(.+)(\[-?\d+(?::-?\d+)?\])',name)
+            actual=aliases.get(match[1],match[1])+match[2] if match else name
+        candidates[actual]=max(priority,candidates.get(actual,0.))
+    for record in seeds:
+        signal=record['signal']
+        consider(signal,3+record['strength'])
+        for edge in graph.ancestors(signal,2):
+            name=edge['source']; node=graph.nodes.get(name,{})
+            if node.get('kind') not in {'SIGNAL','PORT'}:
+                continue
+            priority=2 if edge['kind'] in {'CONTROL','RESET','ENABLE'} or node.get('fsm_candidate') else 1
+            consider(name,priority+record['strength'])
+            for clock in edge.get('clocks',[]):
+                consider(clock['signal'],2+record['strength'])
+    return [name for name,_ in sorted(candidates.items(),key=lambda pair:(-pair[1],pair[0]))[:limit]]
+
+
+def observed_fsm_transitions(graph, wave, aliases, time_fs):
+    """Latest known state transition per projected FSM, without inferring intent."""
+    if not wave or time_fs is None:
+        return []
+    result=[]
+    for name,node in graph.nodes.items():
+        if not node.get('fsm_candidate'):
+            continue
+        actual=aliases.get(name,name)
+        try:
+            changes=wave.transitions(actual,end_fs=time_fs)
+        except KeyError:
+            continue
+        for (previous_time,previous),(time,value) in reversed(list(zip(changes,changes[1:]))):
+            if set(previous+value)<={'0','1'} and previous!=value:
+                result.append({'signal':name,'wave_signal':actual,'time_fs':time,'previous_time_fs':previous_time,
+                               'before':previous,'after':value,'type':'FSM_TRANSITION'})
+                break
+    return sorted(result,key=lambda item:(-item['time_fs'],item['signal']))

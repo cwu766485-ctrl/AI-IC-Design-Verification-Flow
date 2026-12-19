@@ -16,7 +16,7 @@ from runtime.hardware.compile_manifest import CompileManifest
 from runtime.hardware.rtl_ast import compile_rtl
 from runtime.localization.temporal_slice import TemporalSlicer
 from runtime.localization.suspicious_rtl import rank, causal_rank
-from runtime.localization.fault_seeds import select_seeds
+from runtime.localization.fault_seeds import select_seeds, waveform_projection, observed_fsm_transitions
 
 class EvidenceBudgetExceeded(ValueError):
     pass
@@ -44,32 +44,40 @@ class HardwareDebug:
         self.graph = build(compilation, driver.sourceManager, self.root / "source")
         self.compile_report = report
         self.analysis_breakdown = {"ast_graph_seconds": round(time.monotonic()-ast_start, 3)}
+        first = next((event for event in self.store.events if event["event_type"] in FAILURES), None)
+        if first is None:
+            raise ValueError("no public failure event")
+        self.failure = first
+        self.time_fs = int(Decimal(str(first["time_ns"])) * 1000000) if first["time_ns"] is not None else None
         waveform_start = time.monotonic()
         self.wave = self.clocks = None
         self.protocol_events = []
         waveform = config.get("waveform")
         self.aliases = config.get("aliases", {})
+        legacy = config.get("signals") or self.infer_seeds()
+        self.legacy_seeds = legacy[:8]
+        self.log_seed_records = select_seeds(self.graph,self.failure,self.store.events,self.aliases,legacy,time_fs=self.time_fs)
+        self.extra_projection_count = 0
         if waveform is not None:
             if waveform["path"] not in challenge["inputs"]:
                 raise ValueError("waveform is not sealed public evidence")
             from runtime.waveform import read_vcd
             from runtime.waveform.clock_mapper import ClockMapper
             from runtime.waveform.protocol_checker import analyze
-            self.wave = read_vcd(self.store.public_path(waveform["path"]), signals=waveform.get("signals"))
+            required = waveform.get("signals")
+            projection = None if required is None else list(dict.fromkeys([*required,*waveform_projection(self.graph,self.aliases,self.log_seed_records)]))
+            self.wave = read_vcd(self.store.public_path(waveform["path"]), signals=projection, allow_missing=True)
+            for signal in required or ():
+                self.wave._access(signal)  # Required original protocol/clock projection must exist.
+            self.extra_projection_count = sum(name in self.wave.signals for name in (projection or ()) if name not in (required or ()))
             self.clocks = ClockMapper(self.wave, waveform.get("domains", {}))
             self.protocol_events = analyze(self.wave, self.clocks, waveform.get("contracts", []))
         self.analysis_breakdown["waveform_analysis_seconds"] = round(time.monotonic()-waveform_start, 3) if self.wave else 0
         slicing_start = time.monotonic()
         self.slicer = TemporalSlicer(self.graph, self.wave, self.clocks, self.aliases)
-        first = next((event for event in self.store.events if event["event_type"] in FAILURES), None)
-        if first is None:
-            raise ValueError("no public failure event")
-        self.failure = first
-        self.time_fs = int(Decimal(str(first["time_ns"])) * 1000000) if first["time_ns"] is not None else None
         if self.wave and self.time_fs is not None and not self.wave.start_fs <= self.time_fs <= self.wave.end_fs:
             self.time_fs = None
-        legacy = config.get("signals") or self.infer_seeds()
-        self.legacy_seeds = legacy[:8]
+        self.fsm_events = observed_fsm_transitions(self.graph,self.wave,self.aliases,self.time_fs)
         reverse_aliases = {value: key for key, value in self.aliases.items()}
         protocol = [{**event, "signals": [reverse_aliases.get(s, s) for s in event["signals"]]}
                     for event in self.protocol_events]
@@ -86,7 +94,7 @@ class HardwareDebug:
                                     "time_fs":self.clocks.edges[comparison["domain"]][row["cycle"]-1]})
         self.differences = differences
         self.seed_records = select_seeds(self.graph, self.failure, self.store.events, self.aliases, legacy,
-            wave=self.wave,time_fs=self.time_fs,protocol_events=protocol,divergences=differences)
+            wave=self.wave,time_fs=self.time_fs,protocol_events=protocol,divergences=differences,fsm_events=self.fsm_events)
         if not self.seed_records:
             raise ValueError("no fault seed could be resolved")
         self.seeds = [row["signal"] for row in self.seed_records]
