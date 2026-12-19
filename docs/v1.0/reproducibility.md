@@ -38,6 +38,6 @@ python -m runtime.campaign_results "$campaign_root" \
   --output "$private_normalized_results"
 ```
 
-评审者另行使用 `runtime.semantic_score.anonymize`、`record_judgment` 和 `join_judgments` 固化语义评价；`campaign_results` 可通过 `--review-batch` 和 `--rubric` 导入受信任的评审收据。`--include-budget-exceeded` 仅针对探索性评价，执行资格仍保持 BLOCKED。评价器的缓存与封签、验证计划、仿真器指纹及候选源码绑定。
+评审者另行使用 `runtime.semantic_score.anonymize`、`record_judgment` 和 `join_judgments` 固化语义评价；`campaign_results` 可通过 `--review-batch` 和 `--rubric` 导入受信任的评审收据，并输出统一预算统计 `budget_strata`。`--include-budget-exceeded` 仅针对探索性评价，执行资格仍保持 BLOCKED。评价器的缓存与封签、验证计划、仿真器指纹及候选源码绑定。
 
-本轮实际运行保存在可信侧 `aicflow-v10-campaign`、`aicflow-v10-supplement`、`aicflow-v10-supplement-repeat`、`aicflow-v10-retry`、`aicflow-v10-retry-cache` 私有目录。产品回归原始记录位于 `aicflow-v10-product` 及专用 Ubuntu 私有快照目录。运行时产生的私有原始数据、答案和源码没有加入 Git。
+本轮实际运行保存在可信侧 `aicflow-v10-campaign`、`aicflow-v10-supplement`、`aicflow-v10-supplement-repeat`、`aicflow-v10-retry`、`aicflow-v10-retry-cache`、`aicflow-v10-unified`、`aicflow-v10-unified-retry` 私有目录。产品回归原始记录位于 `aicflow-v10-product` 及专用 Ubuntu 私有快照目录。运行时产生的私有原始数据、答案和源码没有加入 Git。

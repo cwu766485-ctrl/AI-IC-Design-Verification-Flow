@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 
 from runtime.campaign_evaluator import benchmark
-from runtime.campaign_statistics import METRICS, UNKNOWN, summarize
+from runtime.campaign_statistics import METRICS, UNKNOWN, summarize, summarize_by_budget
 from runtime.semantic_score import join_judgments
 
 
@@ -34,6 +34,8 @@ def collect(roots, review_batches=(), rubric=None):
                     raise ValueError("manifest differs from plan")
             if benchmark.sha(task["config"]) != planned["regression_plan_sha256"]:
                 raise ValueError("regression plan changed")
+            if actual.get("returned_hashes"):
+                benchmark.check_tree(private / "returned", actual["returned_hashes"])
             evaluation_path = private / "evaluation.json"
             evaluation = benchmark.read(evaluation_path) if evaluation_path.is_file() else {}
             review_path = private / "repair-review.json"
@@ -64,7 +66,7 @@ def collect(roots, review_batches=(), rubric=None):
                 row["strict_" + field] = ("PASS" if strict[source] else "FAIL") if source in strict else UNKNOWN
                 row["semantic_" + field] = semantic.get(semantic_field, UNKNOWN)
             rows.append(row)
-    return {"rows": rows, **summarize(rows)}
+    return {"rows": rows, **summarize(rows), "budget_strata": summarize_by_budget(rows)}
 
 
 def main():

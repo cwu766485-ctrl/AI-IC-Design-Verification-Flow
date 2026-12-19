@@ -107,6 +107,18 @@ def summarize(rows):
     return {"pairs": pairs, "strata": strata}
 
 
+def summarize_by_budget(rows):
+    """Pool cohorts sharing a model, effort and budget without losing pair identity."""
+    import json
+
+    pooled = []
+    for row in rows:
+        identity = {key: row.get(key, UNKNOWN) for key in ("model_identifier", "reasoning_effort", "budget")}
+        pooled.append({**row, "cohort": json.dumps(identity, sort_keys=True),
+                       "repeat": f"{row['cohort']}:{row['repeat']}"})
+    return summarize(pooled)
+
+
 def main():
     import argparse
     import json
@@ -114,8 +126,10 @@ def main():
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("rows", type=Path, help="Private normalized campaign records as a JSON array")
+    parser.add_argument("--by-budget", action="store_true")
     args = parser.parse_args()
-    print(json.dumps(summarize(json.loads(args.rows.read_text())), indent=2))
+    aggregate = summarize_by_budget if args.by_budget else summarize
+    print(json.dumps(aggregate(json.loads(args.rows.read_text())), indent=2))
 
 
 if __name__ == "__main__":

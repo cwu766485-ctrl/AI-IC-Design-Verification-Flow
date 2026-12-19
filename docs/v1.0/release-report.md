@@ -5,26 +5,26 @@
 | Phase | 实际结果 | 状态 |
 |---|---|---|
 | 0 基线与版本管理 | abff293 → 2b6fdbe → 本轮开发；历史工程保留 | PASS |
-| 1 Independent Agent Runtime | 60 次独立会话与隔离探针，39 次符合执行预算及证据要求 | PASS |
-| 2 Autonomous RCA | 六任务全部有合格 A/B 冻结诊断，39/39 通过新增语义评审 | PASS |
-| 3 Autonomous RTL Repair | 合格会话 38/39 生成补丁，冻结、源码范围检查与候选回归进行 | PASS（生成）；回归见 Phase 4 |
-| 4 Verification-Guided Repair | 真实 VCS 配置门禁与产品级回归，具体收据见下表 | BLOCKED（尚待全部收据） |
-| 5 Real-World RTL Benchmark | 六任务，5 历史、1 变异，60 次故障复现 | PASS |
-| 6 A/B Experiment | 36 次原计划及 24 次补充全部实际运行，18 对满足各自预算匹配 | PASS（执行）；NOT_COMPARABLE（总体） |
+| 1 Independent Agent Runtime | 78 次独立会话与隔离探针，56 次符合执行预算及证据要求 | PASS |
+| 2 Autonomous RCA | 六任务全部有合格 A/B 冻结诊断，56/56 通过新增语义评审 | PASS |
+| 3 Autonomous RTL Repair | 合格会话 55/56 生成补丁并完成冻结、完整配置回归与源码语义检查 | PASS（六任务挑战范围） |
+| 4 Verification-Guided Repair | 55/55 合格生成候选通过配置回归，产品级历史覆盖缺口单独保存 | PASS（配置）；FAIL（产品门禁） |
+| 5 Real-World RTL Benchmark | 六任务，5 历史、1 变异，78 次故障复现 | PASS |
+| 6 A/B Experiment | 36 次原计划及 42 次统一高预算补充全部实际运行，统一高预算 18 对覆盖六任务三重复 | PASS（执行）；NOT_COMPARABLE（总体） |
 | 7 Release | 工程总结、结果保留和发布门禁 | BLOCKED |
 
 ## 验收与证据
 
 | 验收项 | 当前状态 |
 |---|---|
-| 原有 Python 测试与新增 Runtime/评分/统计测试 | PASS（见实际测试记录） |
-| 六个原始失败快照复现 | PASS（6/6；60/60 实际独立复现） |
-| 真正独立会话与隔离 | PASS（60/60） |
+| 原有 Python 测试与新增 Runtime/评分/统计测试 | PASS（174/174） |
+| 六个原始失败快照复现 | PASS（6/6；78/78 实际独立复现） |
+| 真正独立会话与隔离 | PASS（78/78） |
 | 六任务实际独立 RCA | PASS |
-| 独立 A/B Pilot 和 36 次重复运行 | PASS（实际运行） |
+| 独立 A/B Pilot 和 36 次重复运行 | PASS（统一高预算有效匹配 36 次） |
 | 统一低预算全部匹配 | NOT_COMPARABLE（8/18 对合格） |
-| 真实自主修复示例 | PASS（已保存冻结候选的实际配置回归和语义审查） |
-| 完整产品 mandatory regression | BLOCKED（仍有 NutShell 全系统组合门禁待收据） |
+| 真实自主修复示例 | PASS（六任务，55/56 合格会话） |
+| 完整产品 mandatory regression | FAIL（NMAForge 历史 80% coverage gate；NutShell 全系统组合门禁待收据） |
 | 隐藏测试及失败记录完整性 | PASS（封签、私有工作区与独立 evaluator） |
 | 研究级跨缺陷统计 | PASS（分层描述性计算）；NOT_COMPARABLE（总体） |
 | 成本与首次内部故障周期真值 | UNKNOWN |

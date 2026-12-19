@@ -36,3 +36,19 @@ CCL 每个候选另行执行原失败 seed、定向、隐藏随机和 mandatory 
 基于产品历史 `91ff093` 完整归档，参考使用受信任历史修订，候选使用已冻结的真实独立补丁。候选补丁 SHA 与合格高预算会话中产生的补丁一致，使用相同源码结果进行证据绑定。实际采用已安装的 Ubuntu WSL Native OSS CAD Suite Verilator 5.053、Picker 0.9.0-HEAD-c100874、Toffee 环境。为启动合法本地工具恢复 WSLInterop 的运行期 binfmt 注册。两份私有产品快照使用更小 C++ 输出分组的 Verilator 编译参数降低内存峰值，原 RTL、断言、验证用例保留。第一次内存压力过高的编译中止记录保留。
 
 已完成参考与候选原生构建（各 538 秒）以及 `coherence_regression`（253/254 秒），原有六次仿真、目录 MSHR 验证与合并 coverage 通过。其余原产品目标的实际状态随最终收据更新。
+
+### NMAForge 扩展产品门禁
+
+依据历史 `PRODUCT_BASELINE.md` 再运行三份候选的原有 CNM、预检查、非 CNM、DMA 异常、顶层 UVM aggregate、X-prop 和真实 Compute Cluster 顶层 UVM。原始产品归档的每份候选在软件读取的 RTL 内容上仅有各自允许的一个 RTL 文件变化。首次两份 UVM aggregate 并行时默认秒级输出目录发生冲突，出现 VCS 数据库损坏；保留该日志，并以显式独立 `P2_DUT_COV_OUT`、`COMPUTE_CLUSTER_UVM_OUT` 重跑三份候选。所有修复候选遵循同一原有断言、scoreboard 和覆盖门禁。
+
+| 既有产品门禁 | task01 | task02 | task03 | 干净参考 |
+|---|---|---|---|---|
+| `ai_cnm_signoff` | PASS | PASS | PASS | NOT_RUN |
+| `ai_precheck` | PASS | PASS | PASS | NOT_RUN |
+| `ai_no_cnm_check` | PASS | PASS | PASS | NOT_RUN |
+| `ai_dma_error_stress` | PASS | PASS | PASS | NOT_RUN |
+| `uvm_p2_dut_cov_regress` | PASS | PASS | PASS | PASS |
+| `uvm_xprop` | PASS | PASS | PASS | NOT_RUN |
+| `uvm_compute_cluster_regress` | FAIL | FAIL | FAIL | FAIL |
+
+最后一项在 seed 20261025 获得相同的 80.0% applicable compute coverage，UVM ERROR/FATAL 均为 0，原有 100% 覆盖 gate 返回非零。NMAForge 历史 `PRODUCT_BASELINE.md` 已记录该 gate 在 V1.7/V1.7.1 的相同既有问题（`matrix_banked_fault_cancel` 与 `cplq_full` 未命中）。此次使用同一干净 `23715fde` 参考复现，归类为产品基线覆盖缺口，产品级全面验收保持 FAIL；需要在原产品验证中补充真实合法覆盖激励。未修改门禁或降低覆盖阈值。

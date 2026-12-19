@@ -240,7 +240,7 @@ def test_v1_freeze_diagnosis_without_patch_and_reject_bad_citation(tmp_path):
 
 
 def test_campaign_statistics_matched_and_defect_level():
-    from runtime.campaign_statistics import summarize, sign_test
+    from runtime.campaign_statistics import summarize, summarize_by_budget, sign_test
     common = {"cohort":"p", "challenge_id":"t", "origin":"historical", "repeat":1,
               "model_identifier":"m", "reasoning_effort":"medium", "budget":{"tokens":100},
               "packet_sha256":"p", "regression_plan_sha256":"r",
@@ -259,6 +259,11 @@ def test_campaign_statistics_matched_and_defect_level():
     assert sign_test([1,1,1])==.25
     assert sign_test([0])=="UNKNOWN"
     assert summarize([a,{**b,"independent_execution":"BLOCKED"}])["pairs"][0]["status"]=="NOT_COMPARABLE"
+    pooled = summarize_by_budget([a, b, {**c, "cohort": "supplement", "repeat": 1},
+                                  {**d, "cohort": "supplement", "repeat": 1}])
+    assert len(pooled["strata"]) == 1
+    assert len(pooled["pairs"]) == 2
+    assert next(iter(pooled["strata"].values()))["distinct_matched_defects"] == 1
 
 
 def test_semantic_rubric_receipt_is_pinned(tmp_path):
