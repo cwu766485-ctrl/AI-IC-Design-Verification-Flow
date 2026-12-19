@@ -8,6 +8,12 @@ Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, 
 
 R12/E5 在六个已见开发任务上通过全部五项离线门槛和五项工程目标。Top-1 和 Top-5 均为 5/6，MRR 0.8336，全池 RTL 召回 79.29%。首包命中 5/6，召回 32.26%，两包召回 38.81%。缺波形的 Task02 仍排第 681。
 
+[第二次 C/D 结果](docs/v1.1/phase17-efficiency-results.md) · [预登记](docs/v1.1/phase17-efficiency-protocol.md) · [脱敏审计](docs/v1.1/phase17-efficiency-audit.json)
+
+**Task03 实测出现一次预算内验证修复，Phase 17 仍未通过。** D 用 337,055 Token、11 次工具调用、137.794 秒，C 用 692,695 Token、25 次调用、176.181 秒。两份补丁各通过 124/124 独立 VCS 阶段。C 超过 50 万 Token 资格线，D 未缓存输入仅降低 16.03%，要求为 25%。按规则早停，未启动后两题和盲测。 R12 冻结，自动化测试 374/374 通过。
+
+### 历史记录 · 第一次配对
+
 **Phase 17 首对早停，V1.1 保持工程候选。** Task03 两组共用 2,090,204 Token，两份补丁均通过 124/124 独立 VCS 阶段，均超出单次 500,000 Token 资格线。D 相对 C 输入降低 8.18%，端到端耗时增加 44.22%。Task02、Task06 及九题盲测未启动。自动化测试 296/296 通过。以下历史结论保留。
 
 ## Skills
