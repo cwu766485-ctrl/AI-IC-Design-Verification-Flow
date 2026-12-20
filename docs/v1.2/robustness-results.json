@@ -1,0 +1,552 @@
+{
+  "legacy_wording": {
+    "command": {
+      "positive": true,
+      "paraphrase": false,
+      "contrary": true
+    },
+    "drain": {
+      "positive": true,
+      "paraphrase": false,
+      "contrary": true
+    },
+    "startup": {
+      "positive": true,
+      "paraphrase": false,
+      "contrary": true
+    },
+    "transport": {
+      "positive": true,
+      "paraphrase": false,
+      "contrary": true
+    },
+    "residency": {
+      "positive": true,
+      "paraphrase": false,
+      "contrary": true
+    }
+  },
+  "static_wording": [
+    {
+      "case": "canonical_timeout",
+      "expected_activation": true,
+      "status": "NO_WAVEFORM",
+      "activated": true,
+      "wait_anchors": 1,
+      "request_anchors": 1,
+      "supported_lines": 2,
+      "ranking": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        [
+          0,
+          3,
+          -2
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 2
+    },
+    {
+      "case": "did_not_finish",
+      "expected_activation": true,
+      "status": "NO_WAVEFORM",
+      "activated": true,
+      "wait_anchors": 1,
+      "request_anchors": 1,
+      "supported_lines": 2,
+      "ranking": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        [
+          0,
+          3,
+          -2
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 2
+    },
+    {
+      "case": "deadline_expired",
+      "expected_activation": true,
+      "status": "UNBOUND",
+      "activated": false,
+      "wait_anchors": 0,
+      "request_anchors": 0,
+      "supported_lines": 0,
+      "ranking": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 0
+    },
+    {
+      "case": "remains_outstanding",
+      "expected_activation": true,
+      "status": "UNBOUND",
+      "activated": false,
+      "wait_anchors": 0,
+      "request_anchors": 0,
+      "supported_lines": 0,
+      "ranking": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 0
+    },
+    {
+      "case": "no_response",
+      "expected_activation": true,
+      "status": "UNBOUND",
+      "activated": false,
+      "wait_anchors": 0,
+      "request_anchors": 0,
+      "supported_lines": 0,
+      "ranking": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 0
+    },
+    {
+      "case": "chinese_timeout",
+      "expected_activation": true,
+      "status": "UNBOUND",
+      "activated": false,
+      "wait_anchors": 0,
+      "request_anchors": 0,
+      "supported_lines": 0,
+      "ranking": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 0
+    },
+    {
+      "case": "negated_timeout",
+      "expected_activation": false,
+      "status": "NO_WAVEFORM",
+      "activated": true,
+      "wait_anchors": 1,
+      "request_anchors": 1,
+      "supported_lines": 2,
+      "ranking": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        [
+          0,
+          3,
+          -2
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 2
+    },
+    {
+      "case": "timeout_counter_mismatch",
+      "expected_activation": false,
+      "status": "NO_WAVEFORM",
+      "activated": true,
+      "wait_anchors": 1,
+      "request_anchors": 1,
+      "supported_lines": 2,
+      "ranking": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        [
+          0,
+          3,
+          -2
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 2
+    },
+    {
+      "case": "non_timeout",
+      "expected_activation": false,
+      "status": "UNBOUND",
+      "activated": false,
+      "wait_anchors": 0,
+      "request_anchors": 0,
+      "supported_lines": 0,
+      "ranking": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 0
+    }
+  ],
+  "rename": {
+    "original": {
+      "case": "canonical_timeout",
+      "expected_activation": true,
+      "status": "NO_WAVEFORM",
+      "activated": true,
+      "wait_anchors": 1,
+      "request_anchors": 1,
+      "supported_lines": 2,
+      "ranking": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        [
+          0,
+          3,
+          -2
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 2
+    },
+    "opaque": {
+      "status": "NO_WAVEFORM",
+      "activated": true,
+      "wait_anchors": 1,
+      "request_anchors": 0,
+      "supported_lines": 2,
+      "ranking": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 2
+    },
+    "same_ranking": true,
+    "same_priorities": false
+  },
+  "alternate_rtl": {
+    "status": "NO_WAVEFORM",
+    "activated": true,
+    "wait_anchors": 1,
+    "request_anchors": 1,
+    "supported_lines": 4,
+    "ranking": [
+      4,
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      8,
+      9,
+      10,
+      11
+    ],
+    "priorities": [
+      [
+        0,
+        3,
+        -2
+      ],
+      [
+        0,
+        3,
+        -2
+      ],
+      [
+        0,
+        3,
+        -2
+      ],
+      [
+        0,
+        3,
+        -2
+      ],
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "quoted_static_hypotheses": 4
+  },
+  "metadata": {
+    "case": {
+      "status": "NO_WAVEFORM",
+      "activated": true,
+      "wait_anchors": 1,
+      "request_anchors": 1,
+      "supported_lines": 2,
+      "ranking": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "priorities": [
+        [
+          0,
+          3,
+          -2
+        ],
+        [
+          1,
+          2,
+          -1
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "quoted_static_hypotheses": 2
+    },
+    "invariant": true
+  },
+  "no_wait": {
+    "status": "UNBOUND",
+    "activated": false,
+    "wait_anchors": 0,
+    "request_anchors": 0,
+    "supported_lines": 0,
+    "ranking": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "priorities": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "quoted_static_hypotheses": 0
+  },
+  "budget_order": {
+    "original": {
+      "static_lines": [
+        1
+      ],
+      "pool_lines": [
+        1
+      ],
+      "static_truncated": true,
+      "pool_truncated": true
+    },
+    "renamed": {
+      "static_lines": [
+        2
+      ],
+      "pool_lines": [
+        2
+      ],
+      "static_truncated": true,
+      "pool_truncated": true
+    },
+    "static_invariant": false,
+    "pool_invariant": false
+  }
+}
