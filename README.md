@@ -2,11 +2,15 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
-## AICFlow V1.1 当前进展 · 2026-12-20
+## AICFlow V1.1 工程收口 · 2026-12-20
 
 [Phase 17–18 最终验收](docs/v1.1/phase17-18-acceptance.md) · [脱敏回执复核](docs/v1.1/phase18-verdict.json) · [复现实验规程](docs/v1.1/phase17-final-protocol.md)
 
-**工程验收通过。Phase 17 正式配对与 Phase 18 研究验收仍为 BLOCKED。** 原 R12/E5 保持冻结。本地及 GitHub Actions 均为 451/451。两轮四次历史会话只覆盖一个缺陷，只有第二轮 D 在预算内完成验证修复，没有合规配对。全池召回 79.29%，低于研究目标 85%。
+**Engineering CLOSED · Offline PASS · Research INCOMPLETE · Phase 17/18 BLOCKED**
+
+工程候选版本 `v1.1.0-rc1`，工程基线 `f4d5d89`。完整的[分支收口状态](docs/v1.1/v1.1-closure-status.md)和[待解决研究问题](docs/v1.1/remaining-blockers.md)已归档。六个已见开发缺陷的 Top-1 为 83.33%，MRR 为 0.8336。规格识别的措辞敏感性与跨设计泛化仍待验证。
+
+原 R12/E5 保持冻结。本地及 GitHub Actions 均为 451/451。两轮四次历史会话只覆盖一个缺陷，只有第二轮 D 在预算内完成验证修复，没有合规配对。全池召回 79.29%，低于研究目标 85%。
 
 Task03 的 21 次历史源码查询在相同行次全覆盖下，复用引用让两组累计打印字节减少 33.65%，源码网关请求由 32 次降到 22 次。新方案未启动真实模型，实际 Token 收益未知。
 
