@@ -1,0 +1,7 @@
+case,family,ast,edges,dynamic_controls
+1,ram,True,8,4
+2,ram,True,8,4
+3,ram,True,8,4
+4,ram,True,8,4
+5,ram,True,8,4
+6,ram,True,8,4
