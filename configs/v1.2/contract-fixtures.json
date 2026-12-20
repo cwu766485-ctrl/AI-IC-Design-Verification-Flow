@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "command-positive-0-alpha",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must use the latched command parameters at execution.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-0-beta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-0",
+    "split": "development",
+    "text": "Interface beta: The unit must use the latched command parameters at execution.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-0-gamma",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-0",
+    "split": "development",
+    "text": "Interface gamma: The unit must use the latched command parameters at execution.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-0-delta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-0",
+    "split": "development",
+    "text": "Interface delta: The unit must use the latched command parameters at execution.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-1-alpha",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall use the latched command parameters at execution.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-1-beta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall use the latched command parameters at execution.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-1-gamma",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-1",
+    "split": "development",
+    "text": "Interface gamma: The controller shall use the latched command parameters at execution.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-1-delta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-1",
+    "split": "development",
+    "text": "Interface delta: The controller shall use the latched command parameters at execution.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-2-alpha",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to use the latched command parameters at execution.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-2-beta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-2",
+    "split": "development",
+    "text": "Interface beta: It is required to use the latched command parameters at execution.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-2-gamma",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-2",
+    "split": "development",
+    "text": "Interface gamma: It is required to use the latched command parameters at execution.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-2-delta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-2",
+    "split": "development",
+    "text": "Interface delta: It is required to use the latched command parameters at execution.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-3-alpha",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always execute with settings sampled at request acceptance.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-3-beta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-3",
+    "split": "challenge",
+    "text": "Interface beta: Always execute with settings sampled at request acceptance.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-3-gamma",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-3",
+    "split": "challenge",
+    "text": "Interface gamma: Always execute with settings sampled at request acceptance.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-3-delta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-3",
+    "split": "challenge",
+    "text": "Interface delta: Always execute with settings sampled at request acceptance.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-4-alpha",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to execute with settings sampled at request acceptance.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-4-beta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to execute with settings sampled at request acceptance.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-4-gamma",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-4",
+    "split": "challenge",
+    "text": "Interface gamma: The implementation is obliged to execute with settings sampled at request acceptance.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-positive-4-delta",
+    "family": "command",
+    "category": "positive",
+    "template_family": "command-positive-4",
+    "split": "challenge",
+    "text": "Interface delta: The implementation is obliged to execute with settings sampled at request acceptance.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "command-opposite-0-alpha",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-opposite-0-beta",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-0",
+    "split": "development",
+    "text": "Interface beta: The unit must use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-opposite-1-alpha",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-opposite-1-beta",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-opposite-2-alpha",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-opposite-2-beta",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-2",
+    "split": "development",
+    "text": "Interface beta: It is required to use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-opposite-3-alpha",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-opposite-3-beta",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-3",
+    "split": "challenge",
+    "text": "Interface beta: Always use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-opposite-4-alpha",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-opposite-4-beta",
+    "family": "command",
+    "category": "opposite",
+    "template_family": "command-opposite-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "command-permission-0-alpha",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-0",
+    "split": "development",
+    "text": "Interface alpha: The unit may use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-permission-0-beta",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-0",
+    "split": "development",
+    "text": "Interface beta: The unit may use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-permission-1-alpha",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-1",
+    "split": "development",
+    "text": "Interface alpha: It need not use the latched command parameters at execution.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-permission-1-beta",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-1",
+    "split": "development",
+    "text": "Interface beta: It need not use the latched command parameters at execution.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-permission-2-alpha",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-2",
+    "split": "development",
+    "text": "Interface alpha: The controller is permitted to use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-permission-2-beta",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-2",
+    "split": "development",
+    "text": "Interface beta: The controller is permitted to use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-permission-3-alpha",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-3",
+    "split": "challenge",
+    "text": "Interface alpha: There is no obligation to execute with settings sampled at request acceptance.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-permission-3-beta",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-3",
+    "split": "challenge",
+    "text": "Interface beta: There is no obligation to execute with settings sampled at request acceptance.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-permission-4-alpha",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-4",
+    "split": "challenge",
+    "text": "Interface alpha: Optionally use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-permission-4-beta",
+    "family": "command",
+    "category": "permission",
+    "template_family": "command-permission-4",
+    "split": "challenge",
+    "text": "Interface beta: Optionally use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "command-exception-0-alpha",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must use the latched command parameters at execution unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-exception-0-beta",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-0",
+    "split": "development",
+    "text": "Interface beta: The unit must use the latched command parameters at execution unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-exception-1-alpha",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall use the latched command parameters at execution except when cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-exception-1-beta",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall use the latched command parameters at execution except when cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-exception-2-alpha",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-2",
+    "split": "development",
+    "text": "Interface alpha: The unit must use the latched command parameters at execution if cancellation is not confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-exception-2-beta",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-2",
+    "split": "development",
+    "text": "Interface beta: The unit must use the latched command parameters at execution if cancellation is not confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-exception-3-alpha",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always execute with settings sampled at request acceptance unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-exception-3-beta",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-3",
+    "split": "challenge",
+    "text": "Interface beta: Always execute with settings sampled at request acceptance unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-exception-4-alpha",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-4",
+    "split": "challenge",
+    "text": "Interface alpha: When cancellation is absent, the implementation is obliged to execute with settings sampled at request acceptance.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-exception-4-beta",
+    "family": "command",
+    "category": "exception",
+    "template_family": "command-exception-4",
+    "split": "challenge",
+    "text": "Interface beta: When cancellation is absent, the implementation is obliged to execute with settings sampled at request acceptance.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "command-unknown-0-alpha",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must use the latched command parameters at execution. The unit must use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "command-unknown-0-beta",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-0",
+    "split": "development",
+    "text": "Interface beta: The unit must use the latched command parameters at execution. The unit must use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "command-unknown-1-alpha",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-1",
+    "split": "development",
+    "text": "Interface alpha: Whether to use the latched command parameters at execution is unspecified.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "command-unknown-1-beta",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-1",
+    "split": "development",
+    "text": "Interface beta: Whether to use the latched command parameters at execution is unspecified.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "command-unknown-2-alpha",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-2",
+    "split": "development",
+    "text": "Interface alpha: The unit may use the latched command parameters at execution or use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "command-unknown-2-beta",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-2",
+    "split": "development",
+    "text": "Interface beta: The unit may use the latched command parameters at execution or use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "command-unknown-3-alpha",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always execute with settings sampled at request acceptance. Always use live command inputs at execution.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "command-unknown-3-beta",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-3",
+    "split": "challenge",
+    "text": "Interface beta: Always execute with settings sampled at request acceptance. Always use live command inputs at execution.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "command-unknown-4-alpha",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-4",
+    "split": "challenge",
+    "text": "Interface alpha: It is unclear whether to execute with settings sampled at request acceptance.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "command-unknown-4-beta",
+    "family": "command",
+    "category": "unknown",
+    "template_family": "command-unknown-4",
+    "split": "challenge",
+    "text": "Interface beta: It is unclear whether to execute with settings sampled at request acceptance.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-positive-0-alpha",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must drain all accepted reads before completion.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-0-beta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-0",
+    "split": "development",
+    "text": "Interface beta: The unit must drain all accepted reads before completion.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-0-gamma",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-0",
+    "split": "development",
+    "text": "Interface gamma: The unit must drain all accepted reads before completion.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-0-delta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-0",
+    "split": "development",
+    "text": "Interface delta: The unit must drain all accepted reads before completion.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-1-alpha",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall drain all accepted reads before completion.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-1-beta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall drain all accepted reads before completion.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-1-gamma",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-1",
+    "split": "development",
+    "text": "Interface gamma: The controller shall drain all accepted reads before completion.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-1-delta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-1",
+    "split": "development",
+    "text": "Interface delta: The controller shall drain all accepted reads before completion.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-2-alpha",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to drain all accepted reads before completion.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-2-beta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-2",
+    "split": "development",
+    "text": "Interface beta: It is required to drain all accepted reads before completion.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-2-gamma",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-2",
+    "split": "development",
+    "text": "Interface gamma: It is required to drain all accepted reads before completion.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-2-delta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-2",
+    "split": "development",
+    "text": "Interface delta: It is required to drain all accepted reads before completion.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-3-alpha",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always wait for every read response before reporting completion.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-3-beta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-3",
+    "split": "challenge",
+    "text": "Interface beta: Always wait for every read response before reporting completion.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-3-gamma",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-3",
+    "split": "challenge",
+    "text": "Interface gamma: Always wait for every read response before reporting completion.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-3-delta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-3",
+    "split": "challenge",
+    "text": "Interface delta: Always wait for every read response before reporting completion.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-4-alpha",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to wait for every read response before reporting completion.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-4-beta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to wait for every read response before reporting completion.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-4-gamma",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-4",
+    "split": "challenge",
+    "text": "Interface gamma: The implementation is obliged to wait for every read response before reporting completion.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-positive-4-delta",
+    "family": "drain",
+    "category": "positive",
+    "template_family": "drain-positive-4",
+    "split": "challenge",
+    "text": "Interface delta: The implementation is obliged to wait for every read response before reporting completion.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "drain-opposite-0-alpha",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-opposite-0-beta",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-0",
+    "split": "development",
+    "text": "Interface beta: The unit must complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-opposite-1-alpha",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-opposite-1-beta",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-opposite-2-alpha",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-opposite-2-beta",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-2",
+    "split": "development",
+    "text": "Interface beta: It is required to complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-opposite-3-alpha",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-opposite-3-beta",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-3",
+    "split": "challenge",
+    "text": "Interface beta: Always complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-opposite-4-alpha",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-opposite-4-beta",
+    "family": "drain",
+    "category": "opposite",
+    "template_family": "drain-opposite-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "drain-permission-0-alpha",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-0",
+    "split": "development",
+    "text": "Interface alpha: The unit may complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-permission-0-beta",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-0",
+    "split": "development",
+    "text": "Interface beta: The unit may complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-permission-1-alpha",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-1",
+    "split": "development",
+    "text": "Interface alpha: It need not drain all accepted reads before completion.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-permission-1-beta",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-1",
+    "split": "development",
+    "text": "Interface beta: It need not drain all accepted reads before completion.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-permission-2-alpha",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-2",
+    "split": "development",
+    "text": "Interface alpha: The controller is permitted to complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-permission-2-beta",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-2",
+    "split": "development",
+    "text": "Interface beta: The controller is permitted to complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-permission-3-alpha",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-3",
+    "split": "challenge",
+    "text": "Interface alpha: There is no obligation to wait for every read response before reporting completion.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-permission-3-beta",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-3",
+    "split": "challenge",
+    "text": "Interface beta: There is no obligation to wait for every read response before reporting completion.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-permission-4-alpha",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-4",
+    "split": "challenge",
+    "text": "Interface alpha: Optionally complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-permission-4-beta",
+    "family": "drain",
+    "category": "permission",
+    "template_family": "drain-permission-4",
+    "split": "challenge",
+    "text": "Interface beta: Optionally complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "drain-exception-0-alpha",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must drain all accepted reads before completion unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-exception-0-beta",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-0",
+    "split": "development",
+    "text": "Interface beta: The unit must drain all accepted reads before completion unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-exception-1-alpha",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall drain all accepted reads before completion except when cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-exception-1-beta",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall drain all accepted reads before completion except when cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-exception-2-alpha",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-2",
+    "split": "development",
+    "text": "Interface alpha: The unit must drain all accepted reads before completion if cancellation is not confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-exception-2-beta",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-2",
+    "split": "development",
+    "text": "Interface beta: The unit must drain all accepted reads before completion if cancellation is not confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-exception-3-alpha",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always wait for every read response before reporting completion unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-exception-3-beta",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-3",
+    "split": "challenge",
+    "text": "Interface beta: Always wait for every read response before reporting completion unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-exception-4-alpha",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-4",
+    "split": "challenge",
+    "text": "Interface alpha: When cancellation is absent, the implementation is obliged to wait for every read response before reporting completion.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-exception-4-beta",
+    "family": "drain",
+    "category": "exception",
+    "template_family": "drain-exception-4",
+    "split": "challenge",
+    "text": "Interface beta: When cancellation is absent, the implementation is obliged to wait for every read response before reporting completion.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "drain-unknown-0-alpha",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must drain all accepted reads before completion. The unit must complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-unknown-0-beta",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-0",
+    "split": "development",
+    "text": "Interface beta: The unit must drain all accepted reads before completion. The unit must complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-unknown-1-alpha",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-1",
+    "split": "development",
+    "text": "Interface alpha: Whether to drain all accepted reads before completion is unspecified.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-unknown-1-beta",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-1",
+    "split": "development",
+    "text": "Interface beta: Whether to drain all accepted reads before completion is unspecified.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-unknown-2-alpha",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-2",
+    "split": "development",
+    "text": "Interface alpha: The unit may drain all accepted reads before completion or complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-unknown-2-beta",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-2",
+    "split": "development",
+    "text": "Interface beta: The unit may drain all accepted reads before completion or complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-unknown-3-alpha",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always wait for every read response before reporting completion. Always complete while reads remain outstanding.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-unknown-3-beta",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-3",
+    "split": "challenge",
+    "text": "Interface beta: Always wait for every read response before reporting completion. Always complete while reads remain outstanding.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-unknown-4-alpha",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-4",
+    "split": "challenge",
+    "text": "Interface alpha: It is unclear whether to wait for every read response before reporting completion.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "drain-unknown-4-beta",
+    "family": "drain",
+    "category": "unknown",
+    "template_family": "drain-unknown-4",
+    "split": "challenge",
+    "text": "Interface beta: It is unclear whether to wait for every read response before reporting completion.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-positive-0-alpha",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must block acceptance while reset is asserted.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-0-beta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-0",
+    "split": "development",
+    "text": "Interface beta: The unit must block acceptance while reset is asserted.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-0-gamma",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-0",
+    "split": "development",
+    "text": "Interface gamma: The unit must block acceptance while reset is asserted.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-0-delta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-0",
+    "split": "development",
+    "text": "Interface delta: The unit must block acceptance while reset is asserted.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-1-alpha",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall block acceptance while reset is asserted.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-1-beta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall block acceptance while reset is asserted.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-1-gamma",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-1",
+    "split": "development",
+    "text": "Interface gamma: The controller shall block acceptance while reset is asserted.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-1-delta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-1",
+    "split": "development",
+    "text": "Interface delta: The controller shall block acceptance while reset is asserted.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-2-alpha",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to block acceptance while reset is asserted.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-2-beta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-2",
+    "split": "development",
+    "text": "Interface beta: It is required to block acceptance while reset is asserted.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-2-gamma",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-2",
+    "split": "development",
+    "text": "Interface gamma: It is required to block acceptance while reset is asserted.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-2-delta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-2",
+    "split": "development",
+    "text": "Interface delta: It is required to block acceptance while reset is asserted.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-3-alpha",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always keep the input handshake disabled during active reset.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-3-beta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-3",
+    "split": "challenge",
+    "text": "Interface beta: Always keep the input handshake disabled during active reset.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-3-gamma",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-3",
+    "split": "challenge",
+    "text": "Interface gamma: Always keep the input handshake disabled during active reset.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-3-delta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-3",
+    "split": "challenge",
+    "text": "Interface delta: Always keep the input handshake disabled during active reset.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-4-alpha",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to keep the input handshake disabled during active reset.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-4-beta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to keep the input handshake disabled during active reset.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-4-gamma",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-4",
+    "split": "challenge",
+    "text": "Interface gamma: The implementation is obliged to keep the input handshake disabled during active reset.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-positive-4-delta",
+    "family": "startup",
+    "category": "positive",
+    "template_family": "startup-positive-4",
+    "split": "challenge",
+    "text": "Interface delta: The implementation is obliged to keep the input handshake disabled during active reset.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "startup-opposite-0-alpha",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must accept requests during reset.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-opposite-0-beta",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-0",
+    "split": "development",
+    "text": "Interface beta: The unit must accept requests during reset.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-opposite-1-alpha",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall accept requests during reset.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-opposite-1-beta",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall accept requests during reset.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-opposite-2-alpha",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to accept requests during reset.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-opposite-2-beta",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-2",
+    "split": "development",
+    "text": "Interface beta: It is required to accept requests during reset.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-opposite-3-alpha",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always accept requests during reset.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-opposite-3-beta",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-3",
+    "split": "challenge",
+    "text": "Interface beta: Always accept requests during reset.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-opposite-4-alpha",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to accept requests during reset.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-opposite-4-beta",
+    "family": "startup",
+    "category": "opposite",
+    "template_family": "startup-opposite-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to accept requests during reset.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "startup-permission-0-alpha",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-0",
+    "split": "development",
+    "text": "Interface alpha: The unit may accept requests during reset.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-permission-0-beta",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-0",
+    "split": "development",
+    "text": "Interface beta: The unit may accept requests during reset.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-permission-1-alpha",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-1",
+    "split": "development",
+    "text": "Interface alpha: It need not block acceptance while reset is asserted.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-permission-1-beta",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-1",
+    "split": "development",
+    "text": "Interface beta: It need not block acceptance while reset is asserted.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-permission-2-alpha",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-2",
+    "split": "development",
+    "text": "Interface alpha: The controller is permitted to accept requests during reset.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-permission-2-beta",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-2",
+    "split": "development",
+    "text": "Interface beta: The controller is permitted to accept requests during reset.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-permission-3-alpha",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-3",
+    "split": "challenge",
+    "text": "Interface alpha: There is no obligation to keep the input handshake disabled during active reset.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-permission-3-beta",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-3",
+    "split": "challenge",
+    "text": "Interface beta: There is no obligation to keep the input handshake disabled during active reset.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-permission-4-alpha",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-4",
+    "split": "challenge",
+    "text": "Interface alpha: Optionally accept requests during reset.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-permission-4-beta",
+    "family": "startup",
+    "category": "permission",
+    "template_family": "startup-permission-4",
+    "split": "challenge",
+    "text": "Interface beta: Optionally accept requests during reset.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "startup-exception-0-alpha",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must block acceptance while reset is asserted unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-exception-0-beta",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-0",
+    "split": "development",
+    "text": "Interface beta: The unit must block acceptance while reset is asserted unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-exception-1-alpha",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall block acceptance while reset is asserted except when cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-exception-1-beta",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall block acceptance while reset is asserted except when cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-exception-2-alpha",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-2",
+    "split": "development",
+    "text": "Interface alpha: The unit must block acceptance while reset is asserted if cancellation is not confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-exception-2-beta",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-2",
+    "split": "development",
+    "text": "Interface beta: The unit must block acceptance while reset is asserted if cancellation is not confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-exception-3-alpha",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always keep the input handshake disabled during active reset unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-exception-3-beta",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-3",
+    "split": "challenge",
+    "text": "Interface beta: Always keep the input handshake disabled during active reset unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-exception-4-alpha",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-4",
+    "split": "challenge",
+    "text": "Interface alpha: When cancellation is absent, the implementation is obliged to keep the input handshake disabled during active reset.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-exception-4-beta",
+    "family": "startup",
+    "category": "exception",
+    "template_family": "startup-exception-4",
+    "split": "challenge",
+    "text": "Interface beta: When cancellation is absent, the implementation is obliged to keep the input handshake disabled during active reset.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "startup-unknown-0-alpha",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must block acceptance while reset is asserted. The unit must accept requests during reset.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-unknown-0-beta",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-0",
+    "split": "development",
+    "text": "Interface beta: The unit must block acceptance while reset is asserted. The unit must accept requests during reset.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-unknown-1-alpha",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-1",
+    "split": "development",
+    "text": "Interface alpha: Whether to block acceptance while reset is asserted is unspecified.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-unknown-1-beta",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-1",
+    "split": "development",
+    "text": "Interface beta: Whether to block acceptance while reset is asserted is unspecified.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-unknown-2-alpha",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-2",
+    "split": "development",
+    "text": "Interface alpha: The unit may block acceptance while reset is asserted or accept requests during reset.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-unknown-2-beta",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-2",
+    "split": "development",
+    "text": "Interface beta: The unit may block acceptance while reset is asserted or accept requests during reset.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-unknown-3-alpha",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always keep the input handshake disabled during active reset. Always accept requests during reset.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-unknown-3-beta",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-3",
+    "split": "challenge",
+    "text": "Interface beta: Always keep the input handshake disabled during active reset. Always accept requests during reset.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-unknown-4-alpha",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-4",
+    "split": "challenge",
+    "text": "Interface alpha: It is unclear whether to keep the input handshake disabled during active reset.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "startup-unknown-4-beta",
+    "family": "startup",
+    "category": "unknown",
+    "template_family": "startup-unknown-4",
+    "split": "challenge",
+    "text": "Interface beta: It is unclear whether to keep the input handshake disabled during active reset.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-positive-0-alpha",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must return FIFO words in order and unchanged.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-0-beta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-0",
+    "split": "development",
+    "text": "Interface beta: The unit must return FIFO words in order and unchanged.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-0-gamma",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-0",
+    "split": "development",
+    "text": "Interface gamma: The unit must return FIFO words in order and unchanged.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-0-delta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-0",
+    "split": "development",
+    "text": "Interface delta: The unit must return FIFO words in order and unchanged.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-1-alpha",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall return FIFO words in order and unchanged.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-1-beta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall return FIFO words in order and unchanged.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-1-gamma",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-1",
+    "split": "development",
+    "text": "Interface gamma: The controller shall return FIFO words in order and unchanged.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-1-delta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-1",
+    "split": "development",
+    "text": "Interface delta: The controller shall return FIFO words in order and unchanged.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-2-alpha",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to return FIFO words in order and unchanged.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-2-beta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-2",
+    "split": "development",
+    "text": "Interface beta: It is required to return FIFO words in order and unchanged.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-2-gamma",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-2",
+    "split": "development",
+    "text": "Interface gamma: It is required to return FIFO words in order and unchanged.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-2-delta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-2",
+    "split": "development",
+    "text": "Interface delta: It is required to return FIFO words in order and unchanged.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-3-alpha",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always preserve the sequence and data of accepted FIFO words.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-3-beta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-3",
+    "split": "challenge",
+    "text": "Interface beta: Always preserve the sequence and data of accepted FIFO words.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-3-gamma",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-3",
+    "split": "challenge",
+    "text": "Interface gamma: Always preserve the sequence and data of accepted FIFO words.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-3-delta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-3",
+    "split": "challenge",
+    "text": "Interface delta: Always preserve the sequence and data of accepted FIFO words.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-4-alpha",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to preserve the sequence and data of accepted FIFO words.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-4-beta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to preserve the sequence and data of accepted FIFO words.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-4-gamma",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-4",
+    "split": "challenge",
+    "text": "Interface gamma: The implementation is obliged to preserve the sequence and data of accepted FIFO words.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-positive-4-delta",
+    "family": "transport",
+    "category": "positive",
+    "template_family": "transport-positive-4",
+    "split": "challenge",
+    "text": "Interface delta: The implementation is obliged to preserve the sequence and data of accepted FIFO words.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "transport-opposite-0-alpha",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-opposite-0-beta",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-0",
+    "split": "development",
+    "text": "Interface beta: The unit must reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-opposite-1-alpha",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-opposite-1-beta",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-opposite-2-alpha",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-opposite-2-beta",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-2",
+    "split": "development",
+    "text": "Interface beta: It is required to reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-opposite-3-alpha",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-opposite-3-beta",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-3",
+    "split": "challenge",
+    "text": "Interface beta: Always reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-opposite-4-alpha",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-opposite-4-beta",
+    "family": "transport",
+    "category": "opposite",
+    "template_family": "transport-opposite-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "transport-permission-0-alpha",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-0",
+    "split": "development",
+    "text": "Interface alpha: The unit may reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-permission-0-beta",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-0",
+    "split": "development",
+    "text": "Interface beta: The unit may reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-permission-1-alpha",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-1",
+    "split": "development",
+    "text": "Interface alpha: It need not return FIFO words in order and unchanged.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-permission-1-beta",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-1",
+    "split": "development",
+    "text": "Interface beta: It need not return FIFO words in order and unchanged.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-permission-2-alpha",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-2",
+    "split": "development",
+    "text": "Interface alpha: The controller is permitted to reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-permission-2-beta",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-2",
+    "split": "development",
+    "text": "Interface beta: The controller is permitted to reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-permission-3-alpha",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-3",
+    "split": "challenge",
+    "text": "Interface alpha: There is no obligation to preserve the sequence and data of accepted FIFO words.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-permission-3-beta",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-3",
+    "split": "challenge",
+    "text": "Interface beta: There is no obligation to preserve the sequence and data of accepted FIFO words.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-permission-4-alpha",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-4",
+    "split": "challenge",
+    "text": "Interface alpha: Optionally reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-permission-4-beta",
+    "family": "transport",
+    "category": "permission",
+    "template_family": "transport-permission-4",
+    "split": "challenge",
+    "text": "Interface beta: Optionally reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "transport-exception-0-alpha",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must return FIFO words in order and unchanged unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-exception-0-beta",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-0",
+    "split": "development",
+    "text": "Interface beta: The unit must return FIFO words in order and unchanged unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-exception-1-alpha",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall return FIFO words in order and unchanged except when cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-exception-1-beta",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall return FIFO words in order and unchanged except when cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-exception-2-alpha",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-2",
+    "split": "development",
+    "text": "Interface alpha: The unit must return FIFO words in order and unchanged if cancellation is not confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-exception-2-beta",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-2",
+    "split": "development",
+    "text": "Interface beta: The unit must return FIFO words in order and unchanged if cancellation is not confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-exception-3-alpha",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always preserve the sequence and data of accepted FIFO words unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-exception-3-beta",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-3",
+    "split": "challenge",
+    "text": "Interface beta: Always preserve the sequence and data of accepted FIFO words unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-exception-4-alpha",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-4",
+    "split": "challenge",
+    "text": "Interface alpha: When cancellation is absent, the implementation is obliged to preserve the sequence and data of accepted FIFO words.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-exception-4-beta",
+    "family": "transport",
+    "category": "exception",
+    "template_family": "transport-exception-4",
+    "split": "challenge",
+    "text": "Interface beta: When cancellation is absent, the implementation is obliged to preserve the sequence and data of accepted FIFO words.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "transport-unknown-0-alpha",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must return FIFO words in order and unchanged. The unit must reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-unknown-0-beta",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-0",
+    "split": "development",
+    "text": "Interface beta: The unit must return FIFO words in order and unchanged. The unit must reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-unknown-1-alpha",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-1",
+    "split": "development",
+    "text": "Interface alpha: Whether to return FIFO words in order and unchanged is unspecified.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-unknown-1-beta",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-1",
+    "split": "development",
+    "text": "Interface beta: Whether to return FIFO words in order and unchanged is unspecified.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-unknown-2-alpha",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-2",
+    "split": "development",
+    "text": "Interface alpha: The unit may return FIFO words in order and unchanged or reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-unknown-2-beta",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-2",
+    "split": "development",
+    "text": "Interface beta: The unit may return FIFO words in order and unchanged or reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-unknown-3-alpha",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always preserve the sequence and data of accepted FIFO words. Always reorder or modify FIFO words.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-unknown-3-beta",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-3",
+    "split": "challenge",
+    "text": "Interface beta: Always preserve the sequence and data of accepted FIFO words. Always reorder or modify FIFO words.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-unknown-4-alpha",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-4",
+    "split": "challenge",
+    "text": "Interface alpha: It is unclear whether to preserve the sequence and data of accepted FIFO words.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "transport-unknown-4-beta",
+    "family": "transport",
+    "category": "unknown",
+    "template_family": "transport-unknown-4",
+    "split": "challenge",
+    "text": "Interface beta: It is unclear whether to preserve the sequence and data of accepted FIFO words.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-positive-0-alpha",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must preserve resident lines until request completion.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-0-beta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-0",
+    "split": "development",
+    "text": "Interface beta: The unit must preserve resident lines until request completion.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-0-gamma",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-0",
+    "split": "development",
+    "text": "Interface gamma: The unit must preserve resident lines until request completion.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-0-delta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-0",
+    "split": "development",
+    "text": "Interface delta: The unit must preserve resident lines until request completion.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-1-alpha",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall preserve resident lines until request completion.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-1-beta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall preserve resident lines until request completion.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-1-gamma",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-1",
+    "split": "development",
+    "text": "Interface gamma: The controller shall preserve resident lines until request completion.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-1-delta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-1",
+    "split": "development",
+    "text": "Interface delta: The controller shall preserve resident lines until request completion.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-2-alpha",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to preserve resident lines until request completion.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-2-beta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-2",
+    "split": "development",
+    "text": "Interface beta: It is required to preserve resident lines until request completion.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-2-gamma",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-2",
+    "split": "development",
+    "text": "Interface gamma: It is required to preserve resident lines until request completion.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-2-delta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-2",
+    "split": "development",
+    "text": "Interface delta: It is required to preserve resident lines until request completion.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-3-alpha",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always retain cached lines through the end of the request.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-3-beta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-3",
+    "split": "challenge",
+    "text": "Interface beta: Always retain cached lines through the end of the request.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-3-gamma",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-3",
+    "split": "challenge",
+    "text": "Interface gamma: Always retain cached lines through the end of the request.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-3-delta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-3",
+    "split": "challenge",
+    "text": "Interface delta: Always retain cached lines through the end of the request.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-4-alpha",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to retain cached lines through the end of the request.",
+    "scope": "alpha",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-4-beta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to retain cached lines through the end of the request.",
+    "scope": "beta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-4-gamma",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-4",
+    "split": "challenge",
+    "text": "Interface gamma: The implementation is obliged to retain cached lines through the end of the request.",
+    "scope": "gamma",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-positive-4-delta",
+    "family": "residency",
+    "category": "positive",
+    "template_family": "residency-positive-4",
+    "split": "challenge",
+    "text": "Interface delta: The implementation is obliged to retain cached lines through the end of the request.",
+    "scope": "delta",
+    "expected": "MUST"
+  },
+  {
+    "id": "residency-opposite-0-alpha",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-opposite-0-beta",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-0",
+    "split": "development",
+    "text": "Interface beta: The unit must evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-opposite-1-alpha",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-opposite-1-beta",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-opposite-2-alpha",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-2",
+    "split": "development",
+    "text": "Interface alpha: It is required to evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-opposite-2-beta",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-2",
+    "split": "development",
+    "text": "Interface beta: It is required to evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-opposite-3-alpha",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-opposite-3-beta",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-3",
+    "split": "challenge",
+    "text": "Interface beta: Always evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-opposite-4-alpha",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-4",
+    "split": "challenge",
+    "text": "Interface alpha: The implementation is obliged to evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-opposite-4-beta",
+    "family": "residency",
+    "category": "opposite",
+    "template_family": "residency-opposite-4",
+    "split": "challenge",
+    "text": "Interface beta: The implementation is obliged to evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "MUST_NOT"
+  },
+  {
+    "id": "residency-permission-0-alpha",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-0",
+    "split": "development",
+    "text": "Interface alpha: The unit may evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-permission-0-beta",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-0",
+    "split": "development",
+    "text": "Interface beta: The unit may evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-permission-1-alpha",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-1",
+    "split": "development",
+    "text": "Interface alpha: It need not preserve resident lines until request completion.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-permission-1-beta",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-1",
+    "split": "development",
+    "text": "Interface beta: It need not preserve resident lines until request completion.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-permission-2-alpha",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-2",
+    "split": "development",
+    "text": "Interface alpha: The controller is permitted to evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-permission-2-beta",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-2",
+    "split": "development",
+    "text": "Interface beta: The controller is permitted to evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-permission-3-alpha",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-3",
+    "split": "challenge",
+    "text": "Interface alpha: There is no obligation to retain cached lines through the end of the request.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-permission-3-beta",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-3",
+    "split": "challenge",
+    "text": "Interface beta: There is no obligation to retain cached lines through the end of the request.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-permission-4-alpha",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-4",
+    "split": "challenge",
+    "text": "Interface alpha: Optionally evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-permission-4-beta",
+    "family": "residency",
+    "category": "permission",
+    "template_family": "residency-permission-4",
+    "split": "challenge",
+    "text": "Interface beta: Optionally evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "PERMISSION"
+  },
+  {
+    "id": "residency-exception-0-alpha",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must preserve resident lines until request completion unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-exception-0-beta",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-0",
+    "split": "development",
+    "text": "Interface beta: The unit must preserve resident lines until request completion unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-exception-1-alpha",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-1",
+    "split": "development",
+    "text": "Interface alpha: The controller shall preserve resident lines until request completion except when cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-exception-1-beta",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-1",
+    "split": "development",
+    "text": "Interface beta: The controller shall preserve resident lines until request completion except when cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-exception-2-alpha",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-2",
+    "split": "development",
+    "text": "Interface alpha: The unit must preserve resident lines until request completion if cancellation is not confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-exception-2-beta",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-2",
+    "split": "development",
+    "text": "Interface beta: The unit must preserve resident lines until request completion if cancellation is not confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-exception-3-alpha",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always retain cached lines through the end of the request unless cancellation is confirmed.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-exception-3-beta",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-3",
+    "split": "challenge",
+    "text": "Interface beta: Always retain cached lines through the end of the request unless cancellation is confirmed.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-exception-4-alpha",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-4",
+    "split": "challenge",
+    "text": "Interface alpha: When cancellation is absent, the implementation is obliged to retain cached lines through the end of the request.",
+    "scope": "alpha",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-exception-4-beta",
+    "family": "residency",
+    "category": "exception",
+    "template_family": "residency-exception-4",
+    "split": "challenge",
+    "text": "Interface beta: When cancellation is absent, the implementation is obliged to retain cached lines through the end of the request.",
+    "scope": "beta",
+    "expected": "CONDITIONAL"
+  },
+  {
+    "id": "residency-unknown-0-alpha",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-0",
+    "split": "development",
+    "text": "Interface alpha: The unit must preserve resident lines until request completion. The unit must evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-unknown-0-beta",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-0",
+    "split": "development",
+    "text": "Interface beta: The unit must preserve resident lines until request completion. The unit must evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-unknown-1-alpha",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-1",
+    "split": "development",
+    "text": "Interface alpha: Whether to preserve resident lines until request completion is unspecified.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-unknown-1-beta",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-1",
+    "split": "development",
+    "text": "Interface beta: Whether to preserve resident lines until request completion is unspecified.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-unknown-2-alpha",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-2",
+    "split": "development",
+    "text": "Interface alpha: The unit may preserve resident lines until request completion or evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-unknown-2-beta",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-2",
+    "split": "development",
+    "text": "Interface beta: The unit may preserve resident lines until request completion or evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-unknown-3-alpha",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-3",
+    "split": "challenge",
+    "text": "Interface alpha: Always retain cached lines through the end of the request. Always evict resident lines before request completion.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-unknown-3-beta",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-3",
+    "split": "challenge",
+    "text": "Interface beta: Always retain cached lines through the end of the request. Always evict resident lines before request completion.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-unknown-4-alpha",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-4",
+    "split": "challenge",
+    "text": "Interface alpha: It is unclear whether to retain cached lines through the end of the request.",
+    "scope": "alpha",
+    "expected": "UNRESOLVED"
+  },
+  {
+    "id": "residency-unknown-4-beta",
+    "family": "residency",
+    "category": "unknown",
+    "template_family": "residency-unknown-4",
+    "split": "challenge",
+    "text": "Interface beta: It is unclear whether to retain cached lines through the end of the request.",
+    "scope": "beta",
+    "expected": "UNRESOLVED"
+  }
+]
