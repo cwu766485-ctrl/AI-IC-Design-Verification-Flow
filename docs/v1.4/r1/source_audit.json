@@ -1,0 +1,60 @@
+{
+  "confirm": {
+    "differential_runs": 160,
+    "families": 4,
+    "manifest_sha256": "4b2d78af0c23adaccede4874a6a282cc71aa2a1ca882e0a71c3e02ee86bff970",
+    "packets": 80,
+    "pairs": 40,
+    "protocols": {
+      "deadline": 40,
+      "loop": 40
+    },
+    "public_sha256": "358c404a73989d387428748810393e5c3d3e5182b82df4231e6733a32d0cc11b",
+    "receipts_sha256": "d9ecd38727ef36b014f71dc1a92811c3a95b1c09b7591630bd8f4acecbd23dd2",
+    "split": "confirm",
+    "truth_sha256": "4858b81285e61fe55c43155c8fd8123ef18df437db2a72ae4c9358ece0398902",
+    "wave_replays": 80,
+    "waves_sha256": "602ae908badb9b74562180516640a1ca7b65f055b70c24db45d4d4b664abe71b"
+  },
+  "similarity": {
+    "comparisons": 66,
+    "cores": 12,
+    "max_elaborated": 0.3712121212121212,
+    "max_syntax": 0.5818181818181818,
+    "threshold": 0.7
+  },
+  "train": {
+    "differential_runs": 240,
+    "families": 6,
+    "manifest_sha256": "c3033bb594b1f4858c24f30dafe8f5e8b55f76da6a8756a321ebf1b8cf2c30cd",
+    "packets": 120,
+    "pairs": 60,
+    "protocols": {
+      "deadline": 60,
+      "loop": 60
+    },
+    "public_sha256": "47ba18534a6fe8aea9368dd1a348c801f6b2d5446453ab9d0f094a00e029e751",
+    "receipts_sha256": "1783a5526cf73cc9f85feb6d332f9bd5a289550c38593f050159932741e7c940",
+    "split": "train",
+    "truth_sha256": "3fe83c5c78c190ec0eade421f4f2be24cf76200efcdda6a8cad88b7b3988148d",
+    "wave_replays": 120,
+    "waves_sha256": "396b4ceb86f8b3985cd308a3aa3390dab7359e0a9cea6a49dc0b2974fa9ba61d"
+  },
+  "validation": {
+    "differential_runs": 80,
+    "families": 2,
+    "manifest_sha256": "8169cf2c7bd758e6599abe882d2161859c51e2914d439f3524ef2754023e0f3a",
+    "packets": 40,
+    "pairs": 20,
+    "protocols": {
+      "deadline": 20,
+      "loop": 20
+    },
+    "public_sha256": "66d945717add99c69132aa18c7b548951ffb7f2cd71c014a08bb58a081bee262",
+    "receipts_sha256": "cd6414724c712205b86c8920939e3fa83fd7cb45178f4e4a46ef6308178aab7d",
+    "split": "validation",
+    "truth_sha256": "18c2b8158bcbc878e0ab71fa4da2fe6efbb2e48e3909a255c753139baf003a68",
+    "wave_replays": 40,
+    "waves_sha256": "cb7ae1f318d067c8b7f561c42dc3492e00b7dbc9747a20a2f9f5c467966ff2ff"
+  }
+}

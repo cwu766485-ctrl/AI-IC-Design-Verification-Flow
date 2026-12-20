@@ -1,0 +1,62 @@
+{
+  "mechanism": {
+    "by_binding": {
+      "automatic": {
+        "failed_checks": [
+          "checker_rewrite/plain",
+          "checker_rewrite/renamed"
+        ],
+        "static_coverage": 10,
+        "static_n": 16,
+        "status": {
+          "STATIC_HYPOTHESIS": 10,
+          "UNBOUND": 14
+        }
+      },
+      "explicit": {
+        "failed_checks": [],
+        "static_coverage": 14,
+        "static_n": 16,
+        "status": {
+          "NO_OBSERVED_STABILITY_VIOLATION": 4,
+          "STATIC_HYPOTHESIS": 14,
+          "UNBOUND": 2,
+          "UNKNOWN": 2,
+          "UNKNOWN_CDC": 2
+        }
+      }
+    },
+    "checks": 48,
+    "passed": 46,
+    "receipt": "b73f221025d4865758c528341bc5054115e3faa85043abb04d860cb4bc8c9553",
+    "replay": true,
+    "replay_seal": {
+      "predictions": {
+        "automatic": "5e709b66cf6da0f5e57a94e7e8cff0d3354d1f9b58b0138998d53a4c708fd3ab",
+        "explicit": "16020afb9b17e5da216c9ba698357de99332e5d22bb72e2fb3c722839faab74a"
+      },
+      "snapshot": "dcf97528d2db3e077e807fe8fccad04bb631438a376926f1226e478a851e9e1f"
+    },
+    "runs": 40,
+    "samples": 24,
+    "version": "Icarus Verilog version 12.0 (stable) () / Icarus Verilog runtime version 12.0 (stable) ()"
+  },
+  "panel": {
+    "arms": [
+      0,
+      8,
+      32
+    ],
+    "changed_stdout": 0,
+    "original": {
+      "public/public.json": "6913cd71f72ee23d5f0cf11cf8dbb242be7d84f0f0203bccb6256346a39ba9a1",
+      "truth.json": "f2f2608a6c456dca9c722a292bb953638045cf21aae6dd00bf4e47e6a03596c9"
+    },
+    "paired_variants": 2,
+    "public": "5548d8242d0cc4df8bb35fe7ec85532dccc7e68566b87a7684b4e9515aa5558a",
+    "receipt": "6d0b2dfc00b90515516703a7c5cdf4efffce99a50ec82133d3d4b66c93548ba8",
+    "runs": 384,
+    "samples": 192,
+    "sites": 32
+  }
+}

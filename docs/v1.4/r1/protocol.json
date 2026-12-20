@@ -1,0 +1,19 @@
+{
+  "base":"29a04d4e5c2b1515a4172bbaceefdc26714b8f64",
+  "status":"offline_experiment_only",
+  "runtime":["python 3.12","pyslang 12.2.0","pyvcd 0.5.2","icarus 12.0","bwrap --unshare-all"],
+  "develop":["V13 closure panel","V13 fresh (R3)","stress200/500/1000","perturb.json"],
+  "split":"corpus.json",
+  "external":{"VeriBugBench":"BLOCKED_EXTERNAL","HWE-bench":"BLOCKED_EXTERNAL"},
+  "budgets":{"relative":[6,5],"fixed":[64,96],"curve":[[16,24],[32,48],[128,192],[256,384]],"E5":[200,12000,16000],"new_graph":[20,1200,6000]},
+  "arms":{"A0":"contrast","A1":"replace weak relative","A2":"retain fixed","A3":"replace weak fixed","A4":"A3 with kit pairwise score only","A5":"A3 with sampled guard first, then valid target sample, then original priority"},
+  "safety":"Only directly cited failure RTL and its covering context. Unbound retains original order. Infeasible protected set blocked, never scored as a win.",
+  "tie":"atomic group skip, strict tail. Baseline stable rendering only. Unsupported P0 one tail group in replacement controls.",
+  "wave":"Pilot public mutant only. Direct unambiguous VCD binding, pre-edge last eight rising samples in monitor wait. Never infer a fault or a dynamic address from activity. No wave falls back to A3.",
+  "fit":{"source":"only plain train, one rendering per lineage/site","epochs":80,"l2":0.02,"step":0.5,"digits":8,"memory_limit_bytes":268435456,"feature_set":"kit static 12","retrain":false},
+  "primary":"confirm equal lineage mean of both rendering two-packet delivery A4 minus A3. Failed and blocked attempts remain in denominator.",
+  "selection":{"two_delta":0.05,"plain_delta":0,"fraction_better":0.5,"analysis_ratio":1.2},
+  "localization":{"pool":0.9,"two":0.8,"top5":0.8,"mrr":0.6,"pool_gap":0.05,"joint_agreement":1.0},
+  "diagnose_seed":1405,
+  "blind_models":0,"private_dut":0,"sealed_nine":0
+}

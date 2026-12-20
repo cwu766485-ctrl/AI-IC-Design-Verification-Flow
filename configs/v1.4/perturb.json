@@ -1,0 +1,25 @@
+{
+  "schema": "v14-panel-perturbation-1",
+  "base": "29a04d4e5c2b1515a4172bbaceefdc26714b8f64",
+  "cohort": "configs/v1.3/cohorts.json#panel",
+  "role": "seen_diagnostic_only",
+  "panel": {
+    "families": 8,
+    "sites_per_family": 4,
+    "variants": ["plain", "renamed"],
+    "additional_outputs": [0, 8, 32],
+    "procedure": "Append unconsumed start XOR clock outputs downstream of the unchanged wait cone. Include the even-sized set in the parity telemetry seed. Keep the original monitor and stimulus verbatim.",
+    "checks": ["baseline_manifest", "single_site", "same_target", "same_monitor", "identical_stdout_both_arms", "mutant_timeout_430", "corrected_exit"],
+    "pair_by": ["family", "site"],
+    "order": ["family", "site", "variant", "additional_outputs"],
+    "exclude_on_prediction": false
+  },
+  "mechanism": {
+    "source": "one additional synchronous synthetic queue, no training",
+    "variants": ["plain", "renamed"],
+    "transforms": ["base", "hierarchy", "equivalent", "checker_rewrite"],
+    "boundary": ["no_checker", "no_wave", "ambiguous_instance", "multi_clock", "x", "dynamic_address", "legal_backpressure", "reset_flush"],
+    "binding": ["automatic", "explicit"],
+    "policy": "Separate mechanism checks only. Retain unsupported and unbound cases. No scoring of reset or legal stalls as failures. No use of oracle or site in public roles."
+  }
+}

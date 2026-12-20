@@ -1,0 +1,3 @@
+# Preserve the published checksums on Windows and Linux, including the raw CSV receipt.
+r1/* -text
+r1/diagnostic.csv whitespace=cr-at-eol

@@ -1,0 +1,35 @@
+{
+  "baseline": {
+    "errors": 0,
+    "failures": 0,
+    "sha256": "fdd00b89140b29faa9478aa2669a04bf050f14530c4244507ddf975224b1ca6d",
+    "skipped": 0,
+    "tests": 725
+  },
+  "dependencies": {
+    "binary_sha256": {
+      "bwrap": "eb767688b8224d8d3dbe1f8cb30ac3dff9ae8b02ff0452eaec9f94874d4e0011",
+      "iverilog": "a6cd9a5cab47d230539fb205f777b0f85fffd445955bcd236e55d506e4bf1709",
+      "python": "f5b1f24989453ad4430d5f15c8feafdfc3d918022086687c96a1917169e7f49d",
+      "vvp": "675b0b29a757dc9aafe5afd01a6321bc8e6f7cf16c576614258a9c975fa5a9f5"
+    },
+    "bwrap": "bubblewrap 0.4.0",
+    "iverilog": "Icarus Verilog version 12.0 (stable) ()",
+    "pyslang": "12.2.0",
+    "pytest": "9.2.0",
+    "python": "3.12.13",
+    "pyvcd": "0.5.2",
+    "vvp": "Icarus Verilog runtime version 12.0 (stable) ()"
+  },
+  "kit": 4,
+  "kit_demo_sv": 27,
+  "kit_manifest": "a25115dfb582f41b26620ee71abcc5a54ef41d334d24320dc032e416036a9140",
+  "new": 98,
+  "total": {
+    "errors": 0,
+    "failures": 0,
+    "sha256": "17854aab5ba89d3e1c60238694334308bba3fb32c9e667c31d4136a0d51b5402",
+    "skipped": 0,
+    "tests": 823
+  }
+}

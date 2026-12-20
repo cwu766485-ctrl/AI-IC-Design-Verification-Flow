@@ -1,0 +1,15 @@
+{
+  "budget_errors": 0,
+  "citation_errors": 0,
+  "citations": 176,
+  "clean_false_positives": 0,
+  "development_false_exclusions": 0,
+  "diagnostic_csv_sha256": "c0b22d78f3bd504b78f9d8e8e77c1c402fc174c9c25c31163b956bb78ee41ed1",
+  "functional_runs": 144,
+  "matrix_cases": 72,
+  "prefix_runs": 88,
+  "sampled_cycles": 1546,
+  "simulation_sha256": "6471f15d46b8346238827ae0847a0c167bd780783d0c47306ede867e6de14838",
+  "status": "PASS",
+  "x_control": "UNKNOWN"
+}

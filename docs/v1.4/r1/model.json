@@ -1,0 +1,30 @@
+{
+  "features": [
+    "inverse_distance",
+    "inverse_reg_depth",
+    "on_control",
+    "on_observed_bit",
+    "both_paths",
+    "unique_driver",
+    "uncertain",
+    "guard_active",
+    "wave_available",
+    "near_first_failure",
+    "differential_support",
+    "multiple_observations"
+  ],
+  "weights": [
+    0.364162783277624,
+    1.139343206572638,
+    0.7167331573100598,
+    -0.3610804081459264,
+    0.405522652502654,
+    -0.3127204243196291,
+    -0.8763137655636183,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

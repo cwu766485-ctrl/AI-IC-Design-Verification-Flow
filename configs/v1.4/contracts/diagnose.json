@@ -1,0 +1,52 @@
+{
+  "schema": "aicflow.diagnosis.r1",
+  "seed": 1405,
+  "policies": ["common", "random", "detect", "distinguish"],
+  "query_limit": 2,
+  "scope": "synthetic_offline_only",
+  "candidate_dictionary": "five development hypotheses only, equal prior; no clean or probe signatures",
+  "estimated_cost": "fixed cycles, then offered transactions, then lexicographic action index",
+  "cost_units": ["shared development signatures and evaluated cycles", "candidate evaluations per policy tree", "HDL launches, sampled cycles plus one reset per run, wall seconds per case", "prefix replay separately", "real DUT executions"],
+  "observation": "first definite pre-edge cycle and signal; unobserved data is ignored if invalid",
+  "budget": {"citations_per_trigger": 2, "lines_per_citation": 1},
+  "protocols": {
+    "buffer": {
+      "id": "B1",
+      "source": "KIT demo_buffer.py queue reference",
+      "spec": "docs/v1.4/diagnose.md#b1",
+      "interface": "one entry ready/valid",
+      "edge": "posedge clk, pre-edge sample",
+      "reset": "synchronous active high, clears occupancy",
+      "trigger": "valid and ready",
+      "conclusion": "deliver in FIFO order, replacement on simultaneous pop and push, ready if empty or downstream ready",
+      "latency": [1, 1],
+      "exceptions": ["hold stalled valid and payload until transfer", "no cancellation"],
+      "unknown": ["invalid action", "unknown control or valid payload"],
+      "verification": "queue scoreboard, Icarus and prefix replay",
+      "status": "SPEC",
+      "actions": ["00", "01", "10", "11"],
+      "slots": 5,
+      "common": ["1111111111", "1110101111"],
+      "hypotheses": ["hold violation under backpressure", "payload overwritten on blocked input", "replacement lost", "duplicate after pop", "ready incorrectly gated by occupancy"]
+    },
+    "memory": {
+      "id": "M1",
+      "source": "independent two-word synchronous memory contract",
+      "spec": "docs/v1.4/diagnose.md#m1",
+      "interface": "single port, two 8-bit words",
+      "edge": "posedge clk, pre-edge sample",
+      "reset": "synchronous active high clears memory and next response",
+      "trigger": "one read at 0 or 1, or one write at 0 or 1",
+      "conclusion": "write commits at edge, read response next cycle, canceled input is idle",
+      "latency": [1, 1],
+      "exceptions": ["reset cannot revoke an already visible response", "no simultaneous read/write or unknown address", "cancel before edge only"],
+      "unknown": ["invalid action", "unknown control or valid payload"],
+      "verification": "transaction scoreboard, Icarus and prefix replay",
+      "status": "SPEC",
+      "actions": ["-", "0", "1", "A", "B", "C", "R"],
+      "slots": 4,
+      "common": ["A0B1", "B1R1"],
+      "hypotheses": ["write enable suppressed", "read address aliased to word zero", "response delayed another cycle", "valid not released", "read low bit inverted"]
+    }
+  }
+}

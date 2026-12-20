@@ -1,0 +1,40 @@
+{
+  "byte_identical": true,
+  "cohorts": {
+    "dev": {
+      "public/public.json": "2563b5a6b6cc0b794f35e3013acda90b71ba0faa63a415cf2c6ac4f63b7c059c",
+      "truth.json": "f478cfbddce433ff3e8a9a65603a4d1d01e386fecff6f5e96312cc8826b21e7d"
+    },
+    "panel": {
+      "public/public.json": "6913cd71f72ee23d5f0cf11cf8dbb242be7d84f0f0203bccb6256346a39ba9a1",
+      "truth.json": "f2f2608a6c456dca9c722a292bb953638045cf21aae6dd00bf4e47e6a03596c9"
+    }
+  },
+  "dependencies": {
+    "binary_sha256": {
+      "bwrap": "eb767688b8224d8d3dbe1f8cb30ac3dff9ae8b02ff0452eaec9f94874d4e0011",
+      "iverilog": "a6cd9a5cab47d230539fb205f777b0f85fffd445955bcd236e55d506e4bf1709",
+      "python": "f5b1f24989453ad4430d5f15c8feafdfc3d918022086687c96a1917169e7f49d",
+      "vvp": "675b0b29a757dc9aafe5afd01a6321bc8e6f7cf16c576614258a9c975fa5a9f5"
+    },
+    "bwrap": "bubblewrap 0.4.0",
+    "iverilog": "Icarus Verilog version 12.0 (stable) ()",
+    "pyslang": "12.2.0",
+    "pytest": "9.2.0",
+    "python": "3.12.13",
+    "pyvcd": "0.5.2",
+    "vvp": "Icarus Verilog runtime version 12.0 (stable) ()"
+  },
+  "docs_sha256": "3b2afe27f5d414f2d30930560ba0fb63659143feffd860dc9e5f865d8af043fa",
+  "historical_sha256": "de339578d64f114d2c34e0ad3a8cc91ed62a7082a86c85052ae4f5a6bd211199",
+  "mode": "re-evaluation of sealed V1.3 predictions",
+  "overall": "INCOMPLETE",
+  "pin": "29a04d4e5c2b1515a4172bbaceefdc26714b8f64",
+  "predictions": {
+    "development": "85e8abc49c2123e708f8e1cc87c3fcd2ecd3f66b5ddb29047714896df2380d12",
+    "transfer": "11c9acc4110c30955e58cb0ebda5a46ff3b679858c5c479ecb2a9f51d354814d"
+  },
+  "reference_sha256": "de339578d64f114d2c34e0ad3a8cc91ed62a7082a86c85052ae4f5a6bd211199",
+  "synthetic_gate": "FAIL",
+  "verified_docs": 37
+}

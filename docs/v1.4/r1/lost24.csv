@@ -1,0 +1,9 @@
+single,whole,strong_only,min_tie,unsupported,single_exceeds,group_exceeds,prior_occupancy,stage,A0_pool,A0_two,A0_blocked,A1_pool,A1_two,A1_blocked,A2_pool,A2_two,A2_blocked,A3_pool,A3_two,A3_blocked,A4_pool,A4_two,A4_blocked,A5_pool,A5_two,A5_blocked,n
+True,False,True,2,False,False,True,False,group_exceeds,False,False,False,False,False,False,True,True,False,True,True,False,True,True,False,True,True,False,1
+True,False,True,4,False,False,True,False,group_exceeds,False,False,False,True,True,False,True,True,False,True,True,False,True,True,False,True,True,False,4
+True,False,True,6,False,False,True,False,group_exceeds,False,False,False,True,True,False,True,True,False,True,True,False,True,True,False,True,True,False,3
+True,True,True,1,False,False,False,True,prior_occupancy,False,False,False,False,False,False,True,True,False,True,True,False,True,True,False,True,True,False,1
+True,True,True,1,False,False,False,True,prior_occupancy,False,False,False,True,True,False,True,True,False,True,True,False,True,True,False,True,True,False,7
+True,True,True,2,False,False,False,True,prior_occupancy,False,False,False,True,True,False,True,True,False,True,True,False,True,True,False,True,True,False,4
+True,True,True,3,False,False,False,True,prior_occupancy,False,False,False,True,True,False,True,True,False,True,True,False,True,True,False,True,True,False,2
+True,True,True,4,False,False,False,True,prior_occupancy,False,False,False,True,True,False,True,True,False,True,True,False,True,True,False,True,True,False,2
