@@ -1,0 +1,26 @@
+{
+  "schema": "v12-transfer-1",
+  "frozen_origin": "650117f5391f82a0991bf5f2e813bcc25ee58e7e",
+  "scope": "supplemental synthetic, no original six or sealed nine, no model sessions",
+  "split": "handwritten development examples vs independently authored post-freeze generated challenge",
+  "seed_rule": "first 64 bits of sha256 of ASCII method commit id",
+  "static": {
+    "families": 8, "pairs_per_family": 12, "variants": ["plain", "renamed"],
+    "truth": "sole changed line, simulation STUCK -> EXIT. Fail closed on any unverified mutation",
+    "negative_control": "remove failing checker binding, require unchanged baseline",
+    "baseline": "R11/E5, plus frozen P1 generation and R13 static policy on the same public inputs",
+    "method": "sealed checker wait and request event, bounded structural cone, prefer sequential and control writes on both paths, then backward, preserve unsupported order",
+    "max_depth": 20, "max_nodes": 1200, "max_edges": 6000, "growth_num": 6, "growth_den": 5,
+    "metrics": ["pool", "top5", "mrr", "tie_end_200", "first", "two", "citation_errors", "rename_consistency", "fallback"],
+    "targets": {"pool": 0.85, "top5": 0.8, "mrr": 0.6, "two": 0.8, "citation_errors": 0, "rename_consistency": 1, "fallback": 1},
+    "aggregation": "family macro over pairs, equal variants, misses zero. Rank is semantic group end for proposed supported spans; unsupported spans never pass semantic retrieval",
+    "sensitivity": "paired family differences vs R11 and leave-one-family-out range, no selection"
+  },
+  "dynamic": {
+    "scope": "single synchronous drain obligation with explicit port roles, verified reset epoch and ID",
+    "cases": "at least 64 simulated traces; violations, legal returns, same-edge completion, permission, cancellation, unknowns and ambiguity",
+    "targets": {"true_promotion": 0.8, "false_promotion": 0, "citation_errors": 0},
+    "truth": "scenario defined before sampling; executable synthetic bench dump, no handwritten VCD in scored set"
+  },
+  "rules": ["freeze method before creating challenge inputs", "only public packets for localization", "label join after prediction freeze", "no refit on challenge", "never substitute for original gates or independent human review"]
+}
