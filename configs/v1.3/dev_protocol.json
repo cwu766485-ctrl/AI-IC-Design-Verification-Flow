@@ -1,0 +1,12 @@
+{
+ "pin":"0a89767f29ac838c068143b5e88675d851705e3b",
+ "scope":"192 legacy_template development packets only, no model or private data",
+ "P0":"immutable R11 including zero scores; per-packet floor(6/5) count and distinct lines",
+ "arms":{"C0":"P0","C1":"old S","C2":"S new admission","M1":"S+E(T0) old","M2":"S+E(T0) new","C3":"S+E(T1) old","C4":"S+E(T1) new","null":"T1 computed, old localize"},
+ "slice":"strong then wait and event then weak; max 24, shared 20 depth 1200 nodes 6000 edges. Same walk for T0 and T1. E requires an observed backward proof",
+ "admission":"direct control or consumed register, intersection, backward distance, original priority; atomic ties",
+ "ranking":"old priority, group end, unsupported pool tail; physical separately",
+ "E5":[200,12000,16000],"fallback":"R11 for waveform or ambiguous binding",
+ "direction":"both matched renamed two-packet gains positive and plain retained with valid budgets and fallbacks",
+ "freeze":"SHA256 on ordered and reverse independent public predictions, time and RSS separate"
+}
