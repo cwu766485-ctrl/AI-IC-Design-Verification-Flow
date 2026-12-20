@@ -1,0 +1,55 @@
+{
+  "schema": "v13-advantage-plan-only",
+  "plan_only": true,
+  "launch_available": false,
+  "sessions_authorized": 0,
+  "approved_tokens": 0,
+  "actual_sessions": 0,
+  "heldout_opened": 0,
+  "status": "NOT_RUN",
+  "actual_cost_currency": "UNKNOWN",
+  "advantage_demonstrated": false,
+  "source": "docs/v1.2/research-task.md, sections 9 and 10",
+  "arms": {
+    "A": "Native Codex interface without AICFlow skills or evidence collector",
+    "D": "Same Codex with frozen AICFlow hardware evidence"
+  },
+  "model": "gpt-6.2-sol",
+  "effort": "medium",
+  "per_arm_limits": {
+    "total_tokens": 500000,
+    "tool_calls": 50,
+    "simulation_count": 2,
+    "end_to_end_wall_seconds": 600
+  },
+  "pair_minimum_reduction_percent": {
+    "input_tokens": 20,
+    "uncached_input_tokens": 25,
+    "tool_calls": 0,
+    "end_to_end_wall_seconds": 0
+  },
+  "stage_minimum_reduction_percent": {
+    "input_tokens": 40,
+    "uncached_input_tokens": 25,
+    "tool_calls": 30,
+    "end_to_end_wall_seconds": 20
+  },
+  "repair": "No decline in budget-qualified verified repair rate. Require a verified repair.",
+  "development": {
+    "stage": "25.2",
+    "pairs": 3,
+    "requires": "Offline gates, fresh preflight and completed 25.1 C/D"
+  },
+  "heldout": {
+    "stage": "26.1",
+    "pairs": 9,
+    "requires": "Completed 25.1\u201325.6 and independent approval"
+  },
+  "conditions": [
+    "Freeze method, packet, prompt, model, budgets and regression before a separate new grant.",
+    "Use independent clean sessions and caches. Stop after any failed pair. Never retry.",
+    "Require trusted provider usage, reproduction, patch binding, precise citations, independent regression and review.",
+    "Report each stage separately using all attempts and ratios of sums. Missing data cannot pass.",
+    "Synthetic gates and historical runs never qualify a real A/D comparison."
+  ]
+}

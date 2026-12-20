@@ -11,9 +11,9 @@ def one(n):
     start=time.monotonic()
     root=Path('/packets')/n
     d=HardwareDebug(root,read(root/'config.json'))
-    if sys.argv[1]=='4':
+    if sys.argv[1] in ('4', '5'):
         from tools.v13.independent import compare
-        data=compare(d)
+        data=compare(d, contrast=sys.argv[1]=='5')
     else:
         data=run(d,sys.argv[1]=='3',sys.argv[1]!='1')
     out=Path('/output')/(n+'.json')
