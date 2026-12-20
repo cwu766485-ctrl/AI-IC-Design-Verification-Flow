@@ -1,0 +1,15 @@
+{
+  "version": "1.2",
+  "baseline_commit": "4538f22c2eaea4d6b036df02f073431697641cd4",
+  "baseline_policy": "R12/E5",
+  "baseline_freeze_sha256": "831a32c44d7ebc097e6f63c7f70b9c88c890ca90bcca9beb9ee76ebd85e83895",
+  "catalog_sha256": "0a629076861c50e69c39bd306fa343f5718c4049b197b064e096068289b45d9a",
+  "annotations_sha256": "844c4b351abfc81ffdf2dcb219d13e3469a6b3d278ff31fe084ce245d6ae5dc7",
+  "designs_sha256": "7c718f2349e0d50a0dc531df18272d4878decc491dfd0bcccc3bdca4b1a1f2e7",
+  "development_tasks": 6,
+  "model_sessions_authorized": 0,
+  "pool": {"max_seeds": 24, "original_depth": 20, "original_nodes": 1200, "original_edges": 6000, "extra_hops": 2, "extra_edge_instances": 6000, "max_ratio_numerator": 120, "max_ratio_denominator": 100, "formal": "P1", "classes": ["port", "control", "latched", "address"]},
+  "static": {"formal": "bidirectional", "comparisons": ["off", "backward", "bidirectional"], "top_limit": 200, "challenge_rank": 20, "max_depth": 20, "max_edges": 6000, "max_nodes": 1200, "evidence_mode": "E5", "diagnostic_source_budget": 12000},
+  "gates": {"pool_macro_recall": 0.85, "pool_no_task_regression": true, "identity_retention": 1.0, "citation_errors": 0, "static_group_end": 200, "static_first_two_exact_hit": true, "valid_waveform_order_unchanged": true},
+  "holdout": "sealed", "formal_six_task_evaluation": "phase23"
+}
