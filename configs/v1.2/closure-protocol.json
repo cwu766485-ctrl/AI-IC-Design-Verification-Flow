@@ -1,0 +1,14 @@
+{
+  "schema": "phase23-v12",
+  "origin": "75fe254",
+  "p1_freeze": "6377431e22d06f824d96c0fc8c93ac3c5ddf569fa002dcb8e87c946d21385203",
+  "contract_corpus_sha256": "a44cbe5c13534ad25f3e6b72cda9810f07332938939e27d6655e2ea0c55e1470",
+  "formal": "P1/R13/E5",
+  "fallback": "R11 plus frozen P1 tail",
+  "dynamic": "structured positive unconditional contract and existing sampled witness; stable whole-group promotion up to 5",
+  "static": "prior frozen bidirectional strategy only with explicit resolved waiting contract and unavailable dynamic observation",
+  "comparisons": ["B0","B1","B2","B3","B4","main","E1","original_projection","backward","without_port","without_control","without_latched","without_address","fanout"],
+  "gates": {"pool_recall":0.85,"top5":0.8,"mrr":0.6,"retention_top1":5,"retention_mrr":0.83,"static_group_end":200,"two_packet_hits":6},
+  "sessions_authorized": 0,
+  "heldout_access": false
+}
