@@ -11,7 +11,11 @@ def one(n):
     start=time.monotonic()
     root=Path('/packets')/n
     d=HardwareDebug(root,read(root/'config.json'))
-    data=run(d,sys.argv[1]=='3',sys.argv[1]!='1')
+    if sys.argv[1]=='4':
+        from tools.v13.independent import compare
+        data=compare(d)
+    else:
+        data=run(d,sys.argv[1]=='3',sys.argv[1]!='1')
     out=Path('/output')/(n+'.json')
     write(out,data)
     return n,digest(out),time.monotonic()-start,resource.getrusage(resource.RUSAGE_SELF).ru_maxrss

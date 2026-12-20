@@ -6,6 +6,8 @@ from tools.v12.offline import write
 
 
 def execute(run,stage):
+    if stage not in ('1','2','3','4'):
+        raise ValueError('unknown stage')
     venv, deps = Path(sys.prefix), Path(pyslang.__file__).resolve().parents[1]
     if venv == Path("/usr") or deps == Path("/"):
         raise ValueError("use an isolated Python environment")
@@ -18,7 +20,7 @@ def execute(run,stage):
     allowed = [*HELPERS, Path("runtime"), Path("configs/v1.2/protocol.json")]
     allowed += [Path("tools/v12") / (s + ".py") for s in ("offline", "phase23", "contracts", "witness", "__init__")]
     allowed += [PACKAGE / (s + ".py") for s in WORKER]
-    allowed += [Path('tools/v13')/(s+'.py') for s in ('__init__','model','worker','monitor','structure') if (ROOT/'tools/v13'/(s+'.py')).exists()]
+    allowed += [Path('tools/v13')/(s+'.py') for s in ('__init__','model','worker','monitor','structure','drivers','independent') if (ROOT/'tools/v13'/(s+'.py')).exists()]
     for p in allowed:
         cmd.extend(['--ro-bind',str(ROOT/p),'/code/'+str(p)])
     cmd.extend(['--ro-bind',str(run/'public'),'/packets','--chdir','/code'])

@@ -39,12 +39,14 @@ def admission(graph, proof):
     return (not direct, not bool(proof['forward']),len(proof['backward']),proof['priority'])
 
 
-def rank(debug,base,graph,binding,support,new):
+def rank(debug,base,graph,binding,support,new, *, structural=False):
     observed,request,citation=binding
     pool={key(r):r for r in base}
     covered=lines(base)
     cap,limit=len(base)*6//5,len(covered)*6//5
     def order_key(k):
+        if structural:
+            return support[k]["priority"]
         return admission(graph,support[k]) if new else (support[k]['priority'],k)
     rejected=[]
     pending=sorted((k for k in support if k not in pool),key=lambda k:(order_key(k),k))

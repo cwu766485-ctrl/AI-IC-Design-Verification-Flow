@@ -1,0 +1,10 @@
+{
+  "scope": "offline opt-in stage 4, R3 is development only",
+  "root": "unique synchronous timeout output; no waveform, no identifier scoring",
+  "traversal": {"depth":20,"nodes":1200,"edges":6000},
+  "priority": "fixed before possible, shortest write/port distance, write before guard; old-only last; atomic ties",
+  "matched": "same priorities restricted to legacy support S",
+  "full": "S union independent writes; frozen P0 with both 6/5 caps",
+  "verification": "compare ordered independent spans under paired rename; count novel spans outside S and P0, admitted, cited in two E5 replies; report losses",
+  "fresh": "new synthetic constant and guard writes with paired identifiers and actual mutant/fixed execution; no re-tuning"
+}
