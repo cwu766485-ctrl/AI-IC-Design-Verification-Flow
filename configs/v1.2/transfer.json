@@ -14,6 +14,9 @@
     "metrics": ["pool", "top5", "mrr", "tie_end_200", "first", "two", "citation_errors", "rename_consistency", "fallback"],
     "targets": {"pool": 0.85, "top5": 0.8, "mrr": 0.6, "two": 0.8, "citation_errors": 0, "rename_consistency": 1, "fallback": 1},
     "aggregation": "family macro over pairs, equal variants, misses zero. Rank is semantic group end for proposed supported spans; unsupported spans never pass semantic retrieval",
+    "rename_consistency": "per-pair agreement in pool inclusion, supported target group end (including absent), and actual first-two delivery. Full list equality reported separately.",
+    "stress": "224, 320, 512 telemetry branches; separate capacity diagnostics only",
+    "rank_handling": "use original physical ranks for controls. Use last rank of supported group for proposed, unsupported target tied at end of pool. Also report physical ranks.",
     "sensitivity": "paired family differences vs R11 and leave-one-family-out range, no selection"
   },
   "dynamic": {
