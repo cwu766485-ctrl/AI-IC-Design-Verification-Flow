@@ -1,0 +1,18 @@
+{
+  "initial": {
+    "tests": 725,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "sha256": "e04c627fc728006964d52f52d35bb986a8cda1e9eaf80175fe1cdeff01841a61"
+  },
+  "final": {
+    "tests": 725,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "sha256": "3fe3cfdf8569099f1fd15edda00238398c21d378b8577e0d8c9f65ecfede4ca2"
+  },
+  "initial_failure": "The fallback test omitted the family field. Added the fixture metadata and reran the entire suite without changing predictions.",
+  "previous_full_replay": "198/198 old development and stress packets matched the preceding three arms, including spans and E5 replies."
+}

@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.3 离线实验收口 · 2026-12-20
+
+[收口报告](docs/v1.3/closure/REPORT_CN.md) · [指定信号的静态排查和复跑](docs/v1.3/closure/reproduce.md) · [历史实验](docs/v1.3/README.md)
+
+725 项回归通过。新结构匿名样本前两包交付 8/32，与上轮方法相同。跨项目泛化未通过验证，原生 Codex 同预算对照未运行。保留默认定位器，新增方法仅供显式调用。
+
 ## AICFlow V1.1 工程收口 · 2026-12-20
 
 [Phase 17–18 最终验收](docs/v1.1/phase17-18-acceptance.md) · [脱敏回执复核](docs/v1.1/phase18-verdict.json) · [复现实验规程](docs/v1.1/phase17-final-protocol.md)

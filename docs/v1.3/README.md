@@ -1,5 +1,7 @@
 # V1.3 离线研究记录
 
+[最终收口结论](closure/REPORT_CN.md) · [只读排查和复核](closure/reproduce.md) · [完整配对结果](closure/results.json)
+
 **未通过新集验收。** 默认定位器不变。推荐按以下顺序复核。
 
 1. [旧集选种与接纳消融](r1/REPORT_CN.md) · 48 项漏项找回 0。
