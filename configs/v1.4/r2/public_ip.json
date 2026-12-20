@@ -1,0 +1,29 @@
+{
+  "schema": "r2-local-open-rtl-1",
+  "source": "https://github.com/pulp-platform/FlooNoC.git",
+  "commit": "8a67b860490b3b6b82289c281f5324b287572c8a",
+  "license": "SHL-0.51",
+  "license_sha256": "6527a46225891b976fa94f634f6ee0cd22e1c7129d6f11c5c98c997627625fc7",
+  "selection": "One upstream lineage. Two deprecated virtual-channel utilities requiring only a positive index-width function and register macro. No post-score exclusion or resampling.",
+  "independent_sources": 1,
+  "seed": 140214,
+  "random_scenarios": 16,
+  "cycles": 8,
+  "directed": "reset and idle, then consume or request each lane, plus mixed round-robin or valid refill sequencing",
+  "schedule": "4 channels, pre-edge samples every ten ticks, a reset edge per independent scenario. Reference outputs computed by independent state transitions. Collect first observed mismatch bits only.",
+  "adaptations": "Pin width for 4 lanes, credit depth 2, replace positive index-width utility with clog2, expand FF to asynchronous active-low reset. Strip non-license comments identically. Check both adapted clean renderings against independent transactions before accepting any evidence.",
+  "scope": "Offline upstream-derived modules with single-site artificial mutations. No historical bugs or full subsystem claims.",
+  "variants": ["plain", "renamed"],
+  "modules": {
+    "arbiter": {
+      "path": "hw/deprecated/vc_router_util/floo_rr_arbiter.sv",
+      "sha256": "2a9e95f19555995b849d7bf3ae388782535793673356fb2332bdb2aa258b5592",
+      "sites": [[40,"<<",">>"],[41,"*2-1-:","*2-2-:"],[44," & "," | "],[47," - "," + "],[49,"<<",">>"],[50,"*2-1-:","*2-2-:"],[62," & "," | "],[72," - 1;"," - 2;"]]
+    },
+    "credit": {
+      "path": "hw/deprecated/vc_router_util/floo_credit_counter.sv",
+      "sha256": "7b3509e13baa2c77935fb3352772d9cc19f308bf2bd8b6b6b594aaed66cc07f7",
+      "sites": [[43," == "," != "],[44," == "," != "],[47,"_q[vc];","_q[vc] & 0;"],[48," && "," || "],[49," + 1;"," + 0;"],[50," && "," || "],[51," - 1;"," - 0;"],[59," = |"," = &"]]
+    }
+  }
+}

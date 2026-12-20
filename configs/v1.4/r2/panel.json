@@ -1,0 +1,15 @@
+{
+  "schema": "independent-cores-1",
+  "seed": "aicflow-offline-r2-opaque-1209",
+  "order": ["crossing","balance","directory","rotate","escape","decimal","median","divider"],
+  "sites_per_family": 6,
+  "variants": ["plain","renamed"],
+  "scope": "eight independent synthetic DUTs, not eight independent real repositories",
+  "domain": ["control","arithmetic","storage","datapath","protocol","decimal arithmetic","hierarchy","timing"],
+  "schedule": "same legal scenarios and reference outputs at all sites in a family, restart at each scenario",
+  "clock": "1 ns units, rising edge every 10 ticks, sample before edge, final endpoint judged",
+  "selection": "no post hoc filtering, no replacement, no fitting",
+  "mutation": "one token or expression on one physical line at each site",
+  "unresolved": "record undetected and invalid cases and keep scheduled denominators",
+  "similarity": {"syntax_n": 9, "jaccard_ceiling": 0.70}
+}

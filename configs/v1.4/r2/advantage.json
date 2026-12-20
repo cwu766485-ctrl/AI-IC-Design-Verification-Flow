@@ -1,0 +1,19 @@
+{
+  "schema": "v14-r2-synthetic-cost-stress-1",
+  "historical_plan_sha256": "4910e3fccc45d1250b72fa4c6f181e34ea877486805999ae80b32725c4eb4374",
+  "scope": "arithmetic stress fixtures only",
+  "status": "NOT_RUN",
+  "sessions_authorized": 0,
+  "launch_available": false,
+  "arms": {
+    "A": "native interface",
+    "T": "same evidence tools as D, manual selection only",
+    "D": "tools with automatic evidence selection and charged fallback"
+  },
+  "order_by_synthetic_project": ["ATD", "TDA", "DAT", "DTA", "TAD", "ADT"],
+  "phases": ["preprocess", "attempt", "fallback"],
+  "fields": ["input_tokens", "cached_input_tokens", "output_tokens", "tool_calls", "simulation_count", "end_to_end_wall_seconds"],
+  "accounting": "disjoint elapsed intervals, cache is a subset of input, failures and overruns charged in full",
+  "diagnostics": ["A to D", "A to T", "T to D"],
+  "stricter_screen": "Report any project missing full savings thresholds and any missing or failed arm. Never certify universal advantage."
+}

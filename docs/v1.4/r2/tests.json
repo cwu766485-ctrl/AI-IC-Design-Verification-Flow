@@ -1,0 +1,38 @@
+{
+  "command": "python -B -m pytest -q tests",
+  "counts": {
+    "errors": 0,
+    "failures": 0,
+    "new": 72,
+    "skipped": 0,
+    "tests": 895
+  },
+  "double_export_equal": true,
+  "elapsed_seconds": 47.555,
+  "historical_r1_files_checked": 27,
+  "historical_r1_manifest": "a32906123fbb844fc2310f3744c7360f0f95ab282cac54352b15b424ae3e00e9",
+  "independent_metrics_equal": true,
+  "independent_recheck_sha256": "e61ceffb750b005956134a5e8946dd2862cffabc0661f52a582577191e5b383a",
+  "model_comparisons": 0,
+  "private_junit_sha256": "565debefee4368906d57d7ea441e054d4400d04dac6b0ddbee3ddf5adf41e168",
+  "script_sha256": {
+    "tests/test_r2_advantage.py": "f96dea23e82265bd10896acd42c63ed976b9b96d43bc15ee1482ee4deca4c292",
+    "tests/test_r2_panel.py": "c5d6a2bd0bb67e282a49bced9f2100244bd7b98ed5fcc5f2a3c097b4dcda8f45",
+    "tests/test_r2_public_ip.py": "6411b0e578896b47ba715bcc255427b6f4a9d4ff2e9fe641b568b629b7a867e5",
+    "tests/test_r2_spectrum.py": "42284cdf2f1d953bb9be65bc17ac102ee8a9aaf2e7a7136d4a5da7499282266a",
+    "tools/v14r2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tools/v14r2/advantage.py": "53037ab0394ec0dbe7a7260390ad9b7970851ab2ad9eb47165f83134fb295572",
+    "tools/v14r2/evaluate.py": "b5898e6269befe438258b7f572b4c2de3e8b223b8a19e5b926ef9f0d20b5b6af",
+    "tools/v14r2/freeze.py": "5df825dd4f61025c2dd285612faf88ae3cd09101a149106906e0dd6f1fae1677",
+    "tools/v14r2/isolation.py": "36d0d1ebe15ea48ba05381363b9ceec17715068e5b05d7d207b21327bc618bb9",
+    "tools/v14r2/panel.py": "f33c4be3e7a264f2c99f7bb1b10ee0ca3d13d53251f695f2c9c1a75e84b78ae9",
+    "tools/v14r2/panel_designs.py": "c52c30449e912a49bcde816e15866d51746fd6e0bb5d8666a9697707a0b0f877",
+    "tools/v14r2/public_ip.py": "cac076bb0d144351a096ab549cda3779dc851492ed49bd924a4809e7e660fa90",
+    "tools/v14r2/run.py": "d9151aa6ba7087937d670962e188a819234026bfeca6da3e60d802bb4be669cd",
+    "tools/v14r2/spectrum.py": "a87fa9c741204adeb09ba5773633f1121adc6414685053656c70ba7c7a2cfab4",
+    "tools/v14r2/witness.py": "a94b84f7085b289b4a77485a0f623ff9c9f26b668305421bacfbdd5434755ac9",
+    "tools/v14r2/witness_check.py": "0906e8cd136283c962ad62839ff17e4b2e8577fc582dd64f1e93b4be01173e88",
+    "tools/v14r2/worker.py": "121fd99f58079a0598ffe17ff3ba33496bd2fe821a1df7f0e0d100cf30f3cd0c"
+  },
+  "sealed_trials": 0
+}
