@@ -1,0 +1,21 @@
+{
+  "test_commit": "9ab405b559024a7d3bc2d10862e0a10d8f50240c",
+  "regression": {
+    "tests": 604,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "test_xml_sha256": "c8a38560f1c49981ff748d28ff8cd62987afea46cb0f48b56e60303ded502b15",
+  "old_gates_sha256": "4aff33dc638c3e2bba5de0e632823960e86baa35b4ae35c141090910ad0556ab",
+  "sha256": {
+    "REPORT_CN.md": "bbcd9fc66eca1cbab37d875e20e1eb47884ac7b28b0a88e0ac632637d4443099",
+    "families.csv": "ab1c4c2045bc6024d5c641e63be8d7773b7f2c16b604d14ec8161f648a3bea51",
+    "frontier.json": "5965873af963c351940a6a1fd921b5ebe783961f8b15f947010616926b854e1e",
+    "predictions.json": "bf67b384588f4613d3e843fb7eb76d3e697189ab2d0b17100bff85919bcd90fe",
+    "reproduce.md": "7f79ac32890ddd2adb8b121b8ce351a28bfd177f1f7b58c2fdf31239a32f5e03",
+    "stress.csv": "40c43aa5cc1c0292b13569a7968dc20b4cacf5f0149e16fbf08faaaa58f3ddbc",
+    "summary.json": "094fbee4a863705a2a06ec30e8ee1bf9957e2e377a922a1939fd4ed3722aa09e",
+    "traces.csv": "d555ee3bf886470c15c54c9eb452e649cb8e49c8010945e925a39b3f0078289b"
+  }
+}

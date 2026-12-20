@@ -1,0 +1,10 @@
+branches,arm,pool,count,top5,mrr,physical,physical_top5,physical_mrr,top200,group_end,tie_end_200,first,two,third,citation_errors,checks,fallback
+224,r11,True,454,False,0.0022026431718061676,454,False,0.0022026431718061676,False,0,False,False,False,False,0,167,
+224,p1_r13,True,454,False,0.0022026431718061676,454,False,0.0022026431718061676,False,0,False,False,False,False,0,167,
+224,transfer,True,454,True,0.5,2,True,0.5,True,2,True,True,True,False,0,165,True
+320,r11,True,646,False,0.0015479876160990713,646,False,0.0015479876160990713,False,0,False,False,False,False,0,162,
+320,p1_r13,True,646,False,0.0015479876160990713,646,False,0.0015479876160990713,False,0,False,False,False,False,0,162,
+320,transfer,True,646,True,0.5,2,True,0.5,True,2,True,True,True,False,0,160,True
+512,r11,True,1030,False,0.000970873786407767,1030,False,0.000970873786407767,False,0,False,False,False,False,0,158,
+512,p1_r13,True,1030,False,0.000970873786407767,1030,False,0.000970873786407767,False,0,False,False,False,False,0,158,
+512,transfer,True,1030,True,0.5,2,True,0.5,True,2,True,True,True,False,0,156,True
