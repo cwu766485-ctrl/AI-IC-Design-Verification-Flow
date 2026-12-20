@@ -1,0 +1,12 @@
+{
+  "version": "v1.3-close-1",
+  "base": "56ac50db5f6b6534e764fef7eaba7e52a5e101e9",
+  "stage": "5",
+  "comparison": "full vs contrast on identical E union S; retain P0, count and line 6/5 limits, shared traversal and atomic ties. E5 actual first two replies only.",
+  "hypothesis": "A unique RHS operator-tree exception among at least three identical peer writes to disjoint equal-width lanes of the same elaborated signal is a review hint. Restrict to reachable, unguarded combinational writes, no dynamic selectors. Never infer a fault or an execution event.",
+  "exclusions": "No name, file, line, literal value, task, family, mutation, correction, or test outcome features. No threshold search. Retain all fallbacks and failures.",
+  "development": {"fresh": [8,12], "stress": [200,500,1000]},
+  "panel": {"families": 8, "sites_per_family": 4, "variants": ["plain","renamed"], "attempts": 1},
+  "decision": "Require challenge.json thresholds separately on both main sets, every naming stratum, no paired delivery losses, equal pre-merge structural ordering and no citation or budget failures. A synthetic pass never establishes agent advantage.",
+  "agent": {"sessions_authorized":0,"heldout_allowed":false,"default_change":false}
+}
