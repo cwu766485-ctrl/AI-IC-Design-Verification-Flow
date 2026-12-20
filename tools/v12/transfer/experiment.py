@@ -79,7 +79,7 @@ def prepare(run, jobs):
                                 "truth": digest(run / "oracle/truth.json")})
 
 
-def isolation(run, jobs):
+def isolation(run, jobs, *, diagnostic=False):
     """Mount only Python sources for the worker and the sealed public packets."""
     import pyslang
 
@@ -100,9 +100,20 @@ def isolation(run, jobs):
     allowed = [*HELPERS, Path("runtime"), Path("configs/v1.2/protocol.json")]
     allowed += [Path("tools/v12") / (s + ".py") for s in ("offline", "phase23", "contracts", "witness", "__init__")]
     allowed += [PACKAGE / (s + ".py") for s in WORKER]
+    if diagnostic:
+        allowed.append(PACKAGE / "frontier.py")
     for path in allowed:
         cmd.extend(["--ro-bind", str(ROOT / path), str(Path("/code") / path)])
     cmd.extend(["--ro-bind", str(run / "public"), "/packets", "--chdir", "/code"])
+    if diagnostic:
+        out = run / "diagnostic"
+        out.mkdir(mode=0o700)
+        launch = cmd + ["--bind", str(out), "/output", "--", str(venv / "bin/python"),
+                        "-m", "tools.v12.transfer.frontier"]
+        subprocess.run(launch, check=True, env={"PATH": "/usr/bin", "LANG": "C.UTF-8"})
+        write(out / "freeze.json", {"public": receipt["public"], "frontier": digest(out / "frontier.json"),
+                                    "implementation": digest(ROOT / PACKAGE / "frontier.py")})
+        return
     for stage in ("forward", "reverse"):
         out = run / stage
         out.mkdir(mode=0o700)
@@ -122,8 +133,11 @@ def isolation(run, jobs):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=["prepare", "predict"])
+    parser.add_argument("action", choices=["prepare", "predict", "diagnose"])
     parser.add_argument("run", type=Path)
     parser.add_argument("--jobs", type=int, default=4)
     args = parser.parse_args()
-    (prepare if args.action == "prepare" else isolation)(args.run.resolve(), args.jobs)
+    if args.action == "prepare":
+        prepare(args.run.resolve(), args.jobs)
+    else:
+        isolation(args.run.resolve(), args.jobs, diagnostic=args.action == "diagnose")
