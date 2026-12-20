@@ -81,3 +81,33 @@ def test_static_only_direct_controls():
     base = [row(1), row(2)]
     ranking, _ = rerank(base, {("toy.sv", 2, 2): point(control=False)}, {}, mode="backward")
     assert ranking == base
+
+
+@pytest.mark.parametrize("scenario,with_wave,known,has_wait,expected", [
+    ("permanent_stall", False, False, True, "NO_WAVEFORM"),
+    ("legal_backpressure", False, False, True, "NO_WAVEFORM"),
+    ("request_cancelled", False, False, True, "NO_WAVEFORM"),
+    ("no_progress_record", False, False, True, "NO_WAVEFORM"),
+    ("valid_dynamic_sample", True, True, True, "VALID_WAVEFORM"),
+    ("unknown_dynamic_sample", True, False, True, "NO_VALID_SAMPLE"),
+    ("unmapped_wait", False, False, False, "UNBOUND"),
+])
+def test_public_wait_retrieval_scenarios(monkeypatch, scenario, with_wave, known, has_wait, expected):
+    from runtime.v12 import static_localization as static
+    graph = DependencyGraph()
+    graph.nodes = {s: {"width": 1, "kind": "SIGNAL"} for s in ("top.start", "top.busy", "top.clear")}
+    graph.edge("top.start", "top.clear", "DATA", location=row(1))
+    graph.edge("top.clear", "top.busy", "CONTROL", location=row(2))
+    base = [row(1), row(2)]
+    debug = SimpleNamespace(graph=graph, wave=object() if with_wave else None, seeds=["top.busy"],
+        slicer=SimpleNamespace(value=lambda *args: "1" if known else "x"), observed_failure_time_fs=20,
+        failure=failure(), store=SimpleNamespace(events=[]))
+    monkeypatch.setattr(static, "anchors", lambda _: ([{"signal": "top.busy"}] if has_wait else [],
+                        [{"signal": "top.start"}] if has_wait else [], {"evidence_id": "checker"}))
+    ranked, audit = static.localize(debug, base)
+    assert audit["status"] == expected
+    if expected in {"VALID_WAVEFORM", "UNBOUND"}:
+        assert ranked == base
+    else:
+        assert ranked[0]["start_line"] == 2 and audit["claim"] == "STATIC_HYPOTHESIS"
+        assert ranked[0]["ranking_features"]["traces"]["static"]["uncertain"] is True

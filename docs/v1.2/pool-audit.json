@@ -1,0 +1,156 @@
+{
+  "tasks": {
+    "task01": {
+      "first_loss": {
+        "seed_unreachable": 3,
+        "present_in_pool": 2
+      },
+      "coverage": {
+        "graph": 5,
+        "uncapped_reachable": 2,
+        "reachable": 2,
+        "pool": 2,
+        "positive": 1,
+        "top5": 1,
+        "top200": 1,
+        "first": 1,
+        "two": 1
+      },
+      "denominator": 5,
+      "truncated_seeds": 21,
+      "seeds": 24,
+      "same_count_fanout": true,
+      "fanout_total_lines": 1833,
+      "fanout_increment": 25,
+      "indexed_p0": 1639,
+      "p0_with_instance_provenance": 1639
+    },
+    "task02": {
+      "first_loss": {
+        "present_in_pool": 1
+      },
+      "coverage": {
+        "graph": 1,
+        "uncapped_reachable": 1,
+        "reachable": 1,
+        "pool": 1,
+        "positive": 0,
+        "top5": 0,
+        "top200": 0,
+        "first": 0,
+        "two": 0
+      },
+      "denominator": 1,
+      "truncated_seeds": 17,
+      "seeds": 24,
+      "same_count_fanout": true,
+      "fanout_total_lines": 892,
+      "fanout_increment": 8,
+      "indexed_p0": 830,
+      "p0_with_instance_provenance": 830
+    },
+    "task03": {
+      "first_loss": {
+        "present_in_pool": 6,
+        "seed_unreachable": 1
+      },
+      "coverage": {
+        "graph": 7,
+        "uncapped_reachable": 6,
+        "reachable": 6,
+        "pool": 6,
+        "positive": 5,
+        "top5": 2,
+        "top200": 4,
+        "first": 2,
+        "two": 3
+      },
+      "denominator": 7,
+      "truncated_seeds": 25,
+      "seeds": 24,
+      "same_count_fanout": true,
+      "fanout_total_lines": 1808,
+      "fanout_increment": 25,
+      "indexed_p0": 1561,
+      "p0_with_instance_provenance": 1561
+    },
+    "task04": {
+      "first_loss": {
+        "present_in_pool": 2,
+        "dependency_graph": 2
+      },
+      "coverage": {
+        "graph": 2,
+        "uncapped_reachable": 2,
+        "reachable": 2,
+        "pool": 2,
+        "positive": 1,
+        "top5": 1,
+        "top200": 2,
+        "first": 1,
+        "two": 2
+      },
+      "denominator": 4,
+      "truncated_seeds": 0,
+      "seeds": 24,
+      "same_count_fanout": true,
+      "fanout_total_lines": 135,
+      "fanout_increment": 0,
+      "indexed_p0": 133,
+      "p0_with_instance_provenance": 133
+    },
+    "task05": {
+      "first_loss": {
+        "present_in_pool": 1
+      },
+      "coverage": {
+        "graph": 1,
+        "uncapped_reachable": 1,
+        "reachable": 1,
+        "pool": 1,
+        "positive": 1,
+        "top5": 1,
+        "top200": 1,
+        "first": 1,
+        "two": 1
+      },
+      "denominator": 1,
+      "truncated_seeds": 0,
+      "seeds": 6,
+      "same_count_fanout": true,
+      "fanout_total_lines": 33,
+      "fanout_increment": 0,
+      "indexed_p0": 33,
+      "p0_with_instance_provenance": 33
+    },
+    "task06": {
+      "first_loss": {
+        "present_in_pool": 5
+      },
+      "coverage": {
+        "graph": 5,
+        "uncapped_reachable": 5,
+        "reachable": 5,
+        "pool": 5,
+        "positive": 2,
+        "top5": 1,
+        "top200": 1,
+        "first": 1,
+        "two": 1
+      },
+      "denominator": 5,
+      "truncated_seeds": 44,
+      "seeds": 24,
+      "same_count_fanout": true,
+      "fanout_total_lines": 3410,
+      "fanout_increment": 14,
+      "indexed_p0": 2967,
+      "p0_with_instance_provenance": 2967
+    }
+  },
+  "first_loss": {
+    "seed_unreachable": 4,
+    "present_in_pool": 17,
+    "dependency_graph": 2
+  }
+}

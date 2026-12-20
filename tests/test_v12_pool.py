@@ -97,3 +97,30 @@ def test_invalid_source_rejected():
     raw = {"hop": 1, "possible": True, "seeds": {0}, "proofs": [{"edge": {"family": "control", "source": "x", "target": "y", "kind": "CONTROL"}}]}
     pool, audit = extend(base, {("toy.sv", 8, 8): raw}, files={"toy.sv": 7})
     assert pool == base and audit["rejected"]["invalid_source"] == 1
+
+
+def test_source_file_traversal_order(tmp_path):
+    (tmp_path / "leaf.sv").write_text(RTL[:RTL.index("module top")])
+    (tmp_path / "top.sv").write_text(RTL[RTL.index("module top"):])
+    def recovered(order):
+        config = CompileManifest.from_vcs(tmp_path, ["vcs", *order], "top", rtl_files=order)
+        driver, comp, report = compile_rtl(tmp_path, config)
+        assert report["errors"] == 0
+        graph = RecoveryBuilder(driver.sourceManager, tmp_path).build(comp.getRoot())
+        slices = [{"nodes": [{"signal": "top.u.q", "select": None}], "locations": [], "truncated": True}]
+        result, stats = collect(graph, slices, [])
+        return set(result), stats
+    assert recovered(["leaf.sv", "top.sv"]) == recovered(["top.sv", "leaf.sv"])
+
+
+def test_independent_gain_evaluator_synthetic_labels():
+    from tools.v12.pool_evaluate import pool_metrics
+    base = [{**span(1), "score": 1}, {**span(2), "score": 0}]
+    expanded = base + [{**span(3), "score": 0}, {**span(4), "score": 0}]
+    delta = {"admitted": [{"span": ("toy.sv", 3, 3), "proofs": [{"edge": {"family": "control"}}]},
+                          {"span": ("toy.sv", 4, 4), "proofs": [{"edge": {"family": "port"}}, {"edge": {"family": "control"}}]}]}
+    metrics = pool_metrics(base, expanded, delta, {"without_port": [("toy.sv", n, n) for n in (1, 2, 3)]},
+        [{"span": ("toy.sv", n, n)} for n in (3, 4, 5)], [("toy.sv", 6, 6)], [span(n) for n in (1, 3, 4, 5)])
+    assert metrics["p0_recall"] == .25 and metrics["p1_recall"] == .75
+    assert metrics["exclusive_by_class"] == {"control": 1} and metrics["shared"] == 1
+    assert metrics["recovered_per_100_new_lines"] == 100 and metrics["budget_lost_labels"] == 1
