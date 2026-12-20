@@ -11,6 +11,8 @@ from runtime.phase16 import digest, read
 from tools.v12.offline import write
 
 METHOD = "9f8be54fa950ff7ffb85ade8463a4064140cc3e8"
+# The seed and receipts use the original ID. Verify identical source against the public history.
+PUBLIC_METHOD = "d7e505e6971a722fb12133c831c1d44ae7340129"
 ROOT = Path(__file__).resolve().parents[3]
 PROTOCOL = ROOT / "configs/v1.2/transfer.json"
 PACKAGE = Path("tools/v12/transfer")
@@ -25,7 +27,7 @@ FROZEN = [*WORKER, "packets", "challenge", "simulate", "stress", "traces"]
 def check_code():
     pinned = [*map(str, HELPERS), "runtime", "configs/v1.2", *[str(PACKAGE / (n + ".py")) for n in FROZEN]]
     pinned.extend("tools/v12/" + f + ".py" for f in ("offline", "phase23", "contracts", "witness", "__init__"))
-    subprocess.run(["git", "diff", "--exit-code", "--quiet", METHOD, "--", *pinned], cwd=ROOT, check=True)
+    subprocess.run(["git", "diff", "--exit-code", "--quiet", PUBLIC_METHOD, "--", *pinned], cwd=ROOT, check=True)
     if subprocess.check_output(["git", "ls-files", "--others", "--exclude-standard", "--", "runtime"],
                                cwd=ROOT).strip():
         raise ValueError("unexpected runtime source")
