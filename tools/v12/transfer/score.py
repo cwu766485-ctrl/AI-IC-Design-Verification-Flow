@@ -19,6 +19,7 @@ def require(condition, message):
 
 
 def validated(run):
+    run = run.resolve()
     check_code()
     inputs = read(run / "inputs.json")
     receipt = read(run / "predictions.json")
