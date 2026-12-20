@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["family", "source", "scope", "modality", "trigger", "obligation", "boundary", "exceptions", "parse_status", "binding_status", "witness_status", "promote"],
+  "properties": {
+    "family": {"enum": ["command", "drain", "startup", "transport", "residency"]},
+    "source": {"type":"object", "required":["document_id","start_line","end_line","sha256"]},
+    "scope": {"type":"object", "required":["interface","instance","clock"]},
+    "modality": {"enum":["MUST","MUST_NOT","MAY","NOT_REQUIRED","UNKNOWN"]},
+    "parse_status": {"enum":["RESOLVED","UNKNOWN","CONFLICT"]},
+    "exceptions": {"type":"array","items":{"type":"string"}},
+    "promote": {"type":"boolean"}
+  }
+}
