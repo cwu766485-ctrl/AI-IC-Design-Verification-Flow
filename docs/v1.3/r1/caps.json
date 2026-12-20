@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "fits_if_first": 42,
+    "hit": 48,
+    "missing_support": 6
+  },
+  "diagnostic_only": true,
+  "optimistic_pool_ceiling_of_96": 90
+}

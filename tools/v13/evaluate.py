@@ -1,7 +1,7 @@
 """Trusted side only. Publish counts, never source coordinates."""
 from pathlib import Path
 from statistics import mean
-from collections import defaultdict
+from collections import Counter,defaultdict
 import csv, sys
 from runtime.phase16 import digest,read
 from tools.v12.transfer.score import static,require
@@ -63,13 +63,22 @@ def evaluate(root,out,old=None):
                      all_arm_seconds=perf[n][0],worker_peak_kib=perf[n][1])
             rows[a]=z
             groups[l['set'],l['variant'],a].append(z)
-        for x,y in [('C1','C2'),('M1','C3'),('M2','C4'),('C3','C4'),('C1','C4')]:
+        for x,y in [('C1','C2'),('C1','C3'),('C2','C4'),('post','C4'),('M1','C3'),('M2','C4'),('C3','C4'),('C1','C4')]:
             for m in ('pool','two','top5'):
                 for family in ('ALL',l['family']):
                     pairs[l['set'],l['variant'],family,x,y,m].append((rows[x][m],rows[y][m]))
     out.mkdir(exist_ok=True,parents=True)
     table(out/'ablation.csv',[dict(dataset=s,variant=v,arm=a,n=len(g),**{k:round(mean(z[k] for z in g),6) for k in g[0] if k!='fallback'}) for (s,v,a),g in sorted(groups.items())])
     table(out/'paired.csv',[dict(dataset=s,variant=v,family=f,before=x,after=y,metric=m,both=g.count((1,1)),lost=g.count((1,0)),gain=g.count((0,1)),neither=g.count((0,0))) for (s,v,f,x,y,m),g in sorted(pairs.items())])
+    omitted=[]
+    for (s,v,f,x,y,m),g in sorted(pairs.items()):
+        if f=='ALL':
+            continue
+        counts=Counter(pairs[s,v,'ALL',x,y,m])-Counter(g)
+        if counts:
+            omitted.append(dict(dataset=s,variant=v,excluded=f,before=x,after=y,metric=m,
+                                both=counts[1,1],lost=counts[1,0],gain=counts[0,1],neither=counts[0,0]))
+    table(out/'leave-one-out.csv',omitted)
     if misses:
         table(out/'missing.csv',misses)
 

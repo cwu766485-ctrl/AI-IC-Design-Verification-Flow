@@ -1,0 +1,24 @@
+{
+  "baseline": {
+    "tests": 604,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "sha256": "17122079c58f857099705915a889fb380b2f30a38506391e9525d57ef141f07f"
+  },
+  "initial_regression": {
+    "tests": 625,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "sha256": "0770cea4332edff1d4b528e68594645642ff7dd2a4e1961cabd5f8e1870139ce"
+  },
+  "final_regression": {
+    "tests": 625,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "sha256": "8b47084a90a49ceb9e969553583cfcddccd29067f3df6705b3962282f9d1af17"
+  },
+  "initial_failure": "A mock wave lacked waveform config; replaced with a real synthetic VCD fixture."
+}
