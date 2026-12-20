@@ -1,0 +1,8 @@
+{
+ "dataset":"8 new synthetic structures, 12 mutation sites per structure, plain and bijective rename per site. Separate stress by telemetry fan-in, minimum 200, 500, 1000 P0 spans.",
+ "checks":"Alternating bounded loop and deadline, actual Icarus mutant ERROR at declared line and corrected EXIT. Never replace failures.",
+ "method":"C4 unchanged from R2 plus strict executed checker protocol. Compare shared post. No threshold tuning.",
+ "gates":{"pool":0.9,"two":0.8,"top5":0.8,"mrr":0.6,"absolute_pool_gap":0.05},
+ "decision":"each naming stratum must pass, stress reported separately; no real design claims",
+ "budget":"unchanged dev_protocol.json"
+}
