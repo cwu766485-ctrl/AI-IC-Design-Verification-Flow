@@ -77,3 +77,14 @@
 | `final-tests.xml` | `a145f20bfb639433bfcdb3f3e5762c8a0e30fd737f344c7129a6057190a47fbd` |
 | `verdict-final/gates.json` | `4aff33dc638c3e2bba5de0e632823960e86baa35b4ae35c141090910ad0556ab` |
 | `verdict-final/plan-only.json` | `b23e53c1bcd39020b096b0079b9a61409938192bfebf464af3cdfedf95a4ceab` |
+
+### 收口反馈包
+
+仓库外文件 `AICFlow_V12_Offline_Feedback.zip`。
+
+- 包含 30 项白名单文件，46,269 字节，解压及 CRC 与逐文件内容检查全部通过；私有路径与凭证格式检查通过。
+- 包内容版本 `6457023d41231ea6e8524a7466847edf73be17fc`。
+- ZIP SHA-256 `a294e786d972d79a179addbe5b11368ee73b79d4cd73f338e8ff2ad2a74d2494`。
+- 本机生成及验包回执 `RUN/feedback-verification.json`。
+
+至此本轮离线任务收口，保留 G20–G23 的有效失败，未开启 R14，未启动真实 Agent 或访问保留题，未推送及打标签。
