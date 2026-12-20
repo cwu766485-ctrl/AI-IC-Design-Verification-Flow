@@ -88,3 +88,11 @@
 - 本机生成及验包回执 `RUN/feedback-verification.json`。
 
 至此本轮离线任务收口，保留 G20–G23 的有效失败，未开启 R14，未启动真实 Agent 或访问保留题，未推送及打标签。
+
+## 2026-12-20 · 补充收敛检查
+
+预登记 `c84880c`，方法和数据生成器 `9f8be54`，隔离预测 `4c2c2d1`，评价 `428f9fa`，补充诊断 `4164d63`，最终测试代码 `9ab405b`。本轮只新增合成研究，正式六题已消费回执只读检验，九题未打开。未新增真实会话、模型训练、私有 DUT 仿真或正式算法版本。
+
+本机留存目录 `${TRANSFER_ROOT}` 权限 0700。其下 `trial` 包含公开包、仿真真值、正反序预测、评分和归因。使用 `export RUN=${TRANSFER_ROOT}/trial`、`export PATH=${TRANSFER_ROOT}/oss/bin:$PATH`，以及 `export PYTHONPATH=${PY_DEPS}`。本机 Icarus 已验证可编译及运行。详情见 [补充报告](transfer/REPORT_CN.md) 和 [只读复核命令](transfer/reproduce.md)。
+
+受限沙箱内 592/593，空环境启动 Bash 时系统改写 PATH 使原环境测试失败。原生环境未改测试复跑 593/593，再加 11 项输入与仿真防护用例，最终 V1.2 本地工作树 604/604，零失败、零错误、零跳过。最终 `final-tests.xml` 的 SHA-256 为 `c8a38560f1c49981ff748d28ff8cd62987afea46cb0f48b56e60303ded502b15`。

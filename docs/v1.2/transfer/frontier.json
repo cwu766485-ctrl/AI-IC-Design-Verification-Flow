@@ -1,0 +1,35 @@
+{
+  "diagnostic_only": true,
+  "dynamic": {
+    "bitmap_checked": 60,
+    "bitmap_matches": 60,
+    "raw_waveforms_verified": 96
+  },
+  "index_sha256": "5910d4699d87f25345aa815c270e7057636df3b7d6732968b372035ff8bd188c",
+  "prediction_sha256": "e2181745d780b7b19577a074867ea800e3db359c4f9fb52247663e8bce638462",
+  "variants": {
+    "plain": {
+      "base_hits": 96,
+      "both_anchors": 96,
+      "extra_candidates": 0,
+      "final_hits": 96,
+      "frontier_or_base_hits": 96,
+      "total": 96,
+      "truncated": 0,
+      "wait_in_original_seeds": 96
+    },
+    "renamed": {
+      "absent_from_index": 6,
+      "base_hits": 48,
+      "both_anchors": 96,
+      "extra_candidates": 106,
+      "final_hits": 48,
+      "frontier_or_base_hits": 90,
+      "lost_to_growth_cap": 42,
+      "misses_at_count_cap": 48,
+      "total": 96,
+      "truncated": 0,
+      "wait_in_original_seeds": 0
+    }
+  }
+}

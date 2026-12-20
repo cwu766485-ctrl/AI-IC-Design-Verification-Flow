@@ -1,0 +1,235 @@
+{
+  "checks": {
+    "dynamic": {
+      "citation_errors": true,
+      "false_promotion": true,
+      "true_promotion": true
+    },
+    "static": {
+      "citation_errors": true,
+      "fallback": true,
+      "mrr": false,
+      "pool": false,
+      "rename_consistency": false,
+      "top5": false,
+      "two": false
+    }
+  },
+  "dynamic": {
+    "checks": 480,
+    "citation_errors": 0,
+    "driver_delivered_two": 36,
+    "false_promotion": 0,
+    "negative_or_uncertain": 60,
+    "outcomes": {
+      "INSUFFICIENT": 18,
+      "NO_VIOLATION": 24,
+      "UNBOUND": 18,
+      "VIOLATION": 36
+    },
+    "positive": 36,
+    "status_match": 96,
+    "true_promoted": 36,
+    "true_promotion": 1
+  },
+  "inputs": {
+    "method": "9f8be54fa950ff7ffb85ade8463a4064140cc3e8",
+    "protocol": "80bb2a84f8d6abb68f084d676763a94109905d80c8cfbe103cfe875d57bb1782",
+    "public": "9285bed2332cc25dc7ccb7c168b0a19ba9bb69f0689316b86ab103702d234ecf",
+    "seed": 11350097218384594420,
+    "truth": "42d175a8db234a2520a9ca3a04055fb08bc26af4cf0321b9195677a5f65c80ce"
+  },
+  "original_gates_replaced": false,
+  "original_heldout_opened": 0,
+  "predictions": "e2181745d780b7b19577a074867ea800e3db359c4f9fb52247663e8bce638462",
+  "real_sessions": 0,
+  "scope": "supplemental_synthetic_only",
+  "sensitivity_vs_r11": {
+    "first": {
+      "delta": 0.005208333333333329,
+      "improved": 1,
+      "leave_one_family_out": [
+        0.0,
+        0.005952380952380947
+      ],
+      "worse": 0
+    },
+    "mrr": {
+      "delta": 0.05524028249172905,
+      "improved": 6,
+      "leave_one_family_out": [
+        0.04256414206543592,
+        0.06969166649736411
+      ],
+      "worse": 2
+    },
+    "physical_mrr": {
+      "delta": 0.08106623033707862,
+      "improved": 7,
+      "leave_one_family_out": [
+        0.07207951103154972,
+        0.0937917791838324
+      ],
+      "worse": 1
+    },
+    "physical_top5": {
+      "delta": 0.40625,
+      "improved": 6,
+      "leave_one_family_out": [
+        0.35714285714285715,
+        0.4642857142857143
+      ],
+      "worse": 0
+    },
+    "pool": {
+      "delta": 0.0,
+      "improved": 0,
+      "leave_one_family_out": [
+        0.0,
+        0.0
+      ],
+      "worse": 0
+    },
+    "top200": {
+      "delta": 0.0,
+      "improved": 0,
+      "leave_one_family_out": [
+        0.0,
+        0.0
+      ],
+      "worse": 0
+    },
+    "top5": {
+      "delta": 0.2916666666666667,
+      "improved": 4,
+      "leave_one_family_out": [
+        0.2261904761904762,
+        0.3333333333333333
+      ],
+      "worse": 0
+    },
+    "two": {
+      "delta": 0.0,
+      "improved": 0,
+      "leave_one_family_out": [
+        0.0,
+        0.0
+      ],
+      "worse": 0
+    }
+  },
+  "simulator": [
+    "Icarus Verilog version 12.0 (stable) () / Icarus Verilog runtime version 12.0 (stable) ()"
+  ],
+  "static": {
+    "p1_r13": {
+      "checks": 4574,
+      "citation_errors": 0,
+      "first": 0.7447916666666666,
+      "identical_ranking": 0.5,
+      "mrr": 0.05624539370126018,
+      "physical_mrr": 0.05624539370126018,
+      "physical_top5": 0.010416666666666666,
+      "pool": 0.75,
+      "top200": 0.75,
+      "top5": 0.010416666666666666,
+      "two": 0.75,
+      "variants": {
+        "plain": {
+          "first": 1,
+          "mrr": 0.06892827829415514,
+          "physical_mrr": 0.06892827829415514,
+          "physical_top5": 0.010416666666666666,
+          "pool": 1,
+          "top200": 1,
+          "top5": 0.010416666666666666,
+          "two": 1
+        },
+        "renamed": {
+          "first": 0.4895833333333333,
+          "mrr": 0.043562509108365226,
+          "physical_mrr": 0.043562509108365226,
+          "physical_top5": 0.010416666666666666,
+          "pool": 0.5,
+          "top200": 0.5,
+          "top5": 0.010416666666666666,
+          "two": 0.5
+        }
+      }
+    },
+    "r11": {
+      "checks": 4574,
+      "citation_errors": 0,
+      "first": 0.7447916666666666,
+      "identical_ranking": 0.5,
+      "mrr": 0.05624539370126018,
+      "physical_mrr": 0.05624539370126018,
+      "physical_top5": 0.010416666666666666,
+      "pool": 0.75,
+      "top200": 0.75,
+      "top5": 0.010416666666666666,
+      "two": 0.75,
+      "variants": {
+        "plain": {
+          "first": 1,
+          "mrr": 0.06892827829415514,
+          "physical_mrr": 0.06892827829415514,
+          "physical_top5": 0.010416666666666666,
+          "pool": 1,
+          "top200": 1,
+          "top5": 0.010416666666666666,
+          "two": 1
+        },
+        "renamed": {
+          "first": 0.4895833333333333,
+          "mrr": 0.043562509108365226,
+          "physical_mrr": 0.043562509108365226,
+          "physical_top5": 0.010416666666666666,
+          "pool": 0.5,
+          "top200": 0.5,
+          "top5": 0.010416666666666666,
+          "two": 0.5
+        }
+      }
+    },
+    "transfer": {
+      "checks": 4680,
+      "citation_errors": 0,
+      "fallback": 1,
+      "first": 0.75,
+      "identical_ranking": 0.5,
+      "mrr": 0.11148567619298923,
+      "physical_mrr": 0.1373116240383388,
+      "physical_top5": 0.4166666666666667,
+      "pool": 0.75,
+      "rename_consistency": 0.5,
+      "tie_end_200": 0.65625,
+      "top200": 0.75,
+      "top5": 0.3020833333333333,
+      "two": 0.75,
+      "variants": {
+        "plain": {
+          "first": 1,
+          "mrr": 0.14772923649395317,
+          "physical_mrr": 0.1800426550585846,
+          "physical_top5": 0.5416666666666666,
+          "pool": 1,
+          "top200": 1,
+          "top5": 0.3958333333333333,
+          "two": 1
+        },
+        "renamed": {
+          "first": 0.5,
+          "mrr": 0.07524211589202531,
+          "physical_mrr": 0.09458059301809302,
+          "physical_top5": 0.2916666666666667,
+          "pool": 0.5,
+          "top200": 0.5,
+          "top5": 0.20833333333333334,
+          "two": 0.5
+        }
+      }
+    }
+  },
+  "synthetic_status": "FAIL"
+}
