@@ -1,0 +1,7 @@
+arm,mode,requests,gateway_calls,requested_lines,new_lines,reused_lines,printed_bytes,hint_bytes,entirely_reused,continuation_calls,real_provider_tokens,real_tool_calls,repair
+C,plain,15,21,974,974,0,63340,0,0,6,NOT_RUN,NOT_RUN,NOT_RUN
+C,v11_reuse,15,14,974,599,375,40407,932,5,4,NOT_RUN,NOT_RUN,NOT_RUN
+C,v12_index,15,14,974,599,375,40407,932,5,4,NOT_RUN,NOT_RUN,NOT_RUN
+D,plain,6,11,662,662,0,43049,0,0,5,NOT_RUN,NOT_RUN,NOT_RUN
+D,v11_reuse,6,8,662,407,255,30178,1195,3,5,NOT_RUN,NOT_RUN,NOT_RUN
+D,v12_index,6,8,662,407,255,30178,1195,3,5,NOT_RUN,NOT_RUN,NOT_RUN

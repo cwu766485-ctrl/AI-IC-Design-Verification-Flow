@@ -1,3 +1,9 @@
+# V1.2 收口状态 · 2026-12-20
+
+工程验收 PASS（548/548），离线研究 FAIL，总研究 INCOMPLETE。Phase19–24 已执行，Phase25 仅计划并受离线门禁阻塞，Phase26 仅协议。G19/G24 PASS，G20–G23 FAIL。正式 R13 宏召回 79.29%，Top-1 1/6、Top-5 3/6、MRR 0.3147；Task02 681/MISS。成本同覆盖重放无进一步收益，保留共同 V1.1 客户端。真实实验授权 0、九题未访问。详见 [收口报告](REPORT_CN.md) 和 [正式判定](gates.json)。
+
+---
+
 # V1.2 执行进度 · Phase 21
 
 2026-12-20，分支 `aicflow-v1.2-robust-cost-aware-rtl-debug`。

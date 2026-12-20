@@ -1,0 +1,7 @@
+p0_recall,p1_recall,positive_recall,recovered_labels,exclusive_by_class,shared,recovered_per_100_new_lines,ablation_recall,fanout_recall,fanout_new_lines,diagnostic_uncapped_recall,budget_lost_labels,task,denominator,p0_hits,p1_hits,p0_count,p1_count,p0_lines,p1_lines
+0.4,0.4,0.2,0,{},0,0.0,"{'port': 0.4, 'control': 0.4, 'latched': 0.4, 'address': 0.4}",0.4,30,0.4,0,task01,5,2,2,1639,1664,1803,1861
+1.0,1.0,0.0,0,{},0,0.0,"{'port': 1.0, 'control': 1.0, 'latched': 1.0, 'address': 1.0}",1.0,8,1.0,0,task02,1,1,1,830,838,884,898
+0.8571428571428571,0.8571428571428571,0.7142857142857143,0,{},0,0.0,"{'port': 0.8571428571428571, 'control': 0.8571428571428571, 'latched': 0.8571428571428571, 'address': 0.8571428571428571}",0.8571428571428571,29,0.8571428571428571,0,task03,7,6,6,1561,1586,1779,1850
+0.5,0.5,0.25,0,{},0,0,"{'port': 0.5, 'control': 0.5, 'latched': 0.5, 'address': 0.5}",0.5,0,0.5,0,task04,4,2,2,133,133,135,135
+1.0,1.0,1.0,0,{},0,0,"{'port': 1.0, 'control': 1.0, 'latched': 1.0, 'address': 1.0}",1.0,0,1.0,0,task05,1,1,1,33,33,33,33
+1.0,1.0,0.4,0,{},0,0.0,"{'port': 1.0, 'control': 1.0, 'latched': 1.0, 'address': 1.0}",1.0,23,1.0,0,task06,5,5,5,2967,2981,3387,3411
