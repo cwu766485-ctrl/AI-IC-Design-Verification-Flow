@@ -60,3 +60,22 @@ def test_contract_no_fallback_on_permission_and_conflict():
     assert any(enabled(r) for r in parse("Drain all accepted reads before completion."))
     assert not any(enabled(r) for r in parse("The unit may complete while reads remain outstanding."))
     assert not any(enabled(r) for r in parse("The unit must drain all accepted reads before completion. The unit must complete while reads remain outstanding."))
+
+
+@pytest.mark.parametrize("defect",["schema","missing_task","duplicate_task","code_mismatch","tampered_file","path_escape","unsealed"])
+def test_r13_seal_negative_fixtures(tmp_path,defect):
+    import json
+    from runtime.phase16 import digest
+    from tools.v12.phase23 import implementation,verify,ROOT
+    names=[f"synthetic_{i}" for i in range(6)]
+    for name in names:(tmp_path/(name+".json")).write_text('{}')
+    seal={"schema":"phase23-v12","stage":"generate","tasks":names,"implementation":implementation(),
+          "protocol_sha256":digest(ROOT/"configs/v1.2/closure-protocol.json"),"sha256":{n+".json":digest(tmp_path/(n+".json")) for n in names}}
+    if defect=="schema":seal["schema"]="fixture"
+    elif defect=="missing_task":seal["tasks"]=names[:-1]
+    elif defect=="duplicate_task":seal["tasks"][0]=names[1]
+    elif defect=="code_mismatch":seal["implementation"]={}
+    elif defect=="tampered_file":(tmp_path/(names[0]+".json")).write_text('{"changed":true}')
+    elif defect=="path_escape":seal["tasks"][0]="../escaped"; seal["sha256"]={n+".json":"bad" for n in seal["tasks"]}
+    if defect!="unsealed":(tmp_path/"freeze.json").write_text(json.dumps(seal))
+    with pytest.raises((ValueError,FileNotFoundError)):verify(tmp_path,"generate")

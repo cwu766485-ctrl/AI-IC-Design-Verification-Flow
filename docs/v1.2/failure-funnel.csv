@@ -1,0 +1,7 @@
+task,labels,pool,positive,top200,first_packet,two_packet,third_hit,agent_use,verified_patch,original_dependency_graph,original_seed_unreachable,original_slice_or_dynamic_filter,original_candidate_filter
+task01,5,2,1,1,1,1,False,NOT_RUN,NOT_RUN,0,3,0,0
+task02,1,1,0,0,0,0,False,NOT_RUN,NOT_RUN,0,0,0,0
+task03,7,6,5,4,0,1,False,NOT_RUN,NOT_RUN,0,1,0,0
+task04,4,2,1,2,1,2,False,NOT_RUN,NOT_RUN,2,0,0,0
+task05,1,1,1,1,1,1,False,NOT_RUN,NOT_RUN,0,0,0,0
+task06,5,5,2,1,1,1,False,NOT_RUN,NOT_RUN,0,0,0,0

@@ -14,3 +14,66 @@
 | G26 | 无授权 | 写协议，禁止访问保留题 |
 
 原 Phase20/21 运行时代码、协议和生成清单继续冻结，新的契约与 R13 入口独立注册。不得因为原六题成绩调整 P1、静态模式或选择最佳消融。语义模板开发/挑战按模板家族划分，预先冻结后实现解析器。当前挑战属于模板外合成测试，没有独立人工盲审。
+
+## 收口进度 · 2026-12-20
+
+正式 P1/R13/E5 生成提交 `4a4493f`，固定后的独立评价工具提交 `6e2549a`。正式评价一次，结果冻结后只运行独立验证，不重跑评价。详见 `gates.json` 的回执摘要、`REPORT_CN.md` 与阶段报告。
+
+| 阶段 | 判定 | 证据与首个失败 |
+|---|---|---|
+| G19 | PASS | 451/451，18 次原查询、全部六题原排名一致 |
+| G20 | FAIL | 原 P1 7235 项，召回 79.29%，可见前沿上界 79.29%，种子不可达及图区间缺失 |
+| G21 | FAIL | 首次冻结的 Task02 681，无相关语义组，首两包和第三包 MISS |
+| G22 | FAIL | 同义原五例 4/5，微例 0/20 真违例晋级；模板外文本全通过但缺独立盲审 |
+| G23 | FAIL | R13 Top-1 1/6、Top-5 3/6、MRR 0.3147；保留与专项线未达；独立 18 回复一致 |
+| G24 | PASS / NO_DEMONSTRATED_GAIN | 1636 行次及 70,585 字节、22 次网关复现，新索引无额外下降 |
+| G25 | PLAN_ONLY_VALID / BLOCKED_OFFLINE_GATE | 计划与合成资格判定；真实授权 0 |
+| G26 | PROTOCOL_ONLY | 九题封签未开，真实独立数据未测 |
+
+独立隔离验证通过，冷缓存和热缓存反序复现全部主组。补充独立重放的 syscall trace 审计 13,153 次文件打开尝试，禁区匹配计数均为 0。bubblewrap 首次因本机版本不支持 `--clearenv` 而退出；改用 subprocess 显式环境变量成功。未修改任何运行时或正式评价。报告与 ZIP 含脱敏汇总。
+
+### 本机变量映射
+
+以下为可信机的本地续做信息，不纳入脱敏反馈 ZIP。
+
+| 变量 | 路径 |
+|---|---|
+| RUN | `${CLOSURE_ROOT}` |
+| DEV_CATALOG | `${READY}/catalog.json` |
+| BASE | `${BASE}` |
+| OLD_AUDIT | `${OFFLINE_ROOT}/audit` |
+| OLD_GEN | `${OFFLINE_ROOT}/generation` |
+| SUPP | `${OFFLINE_ROOT}/supplemental` |
+| DEV_ANN | `${READY}/development-annotations.json` |
+| DEV_DESIGNS | `${DEV_DESIGNS}` |
+| PY_ENV | `${PY_ENV}` |
+| PY_DEPS | `${PY_DEPS}` |
+| RUND | `${RUND}` |
+| HIST_FIRST | `${HIST_FIRST}` |
+| OLD_PLAN | `${OLD_PLAN}` |
+| OLD_EVAL | `${OLD_EVAL}` |
+| PREVIOUS_STATIC | `${OFFLINE_ROOT}/evaluation/summary.json` |
+| RC_TESTS | `${RC_TESTS}` |
+| RC_REPLAY | `${OFFLINE_ROOT}/replay.log` |
+| RC_EVAL | `${OFFLINE_ROOT}/base16r-eval/summary.json` |
+
+独立私有收口输出包括 `r13-gen`、`r13-verify`、`r13-isolation`、`sandbox-run/verified`、`contracts`、`evaluation`、`old-replay.json`、`replay.json`、`historical-verdict.json`、`final-tests.xml` 和 `verdict-final`。已消费原正式评价，不覆盖目录。
+
+### 最终回执摘要
+
+全量回归 548/548，0 fail/error/skip。
+
+| 私有回执（RUN 下） | SHA-256 |
+|---|---|
+| `r13-gen/freeze.json` | `bc86f502b26b665f477cc101c1d8ea1ed2450c810422f4a9d63ae318ebbf0cda` |
+| `r13-verify/freeze.json` | `4bc1c5e012c2f07443dc1d84bcce54b21889458d445c9d5c830117728d9cb069` |
+| `r13-isolation/freeze.json` | `7bb1ac5fa6081a6dc4fe204df1df3dad7212dd38eeeebb07d60c90cb9c52fe22` |
+| `sandbox-run/verified/freeze.json` | `b35a5e56547e51c80fc204f464eb08b18f694e0fb203d77763951a6ebf3baca8` |
+| `evaluation/freeze.json` | `e3a78ed59d1443dc52d3840e1eb20b36bf93441bf01044ab64b6c705cb545933` |
+| `evaluation/consumption.json` | `da246ae52be4d581bfd84762b772d0d0cc6b0c27f83c2f63d0e614370d5f3f51` |
+| `contracts/summary.json` | `1315733a9bbe1689a0be66e4dab9beabcbe0d8854470a6eb025469c433c6e741` |
+| `replay.json` | `e3c2c4a2beb6af4688f895962d49ab3aa32d2cca900329f92ae368c60d6bf720` |
+| `historical-verdict.json` | `478fbf16cb8a53632bab7efb090288b9bc2b82c8c5a273906a4537573fdcf86e` |
+| `final-tests.xml` | `a145f20bfb639433bfcdb3f3e5762c8a0e30fd737f344c7129a6057190a47fbd` |
+| `verdict-final/gates.json` | `4aff33dc638c3e2bba5de0e632823960e86baa35b4ae35c141090910ad0556ab` |
+| `verdict-final/plan-only.json` | `b23e53c1bcd39020b096b0079b9a61409938192bfebf464af3cdfedf95a4ceab` |

@@ -1,0 +1,6 @@
+{
+  "schema":"v12-cost-observation",
+  "offline_replay":{"unit":"UTF-8 printed bytes","gateway_calls":"source-paging requests only","requested_lines":"ordered line occurrences through EOF","new_lines":"fresh evidence occurrences","reused_lines":"prior session verified reference occurrences","errors":"exact validation failures"},
+  "real_session":{"input_tokens":"provider receipt","cached_input_tokens":"subset of input","uncached_input_tokens":"input minus cache","output_tokens":"provider receipt","tool_calls":"include failures/retries","public_simulations":"count","end_to_end_seconds":"observed wall time","independent_regression":"separate receipt","qualified_verified_repair":"boolean","charge":"UNKNOWN absent bill","status":"NOT_RUN"},
+  "selection":"V11_REUSE when V12 does not reduce aggregate bytes or gateway calls by >=10% without per-arm regression"
+}
