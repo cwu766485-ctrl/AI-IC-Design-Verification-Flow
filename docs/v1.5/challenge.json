@@ -1,0 +1,5147 @@
+{
+  "generator_sha256": "a3fdf2680aca02fe9f0956c89acbd1a2869116718dcbadc16a1df75965c43295",
+  "scope": "Offline synthetic, 24 mutations in eight families with shared infrastructure. Renames and second stimuli are paired repeats. No model, timing or token estimates.",
+  "seeds": {
+    "0x15a77": {
+      "by_family": {
+        "arbiter": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.2250163098274124,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 33722,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 630
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 26134,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 480
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 19334,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 19334,
+            "tsv_over": 0
+          }
+        },
+        "framer": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.21997022787129283,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 34932,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 702
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 27248,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 552
+          },
+          "window": {
+            "byte_reduction": 0.01176822579036596,
+            "exact": 6,
+            "packed_bytes": 19818,
+            "packed_over": 0,
+            "smaller": 6,
+            "tsv_bytes": 20054,
+            "tsv_over": 0
+          }
+        },
+        "funnel": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.23051479432282895,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 33256,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 630
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 25590,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 480
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 20140,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 20140,
+            "tsv_over": 0
+          }
+        },
+        "pipeline": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.2211743772241993,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 33720,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 642
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 26262,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 492
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 20432,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 20432,
+            "tsv_over": 0
+          }
+        },
+        "queue": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.20687558724368538,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 36186,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 768
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 28700,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 618
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 18914,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 18914,
+            "tsv_over": 0
+          }
+        },
+        "saturation": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.22308233638282904,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 34104,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 654
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 26496,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 504
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 20650,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 20650,
+            "tsv_over": 0
+          }
+        },
+        "scratch": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.22569048162519978,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 35048,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 696
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 27138,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 546
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 18634,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 18634,
+            "tsv_over": 0
+          }
+        },
+        "timer": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.20731707317073167,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 36572,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 816
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 28990,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 666
+          },
+          "window": {
+            "byte_reduction": 0.12437367776416886,
+            "exact": 6,
+            "packed_bytes": 15728,
+            "packed_over": 0,
+            "smaller": 6,
+            "tsv_bytes": 17962,
+            "tsv_over": 0
+          }
+        }
+      },
+      "by_name": {
+        "anonymous": {
+          "activated": 24,
+          "aligned": 24,
+          "byte_reduction": 0.2197232831303596,
+          "complete": 24,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 138770,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 24,
+            "hits": 24,
+            "modes": {
+              "full": 24
+            },
+            "verified_lines": 2769
+          },
+          "reference_clean": 24,
+          "samples": 24,
+          "smaller": 24,
+          "v15": {
+            "bytes": 108279,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 24,
+            "hits": 24,
+            "modes": {
+              "connected-files": 24
+            },
+            "verified_lines": 2169
+          },
+          "window": {
+            "byte_reduction": 0.015821163207788924,
+            "exact": 24,
+            "packed_bytes": 76825,
+            "packed_over": 0,
+            "smaller": 6,
+            "tsv_bytes": 78060,
+            "tsv_over": 0
+          }
+        },
+        "named": {
+          "activated": 24,
+          "aligned": 24,
+          "byte_reduction": 0.2197232831303596,
+          "complete": 24,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 138770,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 24,
+            "hits": 24,
+            "modes": {
+              "full": 24
+            },
+            "verified_lines": 2769
+          },
+          "reference_clean": 24,
+          "samples": 24,
+          "smaller": 24,
+          "v15": {
+            "bytes": 108279,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 24,
+            "hits": 24,
+            "modes": {
+              "connected-files": 24
+            },
+            "verified_lines": 2169
+          },
+          "window": {
+            "byte_reduction": 0.015821163207788924,
+            "exact": 24,
+            "packed_bytes": 76825,
+            "packed_over": 0,
+            "smaller": 6,
+            "tsv_bytes": 78060,
+            "tsv_over": 0
+          }
+        }
+      },
+      "parity": {
+        "complete_pairs": 24,
+        "different_outputs": 0,
+        "r6": {
+          "coverage_gap_pp": 0.0,
+          "hit_disagreements": 0,
+          "mode_disagreements": 0
+        },
+        "v15": {
+          "coverage_gap_pp": 0.0,
+          "hit_disagreements": 0,
+          "mode_disagreements": 0
+        }
+      },
+      "rows": [
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "f02412f6802254bbfe8201d05c7cdfa52bf5f2654eb62001af330c7a9cb90522",
+          "failures": 36,
+          "family": "arbiter",
+          "fault": "arbiter-0",
+          "first_mismatch": 5,
+          "id": "cb5b904a3fc19e7d",
+          "observations_match": true,
+          "observed_sha": "d6e0927a612072ec0c2fbb0b4569141a918a5d9d2cbcbfff99e1971a6a2f0ca9",
+          "r6": {
+            "brief_sha": "4338409c2276f5786ca890dbbfdda68a00f588fa76019bcfcfed432df98e2c2e",
+            "bytes": 5610,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "9d7a004cf61bfb5a7bb56fff9c15c2e1ed7dce6816520d762548bf25abb9598d",
+            "bytes": 4369,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3173,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3173,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "f02412f6802254bbfe8201d05c7cdfa52bf5f2654eb62001af330c7a9cb90522",
+          "failures": 36,
+          "family": "arbiter",
+          "fault": "arbiter-0",
+          "first_mismatch": 5,
+          "id": "f88da154708dbfc4",
+          "observations_match": true,
+          "observed_sha": "d6e0927a612072ec0c2fbb0b4569141a918a5d9d2cbcbfff99e1971a6a2f0ca9",
+          "r6": {
+            "brief_sha": "355a383388d0d0c9fca806a3012ad5e50b34a9de589fd176a770c6047c011df9",
+            "bytes": 5610,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "2393f2a1b47fb842135e17af70e2b0cb25861d2764c98cd0f29502c9073dafd8",
+            "bytes": 4369,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3173,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3173,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "f02412f6802254bbfe8201d05c7cdfa52bf5f2654eb62001af330c7a9cb90522",
+          "failures": 18,
+          "family": "arbiter",
+          "fault": "arbiter-1",
+          "first_mismatch": 60,
+          "id": "540f7f9173c06c12",
+          "observations_match": true,
+          "observed_sha": "5473539e0f5f4c2d14b164511d92901e95d1fdad90126ca6d795dbf4a9c85dc7",
+          "r6": {
+            "brief_sha": "ca51e23e0cbd2858ece16920f1e324143093a72861b20dea0f2aad054d2a2467",
+            "bytes": 5628,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "9b2e59b4aa261faff7e1dfe73f4bccd66dbe4239b8ee944740d0231b44b0d5a9",
+            "bytes": 4353,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3314,
+            "packed_over": false,
+            "rows": 32,
+            "start": 52,
+            "tsv_bytes": 3314,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "f02412f6802254bbfe8201d05c7cdfa52bf5f2654eb62001af330c7a9cb90522",
+          "failures": 18,
+          "family": "arbiter",
+          "fault": "arbiter-1",
+          "first_mismatch": 60,
+          "id": "a4f6668065dbfc5e",
+          "observations_match": true,
+          "observed_sha": "5473539e0f5f4c2d14b164511d92901e95d1fdad90126ca6d795dbf4a9c85dc7",
+          "r6": {
+            "brief_sha": "d83dc6cc4e85fec0ec93b0c9eb565930b0ad173839d6b9fd56c81d39d30ab6ae",
+            "bytes": 5628,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "c68735521a5cd4386358c9c868ff2d55afba7c22a45b037b5f8a20ee5237d420",
+            "bytes": 4353,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3314,
+            "packed_over": false,
+            "rows": 32,
+            "start": 52,
+            "tsv_bytes": 3314,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "f02412f6802254bbfe8201d05c7cdfa52bf5f2654eb62001af330c7a9cb90522",
+          "failures": 14,
+          "family": "arbiter",
+          "fault": "arbiter-2",
+          "first_mismatch": 80,
+          "id": "3712cbd32ff69362",
+          "observations_match": true,
+          "observed_sha": "53b70cda1b8faeb7e5aed17f88067389f30c48af067b5983a9111c289d47353e",
+          "r6": {
+            "brief_sha": "135e6c5ed1400e10f1d8cb9a8860e37634d1ce213237b6026420704256776a3b",
+            "bytes": 5623,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "71e5e8e9469a54b2ce1af52c2d0a28536fbd35b61c9d967a5cde9ae1ceb3eb60",
+            "bytes": 4345,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 30,
+            "exact": true,
+            "packed_bytes": 3180,
+            "packed_over": false,
+            "rows": 32,
+            "start": 72,
+            "tsv_bytes": 3180,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "f02412f6802254bbfe8201d05c7cdfa52bf5f2654eb62001af330c7a9cb90522",
+          "failures": 14,
+          "family": "arbiter",
+          "fault": "arbiter-2",
+          "first_mismatch": 80,
+          "id": "0ea840640750e604",
+          "observations_match": true,
+          "observed_sha": "53b70cda1b8faeb7e5aed17f88067389f30c48af067b5983a9111c289d47353e",
+          "r6": {
+            "brief_sha": "367751b6c64c062e332c57fa88b917735c96ec56ae9305d8086eb1f8d8d41524",
+            "bytes": 5623,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "0f09b4f4393cf0e93a264e686bbec1f188096a54f11cce03dce544a23fee3dee",
+            "bytes": 4345,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 30,
+            "exact": true,
+            "packed_bytes": 3180,
+            "packed_over": false,
+            "rows": 32,
+            "start": 72,
+            "tsv_bytes": 3180,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "114b7a3afe70017d7c7dcd08758254031d69b9ed7c2703866c1461909d752b1f",
+          "failures": 13,
+          "family": "queue",
+          "fault": "queue-0",
+          "first_mismatch": 44,
+          "id": "2e4df77cc3033aa9",
+          "observations_match": true,
+          "observed_sha": "4b75f2a266ba71fd0f6444800ff6f0517d39d713d758d850c0ff3bd732d819a6",
+          "r6": {
+            "brief_sha": "cad8d2a664dc6c6c366d4790f938a8d83d521906145329233a03fd7821842098",
+            "bytes": 6027,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "eed49d835aaed3406f8587234626cf1c5165c18df950e7e2288f8e8231d13b10",
+            "bytes": 4760,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3171,
+            "packed_over": false,
+            "rows": 32,
+            "start": 36,
+            "tsv_bytes": 3171,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "114b7a3afe70017d7c7dcd08758254031d69b9ed7c2703866c1461909d752b1f",
+          "failures": 13,
+          "family": "queue",
+          "fault": "queue-0",
+          "first_mismatch": 44,
+          "id": "a68fa380dc39fed3",
+          "observations_match": true,
+          "observed_sha": "4b75f2a266ba71fd0f6444800ff6f0517d39d713d758d850c0ff3bd732d819a6",
+          "r6": {
+            "brief_sha": "c57620d25077c295c3e93118b4a3fed9cc8e9fcc8fd3eb3a9cb4d2eb2f90c406",
+            "bytes": 6027,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "54673099ae157919b4cb8df660d08b15bbb107f3801a004f1df633ccf45d4bbf",
+            "bytes": 4760,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3171,
+            "packed_over": false,
+            "rows": 32,
+            "start": 36,
+            "tsv_bytes": 3171,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "114b7a3afe70017d7c7dcd08758254031d69b9ed7c2703866c1461909d752b1f",
+          "failures": 38,
+          "family": "queue",
+          "fault": "queue-1",
+          "first_mismatch": 5,
+          "id": "a72b57372b69a900",
+          "observations_match": true,
+          "observed_sha": "1a34cfab76f58d516515adb640c2ace4a857f577c6b88d15b94014007fd74ba1",
+          "r6": {
+            "brief_sha": "f8d2f7ea1737c97cfe376f7caa066c0e73a36927bee5ba417486b8bfe7989814",
+            "bytes": 6022,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "294a958de97f876434d4e58faee59f79e01e55668756a8b05d815ec4e2a319f8",
+            "bytes": 4794,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3096,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3096,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "114b7a3afe70017d7c7dcd08758254031d69b9ed7c2703866c1461909d752b1f",
+          "failures": 38,
+          "family": "queue",
+          "fault": "queue-1",
+          "first_mismatch": 5,
+          "id": "9ec4a743aeab1b8e",
+          "observations_match": true,
+          "observed_sha": "1a34cfab76f58d516515adb640c2ace4a857f577c6b88d15b94014007fd74ba1",
+          "r6": {
+            "brief_sha": "be59eb4c1bd2637362b5c4396b38cc940c683e068619ef532374b4d9ae70cba3",
+            "bytes": 6022,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "98c2ca33ed04efda9265538a57db61f077907a5477cc1d3efd696d9f2ee76ca4",
+            "bytes": 4794,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3096,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3096,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "114b7a3afe70017d7c7dcd08758254031d69b9ed7c2703866c1461909d752b1f",
+          "failures": 35,
+          "family": "queue",
+          "fault": "queue-2",
+          "first_mismatch": 13,
+          "id": "8b77a4eb9225e55f",
+          "observations_match": true,
+          "observed_sha": "5ebaf1f59524dfc9b16f0cf5e44532a9881b8cb9c794df8565f7f07786d4ffa5",
+          "r6": {
+            "brief_sha": "67e3689b06adacca34a3e57d3a14b7fb6370a2b980b94477e24a7b3679f5fab5",
+            "bytes": 6044,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "f7ed31ef9709eba8ef8628f7504156aafbb1fa38aa555e6970100477d6b6d756",
+            "bytes": 4796,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 35,
+            "exact": true,
+            "packed_bytes": 3190,
+            "packed_over": false,
+            "rows": 32,
+            "start": 5,
+            "tsv_bytes": 3190,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "114b7a3afe70017d7c7dcd08758254031d69b9ed7c2703866c1461909d752b1f",
+          "failures": 35,
+          "family": "queue",
+          "fault": "queue-2",
+          "first_mismatch": 13,
+          "id": "22f1d8233c318a8a",
+          "observations_match": true,
+          "observed_sha": "5ebaf1f59524dfc9b16f0cf5e44532a9881b8cb9c794df8565f7f07786d4ffa5",
+          "r6": {
+            "brief_sha": "815c4eaaf4490c01a5393948b5714464dbbfec8753bfc2079fbf16fccc462365",
+            "bytes": 6044,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "be5efd27a302143bfa2f3e77325417be9b97fa1ca1a4c0c8efc7e61db0d3d06c",
+            "bytes": 4796,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 35,
+            "exact": true,
+            "packed_bytes": 3190,
+            "packed_over": false,
+            "rows": 32,
+            "start": 5,
+            "tsv_bytes": 3190,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "5d7163f62600b647d4652950114b508370f6b467b246d7d4b80e26ee0714dc6b",
+          "failures": 29,
+          "family": "scratch",
+          "fault": "scratch-0",
+          "first_mismatch": 45,
+          "id": "fa3d07328a22a57a",
+          "observations_match": true,
+          "observed_sha": "e19e28269ae729bce3da7575400685d5eeec23dcf327bec9d6bdb66fc984e285",
+          "r6": {
+            "brief_sha": "03f6feb26a7711f9d69e965da22de5f0706ff4eb6a0f30e6e99d6c31d1185e2e",
+            "bytes": 5841,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "7fbfbbe230f02dba1f961ab93d86429e3e3c3bde0faa5f0709c3f069a4b0fb7c",
+            "bytes": 4518,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3097,
+            "packed_over": false,
+            "rows": 32,
+            "start": 37,
+            "tsv_bytes": 3097,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "5d7163f62600b647d4652950114b508370f6b467b246d7d4b80e26ee0714dc6b",
+          "failures": 29,
+          "family": "scratch",
+          "fault": "scratch-0",
+          "first_mismatch": 45,
+          "id": "71e2a402f53e4bb9",
+          "observations_match": true,
+          "observed_sha": "e19e28269ae729bce3da7575400685d5eeec23dcf327bec9d6bdb66fc984e285",
+          "r6": {
+            "brief_sha": "cb9a57506db995a591ce7815e9c500d40c79827b65ecf5dcdb78d1a9e579a62a",
+            "bytes": 5841,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "77b8cf16bc5c0244a7f4c02f8df2a0b2bd9dd37ba4008e74e6bdf18001af68a8",
+            "bytes": 4518,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3097,
+            "packed_over": false,
+            "rows": 32,
+            "start": 37,
+            "tsv_bytes": 3097,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "5d7163f62600b647d4652950114b508370f6b467b246d7d4b80e26ee0714dc6b",
+          "failures": 24,
+          "family": "scratch",
+          "fault": "scratch-1",
+          "first_mismatch": 49,
+          "id": "fc9b27fbbd79e0e6",
+          "observations_match": true,
+          "observed_sha": "fa5ec999c7ec91b0eb1d803a30b5d98dd7f9d6d72192bece5d309510322ebc9c",
+          "r6": {
+            "brief_sha": "f6855c7640e3c4e721e7d5ae221e30bcd5ccc8c726a6a3a1d291cb102043c823",
+            "bytes": 5848,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "6dbcb844f1314b2259d88f0b0f3da1bcfd2d3326a58c3a39f3dd67b278881821",
+            "bytes": 4540,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3128,
+            "packed_over": false,
+            "rows": 32,
+            "start": 41,
+            "tsv_bytes": 3128,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "5d7163f62600b647d4652950114b508370f6b467b246d7d4b80e26ee0714dc6b",
+          "failures": 24,
+          "family": "scratch",
+          "fault": "scratch-1",
+          "first_mismatch": 49,
+          "id": "179a8c88e7d1ad40",
+          "observations_match": true,
+          "observed_sha": "fa5ec999c7ec91b0eb1d803a30b5d98dd7f9d6d72192bece5d309510322ebc9c",
+          "r6": {
+            "brief_sha": "96aa6c5b489a3a53fce13b5252852be781f5ab108852b15eaafc561283bcc273",
+            "bytes": 5848,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "5b00e74e96fdc91a60839091654f2cba8b5e331cd60b07b069dc93aea7c70d3a",
+            "bytes": 4540,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3128,
+            "packed_over": false,
+            "rows": 32,
+            "start": 41,
+            "tsv_bytes": 3128,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "5d7163f62600b647d4652950114b508370f6b467b246d7d4b80e26ee0714dc6b",
+          "failures": 34,
+          "family": "scratch",
+          "fault": "scratch-2",
+          "first_mismatch": 45,
+          "id": "00e83eafa9d4a45e",
+          "observations_match": true,
+          "observed_sha": "e6ac937db2eb4e9915d3e36e852614dcaa0b66e1eab067e528acee3a230a6b28",
+          "r6": {
+            "brief_sha": "fbddebbc0f38109497346ec6445ba92d9ea2e07fd5c23fc341e730297c2e2a5b",
+            "bytes": 5835,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "3839d5a0cfe30ce69749d374e47be0ff532b00f8074412c89bd81f3c5d2557a9",
+            "bytes": 4511,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3092,
+            "packed_over": false,
+            "rows": 32,
+            "start": 37,
+            "tsv_bytes": 3092,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "5d7163f62600b647d4652950114b508370f6b467b246d7d4b80e26ee0714dc6b",
+          "failures": 34,
+          "family": "scratch",
+          "fault": "scratch-2",
+          "first_mismatch": 45,
+          "id": "531df232c0f9d8fc",
+          "observations_match": true,
+          "observed_sha": "e6ac937db2eb4e9915d3e36e852614dcaa0b66e1eab067e528acee3a230a6b28",
+          "r6": {
+            "brief_sha": "f4bf0a62b1bc7a809bfdbe36e8ee2fb682aa7ec63d73ac52134176db78dd1357",
+            "bytes": 5835,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "fcc4e7ab9795fa9758fa5f9baaa9582f1f63e6276772d77857d6efc012cf6313",
+            "bytes": 4511,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3092,
+            "packed_over": false,
+            "rows": 32,
+            "start": 37,
+            "tsv_bytes": 3092,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "917f82d0edc0bed2985e848c5799f2de7bca3b85bf3c5b6b6967f6aac934f17c",
+          "failures": 25,
+          "family": "framer",
+          "fault": "framer-0",
+          "first_mismatch": 17,
+          "id": "f7e2d4fc30017a9a",
+          "observations_match": true,
+          "observed_sha": "93dfc360155d8d56eab2184e68bfbbcdaca9dc19e60bed0f969c1dcbba266e95",
+          "r6": {
+            "brief_sha": "207daa83142a76a26a43703a0bca6980fecf21af2b7b1ec303b6243decf75fb5",
+            "bytes": 5834,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "128202e64fb032567b7a1e1cdd7be948065f1ac73934f03b5fe9ac6e024ab5b4",
+            "bytes": 4542,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3311,
+            "packed_over": false,
+            "rows": 32,
+            "start": 9,
+            "tsv_bytes": 3329,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "917f82d0edc0bed2985e848c5799f2de7bca3b85bf3c5b6b6967f6aac934f17c",
+          "failures": 25,
+          "family": "framer",
+          "fault": "framer-0",
+          "first_mismatch": 17,
+          "id": "ae5925dbcfaeabb5",
+          "observations_match": true,
+          "observed_sha": "93dfc360155d8d56eab2184e68bfbbcdaca9dc19e60bed0f969c1dcbba266e95",
+          "r6": {
+            "brief_sha": "bb5c3fa1534959d504cfde066248d1f41768eabaa4c8bf7388a4ccc97755b35c",
+            "bytes": 5834,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "b710ef888b0d8f88478a500497a5bafb489518a35ad0c1e5f5157532d80d13e4",
+            "bytes": 4542,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3311,
+            "packed_over": false,
+            "rows": 32,
+            "start": 9,
+            "tsv_bytes": 3329,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "917f82d0edc0bed2985e848c5799f2de7bca3b85bf3c5b6b6967f6aac934f17c",
+          "failures": 19,
+          "family": "framer",
+          "fault": "framer-1",
+          "first_mismatch": 17,
+          "id": "ec9f6baab70c5931",
+          "observations_match": true,
+          "observed_sha": "739dce7f70a237be7ec248c3c2dbddbd61abfce40d07fe34655ac48f6e7b0405",
+          "r6": {
+            "brief_sha": "d9235118d6341f08df29fce2eb9fa4e617bd2c6a7d91e3e93b62131eac2dddb6",
+            "bytes": 5827,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "b69dbb770211cb5b004d4bce9bfb4b59c86fd4522a10d1596c2bd5809af9f139",
+            "bytes": 4541,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3226,
+            "packed_over": false,
+            "rows": 32,
+            "start": 9,
+            "tsv_bytes": 3314,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "917f82d0edc0bed2985e848c5799f2de7bca3b85bf3c5b6b6967f6aac934f17c",
+          "failures": 19,
+          "family": "framer",
+          "fault": "framer-1",
+          "first_mismatch": 17,
+          "id": "875f095115cf3cce",
+          "observations_match": true,
+          "observed_sha": "739dce7f70a237be7ec248c3c2dbddbd61abfce40d07fe34655ac48f6e7b0405",
+          "r6": {
+            "brief_sha": "5ae9bf67ed546e7cd8ea36924fc6a23d2bd9301ec00b0393cdb35e2a119e0283",
+            "bytes": 5827,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "19426cc0a1310c749542e9caea5bda09714ece91115aad0b06edc5bc5a03360f",
+            "bytes": 4541,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3226,
+            "packed_over": false,
+            "rows": 32,
+            "start": 9,
+            "tsv_bytes": 3314,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "917f82d0edc0bed2985e848c5799f2de7bca3b85bf3c5b6b6967f6aac934f17c",
+          "failures": 19,
+          "family": "framer",
+          "fault": "framer-2",
+          "first_mismatch": 17,
+          "id": "5928c7183a827b71",
+          "observations_match": true,
+          "observed_sha": "ca6d68d7bc257c1e1a64a26e424e9325cf687b36a31f2841fb5b8eeba547e272",
+          "r6": {
+            "brief_sha": "3637812ca059222db981d5cc41aded03117a8242d3dfaad351112f561b69066d",
+            "bytes": 5805,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "87a044992aa60bc53d0f0805b3856e0d2d174f9160715c6bf8e4d65c1e817d36",
+            "bytes": 4541,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3372,
+            "packed_over": false,
+            "rows": 32,
+            "start": 9,
+            "tsv_bytes": 3384,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "917f82d0edc0bed2985e848c5799f2de7bca3b85bf3c5b6b6967f6aac934f17c",
+          "failures": 19,
+          "family": "framer",
+          "fault": "framer-2",
+          "first_mismatch": 17,
+          "id": "5f4fed7303d06294",
+          "observations_match": true,
+          "observed_sha": "ca6d68d7bc257c1e1a64a26e424e9325cf687b36a31f2841fb5b8eeba547e272",
+          "r6": {
+            "brief_sha": "ec173fa467eca41882b5147aaea88f52ebe8eccfe6a6ebc6d9aa069d26c71d18",
+            "bytes": 5805,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "b8a82465f840e03ebdbc672fdbed151afed491e3cc3d6c693bc85311b20e891a",
+            "bytes": 4541,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3372,
+            "packed_over": false,
+            "rows": 32,
+            "start": 9,
+            "tsv_bytes": 3384,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "507b5e927306fcc3f0677912020f79433ecde08d870c66196f960addc165bfa4",
+          "failures": 21,
+          "family": "saturation",
+          "fault": "saturation-0",
+          "first_mismatch": 30,
+          "id": "64021adf8393c850",
+          "observations_match": true,
+          "observed_sha": "2e31cd207c1123d2c6935664b7a3615cb8932ce746344b3b2207d561d8ff798f",
+          "r6": {
+            "brief_sha": "c80ede5e9446eb0fb7cd2b86ddfba93bfce060083ccc314434066538e603ef7e",
+            "bytes": 5721,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "602f892a550ce6dcd25a0d51060df581b509cf7791ced139d7f51d948c1965dc",
+            "bytes": 4410,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3435,
+            "packed_over": false,
+            "rows": 32,
+            "start": 22,
+            "tsv_bytes": 3435,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "507b5e927306fcc3f0677912020f79433ecde08d870c66196f960addc165bfa4",
+          "failures": 21,
+          "family": "saturation",
+          "fault": "saturation-0",
+          "first_mismatch": 30,
+          "id": "3928230c09a98a5c",
+          "observations_match": true,
+          "observed_sha": "2e31cd207c1123d2c6935664b7a3615cb8932ce746344b3b2207d561d8ff798f",
+          "r6": {
+            "brief_sha": "95761d34c68b72457b3321b2274d85fe83a8d1e90b04025daceb7b4cb6d05fb8",
+            "bytes": 5721,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "1b6cdc2890d44c0e819b98bce74b0daacc443575f36815110bf60b8222faef75",
+            "bytes": 4410,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3435,
+            "packed_over": false,
+            "rows": 32,
+            "start": 22,
+            "tsv_bytes": 3435,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "507b5e927306fcc3f0677912020f79433ecde08d870c66196f960addc165bfa4",
+          "failures": 25,
+          "family": "saturation",
+          "fault": "saturation-1",
+          "first_mismatch": 2,
+          "id": "dd5500f23b87f890",
+          "observations_match": true,
+          "observed_sha": "fee908e42e6c71d8fbad515b2cf39d6c175667445267003e76549b0bcf74077c",
+          "r6": {
+            "brief_sha": "ecac5491aeb46b35f7658aeb2eea145c7ee600ae574833ccd92b9d519c14c14c",
+            "bytes": 5686,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "92ab8be8421569418b14e4f0908ed990644e08d3c1315d19a55e1e5e93b8d89e",
+            "bytes": 4460,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3405,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3405,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "507b5e927306fcc3f0677912020f79433ecde08d870c66196f960addc165bfa4",
+          "failures": 25,
+          "family": "saturation",
+          "fault": "saturation-1",
+          "first_mismatch": 2,
+          "id": "6c3e28f9463b12ea",
+          "observations_match": true,
+          "observed_sha": "fee908e42e6c71d8fbad515b2cf39d6c175667445267003e76549b0bcf74077c",
+          "r6": {
+            "brief_sha": "7ca4b2e0cfc7868015695f485f082f192e21d156a47eebf6bba19066f8b69c25",
+            "bytes": 5686,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "2fc7bf38c9e485863d4b420c47305c477f1a88bb6dfc460fd73ac5b5410bbfaf",
+            "bytes": 4460,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3405,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3405,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "507b5e927306fcc3f0677912020f79433ecde08d870c66196f960addc165bfa4",
+          "failures": 4,
+          "family": "saturation",
+          "fault": "saturation-2",
+          "first_mismatch": 70,
+          "id": "2f49f8f29fb5f320",
+          "observations_match": true,
+          "observed_sha": "61dcbcc6979bdbc3cbfdae91c6b00008935879c283d44ffb10f6d0d2654db156",
+          "r6": {
+            "brief_sha": "c99a39d129997db0bcb0930278283be1ac6be6f3bc44716a2ae8be5fb449b52b",
+            "bytes": 5645,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "bc441320253652864f7292aef0521d0312403f835a62a332aa114ef8a3d68501",
+            "bytes": 4378,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3485,
+            "packed_over": false,
+            "rows": 32,
+            "start": 62,
+            "tsv_bytes": 3485,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "507b5e927306fcc3f0677912020f79433ecde08d870c66196f960addc165bfa4",
+          "failures": 4,
+          "family": "saturation",
+          "fault": "saturation-2",
+          "first_mismatch": 70,
+          "id": "35affe794886f016",
+          "observations_match": true,
+          "observed_sha": "61dcbcc6979bdbc3cbfdae91c6b00008935879c283d44ffb10f6d0d2654db156",
+          "r6": {
+            "brief_sha": "e99ec95696ec356cd088a88220c4ef2c595823c99daccaca05102e339d865b59",
+            "bytes": 5645,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "b012bad7b4c3433014737fd74e028a34a72c74dd89121012e33d3f98931fcc0b",
+            "bytes": 4378,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3485,
+            "packed_over": false,
+            "rows": 32,
+            "start": 62,
+            "tsv_bytes": 3485,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "bdd468a66e6b9819c7d343e200bf279704cfdb5e2ff1861a3bbe094dd011873b",
+          "failures": 23,
+          "family": "funnel",
+          "fault": "funnel-0",
+          "first_mismatch": 47,
+          "id": "495ca6b9a7ff0ff6",
+          "observations_match": true,
+          "observed_sha": "e2ff153f1049c48288828d3d07145fa262bcbdc83e23b5b3e41bb752d34b44ce",
+          "r6": {
+            "brief_sha": "3dc67741cd4de37ad637875d0b9ed2b37c1da468da81629178d5f93191b8b883",
+            "bytes": 5556,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "f62e884a2e6803385e60f3a8efcf7501c56840d8c569ef9a5b380d4376a04f11",
+            "bytes": 4247,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3410,
+            "packed_over": false,
+            "rows": 32,
+            "start": 39,
+            "tsv_bytes": 3410,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "bdd468a66e6b9819c7d343e200bf279704cfdb5e2ff1861a3bbe094dd011873b",
+          "failures": 23,
+          "family": "funnel",
+          "fault": "funnel-0",
+          "first_mismatch": 47,
+          "id": "bd380bdd6170672f",
+          "observations_match": true,
+          "observed_sha": "e2ff153f1049c48288828d3d07145fa262bcbdc83e23b5b3e41bb752d34b44ce",
+          "r6": {
+            "brief_sha": "49ab5f8ce269554d9fd17acf238678f570ea5489c7e3d71c007ddfa77c89411e",
+            "bytes": 5556,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "b79a8a8cb168ea1afc35ea92382bda2d9b7e26e5757e7988cdbddb73456f7810",
+            "bytes": 4247,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3410,
+            "packed_over": false,
+            "rows": 32,
+            "start": 39,
+            "tsv_bytes": 3410,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "bdd468a66e6b9819c7d343e200bf279704cfdb5e2ff1861a3bbe094dd011873b",
+          "failures": 29,
+          "family": "funnel",
+          "fault": "funnel-1",
+          "first_mismatch": 5,
+          "id": "009f34be7b383876",
+          "observations_match": true,
+          "observed_sha": "3863a0ee1349db6305abdd08f78cf53d5d34a42c21c50af5710d25838529acea",
+          "r6": {
+            "brief_sha": "b6a338ccc707ebb054735929cf9fc6571763653cb337218eda0023ff77ea3c02",
+            "bytes": 5564,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "e7299cd9de49b4c32f132dd6cdedbf3bfa6c4b4743ae096fc52910a9cc964ef2",
+            "bytes": 4300,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3320,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3320,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "bdd468a66e6b9819c7d343e200bf279704cfdb5e2ff1861a3bbe094dd011873b",
+          "failures": 29,
+          "family": "funnel",
+          "fault": "funnel-1",
+          "first_mismatch": 5,
+          "id": "64ab683037815dd2",
+          "observations_match": true,
+          "observed_sha": "3863a0ee1349db6305abdd08f78cf53d5d34a42c21c50af5710d25838529acea",
+          "r6": {
+            "brief_sha": "094cb663a12b4e28aae039fef3200e39e58970401c1196e5d27e9dde455af9d0",
+            "bytes": 5564,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "001f23980d6b4618221f46c4dcbdd8edad1cdcd8df1cfa1cae9e8625b15de9d4",
+            "bytes": 4300,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3320,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3320,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "bdd468a66e6b9819c7d343e200bf279704cfdb5e2ff1861a3bbe094dd011873b",
+          "failures": 53,
+          "family": "funnel",
+          "fault": "funnel-2",
+          "first_mismatch": 1,
+          "id": "903c48af82e0f6ec",
+          "observations_match": true,
+          "observed_sha": "dc836436002977cb2cbb6d1fe864f4f110105f8a5fb7ee710dbad2aa5110f24a",
+          "r6": {
+            "brief_sha": "840be2d69553702f19143214828a7a2924088f928b19108552917ab3d6061d47",
+            "bytes": 5508,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "7cb63fa4d6eda66a78ded622de4f358f7cc633dad12aad8e780190b4006662de",
+            "bytes": 4248,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3340,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3340,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "bdd468a66e6b9819c7d343e200bf279704cfdb5e2ff1861a3bbe094dd011873b",
+          "failures": 53,
+          "family": "funnel",
+          "fault": "funnel-2",
+          "first_mismatch": 1,
+          "id": "311984041654666b",
+          "observations_match": true,
+          "observed_sha": "dc836436002977cb2cbb6d1fe864f4f110105f8a5fb7ee710dbad2aa5110f24a",
+          "r6": {
+            "brief_sha": "445d5264679d165e33a68f9ac30172f1c43e868f996920ba5280ed0a3a535932",
+            "bytes": 5508,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "e2ef831f277c183eb484fdc612a4c5bb2ce1f81d0e3cf798dab224b5588c3d84",
+            "bytes": 4248,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3340,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3340,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "66a2ac1fe27495abcf5ced389d03abc55440520252e564c696d61d5f7482993e",
+          "failures": 2,
+          "family": "timer",
+          "fault": "timer-0",
+          "first_mismatch": 23,
+          "id": "372aea5101ffd4a3",
+          "observations_match": true,
+          "observed_sha": "a9869f34f18338338fd6d14e011d251244369941a02ba46a1c0922caaa9ce372",
+          "r6": {
+            "brief_sha": "9c003b8ca02839f2a78607055603a6cbef988767e58f5c9de159fa20aef07e05",
+            "bytes": 6072,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "903ba9527335cdc717a1f6adffcc96143158af5397b2cbdf244816b001a0ef8e",
+            "bytes": 4808,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2694,
+            "packed_over": false,
+            "rows": 32,
+            "start": 15,
+            "tsv_bytes": 3057,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "66a2ac1fe27495abcf5ced389d03abc55440520252e564c696d61d5f7482993e",
+          "failures": 2,
+          "family": "timer",
+          "fault": "timer-0",
+          "first_mismatch": 23,
+          "id": "181b516a3c9dd933",
+          "observations_match": true,
+          "observed_sha": "a9869f34f18338338fd6d14e011d251244369941a02ba46a1c0922caaa9ce372",
+          "r6": {
+            "brief_sha": "abe987b68d57099948700ea262567fdd43347b88ca9b366144f62fc5aab45089",
+            "bytes": 6072,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "802eaedbd2447e917160be4a170af7fae709d32ee66a80105cade197bfd62d92",
+            "bytes": 4808,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2694,
+            "packed_over": false,
+            "rows": 32,
+            "start": 15,
+            "tsv_bytes": 3057,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "66a2ac1fe27495abcf5ced389d03abc55440520252e564c696d61d5f7482993e",
+          "failures": 15,
+          "family": "timer",
+          "fault": "timer-1",
+          "first_mismatch": 7,
+          "id": "a6812d626af6cbec",
+          "observations_match": true,
+          "observed_sha": "921d62ebfbc06ecb2e8b8988bb91828e4d1b7b315f3131d1126694bb20e8049e",
+          "r6": {
+            "brief_sha": "5a4a8409927dc6785836dd01340dfec10d58d11d67abcb000fd36aa79600183a",
+            "bytes": 6106,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "3c8b8ffb798c6309292cae84bbb74bff6c09dc2589bc73d1e7f518bb293f627a",
+            "bytes": 4835,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2539,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 2952,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "66a2ac1fe27495abcf5ced389d03abc55440520252e564c696d61d5f7482993e",
+          "failures": 15,
+          "family": "timer",
+          "fault": "timer-1",
+          "first_mismatch": 7,
+          "id": "5a7fdac900fb64e9",
+          "observations_match": true,
+          "observed_sha": "921d62ebfbc06ecb2e8b8988bb91828e4d1b7b315f3131d1126694bb20e8049e",
+          "r6": {
+            "brief_sha": "c0982734446e91911e3a4762aab8975c13bf0af76fad0d41161471351fd667cf",
+            "bytes": 6106,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "0128619c1ab31ca107a3f9b46f2ab1567639918f293b0e12709018adf889f8f2",
+            "bytes": 4835,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2539,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 2952,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "66a2ac1fe27495abcf5ced389d03abc55440520252e564c696d61d5f7482993e",
+          "failures": 14,
+          "family": "timer",
+          "fault": "timer-2",
+          "first_mismatch": 7,
+          "id": "d5fbd6bba56c42d4",
+          "observations_match": true,
+          "observed_sha": "77d089acabdd336b8279cc0612d91a6b9d19994ea2f4303f59f7f14691d26031",
+          "r6": {
+            "brief_sha": "95af03bb9acf744717f971b045d67253d9c8cbb65c71ac7c2af08fb0c9d74321",
+            "bytes": 6108,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "157d681c67568e8c0a73ab0f5a92f28aea5d91a230d31704e2d9d2055fea20d3",
+            "bytes": 4852,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2631,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 2972,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "66a2ac1fe27495abcf5ced389d03abc55440520252e564c696d61d5f7482993e",
+          "failures": 14,
+          "family": "timer",
+          "fault": "timer-2",
+          "first_mismatch": 7,
+          "id": "dd8a054a8cd68d1e",
+          "observations_match": true,
+          "observed_sha": "77d089acabdd336b8279cc0612d91a6b9d19994ea2f4303f59f7f14691d26031",
+          "r6": {
+            "brief_sha": "92b4286f07b0f22f7b9ce19a19c921c6ca1fbeabf54921dcc485fde48523051e",
+            "bytes": 6108,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "23b8340e81ef1dc512821924229d10968d7247993d0e561ef9094027f9ffa567",
+            "bytes": 4852,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2631,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 2972,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "bd3f810d603f663a68b95f62865df67f39c2693e69f4af941c77c7bf66e88321",
+          "failures": 6,
+          "family": "pipeline",
+          "fault": "pipeline-0",
+          "first_mismatch": 2,
+          "id": "a2ff13a31d88d990",
+          "observations_match": true,
+          "observed_sha": "4f5372185190859c508a6fc695e9a4b7c35bc57a7825d92828f0fc4828264f8b",
+          "r6": {
+            "brief_sha": "8e371eed79d3d806ef32d654dd8df247d33fb6292befce4bfe54f92f7f98b996",
+            "bytes": 5593,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "9572840e9cfa832739c0ce4ae8b80e8f1ae83ce453eb8c054f50899ef801eb82",
+            "bytes": 4360,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3409,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3409,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "bd3f810d603f663a68b95f62865df67f39c2693e69f4af941c77c7bf66e88321",
+          "failures": 6,
+          "family": "pipeline",
+          "fault": "pipeline-0",
+          "first_mismatch": 2,
+          "id": "9a53ed202a0245b1",
+          "observations_match": true,
+          "observed_sha": "4f5372185190859c508a6fc695e9a4b7c35bc57a7825d92828f0fc4828264f8b",
+          "r6": {
+            "brief_sha": "360a0f614bea476d9f669ac81b6c3aad5e0a4518fb9d944aac36c410cad5c712",
+            "bytes": 5593,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "81612089131ac2009fb2d436fc95b58ee4e5cf454b05d2d3d744a3ae07758023",
+            "bytes": 4360,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3409,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3409,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "bd3f810d603f663a68b95f62865df67f39c2693e69f4af941c77c7bf66e88321",
+          "failures": 27,
+          "family": "pipeline",
+          "fault": "pipeline-1",
+          "first_mismatch": 34,
+          "id": "737bba87521726b5",
+          "observations_match": true,
+          "observed_sha": "1d043f671e147c52307178ba1fc35ebba9d4e397eaeed38b630d83046fafee9d",
+          "r6": {
+            "brief_sha": "c01c963aaeca42ae5a779a24ed1663463ade23fc7450075397d9e97f4703a92f",
+            "bytes": 5633,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "012ddcc02172943b193056ef1526ed4dd40e39cd9ec96c24c4e0515179669068",
+            "bytes": 4390,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3481,
+            "packed_over": false,
+            "rows": 32,
+            "start": 26,
+            "tsv_bytes": 3481,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "bd3f810d603f663a68b95f62865df67f39c2693e69f4af941c77c7bf66e88321",
+          "failures": 27,
+          "family": "pipeline",
+          "fault": "pipeline-1",
+          "first_mismatch": 34,
+          "id": "bad2f2703e7c6db7",
+          "observations_match": true,
+          "observed_sha": "1d043f671e147c52307178ba1fc35ebba9d4e397eaeed38b630d83046fafee9d",
+          "r6": {
+            "brief_sha": "66e2e1d5edb0499e83457e631cedadc5ead1b34b06ecb53dc4ac653aaf033f54",
+            "bytes": 5633,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "f96823630e90a97f1a513326237be4d1a2cbdac7d1ccb185add6e8c6c28dbb3e",
+            "bytes": 4390,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3481,
+            "packed_over": false,
+            "rows": 32,
+            "start": 26,
+            "tsv_bytes": 3481,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "bd3f810d603f663a68b95f62865df67f39c2693e69f4af941c77c7bf66e88321",
+          "failures": 10,
+          "family": "pipeline",
+          "fault": "pipeline-2",
+          "first_mismatch": 2,
+          "id": "47510880d5e183fb",
+          "observations_match": true,
+          "observed_sha": "3191ddea45f570a52ed16c7584ac3c2131de0763e031fc1d8d49e1fccac37eca",
+          "r6": {
+            "brief_sha": "472a7f53b5d1227aaed06ddb77ac90b227fa4c6af5b46278e02968c2d5007bb5",
+            "bytes": 5634,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "d2bf86b2bcde4e5e1272ccf09dac1f6ca563106da953e891e1dc7cb25f3f2910",
+            "bytes": 4381,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3326,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3326,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "bd3f810d603f663a68b95f62865df67f39c2693e69f4af941c77c7bf66e88321",
+          "failures": 10,
+          "family": "pipeline",
+          "fault": "pipeline-2",
+          "first_mismatch": 2,
+          "id": "5333ba0207303cf5",
+          "observations_match": true,
+          "observed_sha": "3191ddea45f570a52ed16c7584ac3c2131de0763e031fc1d8d49e1fccac37eca",
+          "r6": {
+            "brief_sha": "565e302ba0daf9e8c5f2dee96ca83b8c01218875c562e1170ac5265eb6539e48",
+            "bytes": 5634,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "9fb338bc8a520e4fea74348a5315d51a261523f99c0d3e89ec908cae1d642cdb",
+            "bytes": 4381,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3326,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3326,
+            "tsv_over": false
+          }
+        }
+      ],
+      "total": {
+        "activated": 48,
+        "aligned": 48,
+        "byte_reduction": 0.2197232831303596,
+        "complete": 48,
+        "errors": 0,
+        "gained": 0,
+        "larger": 0,
+        "lost": 0,
+        "r6": {
+          "bytes": 277540,
+          "citation_errors": 0,
+          "coverage": 1.0,
+          "first_correct": 48,
+          "hits": 48,
+          "modes": {
+            "full": 48
+          },
+          "verified_lines": 5538
+        },
+        "reference_clean": 48,
+        "samples": 48,
+        "smaller": 48,
+        "v15": {
+          "bytes": 216558,
+          "citation_errors": 0,
+          "coverage": 1.0,
+          "first_correct": 48,
+          "hits": 48,
+          "modes": {
+            "connected-files": 48
+          },
+          "verified_lines": 4338
+        },
+        "window": {
+          "byte_reduction": 0.015821163207788924,
+          "exact": 48,
+          "packed_bytes": 153650,
+          "packed_over": 0,
+          "smaller": 12,
+          "tsv_bytes": 156120,
+          "tsv_over": 0
+        }
+      }
+    },
+    "0x15b88": {
+      "by_family": {
+        "arbiter": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.22684771603835385,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 33582,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 630
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 25964,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 480
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 19376,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 19376,
+            "tsv_over": 0
+          }
+        },
+        "framer": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.2205916074294887,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 34888,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 702
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 27192,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 552
+          },
+          "window": {
+            "byte_reduction": 0.019157852724007163,
+            "exact": 6,
+            "packed_bytes": 19660,
+            "packed_over": 0,
+            "smaller": 4,
+            "tsv_bytes": 20044,
+            "tsv_over": 0
+          }
+        },
+        "funnel": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.2305920853281619,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 33002,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 630
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 25392,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 480
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 20270,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 20270,
+            "tsv_over": 0
+          }
+        },
+        "pipeline": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.22390264075146216,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 33854,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 642
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 26274,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 492
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 20328,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 20328,
+            "tsv_over": 0
+          }
+        },
+        "queue": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.20670917660105348,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 36070,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 768
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 28614,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 618
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 18766,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 18766,
+            "tsv_over": 0
+          }
+        },
+        "saturation": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.2168767382685366,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 33798,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 654
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 26468,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 504
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 20262,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 20262,
+            "tsv_over": 0
+          }
+        },
+        "scratch": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.22307340498513606,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 34984,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 696
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 27180,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 546
+          },
+          "window": {
+            "byte_reduction": 0.0,
+            "exact": 6,
+            "packed_bytes": 18576,
+            "packed_over": 0,
+            "smaller": 0,
+            "tsv_bytes": 18576,
+            "tsv_over": 0
+          }
+        },
+        "timer": {
+          "activated": 6,
+          "aligned": 6,
+          "byte_reduction": 0.20574267154320647,
+          "complete": 6,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 36638,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "full": 6
+            },
+            "verified_lines": 816
+          },
+          "reference_clean": 6,
+          "samples": 6,
+          "smaller": 6,
+          "v15": {
+            "bytes": 29100,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 6,
+            "hits": 6,
+            "modes": {
+              "connected-files": 6
+            },
+            "verified_lines": 666
+          },
+          "window": {
+            "byte_reduction": 0.13269402319357715,
+            "exact": 6,
+            "packed_bytes": 15556,
+            "packed_over": 0,
+            "smaller": 6,
+            "tsv_bytes": 17936,
+            "tsv_over": 0
+          }
+        }
+      },
+      "by_name": {
+        "anonymous": {
+          "activated": 24,
+          "aligned": 24,
+          "byte_reduction": 0.2190335818738801,
+          "complete": 24,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 138408,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 24,
+            "hits": 24,
+            "modes": {
+              "full": 24
+            },
+            "verified_lines": 2769
+          },
+          "reference_clean": 24,
+          "samples": 24,
+          "smaller": 24,
+          "v15": {
+            "bytes": 108092,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 24,
+            "hits": 24,
+            "modes": {
+              "connected-files": 24
+            },
+            "verified_lines": 2169
+          },
+          "window": {
+            "byte_reduction": 0.01776829221255094,
+            "exact": 24,
+            "packed_bytes": 76397,
+            "packed_over": 0,
+            "smaller": 5,
+            "tsv_bytes": 77779,
+            "tsv_over": 0
+          }
+        },
+        "named": {
+          "activated": 24,
+          "aligned": 24,
+          "byte_reduction": 0.2190335818738801,
+          "complete": 24,
+          "errors": 0,
+          "gained": 0,
+          "larger": 0,
+          "lost": 0,
+          "r6": {
+            "bytes": 138408,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 24,
+            "hits": 24,
+            "modes": {
+              "full": 24
+            },
+            "verified_lines": 2769
+          },
+          "reference_clean": 24,
+          "samples": 24,
+          "smaller": 24,
+          "v15": {
+            "bytes": 108092,
+            "citation_errors": 0,
+            "coverage": 1.0,
+            "first_correct": 24,
+            "hits": 24,
+            "modes": {
+              "connected-files": 24
+            },
+            "verified_lines": 2169
+          },
+          "window": {
+            "byte_reduction": 0.01776829221255094,
+            "exact": 24,
+            "packed_bytes": 76397,
+            "packed_over": 0,
+            "smaller": 5,
+            "tsv_bytes": 77779,
+            "tsv_over": 0
+          }
+        }
+      },
+      "parity": {
+        "complete_pairs": 24,
+        "different_outputs": 0,
+        "r6": {
+          "coverage_gap_pp": 0.0,
+          "hit_disagreements": 0,
+          "mode_disagreements": 0
+        },
+        "v15": {
+          "coverage_gap_pp": 0.0,
+          "hit_disagreements": 0,
+          "mode_disagreements": 0
+        }
+      },
+      "rows": [
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "c90369fbba784fe9cd4b15419d09755276b1cf04ec12b321b809d1ab29dae5b3",
+          "failures": 27,
+          "family": "arbiter",
+          "fault": "arbiter-0",
+          "first_mismatch": 0,
+          "id": "cb5b904a3fc19e7d",
+          "observations_match": true,
+          "observed_sha": "c78d14d5df841fbc72a08e84474053578052322da8941fa90922690ee3e5bf39",
+          "r6": {
+            "brief_sha": "a32773852b2717c9470c9ff3f5c81602f7869cdb96108acfb152b30de134460d",
+            "bytes": 5538,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "2323cadc26d70ccf7e4b889a919f5edfb43204d80bc1ce68373f7d563d9d19cd",
+            "bytes": 4291,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3169,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3169,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "c90369fbba784fe9cd4b15419d09755276b1cf04ec12b321b809d1ab29dae5b3",
+          "failures": 27,
+          "family": "arbiter",
+          "fault": "arbiter-0",
+          "first_mismatch": 0,
+          "id": "f88da154708dbfc4",
+          "observations_match": true,
+          "observed_sha": "c78d14d5df841fbc72a08e84474053578052322da8941fa90922690ee3e5bf39",
+          "r6": {
+            "brief_sha": "51fed1edadba965cc7f63b2ee104f684116acb8f9f91b0c978ea757f1cac045f",
+            "bytes": 5538,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "8daa6e654dc46ba93d3b04f9bac19660eb4e0b13e8ca62cd9e5a23a6813f1921",
+            "bytes": 4291,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3169,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3169,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "c90369fbba784fe9cd4b15419d09755276b1cf04ec12b321b809d1ab29dae5b3",
+          "failures": 13,
+          "family": "arbiter",
+          "fault": "arbiter-1",
+          "first_mismatch": 48,
+          "id": "540f7f9173c06c12",
+          "observations_match": true,
+          "observed_sha": "2ea1f8505297e76c911453cf4fe60d5d4ccca4ca8fe391b8e4fdef9203f71d86",
+          "r6": {
+            "brief_sha": "91fc6fa279248dc00c860d19bc3516acc4694c03f12a3a500355acd7be2268f4",
+            "bytes": 5630,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "187ab701b79edacdaf3b0d328b5694cdd5735856a8a512f422c54df02904c6ac",
+            "bytes": 4346,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3301,
+            "packed_over": false,
+            "rows": 32,
+            "start": 40,
+            "tsv_bytes": 3301,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "c90369fbba784fe9cd4b15419d09755276b1cf04ec12b321b809d1ab29dae5b3",
+          "failures": 13,
+          "family": "arbiter",
+          "fault": "arbiter-1",
+          "first_mismatch": 48,
+          "id": "a4f6668065dbfc5e",
+          "observations_match": true,
+          "observed_sha": "2ea1f8505297e76c911453cf4fe60d5d4ccca4ca8fe391b8e4fdef9203f71d86",
+          "r6": {
+            "brief_sha": "f25eceb9707eb8851f94100b1e0b33da47e4efe49d9d73e65ba3a4e18afd2429",
+            "bytes": 5630,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "c37e97bbc1efac664fe19bf922555251cebac622f7ff7b8423718cf2d2be6bbb",
+            "bytes": 4346,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3301,
+            "packed_over": false,
+            "rows": 32,
+            "start": 40,
+            "tsv_bytes": 3301,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "c90369fbba784fe9cd4b15419d09755276b1cf04ec12b321b809d1ab29dae5b3",
+          "failures": 13,
+          "family": "arbiter",
+          "fault": "arbiter-2",
+          "first_mismatch": 48,
+          "id": "3712cbd32ff69362",
+          "observations_match": true,
+          "observed_sha": "9d91f600de405e5578237e60b38dc586d3dbd3c439e8cb33c8596326b3da9ece",
+          "r6": {
+            "brief_sha": "ec5abc4884c0f02b972af75251a3a1019439b775f513f6860c8a7774e60f66b7",
+            "bytes": 5623,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "15ef5874f791371aabe0354866ffaa579c4247865a3b33e027f1fdad48869ecc",
+            "bytes": 4345,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 30,
+            "exact": true,
+            "packed_bytes": 3218,
+            "packed_over": false,
+            "rows": 32,
+            "start": 40,
+            "tsv_bytes": 3218,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "c90369fbba784fe9cd4b15419d09755276b1cf04ec12b321b809d1ab29dae5b3",
+          "failures": 13,
+          "family": "arbiter",
+          "fault": "arbiter-2",
+          "first_mismatch": 48,
+          "id": "0ea840640750e604",
+          "observations_match": true,
+          "observed_sha": "9d91f600de405e5578237e60b38dc586d3dbd3c439e8cb33c8596326b3da9ece",
+          "r6": {
+            "brief_sha": "858f55cf94db23bae8a5a7fbe7f7eb2cbe734114cd93a8d44d47786a4af65845",
+            "bytes": 5623,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "516a441ff65d4933547fc2807588ad0f4fdabc504baacd471fd58da7d3ba6030",
+            "bytes": 4345,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 30,
+            "exact": true,
+            "packed_bytes": 3218,
+            "packed_over": false,
+            "rows": 32,
+            "start": 40,
+            "tsv_bytes": 3218,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "7e19cca4a022cc83e6c6cb9bd123d5105ebbd161893f40a5d31e9494ce9cff10",
+          "failures": 10,
+          "family": "queue",
+          "fault": "queue-0",
+          "first_mismatch": 8,
+          "id": "2e4df77cc3033aa9",
+          "observations_match": true,
+          "observed_sha": "a74a3dfe0fc3ad46ceda9546324b8985fd4ef82bd8481e0ecd952d7baf04e724",
+          "r6": {
+            "brief_sha": "25394231ac4b8e4044b448ef361858f5646c07d82deb01131dbca5887f9184ac",
+            "bytes": 6007,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "b10a11206ffdb0b6be11e5874cf33ba27596d6997db4f9f4d2d817066a78dbd4",
+            "bytes": 4753,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3102,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3102,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "7e19cca4a022cc83e6c6cb9bd123d5105ebbd161893f40a5d31e9494ce9cff10",
+          "failures": 10,
+          "family": "queue",
+          "fault": "queue-0",
+          "first_mismatch": 8,
+          "id": "a68fa380dc39fed3",
+          "observations_match": true,
+          "observed_sha": "a74a3dfe0fc3ad46ceda9546324b8985fd4ef82bd8481e0ecd952d7baf04e724",
+          "r6": {
+            "brief_sha": "5051af61b661a2decab553af50487b0fe5f8b425b8cea8dcb561475b0f7403fb",
+            "bytes": 6007,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "7bb7983847779227083fc94486476c5ededc02d7bd61b309aa713ebe2ae71455",
+            "bytes": 4753,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3102,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3102,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "7e19cca4a022cc83e6c6cb9bd123d5105ebbd161893f40a5d31e9494ce9cff10",
+          "failures": 31,
+          "family": "queue",
+          "fault": "queue-1",
+          "first_mismatch": 4,
+          "id": "a72b57372b69a900",
+          "observations_match": true,
+          "observed_sha": "29f14d2224a98be6daa1d89543aa3e0aa9f69bd7f1d29418e46d3c8347d10f74",
+          "r6": {
+            "brief_sha": "c6a4b5c3d99e78e184e592585a63599a0a29985ca1d74c176362407e76aed57e",
+            "bytes": 6015,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "2511cc3820468da69c8e16483ecd6b9394f5d5fd9c588bfd0a90a9d8f3304049",
+            "bytes": 4788,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3094,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3094,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "7e19cca4a022cc83e6c6cb9bd123d5105ebbd161893f40a5d31e9494ce9cff10",
+          "failures": 31,
+          "family": "queue",
+          "fault": "queue-1",
+          "first_mismatch": 4,
+          "id": "9ec4a743aeab1b8e",
+          "observations_match": true,
+          "observed_sha": "29f14d2224a98be6daa1d89543aa3e0aa9f69bd7f1d29418e46d3c8347d10f74",
+          "r6": {
+            "brief_sha": "f71b290ba206fa832e805141fa0ae0ddbf56f1c8626498433f064c21da95a5d6",
+            "bytes": 6015,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "3dc8a0013091b1ff708719ae9d64d1534e2ffb89443c26367f767238087a642a",
+            "bytes": 4788,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3094,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3094,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "7e19cca4a022cc83e6c6cb9bd123d5105ebbd161893f40a5d31e9494ce9cff10",
+          "failures": 26,
+          "family": "queue",
+          "fault": "queue-2",
+          "first_mismatch": 8,
+          "id": "8b77a4eb9225e55f",
+          "observations_match": true,
+          "observed_sha": "2461d4116d66b2a92fec3c43bf6fc12e634c6369278046618d746d115e101a50",
+          "r6": {
+            "brief_sha": "565bd68342a0305c2f95f7d383d7d69562f53f83edc421ef2dc22d4cd86266ec",
+            "bytes": 6013,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "993dd3bfb58a60368a6223ae6a37c9b2db85f89a468a769ea91ec04378748ddf",
+            "bytes": 4766,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 35,
+            "exact": true,
+            "packed_bytes": 3187,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3187,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "7e19cca4a022cc83e6c6cb9bd123d5105ebbd161893f40a5d31e9494ce9cff10",
+          "failures": 26,
+          "family": "queue",
+          "fault": "queue-2",
+          "first_mismatch": 8,
+          "id": "22f1d8233c318a8a",
+          "observations_match": true,
+          "observed_sha": "2461d4116d66b2a92fec3c43bf6fc12e634c6369278046618d746d115e101a50",
+          "r6": {
+            "brief_sha": "0eae54b16583b533dd2a352893977e548d5a8a322b5a3a710c3b0c6aef6ce351",
+            "bytes": 6013,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 128
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "72a5450ebdd75ac1667e8ae965821eb49c6d51c8699969d56d542b80fee6e0ea",
+            "bytes": 4766,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 103
+          },
+          "width": 8,
+          "window": {
+            "columns": 35,
+            "exact": true,
+            "packed_bytes": 3187,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3187,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "abc1237fccc7ed4e817dffc3f372520b084fa3ff0b008ca1027e42f9fb271b76",
+          "failures": 32,
+          "family": "scratch",
+          "fault": "scratch-0",
+          "first_mismatch": 42,
+          "id": "fa3d07328a22a57a",
+          "observations_match": true,
+          "observed_sha": "2c97df1e02b1356205607f5402ca0f55975b9dcdcab30e8ccd1617e07d4b589e",
+          "r6": {
+            "brief_sha": "aa05d0884802ede10126e844a18647fd13e9b6743f9465200e6d4e5dc81aeab4",
+            "bytes": 5833,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "2e3259dd161a73b7dc28f6c6a89f7965ab6773c35dd1fbad12508d117ea94b80",
+            "bytes": 4570,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3086,
+            "packed_over": false,
+            "rows": 32,
+            "start": 34,
+            "tsv_bytes": 3086,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "abc1237fccc7ed4e817dffc3f372520b084fa3ff0b008ca1027e42f9fb271b76",
+          "failures": 32,
+          "family": "scratch",
+          "fault": "scratch-0",
+          "first_mismatch": 42,
+          "id": "71e2a402f53e4bb9",
+          "observations_match": true,
+          "observed_sha": "2c97df1e02b1356205607f5402ca0f55975b9dcdcab30e8ccd1617e07d4b589e",
+          "r6": {
+            "brief_sha": "daa9751f794ab0c6130602c57aa565ebac51eeb4a2f515cf2af136eb5111d6bd",
+            "bytes": 5833,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "4100fa49c3f3c3cf4d3a8075ab7bd65ebe2dcee50c5ab564a404556e9c47f18a",
+            "bytes": 4570,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3086,
+            "packed_over": false,
+            "rows": 32,
+            "start": 34,
+            "tsv_bytes": 3086,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "abc1237fccc7ed4e817dffc3f372520b084fa3ff0b008ca1027e42f9fb271b76",
+          "failures": 27,
+          "family": "scratch",
+          "fault": "scratch-1",
+          "first_mismatch": 43,
+          "id": "fc9b27fbbd79e0e6",
+          "observations_match": true,
+          "observed_sha": "c3ad5e0c39accb1307713333d38dc12e5248ad2e960243a3d74d200c9ed131ef",
+          "r6": {
+            "brief_sha": "82d942c8070a966c654a90ce9904e6b693db14afe1fd8224566d852219122dff",
+            "bytes": 5834,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "595d870a57f031c5097e35faf883d84c7ff18d71ee3a9eeced9a068ee29fca91",
+            "bytes": 4513,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3106,
+            "packed_over": false,
+            "rows": 32,
+            "start": 35,
+            "tsv_bytes": 3106,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "abc1237fccc7ed4e817dffc3f372520b084fa3ff0b008ca1027e42f9fb271b76",
+          "failures": 27,
+          "family": "scratch",
+          "fault": "scratch-1",
+          "first_mismatch": 43,
+          "id": "179a8c88e7d1ad40",
+          "observations_match": true,
+          "observed_sha": "c3ad5e0c39accb1307713333d38dc12e5248ad2e960243a3d74d200c9ed131ef",
+          "r6": {
+            "brief_sha": "689f7f7db0dc964834f774631229c0adc6c7991ae71d96c2bff750bef0307551",
+            "bytes": 5834,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "61eee92aaa95b4949017e856f2bfb132f5aa0d7cdba5d0d8ad249e6069a01b99",
+            "bytes": 4513,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3106,
+            "packed_over": false,
+            "rows": 32,
+            "start": 35,
+            "tsv_bytes": 3106,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "abc1237fccc7ed4e817dffc3f372520b084fa3ff0b008ca1027e42f9fb271b76",
+          "failures": 38,
+          "family": "scratch",
+          "fault": "scratch-2",
+          "first_mismatch": 43,
+          "id": "00e83eafa9d4a45e",
+          "observations_match": true,
+          "observed_sha": "30f6733138d96d204c66be48991b25989310f9ef5d9017d8e6c74207eae9a68b",
+          "r6": {
+            "brief_sha": "54ca7ecd62e480ae46ebe772e50b998c2dcf3022431af8bcee9ad2c322ca60fe",
+            "bytes": 5825,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "57fd4cedb93493b131d79b51e0fd9e9e0d6256da0dfa09244a27a6e26db9e715",
+            "bytes": 4507,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3096,
+            "packed_over": false,
+            "rows": 32,
+            "start": 35,
+            "tsv_bytes": 3096,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "abc1237fccc7ed4e817dffc3f372520b084fa3ff0b008ca1027e42f9fb271b76",
+          "failures": 38,
+          "family": "scratch",
+          "fault": "scratch-2",
+          "first_mismatch": 43,
+          "id": "531df232c0f9d8fc",
+          "observations_match": true,
+          "observed_sha": "30f6733138d96d204c66be48991b25989310f9ef5d9017d8e6c74207eae9a68b",
+          "r6": {
+            "brief_sha": "0d927e4b61ea9a7b75a3e1c474817528caee0ac27fa352be66fc0b787311525b",
+            "bytes": 5825,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 116
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "2199e3ef08c022678b15b63f67b2f6440a560f262869e27874f0ef7d13c6fd1d",
+            "bytes": 4507,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 91
+          },
+          "width": 8,
+          "window": {
+            "columns": 31,
+            "exact": true,
+            "packed_bytes": 3096,
+            "packed_over": false,
+            "rows": 32,
+            "start": 35,
+            "tsv_bytes": 3096,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "766fd7ec6ed52187440732ffc62219616a8e4bc2119ca481d1a67b1e5ba893dc",
+          "failures": 14,
+          "family": "framer",
+          "fault": "framer-0",
+          "first_mismatch": 16,
+          "id": "f7e2d4fc30017a9a",
+          "observations_match": true,
+          "observed_sha": "3a3779fe8112d3d5e2cf6810ca2666cf307950dc7162a6f5b0746e70f869cb11",
+          "r6": {
+            "brief_sha": "c733169519e91cdd79303058e69cdfb313aecffb79563d60260492a4a921c585",
+            "bytes": 5840,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "a710a29e1aff6107a1fea543292a54cc7bd83aaaf70f1d0078e8258beff94651",
+            "bytes": 4571,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3253,
+            "packed_over": false,
+            "rows": 32,
+            "start": 8,
+            "tsv_bytes": 3315,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "766fd7ec6ed52187440732ffc62219616a8e4bc2119ca481d1a67b1e5ba893dc",
+          "failures": 14,
+          "family": "framer",
+          "fault": "framer-0",
+          "first_mismatch": 16,
+          "id": "ae5925dbcfaeabb5",
+          "observations_match": true,
+          "observed_sha": "3a3779fe8112d3d5e2cf6810ca2666cf307950dc7162a6f5b0746e70f869cb11",
+          "r6": {
+            "brief_sha": "3c30a666e2af35b88a94b8d93388d1fd7a29b9c6e6e65aab1d5d2eb0da0f3f79",
+            "bytes": 5840,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "822d3ec8931131d4d6ebc56c68da2862b02064d2dcf13faafabc7be3e43ac2b0",
+            "bytes": 4571,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3253,
+            "packed_over": false,
+            "rows": 32,
+            "start": 8,
+            "tsv_bytes": 3315,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "766fd7ec6ed52187440732ffc62219616a8e4bc2119ca481d1a67b1e5ba893dc",
+          "failures": 15,
+          "family": "framer",
+          "fault": "framer-1",
+          "first_mismatch": 16,
+          "id": "ec9f6baab70c5931",
+          "observations_match": true,
+          "observed_sha": "1eb77fe6563235350e9b3cb2d8d54d09781ab08db0cb7f591849d244a4137eee",
+          "r6": {
+            "brief_sha": "627599753bc32ca64c93c86da63c7c8c3b5591615af5f4c1b354d8b58cb95cd5",
+            "bytes": 5811,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "f7aeaac3830c762300a3491462c575242ce9c019048bf5a943c892e84ce5fec6",
+            "bytes": 4512,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3172,
+            "packed_over": false,
+            "rows": 32,
+            "start": 8,
+            "tsv_bytes": 3302,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "766fd7ec6ed52187440732ffc62219616a8e4bc2119ca481d1a67b1e5ba893dc",
+          "failures": 15,
+          "family": "framer",
+          "fault": "framer-1",
+          "first_mismatch": 16,
+          "id": "875f095115cf3cce",
+          "observations_match": true,
+          "observed_sha": "1eb77fe6563235350e9b3cb2d8d54d09781ab08db0cb7f591849d244a4137eee",
+          "r6": {
+            "brief_sha": "88f55d24e1fb5cdaadd143a669bc8caec28b12d6faacd040a1189c3e9d4abcf8",
+            "bytes": 5811,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "6f1bf04f6f4ca056d52f388ade865f2b8eed28c0464e70fde040594c6728a598",
+            "bytes": 4512,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3172,
+            "packed_over": false,
+            "rows": 32,
+            "start": 8,
+            "tsv_bytes": 3302,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "766fd7ec6ed52187440732ffc62219616a8e4bc2119ca481d1a67b1e5ba893dc",
+          "failures": 10,
+          "family": "framer",
+          "fault": "framer-2",
+          "first_mismatch": 36,
+          "id": "5928c7183a827b71",
+          "observations_match": true,
+          "observed_sha": "480e4b44c4400eb23c1e201bfa6aeb472b316ca50da43146e6d3f06e901e6491",
+          "r6": {
+            "brief_sha": "0ba35501eebd32767de5c06c1f6b037e3ce0c3f8c977a66e575531b577d3a572",
+            "bytes": 5793,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "b9f268acf93a2979882bf5ad8c256aa20a33f6e4c2dbb93558809d84e9eedcad",
+            "bytes": 4513,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3405,
+            "packed_over": false,
+            "rows": 32,
+            "start": 28,
+            "tsv_bytes": 3405,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "766fd7ec6ed52187440732ffc62219616a8e4bc2119ca481d1a67b1e5ba893dc",
+          "failures": 10,
+          "family": "framer",
+          "fault": "framer-2",
+          "first_mismatch": 36,
+          "id": "5f4fed7303d06294",
+          "observations_match": true,
+          "observed_sha": "480e4b44c4400eb23c1e201bfa6aeb472b316ca50da43146e6d3f06e901e6491",
+          "r6": {
+            "brief_sha": "1213456ee39a30090c8c63434c12d431ea030c319bf6bbffecf4b42410d051ae",
+            "bytes": 5793,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 117
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "8300cd35a987a9ba035f9f8ad39d51b4355e15a4ecd4073da7ddda547fdffa9c",
+            "bytes": 4513,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 92
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 3405,
+            "packed_over": false,
+            "rows": 32,
+            "start": 28,
+            "tsv_bytes": 3405,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "4cb313ac1e5a03e9ef6fd7a5d8378858fdd724f332564ab186f1175fa1d1ab34",
+          "failures": 23,
+          "family": "saturation",
+          "fault": "saturation-0",
+          "first_mismatch": 1,
+          "id": "64021adf8393c850",
+          "observations_match": true,
+          "observed_sha": "20b7418e92e5a4a9166052bb72da3a453815398d07ccee8d2c229014581f4c19",
+          "r6": {
+            "brief_sha": "ea8eef91cdd6107cf1ce36a6ab5ab968bc64b97145eb09bb79ee584852ee0a8c",
+            "bytes": 5659,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "6c78efd43056095a5b6793dd8f735a6f340cc9391dba07362a513c88b180e31e",
+            "bytes": 4429,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3360,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3360,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "4cb313ac1e5a03e9ef6fd7a5d8378858fdd724f332564ab186f1175fa1d1ab34",
+          "failures": 23,
+          "family": "saturation",
+          "fault": "saturation-0",
+          "first_mismatch": 1,
+          "id": "3928230c09a98a5c",
+          "observations_match": true,
+          "observed_sha": "20b7418e92e5a4a9166052bb72da3a453815398d07ccee8d2c229014581f4c19",
+          "r6": {
+            "brief_sha": "cfa1af2b21790fdf3e4cd28acc5a5bfc10c3a82268316acb716ca5b288a6ae6c",
+            "bytes": 5659,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "a8b90800f52269f843dacc76c803fb7f5782b135cefab50bfb6aaff70fa7b5e9",
+            "bytes": 4429,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3360,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3360,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "4cb313ac1e5a03e9ef6fd7a5d8378858fdd724f332564ab186f1175fa1d1ab34",
+          "failures": 20,
+          "family": "saturation",
+          "fault": "saturation-1",
+          "first_mismatch": 1,
+          "id": "dd5500f23b87f890",
+          "observations_match": true,
+          "observed_sha": "78839cb62ead5b86685d759c3e842050c6b902c06ff9fee8bb8a7406c6f281b7",
+          "r6": {
+            "brief_sha": "452517938c2cc6abe97ac4ca036631422dd9ceb9d2b7d184e0a50e820e0ae9ba",
+            "bytes": 5662,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "24bd7c9710564328ccda0e62e6dde8d7b813651a75905a6100f3c55275ed1c69",
+            "bytes": 4434,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3389,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3389,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "4cb313ac1e5a03e9ef6fd7a5d8378858fdd724f332564ab186f1175fa1d1ab34",
+          "failures": 20,
+          "family": "saturation",
+          "fault": "saturation-1",
+          "first_mismatch": 1,
+          "id": "6c3e28f9463b12ea",
+          "observations_match": true,
+          "observed_sha": "78839cb62ead5b86685d759c3e842050c6b902c06ff9fee8bb8a7406c6f281b7",
+          "r6": {
+            "brief_sha": "e7f6fb03e3acdf9b9264647478fc134bc28a1642e73533ef70867fda68664f1b",
+            "bytes": 5662,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "aed992b727ec59b7ee5b2e3c901d79440ef7b30862b7e9efef5225dcd68c1e58",
+            "bytes": 4434,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3389,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3389,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "4cb313ac1e5a03e9ef6fd7a5d8378858fdd724f332564ab186f1175fa1d1ab34",
+          "failures": 7,
+          "family": "saturation",
+          "fault": "saturation-2",
+          "first_mismatch": 1,
+          "id": "2f49f8f29fb5f320",
+          "observations_match": true,
+          "observed_sha": "081d66ee39e9de4777e589f15d438004b4d5427c0326b9f288b80a0b18132b3d",
+          "r6": {
+            "brief_sha": "fb96bbe577a78269a25d10d6d652959b3567aa911ceb73d8d740056205238077",
+            "bytes": 5578,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "992d97f76c3466f416292f8646458608bba1094ff5e7297489e57921aea35e5d",
+            "bytes": 4371,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3382,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3382,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "4cb313ac1e5a03e9ef6fd7a5d8378858fdd724f332564ab186f1175fa1d1ab34",
+          "failures": 7,
+          "family": "saturation",
+          "fault": "saturation-2",
+          "first_mismatch": 1,
+          "id": "35affe794886f016",
+          "observations_match": true,
+          "observed_sha": "081d66ee39e9de4777e589f15d438004b4d5427c0326b9f288b80a0b18132b3d",
+          "r6": {
+            "brief_sha": "0f81b7913928049a08dbfab33e078a2062d0f90830c96429316db4c02ef5cb41",
+            "bytes": 5578,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 109
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "ce7eb4cf4eae269d0aca3c845c08147e001bfc4444e1e139897e01e2f5bd79c8",
+            "bytes": 4371,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 84
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3382,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3382,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "22313c92b4c717f915ee7ae1c3546d54c631cb2f0a5704d455062e738866ffad",
+          "failures": 15,
+          "family": "funnel",
+          "fault": "funnel-0",
+          "first_mismatch": 58,
+          "id": "495ca6b9a7ff0ff6",
+          "observations_match": true,
+          "observed_sha": "ee35063c69945d40d24c2b74ee4dbe57c5906c97cf36f9228f6cf531df7f35a6",
+          "r6": {
+            "brief_sha": "185c57034a46d51a039599035486b3a740c1026c7505091168a45384c8934ba0",
+            "bytes": 5566,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "9eb9e8dea9453fe7bd7f62323e746661a71649e87707157a5b4417b166ec3208",
+            "bytes": 4251,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3472,
+            "packed_over": false,
+            "rows": 32,
+            "start": 50,
+            "tsv_bytes": 3472,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "22313c92b4c717f915ee7ae1c3546d54c631cb2f0a5704d455062e738866ffad",
+          "failures": 15,
+          "family": "funnel",
+          "fault": "funnel-0",
+          "first_mismatch": 58,
+          "id": "bd380bdd6170672f",
+          "observations_match": true,
+          "observed_sha": "ee35063c69945d40d24c2b74ee4dbe57c5906c97cf36f9228f6cf531df7f35a6",
+          "r6": {
+            "brief_sha": "1fc9a0242795d37a8325f4685f049d76a394feba2edf4d54dc164bcd3f1499ca",
+            "bytes": 5566,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "4a707670829c6e4dd6f3d35bc837bcfdd31954863e594d9337d602a7eda32740",
+            "bytes": 4251,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3472,
+            "packed_over": false,
+            "rows": 32,
+            "start": 50,
+            "tsv_bytes": 3472,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "22313c92b4c717f915ee7ae1c3546d54c631cb2f0a5704d455062e738866ffad",
+          "failures": 19,
+          "family": "funnel",
+          "fault": "funnel-1",
+          "first_mismatch": 0,
+          "id": "009f34be7b383876",
+          "observations_match": true,
+          "observed_sha": "b89939dded3fde1ada4b60fee37380948e01d767662fc8fdb02b8d03b4f71861",
+          "r6": {
+            "brief_sha": "86342f2debcf6ef1bafbb79a551569771405e04583cfb211d5c11172075d091e",
+            "bytes": 5468,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "4022ef6d120b7fd5c2ed56eb3a3337182f3615c315170cb5f642e04adf12f803",
+            "bytes": 4209,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3324,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3324,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "22313c92b4c717f915ee7ae1c3546d54c631cb2f0a5704d455062e738866ffad",
+          "failures": 19,
+          "family": "funnel",
+          "fault": "funnel-1",
+          "first_mismatch": 0,
+          "id": "64ab683037815dd2",
+          "observations_match": true,
+          "observed_sha": "b89939dded3fde1ada4b60fee37380948e01d767662fc8fdb02b8d03b4f71861",
+          "r6": {
+            "brief_sha": "7e41c550bd41a113493409564edcbdbbf38c64194aaad4aae7ca5d769f93418a",
+            "bytes": 5468,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "6787c384781b1b09829ffa0fa5714b5b88d9469bbc646a822a6c1442d8d12c34",
+            "bytes": 4209,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3324,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3324,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "22313c92b4c717f915ee7ae1c3546d54c631cb2f0a5704d455062e738866ffad",
+          "failures": 43,
+          "family": "funnel",
+          "fault": "funnel-2",
+          "first_mismatch": 0,
+          "id": "903c48af82e0f6ec",
+          "observations_match": true,
+          "observed_sha": "810abe1c6de95e2d7d7eeee579ae53d32581a5d02a8dc2141f2444753bea2027",
+          "r6": {
+            "brief_sha": "5bfb99b60733d0b6ec7cfd05f5b79935e69e1f9361a6851ba4ed8564ccd51d8c",
+            "bytes": 5467,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "d26a15a3927066cfcb781608f2aa88a335445f8b9cc64776cf8146e35df6e5c0",
+            "bytes": 4236,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3339,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3339,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "22313c92b4c717f915ee7ae1c3546d54c631cb2f0a5704d455062e738866ffad",
+          "failures": 43,
+          "family": "funnel",
+          "fault": "funnel-2",
+          "first_mismatch": 0,
+          "id": "311984041654666b",
+          "observations_match": true,
+          "observed_sha": "810abe1c6de95e2d7d7eeee579ae53d32581a5d02a8dc2141f2444753bea2027",
+          "r6": {
+            "brief_sha": "005bf11475f4642ebb49a0e836ee058aa2632d96a460377f8fcb78cda289ae6a",
+            "bytes": 5467,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 105
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "733b37033462d968ef6b8a2c144d77308eaf15c2cada96ff26fde1ad7a8835a0",
+            "bytes": 4236,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 80
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3339,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3339,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "96563ff3082bedecf545dc17d3199d5d99ac72cdc2bf440bbfc89b20b51095b8",
+          "failures": 2,
+          "family": "timer",
+          "fault": "timer-0",
+          "first_mismatch": 22,
+          "id": "372aea5101ffd4a3",
+          "observations_match": true,
+          "observed_sha": "d2ee7d5b2833e7d2a3d3f1224ad43e5f0ce24527f7a5c6e76c82688ce75e8d9f",
+          "r6": {
+            "brief_sha": "031c8bdab69caa9de011385d19f750b933e204192f08056dd4bc9e0bcc59530a",
+            "bytes": 6100,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "29a3dc1593310eb0fbbe585ddf3484cc5505a5ef4c4bc47cb43e98e1ad6c7c19",
+            "bytes": 4813,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2650,
+            "packed_over": false,
+            "rows": 32,
+            "start": 14,
+            "tsv_bytes": 3046,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "96563ff3082bedecf545dc17d3199d5d99ac72cdc2bf440bbfc89b20b51095b8",
+          "failures": 2,
+          "family": "timer",
+          "fault": "timer-0",
+          "first_mismatch": 22,
+          "id": "181b516a3c9dd933",
+          "observations_match": true,
+          "observed_sha": "d2ee7d5b2833e7d2a3d3f1224ad43e5f0ce24527f7a5c6e76c82688ce75e8d9f",
+          "r6": {
+            "brief_sha": "a3106a02cad9e13528e85df96a8709141308b0a59c2b97db8714873f2a46bb24",
+            "bytes": 6100,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "d60940cc234813ecc022eddd28a56dac425dbd4641ee089ce9482c17bea68d60",
+            "bytes": 4813,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2650,
+            "packed_over": false,
+            "rows": 32,
+            "start": 14,
+            "tsv_bytes": 3046,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "96563ff3082bedecf545dc17d3199d5d99ac72cdc2bf440bbfc89b20b51095b8",
+          "failures": 12,
+          "family": "timer",
+          "fault": "timer-1",
+          "first_mismatch": 6,
+          "id": "a6812d626af6cbec",
+          "observations_match": true,
+          "observed_sha": "80c2bbf705af5108de0563b13f0c9df86fc4c1bb3e550df170be48ed23a46580",
+          "r6": {
+            "brief_sha": "1f7743b010325b440c9a910e66a46afe26f4e8407b6b067e6fc874e926fcafcf",
+            "bytes": 6108,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "61592dad5f6265333ddd8c919273b0d9141c729171e509d9eab66f32e5b790e1",
+            "bytes": 4856,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2517,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 2950,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "96563ff3082bedecf545dc17d3199d5d99ac72cdc2bf440bbfc89b20b51095b8",
+          "failures": 12,
+          "family": "timer",
+          "fault": "timer-1",
+          "first_mismatch": 6,
+          "id": "5a7fdac900fb64e9",
+          "observations_match": true,
+          "observed_sha": "80c2bbf705af5108de0563b13f0c9df86fc4c1bb3e550df170be48ed23a46580",
+          "r6": {
+            "brief_sha": "65ee6225f5f128de0db71ced1bbfb5e16edb9d65515f2b8508a6ce198f7d3e39",
+            "bytes": 6108,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "158544b748a9d77166e484854a690c9ca0ac43484c1a1f02f599415fc6ad5be4",
+            "bytes": 4856,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2517,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 2950,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "96563ff3082bedecf545dc17d3199d5d99ac72cdc2bf440bbfc89b20b51095b8",
+          "failures": 10,
+          "family": "timer",
+          "fault": "timer-2",
+          "first_mismatch": 6,
+          "id": "d5fbd6bba56c42d4",
+          "observations_match": true,
+          "observed_sha": "ea97e204c87a636bb1570bace03f9bb201fd57040ede8da7f1d64ee47ee04c4e",
+          "r6": {
+            "brief_sha": "ee916251a7b38d483f26f8c4af37454fb7c05946ab0ce3ef4a356e8ed07de0e8",
+            "bytes": 6111,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "07643c83d19aabb9502ad3ac1250a34c8c6d688586aaa6635102b4f97dff0a1e",
+            "bytes": 4881,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2611,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 2972,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "96563ff3082bedecf545dc17d3199d5d99ac72cdc2bf440bbfc89b20b51095b8",
+          "failures": 10,
+          "family": "timer",
+          "fault": "timer-2",
+          "first_mismatch": 6,
+          "id": "dd8a054a8cd68d1e",
+          "observations_match": true,
+          "observed_sha": "ea97e204c87a636bb1570bace03f9bb201fd57040ede8da7f1d64ee47ee04c4e",
+          "r6": {
+            "brief_sha": "1850051e824bcc1fa643af30c3cf960b8195bdef225d973891d31428d3fa5e30",
+            "bytes": 6111,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 136
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "a036167191dad8560e76cb60799a2c39f09392f90a92505b2f32762a5148e8b6",
+            "bytes": 4881,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 111
+          },
+          "width": 8,
+          "window": {
+            "columns": 34,
+            "exact": true,
+            "packed_bytes": 2611,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 2972,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "f491805e049d869ca779be2bd44525dcb991d2298c5b68cc8ccf4e6e35a87dbc",
+          "failures": 10,
+          "family": "pipeline",
+          "fault": "pipeline-0",
+          "first_mismatch": 5,
+          "id": "a2ff13a31d88d990",
+          "observations_match": true,
+          "observed_sha": "6db139df4150764808c876cd4dbc9f04bf3bbe67c37822f98a19dedb56abc5e5",
+          "r6": {
+            "brief_sha": "b6211b3d152da86c4e22614541f5aa4497d3a8d798329ce8473526c580338a06",
+            "bytes": 5623,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "f564a172dbfbba0806549abe69b80c48c0df8d1d8a2bcc1482fd9ebc1bfa0524",
+            "bytes": 4366,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3396,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3396,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "f491805e049d869ca779be2bd44525dcb991d2298c5b68cc8ccf4e6e35a87dbc",
+          "failures": 10,
+          "family": "pipeline",
+          "fault": "pipeline-0",
+          "first_mismatch": 5,
+          "id": "9a53ed202a0245b1",
+          "observations_match": true,
+          "observed_sha": "6db139df4150764808c876cd4dbc9f04bf3bbe67c37822f98a19dedb56abc5e5",
+          "r6": {
+            "brief_sha": "59889cc06f3b5f28ba383cf57d94da49d7fbe3634ba3a59653e44e6ca2660ee2",
+            "bytes": 5623,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "4e541f84ac87cbaeddec3eeb87ea40cc060c1aaf13e451c245d99d920c772574",
+            "bytes": 4366,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3396,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3396,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "f491805e049d869ca779be2bd44525dcb991d2298c5b68cc8ccf4e6e35a87dbc",
+          "failures": 28,
+          "family": "pipeline",
+          "fault": "pipeline-1",
+          "first_mismatch": 21,
+          "id": "737bba87521726b5",
+          "observations_match": true,
+          "observed_sha": "4d93f2ecd6b3db75e8416fb975610f59356955dbbc0a9d5b28de046b901d8dca",
+          "r6": {
+            "brief_sha": "944e396ec93333a67850f6a89c46100790c8b91cda6e9f11b710f0521ad79f16",
+            "bytes": 5647,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "df3941ed907bfcee6e9efad724227c26acbb82528b2256e802eeaf105fbbd798",
+            "bytes": 4366,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3460,
+            "packed_over": false,
+            "rows": 32,
+            "start": 13,
+            "tsv_bytes": 3460,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "f491805e049d869ca779be2bd44525dcb991d2298c5b68cc8ccf4e6e35a87dbc",
+          "failures": 28,
+          "family": "pipeline",
+          "fault": "pipeline-1",
+          "first_mismatch": 21,
+          "id": "bad2f2703e7c6db7",
+          "observations_match": true,
+          "observed_sha": "4d93f2ecd6b3db75e8416fb975610f59356955dbbc0a9d5b28de046b901d8dca",
+          "r6": {
+            "brief_sha": "7a19df09cf22d93d01e2fb01ebff660ab972998e5dc60c66d2eeffc873c38d9b",
+            "bytes": 5647,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "923aebd103b8eb830076b5a829787bdd9bfd65cf70922524d1b5d98aa6346ae8",
+            "bytes": 4366,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 33,
+            "exact": true,
+            "packed_bytes": 3460,
+            "packed_over": false,
+            "rows": 32,
+            "start": 13,
+            "tsv_bytes": 3460,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": false,
+          "checkpoints": 192,
+          "expected_sha": "f491805e049d869ca779be2bd44525dcb991d2298c5b68cc8ccf4e6e35a87dbc",
+          "failures": 9,
+          "family": "pipeline",
+          "fault": "pipeline-2",
+          "first_mismatch": 5,
+          "id": "47510880d5e183fb",
+          "observations_match": true,
+          "observed_sha": "73eb0c756e87edf21042eb44118e786980f8bcce614872453d56552207e25833",
+          "r6": {
+            "brief_sha": "eadc5b4d16525179c70b3eb259ebb75e58622f652704f7ed88db410e24a41417",
+            "bytes": 5657,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "c9af5caa4179a0670aa788d2456295983bf72e285962d7957f69d811a032ed62",
+            "bytes": 4405,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3308,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3308,
+            "tsv_over": false
+          }
+        },
+        {
+          "anonymous": true,
+          "checkpoints": 192,
+          "expected_sha": "f491805e049d869ca779be2bd44525dcb991d2298c5b68cc8ccf4e6e35a87dbc",
+          "failures": 9,
+          "family": "pipeline",
+          "fault": "pipeline-2",
+          "first_mismatch": 5,
+          "id": "5333ba0207303cf5",
+          "observations_match": true,
+          "observed_sha": "73eb0c756e87edf21042eb44118e786980f8bcce614872453d56552207e25833",
+          "r6": {
+            "brief_sha": "0cba769bfdefc3ab7e083381ab2848a595431bc72a815fe0b1793f9819152ad7",
+            "bytes": 5657,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "full",
+            "verified_lines": 107
+          },
+          "reference_failures": 0,
+          "stage": "complete",
+          "v15": {
+            "brief_sha": "c083957ea25f01e953d39e9aa231550a9fe694121543681d45eabef8be3cc9a9",
+            "bytes": 4405,
+            "citation_errors": 0,
+            "first_correct": true,
+            "hits": 1,
+            "mode": "connected-files",
+            "verified_lines": 82
+          },
+          "width": 8,
+          "window": {
+            "columns": 32,
+            "exact": true,
+            "packed_bytes": 3308,
+            "packed_over": false,
+            "rows": 32,
+            "start": 0,
+            "tsv_bytes": 3308,
+            "tsv_over": false
+          }
+        }
+      ],
+      "total": {
+        "activated": 48,
+        "aligned": 48,
+        "byte_reduction": 0.2190335818738801,
+        "complete": 48,
+        "errors": 0,
+        "gained": 0,
+        "larger": 0,
+        "lost": 0,
+        "r6": {
+          "bytes": 276816,
+          "citation_errors": 0,
+          "coverage": 1.0,
+          "first_correct": 48,
+          "hits": 48,
+          "modes": {
+            "full": 48
+          },
+          "verified_lines": 5538
+        },
+        "reference_clean": 48,
+        "samples": 48,
+        "smaller": 48,
+        "v15": {
+          "bytes": 216184,
+          "citation_errors": 0,
+          "coverage": 1.0,
+          "first_correct": 48,
+          "hits": 48,
+          "modes": {
+            "connected-files": 48
+          },
+          "verified_lines": 4338
+        },
+        "window": {
+          "byte_reduction": 0.01776829221255094,
+          "exact": 48,
+          "packed_bytes": 152794,
+          "packed_over": 0,
+          "smaller": 10,
+          "tsv_bytes": 155558,
+          "tsv_over": 0
+        }
+      }
+    }
+  },
+  "window_limit": 8192
+}

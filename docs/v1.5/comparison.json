@@ -1,0 +1,1297 @@
+{
+  "distinct_sessions": 12,
+  "scope": "Offline audit, no execution. Directional tests describe this cohort only.",
+  "seal": "ca5264cd9eb9a63ef46ef1b085f49513ee48b532de8afde250b5dcc809a5b0a3",
+  "sessions": [
+    {
+      "arm": "A",
+      "bound": true,
+      "cached": 38351,
+      "case": "1",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 54484,
+      "order": "AD",
+      "output": 426,
+      "passed": true,
+      "preparation": 0.1296742060003453,
+      "prompt_bytes": 1703,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "arbiter/cb5b904a3fc19e7d",
+      "seconds": 39.058390213000166,
+      "simulations": 2,
+      "timeline": {
+        "exit": 38.737859340000796,
+        "first_event": 2.93593890000011,
+        "first_response": 11.955271890999938,
+        "last_event": 23.844164087000536,
+        "launch": 0.2574973310001951,
+        "validated": 39.058390213000166
+      },
+      "tools": 6,
+      "total": 54910,
+      "uncached": 16133
+    },
+    {
+      "arm": "D",
+      "bound": true,
+      "cached": 0,
+      "case": "1",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 13012,
+      "order": "AD",
+      "output": 172,
+      "passed": true,
+      "preparation": 0.24511470700053906,
+      "prompt_bytes": 6073,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "arbiter/cb5b904a3fc19e7d",
+      "seconds": 19.93423745600012,
+      "simulations": 2,
+      "timeline": {
+        "exit": 19.813442439999562,
+        "first_event": 1.7352076099996339,
+        "first_response": 13.294631881000896,
+        "last_event": 13.302030945000297,
+        "launch": 0.3793007870008296,
+        "validated": 19.93423745600012
+      },
+      "tools": 0,
+      "total": 13184,
+      "uncached": 13012
+    },
+    {
+      "arm": "D",
+      "bound": true,
+      "cached": 9984,
+      "case": "2",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 13588,
+      "order": "DA",
+      "output": 150,
+      "passed": true,
+      "preparation": 0.2674851520005177,
+      "prompt_bytes": 6499,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "queue/9ec4a743aeab1b8e",
+      "seconds": 39.830415391001225,
+      "simulations": 2,
+      "timeline": {
+        "exit": 39.73640490999969,
+        "first_event": 3.4137908659995446,
+        "first_response": 25.11902569599988,
+        "last_event": 25.170812841999577,
+        "launch": 0.422928652000337,
+        "validated": 39.830415391001225
+      },
+      "tools": 0,
+      "total": 13738,
+      "uncached": 3604
+    },
+    {
+      "arm": "A",
+      "bound": true,
+      "cached": 53443,
+      "case": "2",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 70416,
+      "order": "DA",
+      "output": 367,
+      "passed": true,
+      "preparation": 0.1569623169998522,
+      "prompt_bytes": 1704,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "queue/9ec4a743aeab1b8e",
+      "seconds": 45.34976460799953,
+      "simulations": 2,
+      "timeline": {
+        "exit": 45.06922195900006,
+        "first_event": 2.0817864750006265,
+        "first_response": 25.041690685000503,
+        "last_event": 37.217100579000544,
+        "launch": 0.33115576099953614,
+        "validated": 45.34976460799953
+      },
+      "tools": 4,
+      "total": 70783,
+      "uncached": 16973
+    },
+    {
+      "arm": "D",
+      "bound": true,
+      "cached": 9984,
+      "case": "3",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 12978,
+      "order": "DA",
+      "output": 150,
+      "passed": true,
+      "preparation": 0.20355624500007252,
+      "prompt_bytes": 6220,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "scratch/00e83eafa9d4a45e",
+      "seconds": 15.675388294001095,
+      "simulations": 2,
+      "timeline": {
+        "exit": 15.601809050000156,
+        "first_event": 3.1747901550006645,
+        "first_response": 9.728748450001149,
+        "last_event": 9.742568306999601,
+        "launch": 0.3551259440009744,
+        "validated": 15.675388294001095
+      },
+      "tools": 0,
+      "total": 13128,
+      "uncached": 2994
+    },
+    {
+      "arm": "A",
+      "bound": true,
+      "cached": 36929,
+      "case": "3",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 55779,
+      "order": "DA",
+      "output": 368,
+      "passed": true,
+      "preparation": 0.14302189299996826,
+      "prompt_bytes": 1708,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "scratch/00e83eafa9d4a45e",
+      "seconds": 45.99710258699997,
+      "simulations": 2,
+      "timeline": {
+        "exit": 45.70965307000006,
+        "first_event": 2.416340862000652,
+        "first_response": 11.956871536000108,
+        "last_event": 27.608212290000665,
+        "launch": 0.288008682000509,
+        "validated": 45.99710258699997
+      },
+      "tools": 9,
+      "total": 56147,
+      "uncached": 18850
+    },
+    {
+      "arm": "A",
+      "bound": true,
+      "cached": 38814,
+      "case": "4",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 59148,
+      "order": "AD",
+      "output": 428,
+      "passed": true,
+      "preparation": 0.20944675800092227,
+      "prompt_bytes": 1705,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "framer/ae5925dbcfaeabb5",
+      "seconds": 35.42110840700116,
+      "simulations": 2,
+      "timeline": {
+        "exit": 35.27316884300126,
+        "first_event": 5.917652770000132,
+        "first_response": 16.252031478999925,
+        "last_event": 29.30509994500062,
+        "launch": 0.3658134310007881,
+        "validated": 35.42110840700116
+      },
+      "tools": 9,
+      "total": 59576,
+      "uncached": 20334
+    },
+    {
+      "arm": "D",
+      "bound": true,
+      "cached": 9984,
+      "case": "4",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 13423,
+      "order": "AD",
+      "output": 165,
+      "passed": true,
+      "preparation": 0.2591946590000589,
+      "prompt_bytes": 6248,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "framer/ae5925dbcfaeabb5",
+      "seconds": 14.44844796399957,
+      "simulations": 2,
+      "timeline": {
+        "exit": 14.175890536000225,
+        "first_event": 2.563120394001089,
+        "first_response": 12.943340732001161,
+        "last_event": 12.99188598100045,
+        "launch": 0.4778923070007295,
+        "validated": 14.44844796399957
+      },
+      "tools": 0,
+      "total": 13588,
+      "uncached": 3439
+    },
+    {
+      "arm": "A",
+      "bound": true,
+      "cached": 52700,
+      "case": "5",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 62769,
+      "order": "AD",
+      "output": 421,
+      "passed": true,
+      "preparation": 0.1959806210015813,
+      "prompt_bytes": 1706,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "saturation/dd5500f23b87f890",
+      "seconds": 51.340133163001155,
+      "simulations": 2,
+      "timeline": {
+        "exit": 51.248292379001214,
+        "first_event": 4.109720234000633,
+        "first_response": 19.262247788999957,
+        "last_event": 30.61729036700126,
+        "launch": 0.34219801900144375,
+        "validated": 51.340133163001155
+      },
+      "tools": 8,
+      "total": 63190,
+      "uncached": 10069
+    },
+    {
+      "arm": "D",
+      "bound": true,
+      "cached": 9984,
+      "case": "5",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 12994,
+      "order": "AD",
+      "output": 167,
+      "passed": true,
+      "preparation": 0.18934712000009313,
+      "prompt_bytes": 6167,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "saturation/dd5500f23b87f890",
+      "seconds": 24.162739986000815,
+      "simulations": 2,
+      "timeline": {
+        "exit": 23.889569884000593,
+        "first_event": 5.562453931001073,
+        "first_response": 15.467228092000369,
+        "last_event": 15.474883775999842,
+        "launch": 0.32452245599961316,
+        "validated": 24.162739986000815
+      },
+      "tools": 0,
+      "total": 13161,
+      "uncached": 3010
+    },
+    {
+      "arm": "D",
+      "bound": true,
+      "cached": 9984,
+      "case": "6",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 13324,
+      "order": "DA",
+      "output": 171,
+      "passed": true,
+      "preparation": 0.18394176900073944,
+      "prompt_bytes": 5956,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "funnel/311984041654666b",
+      "seconds": 24.56798815700131,
+      "simulations": 2,
+      "timeline": {
+        "exit": 24.44234288000007,
+        "first_event": 2.209606012000222,
+        "first_response": 14.80032991600092,
+        "last_event": 14.860356974000752,
+        "launch": 0.3537133370009542,
+        "validated": 24.56798815700131
+      },
+      "tools": 0,
+      "total": 13495,
+      "uncached": 3340
+    },
+    {
+      "arm": "A",
+      "bound": true,
+      "cached": 36892,
+      "case": "6",
+      "eligible": true,
+      "extra": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "input": 58260,
+      "order": "DA",
+      "output": 407,
+      "passed": true,
+      "preparation": 0.14099457299926144,
+      "prompt_bytes": 1707,
+      "public": {
+        "checked": 192,
+        "failures": 0,
+        "passed": true
+      },
+      "repository": "funnel/311984041654666b",
+      "seconds": 25.431528036999225,
+      "simulations": 2,
+      "timeline": {
+        "exit": 25.327926329999173,
+        "first_event": 3.2565861710008903,
+        "first_response": 8.735476210000343,
+        "last_event": 21.05746506399919,
+        "launch": 0.29605808700034686,
+        "validated": 25.431528036999225
+      },
+      "tools": 5,
+      "total": 58667,
+      "uncached": 21368
+    }
+  ],
+  "summary": {
+    "both_passed": {
+      "A": {
+        "cached": 257129,
+        "extra_checked": 1152,
+        "input": 360856,
+        "output": 2417,
+        "passed": 6,
+        "public_checked": 1152,
+        "seconds": 242.5980270150012,
+        "simulations": 12,
+        "tools": 41,
+        "total": 363273,
+        "uncached": 103727
+      },
+      "D": {
+        "cached": 49920,
+        "extra_checked": 1152,
+        "input": 79319,
+        "output": 975,
+        "passed": 6,
+        "public_checked": 1152,
+        "seconds": 138.61921724800413,
+        "simulations": 12,
+        "tools": 0,
+        "total": 80294,
+        "uncached": 29399
+      },
+      "ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "lower_D": {
+        "cached": 6,
+        "input": 6,
+        "output": 6,
+        "seconds": 6,
+        "tools": 6,
+        "total": 6,
+        "uncached": 6
+      },
+      "median_savings_pct": {
+        "cached": 77.6662,
+        "input": 77.2181,
+        "output": 59.4318,
+        "seconds": 50.9495,
+        "tools": 100.0,
+        "total": 77.0948,
+        "uncached": 80.9269
+      },
+      "savings_pct": {
+        "cached": 80.5856,
+        "input": 78.0192,
+        "output": 59.6607,
+        "seconds": 42.8605,
+        "tools": 100.0,
+        "total": 77.8971,
+        "uncached": 71.6573
+      }
+    },
+    "cohort": {
+      "A": {
+        "cached": 257129,
+        "extra_checked": 1152,
+        "input": 360856,
+        "output": 2417,
+        "passed": 6,
+        "public_checked": 1152,
+        "seconds": 242.5980270150012,
+        "simulations": 12,
+        "tools": 41,
+        "total": 363273,
+        "uncached": 103727
+      },
+      "D": {
+        "cached": 49920,
+        "extra_checked": 1152,
+        "input": 79319,
+        "output": 975,
+        "passed": 6,
+        "public_checked": 1152,
+        "seconds": 138.61921724800413,
+        "simulations": 12,
+        "tools": 0,
+        "total": 80294,
+        "uncached": 29399
+      },
+      "ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "lower_D": {
+        "cached": 6,
+        "input": 6,
+        "output": 6,
+        "seconds": 6,
+        "tools": 6,
+        "total": 6,
+        "uncached": 6
+      },
+      "median_savings_pct": {
+        "cached": 77.6662,
+        "input": 77.2181,
+        "output": 59.4318,
+        "seconds": 50.9495,
+        "tools": 100.0,
+        "total": 77.0948,
+        "uncached": 80.9269
+      },
+      "savings_pct": {
+        "cached": 80.5856,
+        "input": 78.0192,
+        "output": 59.6607,
+        "seconds": 42.8605,
+        "tools": 100.0,
+        "total": 77.8971,
+        "uncached": 71.6573
+      }
+    },
+    "either_passed": {
+      "A": {
+        "cached": 257129,
+        "extra_checked": 1152,
+        "input": 360856,
+        "output": 2417,
+        "passed": 6,
+        "public_checked": 1152,
+        "seconds": 242.5980270150012,
+        "simulations": 12,
+        "tools": 41,
+        "total": 363273,
+        "uncached": 103727
+      },
+      "D": {
+        "cached": 49920,
+        "extra_checked": 1152,
+        "input": 79319,
+        "output": 975,
+        "passed": 6,
+        "public_checked": 1152,
+        "seconds": 138.61921724800413,
+        "simulations": 12,
+        "tools": 0,
+        "total": 80294,
+        "uncached": 29399
+      },
+      "ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "lower_D": {
+        "cached": 6,
+        "input": 6,
+        "output": 6,
+        "seconds": 6,
+        "tools": 6,
+        "total": 6,
+        "uncached": 6
+      },
+      "median_savings_pct": {
+        "cached": 77.6662,
+        "input": 77.2181,
+        "output": 59.4318,
+        "seconds": 50.9495,
+        "tools": 100.0,
+        "total": 77.0948,
+        "uncached": 80.9269
+      },
+      "savings_pct": {
+        "cached": 80.5856,
+        "input": 78.0192,
+        "output": 59.6607,
+        "seconds": 42.8605,
+        "tools": 100.0,
+        "total": 77.8971,
+        "uncached": 71.6573
+      }
+    },
+    "gates": {
+      "input": true,
+      "repair": true,
+      "seconds": true,
+      "tools": true,
+      "uncached": true
+    },
+    "numeric_pass": true,
+    "omit_owner": {
+      "arbiter": {
+        "A": {
+          "cached": 218778,
+          "extra_checked": 960,
+          "input": 306372,
+          "output": 1991,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 203.53963680200104,
+          "simulations": 10,
+          "tools": 35,
+          "total": 308363,
+          "uncached": 87594
+        },
+        "D": {
+          "cached": 49920,
+          "extra_checked": 960,
+          "input": 66307,
+          "output": 803,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 118.68497979200401,
+          "simulations": 10,
+          "tools": 0,
+          "total": 67110,
+          "uncached": 16387
+        },
+        "ids": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "lower_D": {
+          "cached": 5,
+          "input": 5,
+          "output": 5,
+          "seconds": 5,
+          "tools": 5,
+          "total": 5,
+          "uncached": 5
+        },
+        "median_savings_pct": {
+          "cached": 74.2773,
+          "input": 77.3061,
+          "output": 59.2391,
+          "seconds": 52.936,
+          "tools": 100.0,
+          "total": 77.1922,
+          "uncached": 83.0874
+        },
+        "savings_pct": {
+          "cached": 77.1823,
+          "input": 78.3574,
+          "output": 59.6685,
+          "seconds": 41.6895,
+          "tools": 100.0,
+          "total": 78.2367,
+          "uncached": 81.2921
+        }
+      },
+      "framer": {
+        "A": {
+          "cached": 218315,
+          "extra_checked": 960,
+          "input": 301708,
+          "output": 1989,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 207.17691860800005,
+          "simulations": 10,
+          "tools": 32,
+          "total": 303697,
+          "uncached": 83393
+        },
+        "D": {
+          "cached": 39936,
+          "extra_checked": 960,
+          "input": 65896,
+          "output": 810,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 124.17076928400456,
+          "simulations": 10,
+          "tools": 0,
+          "total": 66706,
+          "uncached": 25960
+        },
+        "ids": [
+          "1",
+          "2",
+          "3",
+          "5",
+          "6"
+        ],
+        "lower_D": {
+          "cached": 5,
+          "input": 5,
+          "output": 5,
+          "seconds": 5,
+          "tools": 5,
+          "total": 5,
+          "uncached": 5
+        },
+        "median_savings_pct": {
+          "cached": 81.055,
+          "input": 77.1301,
+          "output": 59.2391,
+          "seconds": 48.963,
+          "tools": 100.0,
+          "total": 76.9973,
+          "uncached": 78.7663
+        },
+        "savings_pct": {
+          "cached": 81.7072,
+          "input": 78.159,
+          "output": 59.276,
+          "seconds": 40.0653,
+          "tools": 100.0,
+          "total": 78.0353,
+          "uncached": 68.8703
+        }
+      },
+      "funnel": {
+        "A": {
+          "cached": 220237,
+          "extra_checked": 960,
+          "input": 302596,
+          "output": 2010,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 217.16649897800198,
+          "simulations": 10,
+          "tools": 36,
+          "total": 304606,
+          "uncached": 82359
+        },
+        "D": {
+          "cached": 39936,
+          "extra_checked": 960,
+          "input": 65995,
+          "output": 804,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 114.05122909100282,
+          "simulations": 10,
+          "tools": 0,
+          "total": 66799,
+          "uncached": 26059
+        },
+        "ids": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "lower_D": {
+          "cached": 5,
+          "input": 5,
+          "output": 5,
+          "seconds": 5,
+          "tools": 5,
+          "total": 5,
+          "uncached": 5
+        },
+        "median_savings_pct": {
+          "cached": 81.055,
+          "input": 77.3061,
+          "output": 59.6244,
+          "seconds": 52.936,
+          "tools": 100.0,
+          "total": 77.1922,
+          "uncached": 78.7663
+        },
+        "savings_pct": {
+          "cached": 81.8668,
+          "input": 78.1904,
+          "output": 60.0,
+          "seconds": 47.4821,
+          "tools": 100.0,
+          "total": 78.0704,
+          "uncached": 68.3593
+        }
+      },
+      "queue": {
+        "A": {
+          "cached": 203686,
+          "extra_checked": 960,
+          "input": 290440,
+          "output": 2050,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 197.24826240700168,
+          "simulations": 10,
+          "tools": 37,
+          "total": 292490,
+          "uncached": 86754
+        },
+        "D": {
+          "cached": 39936,
+          "extra_checked": 960,
+          "input": 65731,
+          "output": 825,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 98.78880185700291,
+          "simulations": 10,
+          "tools": 0,
+          "total": 66556,
+          "uncached": 25795
+        },
+        "ids": [
+          "1",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "lower_D": {
+          "cached": 5,
+          "input": 5,
+          "output": 5,
+          "seconds": 5,
+          "tools": 5,
+          "total": 5,
+          "uncached": 5
+        },
+        "median_savings_pct": {
+          "cached": 74.2773,
+          "input": 77.1301,
+          "output": 59.6244,
+          "seconds": 52.936,
+          "tools": 100.0,
+          "total": 76.9973,
+          "uncached": 83.0874
+        },
+        "savings_pct": {
+          "cached": 80.3934,
+          "input": 77.3685,
+          "output": 59.7561,
+          "seconds": 49.9165,
+          "tools": 100.0,
+          "total": 77.245,
+          "uncached": 70.2665
+        }
+      },
+      "saturation": {
+        "A": {
+          "cached": 204429,
+          "extra_checked": 960,
+          "input": 298087,
+          "output": 1996,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 191.25789385200005,
+          "simulations": 10,
+          "tools": 33,
+          "total": 300083,
+          "uncached": 93658
+        },
+        "D": {
+          "cached": 39936,
+          "extra_checked": 960,
+          "input": 66325,
+          "output": 808,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 114.45647726200332,
+          "simulations": 10,
+          "tools": 0,
+          "total": 67133,
+          "uncached": 26389
+        },
+        "ids": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "lower_D": {
+          "cached": 5,
+          "input": 5,
+          "output": 5,
+          "seconds": 5,
+          "tools": 5,
+          "total": 5,
+          "uncached": 5
+        },
+        "median_savings_pct": {
+          "cached": 74.2773,
+          "input": 77.1301,
+          "output": 59.2391,
+          "seconds": 48.963,
+          "tools": 100.0,
+          "total": 76.9973,
+          "uncached": 83.0874
+        },
+        "savings_pct": {
+          "cached": 80.4646,
+          "input": 77.7498,
+          "output": 59.519,
+          "seconds": 40.1559,
+          "tools": 100.0,
+          "total": 77.6285,
+          "uncached": 71.8241
+        }
+      },
+      "scratch": {
+        "A": {
+          "cached": 220200,
+          "extra_checked": 960,
+          "input": 305077,
+          "output": 2049,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 196.60092442800124,
+          "simulations": 10,
+          "tools": 32,
+          "total": 307126,
+          "uncached": 84877
+        },
+        "D": {
+          "cached": 39936,
+          "extra_checked": 960,
+          "input": 66341,
+          "output": 825,
+          "passed": 5,
+          "public_checked": 960,
+          "seconds": 122.94382895400304,
+          "simulations": 10,
+          "tools": 0,
+          "total": 67166,
+          "uncached": 26405
+        },
+        "ids": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "6"
+        ],
+        "lower_D": {
+          "cached": 5,
+          "input": 5,
+          "output": 5,
+          "seconds": 5,
+          "tools": 5,
+          "total": 5,
+          "uncached": 5
+        },
+        "median_savings_pct": {
+          "cached": 81.055,
+          "input": 77.3061,
+          "output": 59.6244,
+          "seconds": 48.963,
+          "tools": 100.0,
+          "total": 77.1922,
+          "uncached": 78.7663
+        },
+        "savings_pct": {
+          "cached": 81.8638,
+          "input": 78.2543,
+          "output": 59.7365,
+          "seconds": 37.4653,
+          "tools": 100.0,
+          "total": 78.1308,
+          "uncached": 68.8903
+        }
+      }
+    },
+    "order": {
+      "AD": {
+        "A": {
+          "cached": 129865,
+          "extra_checked": 576,
+          "input": 176401,
+          "output": 1275,
+          "passed": 3,
+          "public_checked": 576,
+          "seconds": 125.81963178300248,
+          "simulations": 6,
+          "tools": 23,
+          "total": 177676,
+          "uncached": 46536
+        },
+        "D": {
+          "cached": 19968,
+          "extra_checked": 576,
+          "input": 39429,
+          "output": 504,
+          "passed": 3,
+          "public_checked": 576,
+          "seconds": 58.545425406000504,
+          "simulations": 6,
+          "tools": 0,
+          "total": 39933,
+          "uncached": 19461
+        },
+        "ids": [
+          "1",
+          "4",
+          "5"
+        ],
+        "lower_D": {
+          "cached": 3,
+          "input": 3,
+          "output": 3,
+          "seconds": 3,
+          "tools": 3,
+          "total": 3,
+          "uncached": 3
+        },
+        "median_savings_pct": {
+          "cached": 81.055,
+          "input": 77.3061,
+          "output": 60.3325,
+          "seconds": 52.936,
+          "tools": 100.0,
+          "total": 77.1922,
+          "uncached": 70.1063
+        },
+        "savings_pct": {
+          "cached": 84.624,
+          "input": 77.6481,
+          "output": 60.4706,
+          "seconds": 53.4688,
+          "tools": 100.0,
+          "total": 77.5248,
+          "uncached": 58.1808
+        }
+      },
+      "DA": {
+        "A": {
+          "cached": 127264,
+          "extra_checked": 576,
+          "input": 184455,
+          "output": 1142,
+          "passed": 3,
+          "public_checked": 576,
+          "seconds": 116.77839523199873,
+          "simulations": 6,
+          "tools": 18,
+          "total": 185597,
+          "uncached": 57191
+        },
+        "D": {
+          "cached": 29952,
+          "extra_checked": 576,
+          "input": 39890,
+          "output": 471,
+          "passed": 3,
+          "public_checked": 576,
+          "seconds": 80.07379184200363,
+          "simulations": 6,
+          "tools": 0,
+          "total": 40361,
+          "uncached": 9938
+        },
+        "ids": [
+          "2",
+          "3",
+          "6"
+        ],
+        "lower_D": {
+          "cached": 3,
+          "input": 3,
+          "output": 3,
+          "seconds": 3,
+          "tools": 3,
+          "total": 3,
+          "uncached": 3
+        },
+        "median_savings_pct": {
+          "cached": 72.9643,
+          "input": 77.1301,
+          "output": 59.1281,
+          "seconds": 12.1706,
+          "tools": 100.0,
+          "total": 76.9973,
+          "uncached": 84.1167
+        },
+        "savings_pct": {
+          "cached": 76.4647,
+          "input": 78.3741,
+          "output": 58.7566,
+          "seconds": 31.431,
+          "tools": 100.0,
+          "total": 78.2534,
+          "uncached": 82.6231
+        }
+      }
+    },
+    "pairs": {
+      "1": {
+        "gates": {
+          "input": true,
+          "repair": true,
+          "seconds": true,
+          "tools": true,
+          "uncached": false
+        },
+        "qualified": false,
+        "savings_pct": {
+          "cached": 100.0,
+          "input": 76.1178,
+          "output": 59.6244,
+          "seconds": 48.963,
+          "tools": 100.0,
+          "total": 75.9898,
+          "uncached": 19.3454
+        }
+      },
+      "2": {
+        "gates": {
+          "input": true,
+          "repair": true,
+          "seconds": true,
+          "tools": true,
+          "uncached": true
+        },
+        "qualified": true,
+        "savings_pct": {
+          "cached": 81.3184,
+          "input": 80.7032,
+          "output": 59.1281,
+          "seconds": 12.1706,
+          "tools": 100.0,
+          "total": 80.5914,
+          "uncached": 78.7663
+        }
+      },
+      "3": {
+        "gates": {
+          "input": true,
+          "repair": true,
+          "seconds": true,
+          "tools": true,
+          "uncached": true
+        },
+        "qualified": true,
+        "savings_pct": {
+          "cached": 72.9643,
+          "input": 76.7332,
+          "output": 59.2391,
+          "seconds": 65.9209,
+          "tools": 100.0,
+          "total": 76.6185,
+          "uncached": 84.1167
+        }
+      },
+      "4": {
+        "gates": {
+          "input": true,
+          "repair": true,
+          "seconds": true,
+          "tools": true,
+          "uncached": true
+        },
+        "qualified": true,
+        "savings_pct": {
+          "cached": 74.2773,
+          "input": 77.3061,
+          "output": 61.4486,
+          "seconds": 59.2095,
+          "tools": 100.0,
+          "total": 77.1922,
+          "uncached": 83.0874
+        }
+      },
+      "5": {
+        "gates": {
+          "input": true,
+          "repair": true,
+          "seconds": true,
+          "tools": true,
+          "uncached": true
+        },
+        "qualified": true,
+        "savings_pct": {
+          "cached": 81.055,
+          "input": 79.2987,
+          "output": 60.3325,
+          "seconds": 52.936,
+          "tools": 100.0,
+          "total": 79.1723,
+          "uncached": 70.1063
+        }
+      },
+      "6": {
+        "gates": {
+          "input": true,
+          "repair": true,
+          "seconds": true,
+          "tools": true,
+          "uncached": true
+        },
+        "qualified": true,
+        "savings_pct": {
+          "cached": 72.9372,
+          "input": 77.1301,
+          "output": 57.9853,
+          "seconds": 3.3955,
+          "tools": 100.0,
+          "total": 76.9973,
+          "uncached": 84.3692
+        }
+      }
+    },
+    "primary": {
+      "seconds": {
+        "gates": {
+          "all_eligible": true,
+          "directional_sign": true,
+          "distinct_owners": true,
+          "leave_one_out": true,
+          "median_lower": true,
+          "non_regression": true,
+          "total_lower": true
+        },
+        "one_sided_p": 0.015625,
+        "pairs": 6,
+        "passed": true,
+        "threshold": 0.025,
+        "wins": 6
+      },
+      "total": {
+        "gates": {
+          "all_eligible": true,
+          "directional_sign": true,
+          "distinct_owners": true,
+          "leave_one_out": true,
+          "median_lower": true,
+          "non_regression": true,
+          "total_lower": true
+        },
+        "one_sided_p": 0.015625,
+        "pairs": 6,
+        "passed": true,
+        "threshold": 0.025,
+        "wins": 6
+      }
+    },
+    "qualified": 5
+  }
+}

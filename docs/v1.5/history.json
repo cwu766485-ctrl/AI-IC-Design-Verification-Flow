@@ -1,0 +1,464 @@
+{
+  "by_batch": {
+    "r5": {
+      "byte_reduction": 0.022314394054916753,
+      "evaluable": 6,
+      "excluded_blank_or_comment": 25,
+      "gained": 0,
+      "insert_only_lines": 57,
+      "lost": 0,
+      "old_lines": 37,
+      "owners": 4,
+      "projects": 6,
+      "projects_gaining_hits": 0,
+      "projects_losing_hits": 0,
+      "r6": {
+        "any_hit": 5,
+        "bytes": 98367,
+        "citation_errors": 0,
+        "first_correct": 6,
+        "hits": 35,
+        "macro_coverage": 0.75,
+        "verified_lines": 2421
+      },
+      "smaller": 6,
+      "v15": {
+        "any_hit": 5,
+        "bytes": 96172,
+        "citation_errors": 0,
+        "first_correct": 6,
+        "hits": 35,
+        "macro_coverage": 0.75,
+        "verified_lines": 2421
+      }
+    },
+    "r6": {
+      "byte_reduction": 0.027808337199284217,
+      "evaluable": 6,
+      "excluded_blank_or_comment": 3,
+      "gained": 0,
+      "insert_only_lines": 26,
+      "lost": 0,
+      "old_lines": 15,
+      "owners": 6,
+      "projects": 6,
+      "projects_gaining_hits": 0,
+      "projects_losing_hits": 0,
+      "r6": {
+        "any_hit": 5,
+        "bytes": 75445,
+        "citation_errors": 0,
+        "first_correct": 6,
+        "hits": 14,
+        "macro_coverage": 0.8333333333333334,
+        "verified_lines": 1626
+      },
+      "smaller": 6,
+      "v15": {
+        "any_hit": 5,
+        "bytes": 73347,
+        "citation_errors": 0,
+        "first_correct": 6,
+        "hits": 14,
+        "macro_coverage": 0.8333333333333334,
+        "verified_lines": 1626
+      }
+    }
+  },
+  "label": "upstream changed old lines except blanks and //-only comments, including refactors",
+  "rows": [
+    {
+      "batch": "r5",
+      "case": "1",
+      "excluded_blank_or_comment": 3,
+      "first_mismatch": 5,
+      "gained": 0,
+      "insert_only_lines": 0,
+      "lost": 0,
+      "old_lines": 4,
+      "r6": {
+        "brief_sha": "dc8aacde862c15938df6eefa22cebece75e902ddb4dfc58870b4fe7ed198b56f",
+        "bytes": 17998,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 4,
+        "mode": "slice",
+        "verified_lines": 309
+      },
+      "repo": "alexforencich/verilog-ethernet",
+      "trace_sha": "5fbfda1a7f7131ec9f4014989a431948999894856f60e6ac57871652fd6aacb5",
+      "v15": {
+        "brief_sha": "3967dbec15376e60ab3ff91343e0f0b9a695d32288f1dd9c47dd8243b69f1079",
+        "bytes": 17479,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 4,
+        "mode": "preserve",
+        "verified_lines": 309
+      }
+    },
+    {
+      "batch": "r5",
+      "case": "2",
+      "excluded_blank_or_comment": 0,
+      "first_mismatch": 0,
+      "gained": 0,
+      "insert_only_lines": 0,
+      "lost": 0,
+      "old_lines": 1,
+      "r6": {
+        "brief_sha": "8810e2edb87fe208d1b36216eb01153b9f521b63850cff073c436363198887e7",
+        "bytes": 18000,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 0,
+        "mode": "slice",
+        "verified_lines": 438
+      },
+      "repo": "alexforencich/verilog-i2c",
+      "trace_sha": "cde8760fb0f2ea37f2b2df28fd980d899dae7eba39270f9cd8b1ba0053c0d199",
+      "v15": {
+        "brief_sha": "fc149e420aff2005b340d5b674be3c76eca53b812cffc6a60d8e7c62c77416c8",
+        "bytes": 17699,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 0,
+        "mode": "preserve",
+        "verified_lines": 438
+      }
+    },
+    {
+      "batch": "r5",
+      "case": "3",
+      "excluded_blank_or_comment": 18,
+      "first_mismatch": 0,
+      "gained": 0,
+      "insert_only_lines": 50,
+      "lost": 0,
+      "old_lines": 20,
+      "r6": {
+        "brief_sha": "8c21a5823de925d5e81938e13fcec18969437f5bc8fff69527fc467675007b5b",
+        "bytes": 10175,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 20,
+        "mode": "full",
+        "verified_lines": 286
+      },
+      "repo": "ZipCPU/zipcpu",
+      "trace_sha": "afc4d8eef34ad11964438ab365da673c34aba3337d966c1239d154299189a813",
+      "v15": {
+        "brief_sha": "9dc7691633659801408571cff3c6ea03318a331e860430219a2a92c6d1abaa00",
+        "bytes": 9921,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 20,
+        "mode": "connected-files",
+        "verified_lines": 286
+      }
+    },
+    {
+      "batch": "r5",
+      "case": "4",
+      "excluded_blank_or_comment": 0,
+      "first_mismatch": 0,
+      "gained": 0,
+      "insert_only_lines": 0,
+      "lost": 0,
+      "old_lines": 6,
+      "r6": {
+        "brief_sha": "538fe1db28591152fcd2c2964642fa481b6c6225cfe2a3a2bcf19647bd4eb728",
+        "bytes": 17969,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 6,
+        "mode": "slice",
+        "verified_lines": 349
+      },
+      "repo": "openrisc/mor1kx",
+      "trace_sha": "5409e41734a8c36b52f62d164d1133103cbda81b1216379856a93f565caddf5b",
+      "v15": {
+        "brief_sha": "4b0dab8dfcf1e3a6920e4165b580bcb13a4234e643f1cd14fbb8cc0922ef13ee",
+        "bytes": 17277,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 6,
+        "mode": "preserve",
+        "verified_lines": 349
+      }
+    },
+    {
+      "batch": "r5",
+      "case": "5",
+      "excluded_blank_or_comment": 0,
+      "first_mismatch": 0,
+      "gained": 0,
+      "insert_only_lines": 0,
+      "lost": 0,
+      "old_lines": 2,
+      "r6": {
+        "brief_sha": "971f47f3634f4428a9834b98eaa0804999935d8431c7080f3ee4d9c9e267bd17",
+        "bytes": 17999,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 1,
+        "mode": "slice",
+        "verified_lines": 502
+      },
+      "repo": "ZipCPU/wbuart32",
+      "trace_sha": "517717b5744a1fb74411c3125bcbd5b39f2eff911a55c9dae007f79d7cbe601c",
+      "v15": {
+        "brief_sha": "a23d9dcadbde79e7d0799042450dbe83c1ede3fbdfe22ad72cb3981aae672e6c",
+        "bytes": 17886,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 1,
+        "mode": "preserve",
+        "verified_lines": 502
+      }
+    },
+    {
+      "batch": "r5",
+      "case": "6",
+      "excluded_blank_or_comment": 4,
+      "first_mismatch": 2,
+      "gained": 0,
+      "insert_only_lines": 7,
+      "lost": 0,
+      "old_lines": 4,
+      "r6": {
+        "brief_sha": "5a06ecd2ff3099a5bbd7c0cb8c349f8f7a9ed33fac31fd41e0e1599879264502",
+        "bytes": 16226,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 4,
+        "mode": "slice",
+        "verified_lines": 537
+      },
+      "repo": "freecores/i2c",
+      "trace_sha": "123318f9a7c1519f3a89d755c608ebde4cdcd120bc9433a30909e09f654441ed",
+      "v15": {
+        "brief_sha": "174fe14d7a7e38b3fb5c2943a4dfccefc1bb9a4769e456fb2ac803be03f1beb5",
+        "bytes": 15910,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 4,
+        "mode": "preserve",
+        "verified_lines": 537
+      }
+    },
+    {
+      "batch": "r6",
+      "case": "1",
+      "excluded_blank_or_comment": 0,
+      "first_mismatch": 2,
+      "gained": 0,
+      "insert_only_lines": 0,
+      "lost": 0,
+      "old_lines": 1,
+      "r6": {
+        "brief_sha": "7008e6c2e058db43fb0b0cc6f61c776b85659623a209a00bab35bc5ffc5f7f6e",
+        "bytes": 17993,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 0,
+        "mode": "slice",
+        "verified_lines": 260
+      },
+      "repo": "ultraembedded/riscv",
+      "trace_sha": "8f49e22bae9efb3122bbc8f3a0f682e710b6168a962e30332d17534b314de602",
+      "v15": {
+        "brief_sha": "c310f4daae9d803ef894f43dcf29d95f291af7f2ef3642d02dd57f0790fcb1bb",
+        "bytes": 17630,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 0,
+        "mode": "preserve",
+        "verified_lines": 260
+      }
+    },
+    {
+      "batch": "r6",
+      "case": "2",
+      "excluded_blank_or_comment": 0,
+      "first_mismatch": 1,
+      "gained": 0,
+      "insert_only_lines": 2,
+      "lost": 0,
+      "old_lines": 2,
+      "r6": {
+        "brief_sha": "57b49f800c71538c2bf9c93c22cc92cf90e48b165fba5ab9390b1dfaf2133cc6",
+        "bytes": 13318,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 2,
+        "mode": "full",
+        "verified_lines": 321
+      },
+      "repo": "darklife/darkriscv",
+      "trace_sha": "36684c3e99d2f2318e94c07af0d910c33b21d04f7abbcfc24e9403323ab4d8e8",
+      "v15": {
+        "brief_sha": "fe8f023708d45cfd9903baa4fef12aee74fc1fec9b71301100876ea77b2a5948",
+        "bytes": 12958,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 2,
+        "mode": "preserve",
+        "verified_lines": 321
+      }
+    },
+    {
+      "batch": "r6",
+      "case": "3",
+      "excluded_blank_or_comment": 1,
+      "first_mismatch": 0,
+      "gained": 0,
+      "insert_only_lines": 16,
+      "lost": 0,
+      "old_lines": 1,
+      "r6": {
+        "brief_sha": "574c3c5943dd38530ea8529ced17d83e1c11f209b2ab4f35896569beaf3dccce",
+        "bytes": 17995,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 1,
+        "mode": "slice",
+        "verified_lines": 388
+      },
+      "repo": "freecores/uart16550",
+      "trace_sha": "cfcfc156bfd3e328c88088b29d671fab387c41a47a23d22f9f7a929c51ff1c61",
+      "v15": {
+        "brief_sha": "4c0aa1775f6354c38614d0f74fbbb05f0e72e5ef890ad37c2df54bb7b094299a",
+        "bytes": 17692,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 1,
+        "mode": "preserve",
+        "verified_lines": 388
+      }
+    },
+    {
+      "batch": "r6",
+      "case": "4",
+      "excluded_blank_or_comment": 2,
+      "first_mismatch": 10,
+      "gained": 0,
+      "insert_only_lines": 8,
+      "lost": 0,
+      "old_lines": 8,
+      "r6": {
+        "brief_sha": "47925ab0aab0c4f6f8e8d4231a437bb9edd3cb0308cc45a00f9c32b8062d1206",
+        "bytes": 10492,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 8,
+        "mode": "full",
+        "verified_lines": 271
+      },
+      "repo": "dpretet/async_fifo",
+      "trace_sha": "15f75b12eb8ad2e21cb9e99f516cdd80ab93f2b25cbc267907621a08d127ea99",
+      "v15": {
+        "brief_sha": "6f881114977e42e884554f6d58b27af87dc81c0041dd8103e08ffec00302619b",
+        "bytes": 9850,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 8,
+        "mode": "preserve",
+        "verified_lines": 271
+      }
+    },
+    {
+      "batch": "r6",
+      "case": "5",
+      "excluded_blank_or_comment": 0,
+      "first_mismatch": 2,
+      "gained": 0,
+      "insert_only_lines": 0,
+      "lost": 0,
+      "old_lines": 2,
+      "r6": {
+        "brief_sha": "b6bea51fae49aff9ab1718c1b2730aed8192f8d271ae1d67b84aeca87267ce9c",
+        "bytes": 10767,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 2,
+        "mode": "full",
+        "verified_lines": 328
+      },
+      "repo": "projf/projf-explore",
+      "trace_sha": "4801ef9750c8ee95f10902086cc9f6df4389d05ea805dda54509858d92198679",
+      "v15": {
+        "brief_sha": "ded14004515987b5b0723ebf902391b54736996be063c40c7ec46d280b1acd5c",
+        "bytes": 10517,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 2,
+        "mode": "preserve",
+        "verified_lines": 328
+      }
+    },
+    {
+      "batch": "r6",
+      "case": "6",
+      "excluded_blank_or_comment": 0,
+      "first_mismatch": 0,
+      "gained": 0,
+      "insert_only_lines": 0,
+      "lost": 0,
+      "old_lines": 1,
+      "r6": {
+        "brief_sha": "7da9128577db81d1cf8a4f28cbfd892496065ab1066d491c3d06908c26530256",
+        "bytes": 4880,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 1,
+        "mode": "full",
+        "verified_lines": 58
+      },
+      "repo": "hdl-util/hdmi",
+      "trace_sha": "e202bd6ccdf655bb91f5c72c2dc9e6f9f4b3e02ece569bdef25ccbb376c89eb6",
+      "v15": {
+        "brief_sha": "d133624fb6764b65978ab95a78f4531a8e80a52da9a5fcfbbd950bda3f81692d",
+        "bytes": 4700,
+        "citation_errors": 0,
+        "first_correct": true,
+        "hits": 1,
+        "mode": "preserve",
+        "verified_lines": 58
+      }
+    }
+  ],
+  "scope": "development replay only, no model",
+  "total": {
+    "byte_reduction": 0.024699100177203004,
+    "evaluable": 12,
+    "excluded_blank_or_comment": 28,
+    "gained": 0,
+    "insert_only_lines": 83,
+    "lost": 0,
+    "old_lines": 52,
+    "owners": 9,
+    "projects": 12,
+    "projects_gaining_hits": 0,
+    "projects_losing_hits": 0,
+    "r6": {
+      "any_hit": 10,
+      "bytes": 173812,
+      "citation_errors": 0,
+      "first_correct": 12,
+      "hits": 49,
+      "macro_coverage": 0.7916666666666666,
+      "verified_lines": 4047
+    },
+    "smaller": 12,
+    "v15": {
+      "any_hit": 10,
+      "bytes": 169519,
+      "citation_errors": 0,
+      "first_correct": 12,
+      "hits": 49,
+      "macro_coverage": 0.7916666666666666,
+      "verified_lines": 4047
+    }
+  }
+}

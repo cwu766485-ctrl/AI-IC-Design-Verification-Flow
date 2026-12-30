@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.5 · 从首错位提取调试证据 · 2026-12-30
+
+[实测与边界](docs/v1.5/REPORT_CN.md) · [Agent 设计与示例](docs/v1.5/DESIGN_CN.md) · [用法和复核](docs/v1.5/REPRODUCE.md) · [逐次计量](docs/v1.5/sessions.csv)
+
+新增可选入口 `python -B aicflow focus --help`。六个新建多文件合成故障中，同一模型获得证据后逐题提交了与原生组相同的补丁，合计总 token 少 77.90%，端到端耗时少 42.86%。这些小工程共享测试框架。另在 12 个历史开源仓库离线复核，首包少 2.47%，首错附近的完整观测窗口少 32.15%，没有新测这些仓库上的模型速度。保留默认流程。
+
 ## AICFlow V1.4 R6 · 按需读取与跨项目验证 · 2026-12-30
 
 [实测报告](docs/v1.4/r6/REPORT_CN.md) · [使用与复核](docs/v1.4/r6/REPRODUCE.md) · [12 个真实会话](docs/v1.4/r6/sessions.csv)

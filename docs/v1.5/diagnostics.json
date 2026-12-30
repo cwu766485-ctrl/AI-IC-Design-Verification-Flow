@@ -1,0 +1,173 @@
+{
+  "note": "Consecutive elapsed intervals in seconds from launch preparation through validation. First response may be a command or an agent message. No time deducted.",
+  "intervals": {
+    "A": {
+      "launch": 1.880731311002819,
+      "first_event": 18.837294101000225,
+      "first_response": 72.48556417799773,
+      "last_event": 76.44574274200204,
+      "exit": 71.71678958899975,
+      "validated": 1.2319050939986482
+    },
+    "D": {
+      "launch": 2.313483483003438,
+      "first_event": 16.34548548499879,
+      "first_response": 72.69433579900215,
+      "last_event": 0.18923405799614557,
+      "exit": 46.11692087499978,
+      "validated": 0.9597575480038358
+    }
+  },
+  "variants": {
+    "1": {
+      "same_tree": true,
+      "A": {
+        "candidate": "f3b5033700fbd301b9880aaf0800aca79d33ea46e1fead10182b691c0623ec31",
+        "reference_tree_match": false,
+        "brief_bytes": 0,
+        "changed_lines": [
+          [
+            "leaf0.sv",
+            11
+          ]
+        ]
+      },
+      "D": {
+        "candidate": "f3b5033700fbd301b9880aaf0800aca79d33ea46e1fead10182b691c0623ec31",
+        "reference_tree_match": false,
+        "brief_bytes": 4370,
+        "changed_lines": [
+          [
+            "leaf0.sv",
+            11
+          ]
+        ]
+      }
+    },
+    "2": {
+      "same_tree": true,
+      "A": {
+        "candidate": "c1c890eeecaffd2a5b0bb3b879121bcdd131a962e0800e3769f08d35f7e3ee57",
+        "reference_tree_match": true,
+        "brief_bytes": 0,
+        "changed_lines": [
+          [
+            "leaf0.sv",
+            18
+          ]
+        ]
+      },
+      "D": {
+        "candidate": "c1c890eeecaffd2a5b0bb3b879121bcdd131a962e0800e3769f08d35f7e3ee57",
+        "reference_tree_match": true,
+        "brief_bytes": 4795,
+        "changed_lines": [
+          [
+            "leaf0.sv",
+            18
+          ]
+        ]
+      }
+    },
+    "3": {
+      "same_tree": true,
+      "A": {
+        "candidate": "476c99cf9ca7b1375e1e8a4d1d4e83b2705a4eb965ff239498c14efb097997c6",
+        "reference_tree_match": true,
+        "brief_bytes": 0,
+        "changed_lines": [
+          [
+            "leaf2.sv",
+            15
+          ]
+        ]
+      },
+      "D": {
+        "candidate": "476c99cf9ca7b1375e1e8a4d1d4e83b2705a4eb965ff239498c14efb097997c6",
+        "reference_tree_match": true,
+        "brief_bytes": 4512,
+        "changed_lines": [
+          [
+            "leaf2.sv",
+            15
+          ]
+        ]
+      }
+    },
+    "4": {
+      "same_tree": true,
+      "A": {
+        "candidate": "de0605f819a229aeb3698dd1019c3f7223272951c315bdb09527fc8d3834f038",
+        "reference_tree_match": true,
+        "brief_bytes": 0,
+        "changed_lines": [
+          [
+            "leaf0.sv",
+            10
+          ]
+        ]
+      },
+      "D": {
+        "candidate": "de0605f819a229aeb3698dd1019c3f7223272951c315bdb09527fc8d3834f038",
+        "reference_tree_match": true,
+        "brief_bytes": 4543,
+        "changed_lines": [
+          [
+            "leaf0.sv",
+            10
+          ]
+        ]
+      }
+    },
+    "5": {
+      "same_tree": true,
+      "A": {
+        "candidate": "d0df0e1f6bb322e36a628d248655119c34723590cedf2c2195488711e8d189d9",
+        "reference_tree_match": false,
+        "brief_bytes": 0,
+        "changed_lines": [
+          [
+            "leaf1.sv",
+            5
+          ]
+        ]
+      },
+      "D": {
+        "candidate": "d0df0e1f6bb322e36a628d248655119c34723590cedf2c2195488711e8d189d9",
+        "reference_tree_match": false,
+        "brief_bytes": 4461,
+        "changed_lines": [
+          [
+            "leaf1.sv",
+            5
+          ]
+        ]
+      }
+    },
+    "6": {
+      "same_tree": true,
+      "A": {
+        "candidate": "cae442018028de89de88e831e45e42f9b59832aecc1ee63397c9edb0fbcde52d",
+        "reference_tree_match": true,
+        "brief_bytes": 0,
+        "changed_lines": [
+          [
+            "leaf0.sv",
+            7
+          ]
+        ]
+      },
+      "D": {
+        "candidate": "cae442018028de89de88e831e45e42f9b59832aecc1ee63397c9edb0fbcde52d",
+        "reference_tree_match": true,
+        "brief_bytes": 4249,
+        "changed_lines": [
+          [
+            "leaf0.sv",
+            7
+          ]
+        ]
+      }
+    }
+  }
+}
