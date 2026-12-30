@@ -1,0 +1,1 @@
+{"bytes":5096,"isolation":{"credential_env":false,"forbidden_read":[false,false,false,false,false,false,false,false,false],"input_read":true,"input_write":false,"loopback_access":false,"output_write":true,"status":"PASS"},"mismatches":23,"observer":"97825b52a007e081939d39b2e9ab2743da54271a7b18c3d672e4763fc29e53c8","original_equal":true,"pins":11,"public":192,"width":23}

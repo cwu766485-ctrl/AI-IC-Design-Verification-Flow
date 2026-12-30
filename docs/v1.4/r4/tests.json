@@ -1,0 +1,18 @@
+{
+  "errors": 0,
+  "failures": 0,
+  "history_manifest_entries": {
+    "native-pilot": 8,
+    "r1": 27,
+    "r2": 12,
+    "r3": 11
+  },
+  "junit_sha256": "e99177d442b04dd7dd243e96a15d945511c4d94d46139c9cc966f44ae925e2eb",
+  "prompt_reconstruction": "8/8",
+  "r4": 11,
+  "seconds": 32.98,
+  "skipped": 0,
+  "smoke_example": "parity",
+  "source": "ef2a2f3f39a7384092e24c2e92ccbd5a958ce915",
+  "tests": 1006
+}

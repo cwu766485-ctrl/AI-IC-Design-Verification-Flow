@@ -1,0 +1,47 @@
+{
+  "cohort_numeric": true,
+  "pairs_qualified": 2,
+  "savings_pct": {
+    "all": {
+      "input": 76.2726,
+      "output": 46.2846,
+      "seconds": 44.3791,
+      "tools": 100.0,
+      "total": 76.0065,
+      "uncached": 34.5251
+    },
+    "without_1": {
+      "input": 69.5169,
+      "output": 43.2523,
+      "seconds": 40.7551,
+      "tools": 100.0,
+      "total": 69.2816,
+      "uncached": 39.5423
+    },
+    "without_3": {
+      "input": 78.4439,
+      "output": 48.8527,
+      "seconds": 41.4003,
+      "tools": 100.0,
+      "total": 78.1866,
+      "uncached": 41.7823
+    },
+    "without_5": {
+      "input": 75.2847,
+      "output": 41.2224,
+      "seconds": 42.2268,
+      "tools": 100.0,
+      "total": 74.975,
+      "uncached": 37.6153
+    },
+    "without_6": {
+      "input": 79.4828,
+      "output": 50.2793,
+      "seconds": 51.539,
+      "tools": 100.0,
+      "total": 79.2258,
+      "uncached": 19.0754
+    }
+  },
+  "scope": "Redacted consistency only. Raw CLI records are not included."
+}

@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.4 R4 · 四项目真实配对 · 2026-12-30
+
+[实测报告](docs/v1.4/r4/REPORT_CN.md) · [使用与复核](docs/v1.4/r4/REPRODUCE.md) · [八个会话](docs/v1.4/r4/sessions.csv)
+
+新增可选命令 `python -B aicflow brief --help`，在调试前整理规格、编号 RTL 和首错观测。四个小型 RTL 注入故障上，原生 Codex 与增强组各修好 4/4。增强组总 token 减少 76.01%，未缓存输入减少 34.53%，总耗时减少 44.38%。整批达到预登记数值门槛，逐题全部达标 2/4。探索结果限于这批样本，默认流程不变。
+
 ## 原生 Codex 配对小试 · 2026-12-30
 
 [实测报告](docs/v1.4/native-pilot/REPORT_CN.md) · [脱敏回执](docs/v1.4/native-pilot/receipt.json) · [只读复核](docs/v1.4/native-pilot/verify.py)
