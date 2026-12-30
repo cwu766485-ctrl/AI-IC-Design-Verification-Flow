@@ -1,0 +1,1 @@
+{"additionalProperties":false,"properties":{"edits":{"items":{"additionalProperties":false,"properties":{"after":{"type":"string"},"before":{"type":"string"},"file":{"type":"string"},"line":{"type":"integer"}},"required":["file","line","before","after"],"type":"object"},"type":"array"},"root_cause":{"type":"string"}},"required":["root_cause","edits"],"type":"object"}

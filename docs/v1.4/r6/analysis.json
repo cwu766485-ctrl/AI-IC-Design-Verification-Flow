@@ -1,0 +1,135 @@
+{
+  "aggregate": {
+    "complete_tsv_bytes": 72583,
+    "five_record_bytes": 6881,
+    "logged_A": 185309,
+    "logged_D": 60273,
+    "logged_return_lower": 6,
+    "logged_saving_pct": 67.4743,
+    "median_page_saving_pct": 87.66829999999999,
+    "offline_page_saving_pct": 90.5198
+  },
+  "limits": "Post hoc diagnostic only. Returned bytes exclude prompts and cannot estimate measured token usage, wall time, or monetary cost. Successful patches cover the original first failure within the same test only.",
+  "projects": {
+    "1": {
+      "changed_probes": 5,
+      "command_return_saving_pct": 71.2605,
+      "compared": 1,
+      "complete_tsv": 11766,
+      "first": 2,
+      "identical_patches": true,
+      "interaction_bytes": {
+        "A": 40721,
+        "D": 11703
+      },
+      "offline_page_saving_pct": 86.597,
+      "page_bytes": 1577,
+      "probes": 32,
+      "repository": "ultraembedded/riscv",
+      "verified_repair": {
+        "A": true,
+        "D": true
+      }
+    },
+    "2": {
+      "changed_probes": 6,
+      "command_return_saving_pct": 59.1135,
+      "compared": 0,
+      "complete_tsv": 8524,
+      "first": 1,
+      "identical_patches": false,
+      "interaction_bytes": {
+        "A": 26510,
+        "D": 10839
+      },
+      "offline_page_saving_pct": 85.9221,
+      "page_bytes": 1200,
+      "probes": 26,
+      "repository": "darklife/darkriscv",
+      "verified_repair": {
+        "A": true,
+        "D": true
+      }
+    },
+    "3": {
+      "changed_probes": 4,
+      "command_return_saving_pct": 64.4132,
+      "compared": 89,
+      "complete_tsv": 12877,
+      "first": 0,
+      "identical_patches": false,
+      "interaction_bytes": {
+        "A": 45087,
+        "D": 16045
+      },
+      "offline_page_saving_pct": 88.7396,
+      "page_bytes": 1450,
+      "probes": 32,
+      "repository": "freecores/uart16550",
+      "verified_repair": {
+        "A": true,
+        "D": true
+      }
+    },
+    "4": {
+      "changed_probes": 8,
+      "command_return_saving_pct": 75.6365,
+      "compared": 2,
+      "complete_tsv": 13026,
+      "first": 10,
+      "identical_patches": true,
+      "interaction_bytes": {
+        "A": 28124,
+        "D": 6852
+      },
+      "offline_page_saving_pct": 91.7933,
+      "page_bytes": 1069,
+      "probes": 22,
+      "repository": "dpretet/async_fifo",
+      "verified_repair": {
+        "A": true,
+        "D": true
+      }
+    },
+    "5": {
+      "changed_probes": 2,
+      "command_return_saving_pct": 100.0,
+      "compared": 4,
+      "complete_tsv": 4832,
+      "first": 2,
+      "identical_patches": true,
+      "interaction_bytes": {
+        "A": 24436,
+        "D": 0
+      },
+      "offline_page_saving_pct": 78.4561,
+      "page_bytes": 1041,
+      "probes": 31,
+      "repository": "projf/projf-explore",
+      "verified_repair": {
+        "A": true,
+        "D": true
+      }
+    },
+    "6": {
+      "changed_probes": 0,
+      "command_return_saving_pct": 27.3946,
+      "compared": null,
+      "complete_tsv": 21558,
+      "first": 0,
+      "identical_patches": true,
+      "interaction_bytes": {
+        "A": 20431,
+        "D": 14834
+      },
+      "offline_page_saving_pct": 97.4766,
+      "page_bytes": 544,
+      "probes": 7,
+      "repository": "hdl-util/hdmi",
+      "verified_repair": {
+        "A": true,
+        "D": true
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Audio clock regeneration
+
+Restore the parameterized HDMI audio clock regeneration packet generator for standard audio sampling rates. Keep its ports, crossing between the two clock domains and the four identical transmitted subpackets. For the supported general pixel clocks, a 32 kHz stream uses N=4096, a 44.1 kHz stream uses N=6272 and a 48 kHz stream uses N=6144. Doubling or quadrupling a standard sampling frequency scales N proportionally. Preserve the existing fallback for nonstandard rates. Do not specialize the implementation to one tested frequency.
+
+A measurement spans N/128 rising audio clock edges. A completed measurement toggles the synchronized notification and updates CTS with the number of pixel clocks in the interval. Both start at zero. The clock-domain crossing is sampled after settling. The first interval includes initialization and subsequent intervals count all pixel ticks between successive notifications. Each 56-bit subpacket has seven bytes, least significant byte first. Byte zero is reserved zero. Bytes 1 to 3 carry CTS most significant byte first, bytes 4 to 6 carry N most significant byte first. The two 20-bit quantities are zero-extended to 24 bits. Header byte zero is 1, the upper header bytes are ignored.
+
+The 50-bit observation, from most to least significant, gives the toggle, a bit indicating four matching subpackets with zero reserved fields, header byte zero, N and CTS. Each checkpoint follows an audio rising edge and enough pixel ticks for the synchronized value to settle.

@@ -1,0 +1,200 @@
+{
+  "1": {
+    "A": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 1,
+      "edits_present_in_precomputed_brief": 0,
+      "logged_command_bytes": 40721,
+      "max_logged_command_bytes": 14445,
+      "preparation_seconds": 1.1306115759998647,
+      "receipt_minus_last_event_file_seconds": 8.192,
+      "trace_bytes": 11766,
+      "trace_lines": 86,
+      "trace_mentioned": 2
+    },
+    "D": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 1,
+      "edits_present_in_precomputed_brief": 0,
+      "logged_command_bytes": 11703,
+      "max_logged_command_bytes": 10658,
+      "preparation_seconds": 1.1478850399998919,
+      "receipt_minus_last_event_file_seconds": 2.268,
+      "trace_bytes": 11766,
+      "trace_lines": 86,
+      "trace_mentioned": 0
+    },
+    "bytes": 17993,
+    "changed_probes": 5,
+    "full_bytes": 97645,
+    "included": 260,
+    "mode": "slice",
+    "probes": 32,
+    "truncated": true
+  },
+  "2": {
+    "A": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 2,
+      "edits_present_in_precomputed_brief": 2,
+      "logged_command_bytes": 26510,
+      "max_logged_command_bytes": 16955,
+      "preparation_seconds": 0.24405219800064515,
+      "receipt_minus_last_event_file_seconds": 2.488,
+      "trace_bytes": 8524,
+      "trace_lines": 69,
+      "trace_mentioned": 1
+    },
+    "D": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 2,
+      "edits_present_in_precomputed_brief": 2,
+      "logged_command_bytes": 10839,
+      "max_logged_command_bytes": 7776,
+      "preparation_seconds": 0.20865890000004583,
+      "receipt_minus_last_event_file_seconds": 11.916,
+      "trace_bytes": 8524,
+      "trace_lines": 69,
+      "trace_mentioned": 0
+    },
+    "bytes": 13318,
+    "changed_probes": 6,
+    "full_bytes": 10764,
+    "included": 321,
+    "mode": "full",
+    "probes": 26,
+    "truncated": false
+  },
+  "3": {
+    "A": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 3,
+      "edits_present_in_precomputed_brief": 1,
+      "logged_command_bytes": 45087,
+      "max_logged_command_bytes": 11702,
+      "preparation_seconds": 0.7375550480001039,
+      "receipt_minus_last_event_file_seconds": 1.808,
+      "trace_bytes": 12877,
+      "trace_lines": 94,
+      "trace_mentioned": 1
+    },
+    "D": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 3,
+      "edits_present_in_precomputed_brief": 1,
+      "logged_command_bytes": 16045,
+      "max_logged_command_bytes": 7037,
+      "preparation_seconds": 0.7800568220000059,
+      "receipt_minus_last_event_file_seconds": 2.124,
+      "trace_bytes": 12877,
+      "trace_lines": 94,
+      "trace_mentioned": 0
+    },
+    "bytes": 17995,
+    "changed_probes": 4,
+    "full_bytes": 47625,
+    "included": 388,
+    "mode": "slice",
+    "probes": 32,
+    "truncated": false
+  },
+  "4": {
+    "A": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 6,
+      "edits_present_in_precomputed_brief": 6,
+      "logged_command_bytes": 28124,
+      "max_logged_command_bytes": 14475,
+      "preparation_seconds": 0.1590538190002917,
+      "receipt_minus_last_event_file_seconds": 6.4,
+      "trace_bytes": 13026,
+      "trace_lines": 148,
+      "trace_mentioned": 2
+    },
+    "D": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 6,
+      "edits_present_in_precomputed_brief": 6,
+      "logged_command_bytes": 6852,
+      "max_logged_command_bytes": 5888,
+      "preparation_seconds": 0.15887859999929788,
+      "receipt_minus_last_event_file_seconds": 11.316,
+      "trace_bytes": 13026,
+      "trace_lines": 148,
+      "trace_mentioned": 0
+    },
+    "bytes": 10492,
+    "changed_probes": 8,
+    "full_bytes": 7537,
+    "included": 271,
+    "mode": "full",
+    "probes": 22,
+    "truncated": false
+  },
+  "5": {
+    "A": {
+      "complete_trace_in_one_command": 1,
+      "edited_rows": 2,
+      "edits_present_in_precomputed_brief": 2,
+      "logged_command_bytes": 24436,
+      "max_logged_command_bytes": 8109,
+      "preparation_seconds": 0.3265406329992402,
+      "receipt_minus_last_event_file_seconds": 2.212,
+      "trace_bytes": 4832,
+      "trace_lines": 37,
+      "trace_mentioned": 1
+    },
+    "D": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 2,
+      "edits_present_in_precomputed_brief": 2,
+      "logged_command_bytes": 0,
+      "max_logged_command_bytes": 0,
+      "preparation_seconds": 0.3382999330005987,
+      "receipt_minus_last_event_file_seconds": 14.564,
+      "trace_bytes": 4832,
+      "trace_lines": 37,
+      "trace_mentioned": 0
+    },
+    "bytes": 10767,
+    "changed_probes": 2,
+    "full_bytes": 8415,
+    "included": 328,
+    "mode": "full",
+    "probes": 31,
+    "truncated": false
+  },
+  "6": {
+    "A": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 1,
+      "edits_present_in_precomputed_brief": 1,
+      "logged_command_bytes": 20431,
+      "max_logged_command_bytes": 8043,
+      "preparation_seconds": 0.5076020329997846,
+      "receipt_minus_last_event_file_seconds": 2.444,
+      "trace_bytes": 21558,
+      "trace_lines": 321,
+      "trace_mentioned": 2
+    },
+    "D": {
+      "complete_trace_in_one_command": 0,
+      "edited_rows": 1,
+      "edits_present_in_precomputed_brief": 1,
+      "logged_command_bytes": 14834,
+      "max_logged_command_bytes": 14248,
+      "preparation_seconds": 0.49194370900113427,
+      "receipt_minus_last_event_file_seconds": 6.368,
+      "trace_bytes": 21558,
+      "trace_lines": 321,
+      "trace_mentioned": 0
+    },
+    "bytes": 4880,
+    "changed_probes": 0,
+    "full_bytes": 2641,
+    "included": 58,
+    "mode": "full",
+    "probes": 7,
+    "truncated": false
+  }
+}

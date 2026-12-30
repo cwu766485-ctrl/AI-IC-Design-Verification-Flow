@@ -1,0 +1,96 @@
+{
+  "1": {
+    "fix": {
+      "riscv_alu.v": "b354b1557478e6186df74cf69454d4b99427e932",
+      "riscv_core.v": "1a3e1d1c68e6524938e67379d3f4ba67b95115b2",
+      "riscv_csr.v": "bff703204605ed74c36112085fb48f4e1899b4c6",
+      "riscv_decode.v": "9920e19d74e2cf2807ae9c48bce91d301137b748",
+      "riscv_defs.v": "66decf58f7272ee30e6e9af80904baa1f2203a21",
+      "riscv_exec.v": "f877926133aa2a5f6c5b76810d6db220893ecd70",
+      "riscv_fetch.v": "78a39354e18b447c028e234a0f74ff9135b32567",
+      "riscv_lsu.v": "c68a04457f688894638a47ca9d218dadc31ed5da",
+      "riscv_regfile.v": "9322dde7a49adde69e02b5715f1ed96fd90f819b"
+    },
+    "parent": {
+      "riscv_alu.v": "b354b1557478e6186df74cf69454d4b99427e932",
+      "riscv_core.v": "1a3e1d1c68e6524938e67379d3f4ba67b95115b2",
+      "riscv_csr.v": "733fa019fd602d48d726570778c97891b3e406af",
+      "riscv_decode.v": "9920e19d74e2cf2807ae9c48bce91d301137b748",
+      "riscv_defs.v": "66decf58f7272ee30e6e9af80904baa1f2203a21",
+      "riscv_exec.v": "f877926133aa2a5f6c5b76810d6db220893ecd70",
+      "riscv_fetch.v": "78a39354e18b447c028e234a0f74ff9135b32567",
+      "riscv_lsu.v": "c68a04457f688894638a47ca9d218dadc31ed5da",
+      "riscv_regfile.v": "9322dde7a49adde69e02b5715f1ed96fd90f819b"
+    }
+  },
+  "2": {
+    "fix": {
+      "darkspi.v": "4134f32b731c63e91312267a151b66b3f8f1365f",
+      "spi_master.v": "6dc5f4a733f362607c561b2adb3280251e75a328"
+    },
+    "parent": {
+      "darkspi.v": "7d015fb80609202a511176be58c15a7a3bdfc9f9",
+      "spi_master.v": "6dc5f4a733f362607c561b2adb3280251e75a328"
+    }
+  },
+  "3": {
+    "fix": {
+      "timescale.v": "051ee7a51e94b1a28ca392d521c397287178eef1",
+      "uart_debug_if.v": "c98ab7c593fc2848f65f9cade81b87fe69ffe959",
+      "uart_defines.v": "e21bf0f809e36866fa14ba6e170ec1bd8361fcbb",
+      "uart_fifo.v": "b60c6b3907481c0b166141e086f09342fad0b3a0",
+      "uart_receiver.v": "5a2a84e033023802063f2d2a3d035f2f985a65e1",
+      "uart_regs.v": "d14f6672ecf440b2cb2e9648db6b7bb3f422e088",
+      "uart_top.v": "eed32acf66df4b5ca5810e94fd80c6e21f04d854",
+      "uart_transmitter.v": "35d48c9dbb4308d8d7b344207ae1b86a436d6cae",
+      "uart_wb.v": "34cfcf4ccb970e5dd0c779e40c00e50400c8c6a9"
+    },
+    "parent": {
+      "timescale.v": "051ee7a51e94b1a28ca392d521c397287178eef1",
+      "uart_debug_if.v": "c98ab7c593fc2848f65f9cade81b87fe69ffe959",
+      "uart_defines.v": "e21bf0f809e36866fa14ba6e170ec1bd8361fcbb",
+      "uart_fifo.v": "b60c6b3907481c0b166141e086f09342fad0b3a0",
+      "uart_receiver.v": "5a2a84e033023802063f2d2a3d035f2f985a65e1",
+      "uart_regs.v": "d14f6672ecf440b2cb2e9648db6b7bb3f422e088",
+      "uart_top.v": "eed32acf66df4b5ca5810e94fd80c6e21f04d854",
+      "uart_transmitter.v": "35d48c9dbb4308d8d7b344207ae1b86a436d6cae",
+      "uart_wb.v": "008713515af738901b6f42bb897c4cc6b2d9a2b7"
+    }
+  },
+  "4": {
+    "fix": {
+      "async_bidir_fifo.v": "1f89a39ee5b904a946e8699a7285a6ae918d5dd3",
+      "fifomem_dp.v": "f385e4a4567ffe21a4b42466b430625b01b4744f",
+      "rptr_empty.v": "220d58cf3127984ccf9d2b78c6983bbdf32d9bb9",
+      "sync_ptr.v": "416bbb88d453d31258cedd6d4f201cd59bf8478b",
+      "wptr_full.v": "faa5b3a80df2be75143e9968b67bab2945f309f7"
+    },
+    "parent": {
+      "async_bidir_fifo.v": "5b84b6604d2733196d56c91fdd509b6a9eb33361",
+      "fifomem_dp.v": "f385e4a4567ffe21a4b42466b430625b01b4744f",
+      "rptr_empty.v": "220d58cf3127984ccf9d2b78c6983bbdf32d9bb9",
+      "sync_ptr.v": "416bbb88d453d31258cedd6d4f201cd59bf8478b",
+      "wptr_full.v": "faa5b3a80df2be75143e9968b67bab2945f309f7"
+    }
+  },
+  "5": {
+    "fix": {
+      "draw_line.sv": "5ca0cdd534150c2f18d27dbb901cb94c7d8f34db",
+      "draw_line_1d.sv": "925ddfec758e8456d00ca4cf96e9cd4602693ca6",
+      "draw_triangle_fill.sv": "8f9b2f3fe493fb50efacdb60c2e1e9a67b000e36"
+    },
+    "parent": {
+      "draw_line.sv": "5ca0cdd534150c2f18d27dbb901cb94c7d8f34db",
+      "draw_line_1d.sv": "925ddfec758e8456d00ca4cf96e9cd4602693ca6",
+      "draw_triangle_fill.sv": "22b56f2fb9825ee45a4e6477fc71e4a47d9b83c6"
+    }
+  },
+  "6": {
+    "fix": {
+      "audio_clock_regeneration_packet.sv": "06379dab2ae32bb57aa9f63163491fd63f9b99cc"
+    },
+    "parent": {
+      "audio_clock_regeneration_packet.sv": "f1b2921ef721acb95ba0f453943d6b49ab866a4a"
+    }
+  }
+}

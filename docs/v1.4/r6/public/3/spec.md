@@ -1,0 +1,7 @@
+# 16550-compatible serial peripheral
+
+The host uses the default 32-bit Wishbone interface to access the byte registers of a UART. Transactions start on falling edges, with address, write data, byte enables, cycle and strobe held through acknowledgment. A transaction is acknowledged on the second rising edge and the registered result is sampled at the following falling edge. No stall or retry is expected. Keep all existing bus timing, serial behavior, interrupts, full-word debug accesses and the optional 8-bit interface intact.
+
+A host byte transaction addresses a word-aligned base and enables exactly one little-endian lane. Lane k carries register byte base+k at bits 8*k through 8*k+7. Other write lanes are irrelevant. Unselected read lanes must be zero. Offsets 0 and 1 give the low and high bytes of the divisor when line-control bit 7 is set. With that bit clear, offset 1 is the low four bits of interrupt enable, zero extended. Offset 3 holds line control, reset value 3. Offset 4 writes modem control, with bit 1 driving RTS and bit 0 driving DTR. Offset 7 is an independent read/write scratch byte. These registers retain their values until written or reset. All except line control reset to zero.
+
+Each 36-bit sample contains, from high to low, acknowledgment, RTS, DTR, invalid-read flag, and 32 read bits. Unknown read data sets the invalid flag and yields a zero payload. Writes report zero in the bottom 33 bits. Checkpoints are taken while the transaction is still asserted.

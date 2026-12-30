@@ -1,0 +1,7 @@
+# Bidirectional dual-clock FIFO
+
+Preserve the two independently clocked ports, active-low resets, first-word fall-through behavior, pointer synchronization and configurable depth of 2**ASIZE words. Both ports share memory. There is one transfer direction at a time. A port in write mode (dir=1) can enqueue a word on its rising clock edge with winc while space is available. A port in read mode (dir=0) can dequeue the current head on its rising edge with rinc while data is available. Requests outside the current role, pushes without space, and pops without data must have no effect. The direction pins can temporarily park a channel without transferring data. The test never permits active writes in both directions concurrently.
+
+Full describes the local outgoing queue. Empty describes the local incoming queue. After both clocks have run for enough cycles for synchronization, each flag must agree with the accepted contents of its channel. The read port presents the oldest unconsumed word whenever nonempty. Reset empties both channels without requiring memory initialization. Preserve all existing ports, almost flags and the synchronization architecture.
+
+At each settled checkpoint the 13 observed bits, high to low, are A full, A empty, B full, B empty, unknown-data flag and 8-bit read head for the enabled reader. The head field is zero when empty. Unknown data while nonempty sets the invalid flag and yields zero in the head field.

@@ -1,0 +1,18 @@
+{
+  "errors": 0,
+  "failures": 0,
+  "junit_sha256": "f78b6c77895604a26231bdb56b7765571cd6781caaefa254d8e3602dd78410ec",
+  "new": 15,
+  "prior_manifests": {
+    "native-pilot": 8,
+    "r1": 27,
+    "r2": 12,
+    "r3": 11,
+    "r4": 20,
+    "r5": 46
+  },
+  "seconds": 31.154,
+  "skipped": 0,
+  "source": "b8ae2eb8d63f163374baaa8940fcb364337e28d4",
+  "tests": 1035
+}

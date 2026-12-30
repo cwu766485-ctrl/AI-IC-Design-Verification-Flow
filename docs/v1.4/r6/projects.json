@@ -1,0 +1,73 @@
+{
+  "1": {
+    "fix": "5ce471805c05a77d1ee2bf9c4ef5b2e020dc0cf8",
+    "parent": "264e1aea7b4874746a020d69ca98166a9c0615b4",
+    "paths": {
+      "riscv_alu.v": "core/rv32i/riscv_alu.v",
+      "riscv_core.v": "core/rv32i/riscv_core.v",
+      "riscv_csr.v": "core/rv32i/riscv_csr.v",
+      "riscv_decode.v": "core/rv32i/riscv_decode.v",
+      "riscv_defs.v": "core/rv32i/riscv_defs.v",
+      "riscv_exec.v": "core/rv32i/riscv_exec.v",
+      "riscv_fetch.v": "core/rv32i/riscv_fetch.v",
+      "riscv_lsu.v": "core/rv32i/riscv_lsu.v",
+      "riscv_regfile.v": "core/rv32i/riscv_regfile.v"
+    },
+    "repo": "ultraembedded/riscv"
+  },
+  "2": {
+    "fix": "564c7d02fa5cb9aac38bed3b814c61ec4ff80d93",
+    "parent": "955511961f139c54d3385063cd9bf40f4dddadd8",
+    "paths": {
+      "darkspi.v": "rtl/darkspi.v",
+      "spi_master.v": "rtl/lib/spi/spi_master.v"
+    },
+    "repo": "darklife/darkriscv"
+  },
+  "3": {
+    "fix": "9aff771055cbda22ede3ba29bbb92f032c618b29",
+    "parent": "d3c5cca746c2f66d0fc6b6ee98231f9bf2cbed7b",
+    "paths": {
+      "timescale.v": "rtl/verilog/timescale.v",
+      "uart_debug_if.v": "rtl/verilog/uart_debug_if.v",
+      "uart_defines.v": "rtl/verilog/uart_defines.v",
+      "uart_fifo.v": "rtl/verilog/uart_fifo.v",
+      "uart_receiver.v": "rtl/verilog/uart_receiver.v",
+      "uart_regs.v": "rtl/verilog/uart_regs.v",
+      "uart_top.v": "rtl/verilog/uart_top.v",
+      "uart_transmitter.v": "rtl/verilog/uart_transmitter.v",
+      "uart_wb.v": "rtl/verilog/uart_wb.v"
+    },
+    "repo": "freecores/uart16550"
+  },
+  "4": {
+    "fix": "2b5e2387216e604b98cd3f47702d1aa96f9af29c",
+    "parent": "28d27d4a94c0bc9a6f0a60fa933f75f9e3e4178c",
+    "paths": {
+      "async_bidir_fifo.v": "rtl/async_bidir_fifo.v",
+      "fifomem_dp.v": "rtl/fifomem_dp.v",
+      "rptr_empty.v": "rtl/rptr_empty.v",
+      "sync_ptr.v": "rtl/sync_ptr.v",
+      "wptr_full.v": "rtl/wptr_full.v"
+    },
+    "repo": "dpretet/async_fifo"
+  },
+  "5": {
+    "fix": "a0fd65ae02370b6edc279b6c87acf95e60e3cb54",
+    "parent": "c2214957850e337f49bdcd4bd875f1cba2301fcc",
+    "paths": {
+      "draw_line.sv": "lib/graphics/draw_line.sv",
+      "draw_line_1d.sv": "lib/graphics/draw_line_1d.sv",
+      "draw_triangle_fill.sv": "lib/graphics/draw_triangle_fill.sv"
+    },
+    "repo": "projf/projf-explore"
+  },
+  "6": {
+    "fix": "4b74ed4cc6388621d870940099d65b647d4e0c07",
+    "parent": "08936f65be09abac338cd8c13beee289af7e7e59",
+    "paths": {
+      "audio_clock_regeneration_packet.sv": "src/audio_clock_regeneration_packet.sv"
+    },
+    "repo": "hdl-util/hdmi"
+  }
+}

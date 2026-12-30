@@ -1,0 +1,5 @@
+# RV32I machine-mode counter reads
+
+Repair this synthesizable RV32I core, preserving its existing fetch, issue, writeback and memory timing. Only ordinary machine-mode code runs. Both instruction and data ports accept each request immediately and respond one clock later. The reset vector is zero. The program consists of CSR reads, NOPs and aligned full-word stores to address zero. Each accepted store reports the preceding read as one checkpoint. There are no interrupts or exceptions, and the instruction stream is independent of the data port.
+
+The low 32 bits of the cycle counter (0xc00) and platform time (0xc01) both count elapsed processor clocks on this implementation, modulo 2^32. Reset clears both. A read observes the count immediately before the rising edge that executes the instruction. In this no-stall program, execution starts with count 4 and proceeds at one instruction per clock. Hart ID (0xf14) reports the configured 32-bit CPU identifier. Reads use CSRRS or CSRRC with x0, or their immediate forms with a zero mask, so no state is written. Keep the handling of all other CSRs unchanged.

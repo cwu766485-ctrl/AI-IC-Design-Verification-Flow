@@ -1,0 +1,7 @@
+# Memory-mapped SPI controller
+
+Repair the synthesizable design while preserving its synchronous bus interface, four-wire transfers, reset behavior and divider settings. WR pulses for a single rising clock edge when idle. Byte enable 0011 transmits the low 16 bits. Byte enable 1111 with a zero high byte transmits 24 bits. Both transfers are MSB-first. A full-word write whose high byte is nonzero is reserved for internal configuration. Other write sizes are ignored. Configuration and ignored writes never launch a serial transaction.
+
+In DATAO, bit 24 is BUSY and bit 25 reports completion. BUSY is asserted immediately after accepting a serial transfer, stays asserted during the active serial frame, and clears within one logic clock of completion. Configuration and ignored writes must leave an idle controller nonbusy. Completion from a finished transaction must not be attributed to another one. The host may poll at any time, waits for completion before submitting another command, and does not require a reset between commands. The serial peer drives a constant data bit for each frame.
+
+Each checkpoint packs BUSY just after the accepting edge, BUSY one clock later, BUSY five more clocks later, BUSY at the last sampled data bit, completion and BUSY after settling, then the low 16 received bits. For nonserial writes the last-bit sample, completion and received data fields are forced to zero. No change to serial frame length, clock or wire data is allowed.
