@@ -7,6 +7,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "skills/eda-tool-engine
 from eda import main
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "inspect-project":
+        from tools.v14r6.observe import main as inspect_project
+        sys.exit(inspect_project(sys.argv[2:]))
     if len(sys.argv) > 1 and sys.argv[1] == "brief-project":
         from tools.v14r5.brief import main as project
         sys.exit(project(sys.argv[2:]))

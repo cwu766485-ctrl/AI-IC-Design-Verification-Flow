@@ -69,8 +69,8 @@ def record(folder):
     return trace
 
 
-def cone(folder, case):
-    driver, comp, dut = bind(folder, case)
+def dependency_index(folder, case, driver, dut):
+    """Index the actual design instance, retaining paths for downstream observers."""
     builder = ShapeBuilder(driver.sourceManager, folder)
     graph = builder.build(dut)
 
@@ -95,7 +95,13 @@ def cone(folder, case):
     roots = [dut.hierarchicalPath + '.' + port for port in case.get('outputs', [case['observe']])]
     require(all(graph.nodes.get(k, {}).get('direction') == 'Out' for k in roots), 'unbound output')
     raw, work = drivers(graph, roots, depth=20, nodes=1200, edges=6000)
-    return {k: v['priority'] for k, v in raw.items() if k[0] in sources(case)}, work
+    return {k: v for k, v in raw.items() if k[0] in sources(case)}, work
+
+
+def cone(folder, case):
+    driver, comp, dut = bind(folder, case)
+    raw, work = dependency_index(folder, case, driver, dut)
+    return {k: v['priority'] for k, v in raw.items()}, work
 
 
 def evidence(case, trace):
