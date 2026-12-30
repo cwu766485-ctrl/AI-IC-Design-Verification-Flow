@@ -1,0 +1,112 @@
+{
+  "advantage_demonstrated": false,
+  "arms": {
+    "A": {
+      "cached": 61549,
+      "command_exit_codes": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "command_output_bytes": [
+        6712,
+        11655,
+        515,
+        89
+      ],
+      "elapsed": 26.62643510099997,
+      "event_stream_sha256": "aa51ebce9860c79a2d3a1a4d29c50220a08d9f4b57e7bc40133495b9c059af1c",
+      "extra": 2400,
+      "first_mismatch": 31,
+      "initial_misses": 43,
+      "input": 72111,
+      "model_list_timeouts": 0,
+      "output": 656,
+      "preprocessing": 0.07957717899989802,
+      "public": 120,
+      "receipt_sha256": "9a4bbd60987b4eb45c22e0fcaaa802d5e0362df989695616d38fc5533a9c1576",
+      "simulations": 2,
+      "tools": 4,
+      "total": 72767,
+      "uncached": 10562,
+      "verified": true,
+      "warning_items": 3
+    },
+    "D": {
+      "cached": 62828,
+      "command_exit_codes": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "command_output_bytes": [
+        6712,
+        12401,
+        515,
+        86
+      ],
+      "elapsed": 47.56638840000005,
+      "event_stream_sha256": "432417754714171c885356bd7a5a25f715ac06641c57bd7d9690da5bfa0b313a",
+      "extra": 2400,
+      "first_mismatch": 31,
+      "initial_misses": 43,
+      "input": 73869,
+      "model_list_timeouts": 2,
+      "output": 534,
+      "preprocessing": 0.11750184799984709,
+      "public": 120,
+      "receipt_sha256": "83e3fd496b7c7df5d116e7e0a859c058716456ed4094852e4309be1a0b112962",
+      "simulations": 2,
+      "tools": 4,
+      "total": 74403,
+      "uncached": 11041,
+      "verified": true,
+      "warning_items": 3
+    }
+  },
+  "base": "58895fd35d46416addc61b5a367df6a977e279fc",
+  "candidate_sha256": "c506eb63b68434e4d7c5fcf7df39fe2211c91b666a1a83946e2eb95a95966fc0",
+  "change_D_vs_A_pct": {
+    "elapsed": 78.6435,
+    "input": 2.4379,
+    "output": -18.5976,
+    "tools": 0.0,
+    "total": 2.2483,
+    "uncached": 4.5351
+  },
+  "cli": "codex-cli 0.173.0-alpha.4.1",
+  "fault_line": 50,
+  "pair_1": "FAIL",
+  "pair_2": "NOT_RUN",
+  "pair_3": "NOT_RUN",
+  "registration": "1dda96a00e0997f3450222ffd3941e320b18ba7985fe3d82791bc1df8e00038d",
+  "requested_effort": "medium",
+  "requested_model": "gpt-6.2-sol",
+  "suggested_spans": [
+    [
+      108,
+      108
+    ],
+    [
+      109,
+      109
+    ],
+    [
+      110,
+      110
+    ],
+    [
+      111,
+      111
+    ]
+  ],
+  "thresholds_passed": {
+    "elapsed": false,
+    "enhanced_verified": true,
+    "input": false,
+    "tools": true,
+    "uncached": false
+  }
+}
