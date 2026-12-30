@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.4 R5 · 多文件 RTL 与自然缺陷 · 2026-12-30
+
+[实测报告](docs/v1.4/r5/REPORT_CN.md) · [复核与使用](docs/v1.4/r5/REPRODUCE.md) · [12 个会话](docs/v1.4/r5/sessions.csv)
+
+新增可选命令 `python -B aicflow brief-project --help`，按文件清单生成带行号的 RTL 片段和首错观测。对来自四个 GitHub 所有者的六个开源仓库，各复现一个历史缺陷。原生 Codex 与增强组都通过 6/6。增强组在六题上均减少了命令，合计少 54.84%，总 token 少 24.75%，总耗时少 3.87%。五个多文件项目中仅两个更快。剔除同一所有者的两个高收益项目后，其余四题合计只省 21 个 token。整批未达到预登记效率门槛，默认流程不变。
+
 ## AICFlow V1.4 R4 · 四项目真实配对 · 2026-12-30
 
 [实测报告](docs/v1.4/r4/REPORT_CN.md) · [使用与复核](docs/v1.4/r4/REPRODUCE.md) · [八个会话](docs/v1.4/r4/sessions.csv)

@@ -1,0 +1,98 @@
+{
+  "1": {
+    "fix": {
+      "checked": 96,
+      "failures": 0,
+      "outcomes": "6d93eb67b7e6ed2544f603d4c0285cbc987ad98c4252ed7374fc621766b1098d",
+      "tree": "87d52adcfc020914181497ce8e56fdd5596452d205c8a5475cc27680944db673",
+      "width": 50
+    },
+    "parent": {
+      "checked": 96,
+      "failures": 17,
+      "outcomes": "f7324f6477e5f1d85a43f9845d0c1759062c4fc25695509e6c1e4d4f6627d6bb",
+      "tree": "078c45ce5e070d177a6abc7dde96cd265b6a369a7e462221b7f94b82c656ab6f",
+      "width": 50
+    }
+  },
+  "2": {
+    "fix": {
+      "checked": 48,
+      "failures": 0,
+      "outcomes": "929d6ef59414aee17167c2c89560e751131b4e9b59b8992fe18c798ec7f794ae",
+      "tree": "d2bd14a3b321ba11165e6b519015a9b49c57a777db1b7d868ff6ec90fcd7db9c",
+      "width": 28
+    },
+    "parent": {
+      "checked": 48,
+      "failures": 42,
+      "outcomes": "7c2f80660e7e9b75f320564208429350c406d3ef128f382a29d5fb0116b7e22d",
+      "tree": "da740ce3ec4655d30a78bfb80d0d73850cc7d88e7e943f9e7ef4886215109060",
+      "width": 28
+    }
+  },
+  "3": {
+    "fix": {
+      "checked": 144,
+      "failures": 0,
+      "outcomes": "91ed0bdbf9484c9a88ff856b9877067ac4ea0456d155c4ecd7babd5a3195ffbe",
+      "tree": "7c9a2083b66a94cc35a21b50183cdd9f17344e7ef747c355b201cf34bec8e4b7",
+      "width": 35
+    },
+    "parent": {
+      "checked": 144,
+      "failures": 35,
+      "outcomes": "3c60941bb1801b72d3ac7134da55854c963a91d3c3fd9ed167ec5bc983503b94",
+      "tree": "33850b9261b3058346ee4a8c6503a7de16697cea48b6c5c0c3f93aaa06708b5d",
+      "width": 35
+    }
+  },
+  "4": {
+    "fix": {
+      "checked": 160,
+      "failures": 0,
+      "outcomes": "fbc1a10fcb6806502dc1e079537028586e359691ff6ea39201ac3de85a74535c",
+      "tree": "7967e95a6fcef73a7f9978ad54da423e0a09fa8707aa73b22b5316e12a79632a",
+      "width": 36
+    },
+    "parent": {
+      "checked": 160,
+      "failures": 16,
+      "outcomes": "e3e6da0da4fa75acb71eda988c9f9702fa67496924132e7d3e7f6704d22aee02",
+      "tree": "a459687252286ae8a76f4748c6be9973d320816985c347be2c5418c8ffba189d",
+      "width": 36
+    }
+  },
+  "5": {
+    "fix": {
+      "checked": 63,
+      "failures": 0,
+      "outcomes": "4d22a7c75d43ab591173c13dc595b849b38a35fcc573b8720026b0df78d7ce62",
+      "tree": "5ecd020960fe6661b1cedda4d707ca208d010750a1808a5a3c83e06509d59e80",
+      "width": 24
+    },
+    "parent": {
+      "checked": 63,
+      "failures": 63,
+      "outcomes": "74c09fa83676e8abb66c4a86f8a1f9b4d1c54501f7dec9b8c2eb25abab568596",
+      "tree": "0055ea8f04fe0053f2ef46045bc70c42416c0046751fc9eeb36c92becea0df22",
+      "width": 24
+    }
+  },
+  "6": {
+    "fix": {
+      "checked": 37,
+      "failures": 0,
+      "outcomes": "88a71ffbef5574842f2c7d79d76617c58e92c6730935cdc04a91b65492372c3c",
+      "tree": "6085c692250c90f6b64259c9596c179081659741148ec45d5cc16928882d951a",
+      "width": 5
+    },
+    "parent": {
+      "checked": 37,
+      "failures": 10,
+      "outcomes": "ef22c52db64013118562a66544b45d93a387450842bc669f53998aef0cb2e414",
+      "tree": "5fc60754bc2b1083a8707adc55004434752cc95a79e4927ae45af39df345d6ad",
+      "width": 5
+    }
+  }
+}

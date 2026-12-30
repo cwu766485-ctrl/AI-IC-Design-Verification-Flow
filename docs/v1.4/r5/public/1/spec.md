@@ -1,0 +1,5 @@
+# IPv4 address resolution
+
+The module accepts a 32-bit destination address by a valid/ready handshake. Local and gateway IP are on the same subnet. Use the configured contiguous subnet mask. A limited broadcast (all ones) and the local subnet's directed broadcast both resolve successfully to the all-ones MAC without any transmitted packet. Other addresses use the destination itself as the next hop when local and the configured gateway when remote. On a cold miss, issue an ordinary broadcast Ethernet ARP request with the correct next-hop target, sender addresses and protocol fields. Preserve the module interfaces, existing timing, cache, reply handling and retries. Support legal stalls on the outgoing stream.
+
+For each independent cold lookup the monitor records the first outcome. A 50-bit value has a two-bit tag and a 48-bit payload. Tag 1 means a successful immediate resolution with its MAC. Tag 2 means transmission of a valid ARP request with Ethernet type followed by target IP. Tag 3 indicates invalid frame fields or an error. Tag 0 means no outcome in the observation window. Nonlocal addresses are valid input. The receive interface is idle in these tests.

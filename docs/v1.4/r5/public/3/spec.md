@@ -1,0 +1,5 @@
+# CPU integer division execution unit
+
+Repair the synthesizable RTL while preserving the existing interface, latency, parameterization, and iterative datapath. Do not replace the datapath with a division or remainder operator. On a rising edge with i_wr asserted when idle, accept one pair of 32-bit operands and the mode bit. Inputs can change from the following cycle. Produce one o_valid pulse with o_busy low within 36 clocks, and preserve the synchronous reset and divide-by-zero behavior. Calls never overlap.
+
+For nonzero denominators in this test, report no error. With i_signed clear use unsigned integers. With i_signed set interpret both operands as two's-complement integers and truncate the mathematical quotient toward zero. Preserve the complete 32-bit result. Unrepresentable signed results are excluded. The negative flag reflects bit 31 of the result even for unsigned operations. The zero flag is one exactly for a result of zero. At each completion the monitor checks the concatenation {error, negative, zero, quotient[31:0]}. The carry flag is not scored. All nonzero denominators, including powers of two, and all combinations of operand signs are legal.

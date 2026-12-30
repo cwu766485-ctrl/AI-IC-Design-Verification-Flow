@@ -1,0 +1,7 @@
+# 32-bit integer and floating point execute stage
+
+Preserve this implementation's interface, synthesis parameters, latencies, multicycle handshake and instruction set. A test operation is issued once and its operands and decoded operation remain stable through completion. The serial integer divider is enabled. Arithmetic status updates for carry and overflow are enabled. A flag update uses two wires. Set means (1,0), clear means (0,1), leave unchanged means (0,0). Disabled features must produce no update.
+
+The monitored word at completion is {overflow_set, overflow_clear, carry_set, carry_clear, alu_result[31:0]}. For integer addition return the low 32 bits, update carry from carry-out and overflow from signed overflow. XOR updates neither flag. Signed and unsigned integer quotients truncate toward zero. Both integer division operations update overflow according to whether the divisor was zero and leave carry unchanged. The quotient field is masked to zero by the checker on a zero divisor. Unrepresentable signed results are excluded.
+
+Floating arithmetic uses binary32, round to nearest ties to even. The tests cover addition, subtraction, multiplication, division, signed integer to float and float to signed integer using small exactly representable values and nonzero floating divisors. Floating operations leave the integer carry and overflow flags unchanged. Preserve unrelated integer and floating instructions. No testbench edits, stimulus-specific conditions or simulation-only logic.

@@ -1,0 +1,316 @@
+{
+  "D_wins": {
+    "elapsed": 3,
+    "input": 4,
+    "output": 5,
+    "tools": 6,
+    "total": 4,
+    "uncached": 5
+  },
+  "attempts": 12,
+  "distinct_sessions": 12,
+  "limitations": "CLI records and local seals only. No rerun, no semantic review, no population inference.",
+  "pair_numeric_count": 2,
+  "pairs": {
+    "1": {
+      "A": {
+        "bound": true,
+        "elapsed": 33.683109916999456,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 112349,
+        "output": 777,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 10,
+        "total": 113126,
+        "uncached": 32213
+      },
+      "D": {
+        "bound": true,
+        "elapsed": 17.053614309000295,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 19179,
+        "output": 231,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 0,
+        "total": 19410,
+        "uncached": 19179
+      },
+      "pair_numeric": true,
+      "thresholds": {
+        "elapsed": true,
+        "input": true,
+        "repair": true,
+        "tools": true,
+        "uncached": true
+      }
+    },
+    "2": {
+      "A": {
+        "bound": true,
+        "elapsed": 31.720261905999905,
+        "eligible": true,
+        "exact": true,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 113231,
+        "output": 607,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 14,
+        "total": 113838,
+        "uncached": 33613
+      },
+      "D": {
+        "bound": true,
+        "elapsed": 36.84236484199937,
+        "eligible": true,
+        "exact": true,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 37079,
+        "output": 246,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 2,
+        "total": 37325,
+        "uncached": 18989
+      },
+      "pair_numeric": false,
+      "thresholds": {
+        "elapsed": false,
+        "input": true,
+        "repair": true,
+        "tools": true,
+        "uncached": true
+      }
+    },
+    "3": {
+      "A": {
+        "bound": true,
+        "elapsed": 41.325319087000025,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 102956,
+        "output": 1172,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 7,
+        "total": 104128,
+        "uncached": 27192
+      },
+      "D": {
+        "bound": true,
+        "elapsed": 40.50229643700004,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 58631,
+        "output": 834,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 4,
+        "total": 59465,
+        "uncached": 24656
+      },
+      "pair_numeric": false,
+      "thresholds": {
+        "elapsed": true,
+        "input": true,
+        "repair": true,
+        "tools": true,
+        "uncached": false
+      }
+    },
+    "4": {
+      "A": {
+        "bound": true,
+        "elapsed": 44.33242488899941,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 112440,
+        "output": 1052,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 10,
+        "total": 113492,
+        "uncached": 24985
+      },
+      "D": {
+        "bound": true,
+        "elapsed": 74.19315795700004,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 168530,
+        "output": 1014,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 9,
+        "total": 169544,
+        "uncached": 22252
+      },
+      "pair_numeric": false,
+      "thresholds": {
+        "elapsed": false,
+        "input": false,
+        "repair": true,
+        "tools": true,
+        "uncached": false
+      }
+    },
+    "5": {
+      "A": {
+        "bound": true,
+        "elapsed": 45.351589380000405,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 130698,
+        "output": 853,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 12,
+        "total": 131551,
+        "uncached": 27521
+      },
+      "D": {
+        "bound": true,
+        "elapsed": 57.301982185999805,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 167143,
+        "output": 1424,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 9,
+        "total": 168567,
+        "uncached": 34607
+      },
+      "pair_numeric": false,
+      "thresholds": {
+        "elapsed": false,
+        "input": false,
+        "repair": true,
+        "tools": true,
+        "uncached": false
+      }
+    },
+    "6": {
+      "A": {
+        "bound": true,
+        "elapsed": 74.41597130700029,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 109369,
+        "output": 2351,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 9,
+        "total": 111720,
+        "uncached": 31463
+      },
+      "D": {
+        "bound": true,
+        "elapsed": 34.45978513299997,
+        "eligible": true,
+        "exact": false,
+        "extra_error": false,
+        "extra_pass": true,
+        "input": 62795,
+        "output": 499,
+        "public_error": false,
+        "public_pass": true,
+        "tests_pass": true,
+        "tools": 4,
+        "total": 63294,
+        "uncached": 13285
+      },
+      "pair_numeric": true,
+      "thresholds": {
+        "elapsed": true,
+        "input": true,
+        "repair": true,
+        "tools": true,
+        "uncached": true
+      }
+    }
+  },
+  "reduction_pct": {
+    "elapsed": 3.8679344292189444,
+    "input": 24.621940171178615,
+    "output": 37.639459776864356,
+    "tools": 54.83870967741935,
+    "total": 24.750855921669533,
+    "uncached": 24.871318232412555
+  },
+  "seal": "e8f577bcfccc29782fbd6eeaad9af957bf24e68083f78674e020097ba1dc6c81",
+  "stage_checks": {
+    "elapsed": false,
+    "input": false,
+    "repair": true,
+    "tools": true,
+    "uncached": false
+  },
+  "stage_numeric": false,
+  "status": "AUDITED",
+  "ties": {
+    "elapsed": 0,
+    "input": 0,
+    "output": 0,
+    "tools": 0,
+    "total": 0,
+    "uncached": 0
+  },
+  "totals": {
+    "A": {
+      "elapsed": 270.8286764859995,
+      "exact": 1,
+      "input": 681043,
+      "output": 6812,
+      "tests_pass": 6,
+      "tools": 62,
+      "total": 687855,
+      "uncached": 176987
+    },
+    "D": {
+      "elapsed": 260.3532008639995,
+      "exact": 1,
+      "input": 513357,
+      "output": 4248,
+      "tests_pass": 6,
+      "tools": 28,
+      "total": 517605,
+      "uncached": 132968
+    }
+  }
+}

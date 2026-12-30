@@ -1,0 +1,72 @@
+{
+  "1": {
+    "fix": "81673727a4307916b1e547d27c6883f6ff9a2d8e",
+    "parent": "52d8867f7369b382e68686bb8615ad32d7916ca9",
+    "paths": {
+      "arp.v": "rtl/arp.v",
+      "arp_cache.v": "rtl/arp_cache.v",
+      "arp_eth_rx.v": "rtl/arp_eth_rx.v",
+      "arp_eth_tx.v": "rtl/arp_eth_tx.v",
+      "lfsr.v": "rtl/lfsr.v"
+    },
+    "repo": "alexforencich/verilog-ethernet"
+  },
+  "2": {
+    "fix": "261d80001872f713631ad2e0729448a1f5b4be10",
+    "parent": "13788eb8c92f647c289e95950e7ce15010439516",
+    "paths": {
+      "axis_fifo.v": "rtl/axis_fifo.v",
+      "i2c_master.v": "rtl/i2c_master.v",
+      "i2c_master_wbs_8.v": "rtl/i2c_master_wbs_8.v"
+    },
+    "repo": "alexforencich/verilog-i2c"
+  },
+  "3": {
+    "fix": "b5f2a546fe9498c69e92e6a8d1690da66cd49f89",
+    "parent": "8f50fd6c8ce23d18e60c327ac022945f8c5ee818",
+    "paths": {
+      "div.v": "rtl/core/div.v"
+    },
+    "repo": "ZipCPU/zipcpu"
+  },
+  "4": {
+    "fix": "0a27560baf3ed44e9dfc5ebd52df8dd1cef975d5",
+    "parent": "f46074a88576e1d7e2fc6cfae14a664dc593a2d8",
+    "paths": {
+      "mor1kx-defines.v": "rtl/verilog/mor1kx-defines.v",
+      "mor1kx-sprs.v": "rtl/verilog/mor1kx-sprs.v",
+      "mor1kx_execute_alu.v": "rtl/verilog/mor1kx_execute_alu.v",
+      "pfpu32_addsub.v": "rtl/verilog/pfpu32/pfpu32_addsub.v",
+      "pfpu32_cmp.v": "rtl/verilog/pfpu32/pfpu32_cmp.v",
+      "pfpu32_f2i.v": "rtl/verilog/pfpu32/pfpu32_f2i.v",
+      "pfpu32_i2f.v": "rtl/verilog/pfpu32/pfpu32_i2f.v",
+      "pfpu32_muldiv.v": "rtl/verilog/pfpu32/pfpu32_muldiv.v",
+      "pfpu32_rnd.v": "rtl/verilog/pfpu32/pfpu32_rnd.v",
+      "pfpu32_top.v": "rtl/verilog/pfpu32/pfpu32_top.v"
+    },
+    "repo": "openrisc/mor1kx"
+  },
+  "5": {
+    "fix": "c317e5835bbf26dd0b7008635f76d59b1213a78d",
+    "parent": "101a518aca563cbecb118a65c60aae07b6c57e9a",
+    "paths": {
+      "rxuart.v": "rtl/rxuart.v",
+      "txuart.v": "rtl/txuart.v",
+      "ufifo.v": "rtl/ufifo.v",
+      "wbuart.v": "rtl/wbuart.v"
+    },
+    "repo": "ZipCPU/wbuart32"
+  },
+  "6": {
+    "fix": "601e35bb043cd8bc852718f70e4dba9d7118ca60",
+    "parent": "8d8d9461389c5f28fbb495df418d30ffd4ff78a1",
+    "paths": {
+      "i2c_master_bit_ctrl.v": "rtl/verilog/i2c_master_bit_ctrl.v",
+      "i2c_master_byte_ctrl.v": "rtl/verilog/i2c_master_byte_ctrl.v",
+      "i2c_master_defines.v": "rtl/verilog/i2c_master_defines.v",
+      "i2c_master_top.v": "rtl/verilog/i2c_master_top.v",
+      "timescale.v": "rtl/verilog/timescale.v"
+    },
+    "repo": "freecores/i2c"
+  }
+}

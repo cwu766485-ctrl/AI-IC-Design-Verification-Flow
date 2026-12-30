@@ -1,0 +1,1 @@
+{"expected":[0,8,0,0,29,21,4,21,4,0,8,0,0,13,5,4,0,8,0,0,29,21,4,0,8,0,0,13,5,4,0,8,0,0,29,21,4],"files":["i2c_master_bit_ctrl.v","i2c_master_byte_ctrl.v","i2c_master_top.v"],"headers":["i2c_master_defines.v","timescale.v"],"observe":"wb_dat_o","outputs":["wb_dat_o","wb_inta_o"],"top":"i2c_master_top"}

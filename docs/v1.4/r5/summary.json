@@ -1,0 +1,1244 @@
+{
+  "both_passed": {
+    "A": {
+      "bound": 6,
+      "cached": 504056,
+      "catalog_warnings": 0,
+      "edited": 17,
+      "edits_in_brief": 16,
+      "eligible": 6,
+      "input": 681043,
+      "nonzero": 4,
+      "output": 6812,
+      "passed": 6,
+      "preparation": 2.275462119999247,
+      "seconds": 270.8286764859995,
+      "simulations": 12,
+      "tools": 62,
+      "total": 687855,
+      "uncached": 176987
+    },
+    "D": {
+      "bound": 6,
+      "cached": 380389,
+      "catalog_warnings": 1,
+      "edited": 14,
+      "edits_in_brief": 13,
+      "eligible": 6,
+      "input": 513357,
+      "nonzero": 2,
+      "output": 4248,
+      "passed": 6,
+      "preparation": 6.6359859800004415,
+      "seconds": 260.3532008639995,
+      "simulations": 12,
+      "tools": 28,
+      "total": 517605,
+      "uncached": 132968
+    },
+    "ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lower_D": {
+      "input": 4,
+      "output": 5,
+      "seconds": 3,
+      "tools": 6,
+      "total": 4,
+      "uncached": 5
+    },
+    "median_savings_pct": {
+      "input": 42.8183,
+      "output": 44.1562,
+      "seconds": -7.0781,
+      "tools": 49.2064,
+      "total": 43.1192,
+      "uncached": 25.7003
+    },
+    "repair_counts": {
+      "NN": 0,
+      "NY": 0,
+      "YN": 0,
+      "YY": 6
+    },
+    "savings_pct": {
+      "input": 24.6219,
+      "output": 37.6395,
+      "seconds": 3.8679,
+      "tools": 54.8387,
+      "total": 24.7509,
+      "uncached": 24.8713
+    }
+  },
+  "cohort": {
+    "A": {
+      "bound": 6,
+      "cached": 504056,
+      "catalog_warnings": 0,
+      "edited": 17,
+      "edits_in_brief": 16,
+      "eligible": 6,
+      "input": 681043,
+      "nonzero": 4,
+      "output": 6812,
+      "passed": 6,
+      "preparation": 2.275462119999247,
+      "seconds": 270.8286764859995,
+      "simulations": 12,
+      "tools": 62,
+      "total": 687855,
+      "uncached": 176987
+    },
+    "D": {
+      "bound": 6,
+      "cached": 380389,
+      "catalog_warnings": 1,
+      "edited": 14,
+      "edits_in_brief": 13,
+      "eligible": 6,
+      "input": 513357,
+      "nonzero": 2,
+      "output": 4248,
+      "passed": 6,
+      "preparation": 6.6359859800004415,
+      "seconds": 260.3532008639995,
+      "simulations": 12,
+      "tools": 28,
+      "total": 517605,
+      "uncached": 132968
+    },
+    "ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lower_D": {
+      "input": 4,
+      "output": 5,
+      "seconds": 3,
+      "tools": 6,
+      "total": 4,
+      "uncached": 5
+    },
+    "median_savings_pct": {
+      "input": 42.8183,
+      "output": 44.1562,
+      "seconds": -7.0781,
+      "tools": 49.2064,
+      "total": 43.1192,
+      "uncached": 25.7003
+    },
+    "repair_counts": {
+      "NN": 0,
+      "NY": 0,
+      "YN": 0,
+      "YY": 6
+    },
+    "savings_pct": {
+      "input": 24.6219,
+      "output": 37.6395,
+      "seconds": 3.8679,
+      "tools": 54.8387,
+      "total": 24.7509,
+      "uncached": 24.8713
+    }
+  },
+  "either_passed": {
+    "A": {
+      "bound": 6,
+      "cached": 504056,
+      "catalog_warnings": 0,
+      "edited": 17,
+      "edits_in_brief": 16,
+      "eligible": 6,
+      "input": 681043,
+      "nonzero": 4,
+      "output": 6812,
+      "passed": 6,
+      "preparation": 2.275462119999247,
+      "seconds": 270.8286764859995,
+      "simulations": 12,
+      "tools": 62,
+      "total": 687855,
+      "uncached": 176987
+    },
+    "D": {
+      "bound": 6,
+      "cached": 380389,
+      "catalog_warnings": 1,
+      "edited": 14,
+      "edits_in_brief": 13,
+      "eligible": 6,
+      "input": 513357,
+      "nonzero": 2,
+      "output": 4248,
+      "passed": 6,
+      "preparation": 6.6359859800004415,
+      "seconds": 260.3532008639995,
+      "simulations": 12,
+      "tools": 28,
+      "total": 517605,
+      "uncached": 132968
+    },
+    "ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "lower_D": {
+      "input": 4,
+      "output": 5,
+      "seconds": 3,
+      "tools": 6,
+      "total": 4,
+      "uncached": 5
+    },
+    "median_savings_pct": {
+      "input": 42.8183,
+      "output": 44.1562,
+      "seconds": -7.0781,
+      "tools": 49.2064,
+      "total": 43.1192,
+      "uncached": 25.7003
+    },
+    "repair_counts": {
+      "NN": 0,
+      "NY": 0,
+      "YN": 0,
+      "YY": 6
+    },
+    "savings_pct": {
+      "input": 24.6219,
+      "output": 37.6395,
+      "seconds": 3.8679,
+      "tools": 54.8387,
+      "total": 24.7509,
+      "uncached": 24.8713
+    }
+  },
+  "gates": {
+    "input": false,
+    "repair": true,
+    "seconds": false,
+    "tools": true,
+    "uncached": false
+  },
+  "multi": {
+    "A": {
+      "bound": 5,
+      "cached": 428292,
+      "catalog_warnings": 0,
+      "edited": 16,
+      "edits_in_brief": 15,
+      "eligible": 5,
+      "input": 578087,
+      "nonzero": 4,
+      "output": 5640,
+      "passed": 5,
+      "preparation": 1.9897554269991815,
+      "seconds": 229.50335739899947,
+      "simulations": 10,
+      "tools": 55,
+      "total": 583727,
+      "uncached": 149795
+    },
+    "D": {
+      "bound": 5,
+      "cached": 346414,
+      "catalog_warnings": 1,
+      "edited": 13,
+      "edits_in_brief": 12,
+      "eligible": 5,
+      "input": 454726,
+      "nonzero": 2,
+      "output": 3414,
+      "passed": 5,
+      "preparation": 6.453742497999883,
+      "seconds": 219.85090442699948,
+      "simulations": 10,
+      "tools": 24,
+      "total": 458140,
+      "uncached": 108312
+    },
+    "ids": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "lower_D": {
+      "input": 3,
+      "output": 4,
+      "seconds": 2,
+      "tools": 5,
+      "total": 3,
+      "uncached": 4
+    },
+    "median_savings_pct": {
+      "input": 42.5843,
+      "output": 59.4728,
+      "seconds": -16.1477,
+      "tools": 55.5556,
+      "total": 43.3459,
+      "uncached": 40.4619
+    },
+    "repair_counts": {
+      "NN": 0,
+      "NY": 0,
+      "YN": 0,
+      "YY": 5
+    },
+    "savings_pct": {
+      "input": 21.3395,
+      "output": 39.4681,
+      "seconds": 4.2058,
+      "tools": 56.3636,
+      "total": 21.5147,
+      "uncached": 27.6932
+    }
+  },
+  "multi_gates_descriptive": {
+    "input": false,
+    "repair": true,
+    "seconds": false,
+    "tools": true,
+    "uncached": true
+  },
+  "note": "Redacted consistency check. Unadjusted sign tests are descriptive. No population inference.",
+  "numeric_pass": false,
+  "omit_owner": {
+    "alexforencich": {
+      "A": {
+        "bound": 4,
+        "cached": 344302,
+        "catalog_warnings": 0,
+        "edited": 15,
+        "edits_in_brief": 14,
+        "eligible": 4,
+        "input": 455463,
+        "nonzero": 3,
+        "output": 5428,
+        "passed": 4,
+        "preparation": 1.4901666349996958,
+        "seconds": 205.42530466300013,
+        "simulations": 8,
+        "tools": 38,
+        "total": 460891,
+        "uncached": 111161
+      },
+      "D": {
+        "bound": 4,
+        "cached": 362299,
+        "catalog_warnings": 1,
+        "edited": 12,
+        "edits_in_brief": 11,
+        "eligible": 4,
+        "input": 457099,
+        "nonzero": 2,
+        "output": 3771,
+        "passed": 4,
+        "preparation": 4.925082565000594,
+        "seconds": 206.45722171299985,
+        "simulations": 8,
+        "tools": 26,
+        "total": 460870,
+        "uncached": 94800
+      },
+      "ids": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "lower_D": {
+        "input": 2,
+        "output": 3,
+        "seconds": 2,
+        "tools": 4,
+        "total": 2,
+        "uncached": 3
+      },
+      "median_savings_pct": {
+        "input": 7.3497,
+        "output": 16.2259,
+        "seconds": -12.1794,
+        "tools": 33.9286,
+        "total": 7.3772,
+        "uncached": 10.1324
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 4
+      },
+      "savings_pct": {
+        "input": -0.3592,
+        "output": 30.5269,
+        "seconds": -0.5023,
+        "tools": 31.5789,
+        "total": 0.0046,
+        "uncached": 14.7183
+      }
+    },
+    "freecores": {
+      "A": {
+        "bound": 5,
+        "cached": 426150,
+        "catalog_warnings": 0,
+        "edited": 11,
+        "edits_in_brief": 10,
+        "eligible": 5,
+        "input": 571674,
+        "nonzero": 4,
+        "output": 4461,
+        "passed": 5,
+        "preparation": 2.1271957719991406,
+        "seconds": 196.4127051789992,
+        "simulations": 10,
+        "tools": 53,
+        "total": 576135,
+        "uncached": 145524
+      },
+      "D": {
+        "bound": 5,
+        "cached": 330879,
+        "catalog_warnings": 1,
+        "edited": 13,
+        "edits_in_brief": 12,
+        "eligible": 5,
+        "input": 450562,
+        "nonzero": 2,
+        "output": 3749,
+        "passed": 5,
+        "preparation": 6.492857681000714,
+        "seconds": 225.89341573099955,
+        "simulations": 10,
+        "tools": 24,
+        "total": 454311,
+        "uncached": 119683
+      },
+      "ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "lower_D": {
+        "input": 3,
+        "output": 4,
+        "seconds": 2,
+        "tools": 5,
+        "total": 3,
+        "uncached": 4
+      },
+      "median_savings_pct": {
+        "input": 43.0524,
+        "output": 28.8396,
+        "seconds": -16.1477,
+        "tools": 42.8571,
+        "total": 42.8924,
+        "uncached": 10.9386
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 5
+      },
+      "savings_pct": {
+        "input": 21.1855,
+        "output": 15.9605,
+        "seconds": -15.0096,
+        "tools": 54.717,
+        "total": 21.145,
+        "uncached": 17.7572
+      }
+    },
+    "openrisc": {
+      "A": {
+        "bound": 5,
+        "cached": 416601,
+        "catalog_warnings": 0,
+        "edited": 11,
+        "edits_in_brief": 10,
+        "eligible": 5,
+        "input": 568603,
+        "nonzero": 3,
+        "output": 5760,
+        "passed": 5,
+        "preparation": 1.9273923749997266,
+        "seconds": 226.49625159700008,
+        "simulations": 10,
+        "tools": 52,
+        "total": 574363,
+        "uncached": 152002
+      },
+      "D": {
+        "bound": 5,
+        "cached": 234111,
+        "catalog_warnings": 1,
+        "edited": 8,
+        "edits_in_brief": 7,
+        "eligible": 5,
+        "input": 344827,
+        "nonzero": 1,
+        "output": 3234,
+        "passed": 5,
+        "preparation": 3.046962531000645,
+        "seconds": 186.16004290699948,
+        "simulations": 10,
+        "tools": 19,
+        "total": 348061,
+        "uncached": 110716
+      },
+      "ids": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "lower_D": {
+        "input": 4,
+        "output": 4,
+        "seconds": 3,
+        "tools": 5,
+        "total": 4,
+        "uncached": 4
+      },
+      "median_savings_pct": {
+        "input": 43.0524,
+        "output": 59.4728,
+        "seconds": 1.9916,
+        "tools": 55.5556,
+        "total": 43.3459,
+        "uncached": 40.4619
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 5
+      },
+      "savings_pct": {
+        "input": 39.3554,
+        "output": 43.8542,
+        "seconds": 17.8088,
+        "tools": 63.4615,
+        "total": 39.4005,
+        "uncached": 27.1615
+      }
+    },
+    "zipcpu": {
+      "A": {
+        "bound": 4,
+        "cached": 325115,
+        "catalog_warnings": 0,
+        "edited": 14,
+        "edits_in_brief": 14,
+        "eligible": 4,
+        "input": 447389,
+        "nonzero": 2,
+        "output": 4787,
+        "passed": 4,
+        "preparation": 1.2816315779991783,
+        "seconds": 184.15176801899906,
+        "simulations": 8,
+        "tools": 43,
+        "total": 452176,
+        "uncached": 122274
+      },
+      "D": {
+        "bound": 4,
+        "cached": 213878,
+        "catalog_warnings": 0,
+        "edited": 9,
+        "edits_in_brief": 9,
+        "eligible": 4,
+        "input": 287583,
+        "nonzero": 1,
+        "output": 1990,
+        "passed": 4,
+        "preparation": 5.4430551629993715,
+        "seconds": 162.54892224099967,
+        "simulations": 8,
+        "tools": 15,
+        "total": 289573,
+        "uncached": 73705
+      },
+      "ids": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "lower_D": {
+        "input": 3,
+        "output": 4,
+        "seconds": 2,
+        "tools": 4,
+        "total": 3,
+        "uncached": 4
+      },
+      "median_savings_pct": {
+        "input": 54.919,
+        "output": 64.8715,
+        "seconds": 16.6113,
+        "tools": 70.635,
+        "total": 55.279,
+        "uncached": 41.9844
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 4
+      },
+      "savings_pct": {
+        "input": 35.7197,
+        "output": 58.4291,
+        "seconds": 11.731,
+        "tools": 65.1163,
+        "total": 35.9601,
+        "uncached": 39.7214
+      }
+    }
+  },
+  "order": {
+    "AD": {
+      "A": {
+        "bound": 3,
+        "cached": 270768,
+        "catalog_warnings": 0,
+        "edited": 9,
+        "edits_in_brief": 8,
+        "eligible": 3,
+        "input": 355487,
+        "nonzero": 3,
+        "output": 2682,
+        "passed": 3,
+        "preparation": 1.3567291699991983,
+        "seconds": 123.36712418599927,
+        "simulations": 6,
+        "tools": 32,
+        "total": 358169,
+        "uncached": 84719
+      },
+      "D": {
+        "bound": 3,
+        "cached": 278814,
+        "catalog_warnings": 1,
+        "edited": 11,
+        "edits_in_brief": 10,
+        "eligible": 3,
+        "input": 354852,
+        "nonzero": 2,
+        "output": 2669,
+        "passed": 3,
+        "preparation": 5.375799473999905,
+        "seconds": 148.54875445200014,
+        "simulations": 6,
+        "tools": 18,
+        "total": 357521,
+        "uncached": 76038
+      },
+      "ids": [
+        "1",
+        "4",
+        "5"
+      ],
+      "lower_D": {
+        "input": 1,
+        "output": 2,
+        "seconds": 1,
+        "tools": 3,
+        "total": 1,
+        "uncached": 2
+      },
+      "median_savings_pct": {
+        "input": -27.8849,
+        "output": 3.6122,
+        "seconds": -26.3505,
+        "tools": 25.0,
+        "total": -28.1381,
+        "uncached": 10.9386
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 3
+      },
+      "savings_pct": {
+        "input": 0.1786,
+        "output": 0.4847,
+        "seconds": -20.4119,
+        "tools": 43.75,
+        "total": 0.1809,
+        "uncached": 10.2468
+      }
+    },
+    "DA": {
+      "A": {
+        "bound": 3,
+        "cached": 233288,
+        "catalog_warnings": 0,
+        "edited": 8,
+        "edits_in_brief": 8,
+        "eligible": 3,
+        "input": 325556,
+        "nonzero": 1,
+        "output": 4130,
+        "passed": 3,
+        "preparation": 0.9187329500000487,
+        "seconds": 147.46155230000022,
+        "simulations": 6,
+        "tools": 30,
+        "total": 329686,
+        "uncached": 92268
+      },
+      "D": {
+        "bound": 3,
+        "cached": 101575,
+        "catalog_warnings": 0,
+        "edited": 3,
+        "edits_in_brief": 3,
+        "eligible": 3,
+        "input": 158505,
+        "nonzero": 0,
+        "output": 1579,
+        "passed": 3,
+        "preparation": 1.2601865060005366,
+        "seconds": 111.80444641199938,
+        "simulations": 6,
+        "tools": 10,
+        "total": 160084,
+        "uncached": 56930
+      },
+      "ids": [
+        "2",
+        "3",
+        "6"
+      ],
+      "lower_D": {
+        "input": 3,
+        "output": 3,
+        "seconds": 2,
+        "tools": 3,
+        "total": 3,
+        "uncached": 3
+      },
+      "median_savings_pct": {
+        "input": 43.0524,
+        "output": 59.4728,
+        "seconds": 1.9916,
+        "tools": 55.5556,
+        "total": 43.3459,
+        "uncached": 43.507
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 3
+      },
+      "savings_pct": {
+        "input": 51.3125,
+        "output": 61.7676,
+        "seconds": 24.1806,
+        "tools": 66.6667,
+        "total": 51.4435,
+        "uncached": 38.2993
+      }
+    }
+  },
+  "owners": {
+    "alexforencich": {
+      "A": {
+        "bound": 2,
+        "cached": 159754,
+        "catalog_warnings": 0,
+        "edited": 2,
+        "edits_in_brief": 2,
+        "eligible": 2,
+        "input": 225580,
+        "nonzero": 1,
+        "output": 1384,
+        "passed": 2,
+        "preparation": 0.7852954849995513,
+        "seconds": 65.40337182299936,
+        "simulations": 4,
+        "tools": 24,
+        "total": 226964,
+        "uncached": 65826
+      },
+      "D": {
+        "bound": 2,
+        "cached": 18090,
+        "catalog_warnings": 0,
+        "edited": 2,
+        "edits_in_brief": 2,
+        "eligible": 2,
+        "input": 56258,
+        "nonzero": 0,
+        "output": 477,
+        "passed": 2,
+        "preparation": 1.7109034149998479,
+        "seconds": 53.895979150999665,
+        "simulations": 4,
+        "tools": 2,
+        "total": 56735,
+        "uncached": 38168
+      },
+      "ids": [
+        "1",
+        "2"
+      ],
+      "lower_D": {
+        "input": 2,
+        "output": 2,
+        "seconds": 1,
+        "tools": 2,
+        "total": 2,
+        "uncached": 2
+      },
+      "median_savings_pct": {
+        "input": 75.0914,
+        "output": 64.8715,
+        "seconds": 16.6113,
+        "tools": 92.8571,
+        "total": 75.0272,
+        "uncached": 41.9844
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 2
+      },
+      "savings_pct": {
+        "input": 75.0607,
+        "output": 65.5347,
+        "seconds": 17.5945,
+        "tools": 91.6667,
+        "total": 75.0026,
+        "uncached": 42.0168
+      }
+    },
+    "freecores": {
+      "A": {
+        "bound": 1,
+        "cached": 77906,
+        "catalog_warnings": 0,
+        "edited": 6,
+        "edits_in_brief": 6,
+        "eligible": 1,
+        "input": 109369,
+        "nonzero": 0,
+        "output": 2351,
+        "passed": 1,
+        "preparation": 0.14826634800010652,
+        "seconds": 74.41597130700029,
+        "simulations": 2,
+        "tools": 9,
+        "total": 111720,
+        "uncached": 31463
+      },
+      "D": {
+        "bound": 1,
+        "cached": 49510,
+        "catalog_warnings": 0,
+        "edited": 1,
+        "edits_in_brief": 1,
+        "eligible": 1,
+        "input": 62795,
+        "nonzero": 0,
+        "output": 499,
+        "passed": 1,
+        "preparation": 0.14312829899972712,
+        "seconds": 34.45978513299997,
+        "simulations": 2,
+        "tools": 4,
+        "total": 63294,
+        "uncached": 13285
+      },
+      "ids": [
+        "6"
+      ],
+      "lower_D": {
+        "input": 1,
+        "output": 1,
+        "seconds": 1,
+        "tools": 1,
+        "total": 1,
+        "uncached": 1
+      },
+      "median_savings_pct": {
+        "input": 42.5843,
+        "output": 78.775,
+        "seconds": 53.693,
+        "tools": 55.5556,
+        "total": 43.3459,
+        "uncached": 57.7758
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 1
+      },
+      "savings_pct": {
+        "input": 42.5843,
+        "output": 78.775,
+        "seconds": 53.693,
+        "tools": 55.5556,
+        "total": 43.3459,
+        "uncached": 57.7758
+      }
+    },
+    "openrisc": {
+      "A": {
+        "bound": 1,
+        "cached": 87455,
+        "catalog_warnings": 0,
+        "edited": 6,
+        "edits_in_brief": 6,
+        "eligible": 1,
+        "input": 112440,
+        "nonzero": 1,
+        "output": 1052,
+        "passed": 1,
+        "preparation": 0.3480697449995205,
+        "seconds": 44.33242488899941,
+        "simulations": 2,
+        "tools": 10,
+        "total": 113492,
+        "uncached": 24985
+      },
+      "D": {
+        "bound": 1,
+        "cached": 146278,
+        "catalog_warnings": 0,
+        "edited": 6,
+        "edits_in_brief": 6,
+        "eligible": 1,
+        "input": 168530,
+        "nonzero": 1,
+        "output": 1014,
+        "passed": 1,
+        "preparation": 3.5890234489997965,
+        "seconds": 74.19315795700004,
+        "simulations": 2,
+        "tools": 9,
+        "total": 169544,
+        "uncached": 22252
+      },
+      "ids": [
+        "4"
+      ],
+      "lower_D": {
+        "input": 0,
+        "output": 1,
+        "seconds": 0,
+        "tools": 1,
+        "total": 0,
+        "uncached": 1
+      },
+      "median_savings_pct": {
+        "input": -49.8844,
+        "output": 3.6122,
+        "seconds": -67.3564,
+        "tools": 10.0,
+        "total": -49.3885,
+        "uncached": 10.9386
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 1
+      },
+      "savings_pct": {
+        "input": -49.8844,
+        "output": 3.6122,
+        "seconds": -67.3564,
+        "tools": 10.0,
+        "total": -49.3885,
+        "uncached": 10.9386
+      }
+    },
+    "zipcpu": {
+      "A": {
+        "bound": 2,
+        "cached": 178941,
+        "catalog_warnings": 0,
+        "edited": 3,
+        "edits_in_brief": 2,
+        "eligible": 2,
+        "input": 233654,
+        "nonzero": 2,
+        "output": 2025,
+        "passed": 2,
+        "preparation": 0.9938305420000688,
+        "seconds": 86.67690846700043,
+        "simulations": 4,
+        "tools": 19,
+        "total": 235679,
+        "uncached": 54713
+      },
+      "D": {
+        "bound": 2,
+        "cached": 166511,
+        "catalog_warnings": 1,
+        "edited": 5,
+        "edits_in_brief": 4,
+        "eligible": 2,
+        "input": 225774,
+        "nonzero": 1,
+        "output": 2258,
+        "passed": 2,
+        "preparation": 1.19293081700107,
+        "seconds": 97.80427862299985,
+        "simulations": 4,
+        "tools": 13,
+        "total": 228032,
+        "uncached": 59263
+      },
+      "ids": [
+        "3",
+        "5"
+      ],
+      "lower_D": {
+        "input": 1,
+        "output": 1,
+        "seconds": 1,
+        "tools": 2,
+        "total": 1,
+        "uncached": 1
+      },
+      "median_savings_pct": {
+        "input": 7.5838,
+        "output": -19.0503,
+        "seconds": -12.1794,
+        "tools": 33.9286,
+        "total": 7.3772,
+        "uncached": -8.2106
+      },
+      "repair_counts": {
+        "NN": 0,
+        "NY": 0,
+        "YN": 0,
+        "YY": 2
+      },
+      "savings_pct": {
+        "input": 3.3725,
+        "output": -11.5062,
+        "seconds": -12.8378,
+        "tools": 31.5789,
+        "total": 3.2447,
+        "uncached": -8.3161
+      }
+    }
+  },
+  "pairs": {
+    "1": {
+      "gates": {
+        "input": true,
+        "repair": true,
+        "seconds": true,
+        "tools": true,
+        "uncached": true
+      },
+      "qualified": true,
+      "savings_pct": {
+        "input": 82.9291,
+        "output": 70.2703,
+        "seconds": 49.3704,
+        "tools": 100.0,
+        "total": 82.8421,
+        "uncached": 40.4619
+      }
+    },
+    "2": {
+      "gates": {
+        "input": true,
+        "repair": true,
+        "seconds": false,
+        "tools": true,
+        "uncached": true
+      },
+      "qualified": false,
+      "savings_pct": {
+        "input": 67.2537,
+        "output": 59.4728,
+        "seconds": -16.1477,
+        "tools": 85.7143,
+        "total": 67.2122,
+        "uncached": 43.507
+      }
+    },
+    "3": {
+      "gates": {
+        "input": true,
+        "repair": true,
+        "seconds": true,
+        "tools": true,
+        "uncached": false
+      },
+      "qualified": false,
+      "savings_pct": {
+        "input": 43.0524,
+        "output": 28.8396,
+        "seconds": 1.9916,
+        "tools": 42.8571,
+        "total": 42.8924,
+        "uncached": 9.3263
+      }
+    },
+    "4": {
+      "gates": {
+        "input": false,
+        "repair": true,
+        "seconds": false,
+        "tools": true,
+        "uncached": false
+      },
+      "qualified": false,
+      "savings_pct": {
+        "input": -49.8844,
+        "output": 3.6122,
+        "seconds": -67.3564,
+        "tools": 10.0,
+        "total": -49.3885,
+        "uncached": 10.9386
+      }
+    },
+    "5": {
+      "gates": {
+        "input": false,
+        "repair": true,
+        "seconds": false,
+        "tools": true,
+        "uncached": false
+      },
+      "qualified": false,
+      "savings_pct": {
+        "input": -27.8849,
+        "output": -66.9402,
+        "seconds": -26.3505,
+        "tools": 25.0,
+        "total": -28.1381,
+        "uncached": -25.7476
+      }
+    },
+    "6": {
+      "gates": {
+        "input": true,
+        "repair": true,
+        "seconds": true,
+        "tools": true,
+        "uncached": true
+      },
+      "qualified": true,
+      "savings_pct": {
+        "input": 42.5843,
+        "output": 78.775,
+        "seconds": 53.693,
+        "tools": 55.5556,
+        "total": 43.3459,
+        "uncached": 57.7758
+      }
+    }
+  },
+  "qualified": 2,
+  "signs_by_owner": {
+    "input": {
+      "lower_A": 1,
+      "lower_D": 3,
+      "ties": 0,
+      "two_sided": 0.625
+    },
+    "output": {
+      "lower_A": 1,
+      "lower_D": 3,
+      "ties": 0,
+      "two_sided": 0.625
+    },
+    "seconds": {
+      "lower_A": 2,
+      "lower_D": 2,
+      "ties": 0,
+      "two_sided": 1.0
+    },
+    "tools": {
+      "lower_A": 0,
+      "lower_D": 4,
+      "ties": 0,
+      "two_sided": 0.125
+    },
+    "total": {
+      "lower_A": 1,
+      "lower_D": 3,
+      "ties": 0,
+      "two_sided": 0.625
+    },
+    "uncached": {
+      "lower_A": 1,
+      "lower_D": 3,
+      "ties": 0,
+      "two_sided": 0.625
+    }
+  },
+  "signs_by_repository": {
+    "input": {
+      "lower_A": 2,
+      "lower_D": 4,
+      "ties": 0,
+      "two_sided": 0.6875
+    },
+    "output": {
+      "lower_A": 1,
+      "lower_D": 5,
+      "ties": 0,
+      "two_sided": 0.21875
+    },
+    "seconds": {
+      "lower_A": 3,
+      "lower_D": 3,
+      "ties": 0,
+      "two_sided": 1.0
+    },
+    "tools": {
+      "lower_A": 0,
+      "lower_D": 6,
+      "ties": 0,
+      "two_sided": 0.03125
+    },
+    "total": {
+      "lower_A": 2,
+      "lower_D": 4,
+      "ties": 0,
+      "two_sided": 0.6875
+    },
+    "uncached": {
+      "lower_A": 1,
+      "lower_D": 5,
+      "ties": 0,
+      "two_sided": 0.21875
+    }
+  }
+}

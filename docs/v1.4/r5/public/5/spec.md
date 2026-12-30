@@ -1,0 +1,9 @@
+# Wishbone serial peripheral
+
+Repair the synthesizable UART peripheral without changing its interface, FIFO depths, bus latency, pin timing or register layout. Preserve both flow control modes, both FIFO roles and all serial data paths. Keep any formal properties consistent with the implementation.
+
+Each direction has a circular queue with 2^LGFLEN minus one usable slots. Reset empties both. The TX and RX single-item interrupts are active-high levels indicating whether software may write one byte or read one byte, respectively. The corresponding half-queue interrupt is high when at least 2^(LGFLEN-1) bytes can be written or read. Both single-item and half-queue flags must agree with the independently readable status register. Its upper 16 bits describe TX and lower 16 describe RX. In each half, bits 15:12 hold LGFLEN, 11:2 hold available capacity for TX or valid count for RX, 1 is the half-queue flag and 0 is the single-item flag.
+
+The bus is pipelined, never stalls, and returns the status word on a read of word address 1. Writes to address 3 supply a TX byte in bits 7:0. Bit 12 resets the TX path. With hardware flow control enabled, a high CTS_N prevents a new transmission. Deasserting it allows queued bytes to drain. The default UART uses eight data bits, no parity, one stop bit, 25 clocks per bit. The receiver accepts valid serial frames independently.
+
+Checkpoints are taken at acknowledged status reads after queue activity has settled. From most significant to least significant the 24 observed bits are TX single IRQ, TX half IRQ, RX single IRQ, RX half IRQ, TX status bits 15:0, RX status bits 3:0. The design must work across supported FIFO sizes. Preserve all unrelated behavior.
