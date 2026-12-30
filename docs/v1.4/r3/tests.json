@@ -1,0 +1,1 @@
+{"actual_model_sessions":0,"command":"python -B -m pytest -q tests","errors":0,"failed":0,"junit_sha256":"4bc30b810270e193e7aa7a0d60cb4eb6f5e6b214c690c4e2e72105e664bd0fa6","r1_archive_verified":27,"r2_archive_verified":12,"r3":100,"seconds":31.46,"skipped":0,"total":995}

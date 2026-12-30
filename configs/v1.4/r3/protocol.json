@@ -1,0 +1,13 @@
+{
+  "schema":"aicflow-v14r3-offline-1",
+  "parent":"588b2c15f19cc0cbe6587755cd2ec626bf747206",
+  "primary":"R vs S strict Top-5 with whole-score ties and zero for unavailable inputs. Per lineage, equal-family macro and each naming side. New synthetic families and upstream injections separate. Historical case studies are descriptive only.",
+  "controls":{"S":"static driver priority","X":"failure output change Ochiai squared, then S","R":"positive net failure recovery fraction less pass regression fraction, then S"},
+  "advice":"One distinct edit satisfying all public outputs, at least 2 failing and 2 initially passing checkpoints, no static truncation, within compact budget. Otherwise abstain. No auto-application.",
+  "limits":{"edits":32,"depth":20,"states":1200,"edges":6000,"candidates":64,"lines":96,"checkpoints":8192,"bytes":4096,"timeout":4},
+  "order":"FIFO across spans in static priority and syntax traversal order. Edit types and alternatives fixed in edits.py. Same schedule for X and R. Prefix analyses 1,8,32. Unprobed score zero.",
+  "family_split":"No training or calibration. Identical stimuli across sites of a family. Pair by (cohort,family,pair). Hidden bench, clean reference, lineage and sites visible only to coordinator. Seal all predictions before independent replay of every public-plausible edit.",
+  "decision":"Each confirmation cohort separately requires strict Top-5 macro gain, no family-side decline, each side Top-5 >= .8, MRR >= .6 and pool >= .9, 100% joint rank and route agreement, selective precision >= .9 with coverage >= .25, no failed holdout among issued edits. No family dropped. Never promote or infer actual agent advantage.",
+  "agent_limits":"Observation costs one compile/run, review costs two. Probe costs up to 33 compile/run attempts, offline diagnostic only, not eligible for the previous two-simulation gate.",
+  "real_sessions":0,"sealed_nine":0,"default_changed":false
+}

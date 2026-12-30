@@ -1,0 +1,1 @@
+{"auditor":"79e46243c12a01431cdebe9b14202688e3c4d411f8e4bbffa3a461bdca443b8c","counts":{"COMPILE":46,"OBSERVATION_INVALID":215,"SIMULATE":7,"originals":110,"probes":3502,"rankings":660,"valid":3234},"predictions":"ee496159f1fecb94f3efd0958ade2c96315c9d87745a7b65d8d6f557d7dcc27b","simulator":"same Icarus, separate invocation and parser","static_order":"inherited"}

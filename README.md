@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.4 R3 · 2026-12-30
+
+[实测结果与论文依据](docs/v1.4/r3/REPORT_CN.md) · [两次仿真检查补丁](docs/v1.4/r3/REPRODUCE.md) · [R2 对照](docs/v1.4/r2/REPORT_CN.md)
+
+新增可选 RTL 诊断入口 `python -B aicflow diagnose --help`。在 18 个开源模块注入位置上，严格前五从 7 个提高至 15 个。合成组未过线，两例自然缺陷均未进前五。高成本搜索仅限离线研究。需要先看故障再提交补丁时，用 `python -B -m tools.v14r3.pair` 分两步核对全部公开检查点。默认流程保持原样，尚未进行原生 Codex 同预算对照。
+
 ## AICFlow V1.3 离线实验收口 · 2026-12-20
 
 [收口报告](docs/v1.3/closure/REPORT_CN.md) · [指定信号的静态排查和复跑](docs/v1.3/closure/reproduce.md) · [历史实验](docs/v1.3/README.md)

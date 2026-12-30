@@ -1,0 +1,66 @@
+{
+  "schema": "aicflow-r3-open-1",
+  "seed": 140303,
+  "variants": ["plain", "renamed"],
+  "projects": {
+    "axis": {
+      "repo": "alexforencich/verilog-axis",
+      "commit": "48ff7a7e2ef782cf778d47910cf85835c64b1bce",
+      "file": "rtl/priority_encoder.v",
+      "sha256": "df28220d95b47df349a72803a9751aad331eb8e1435416e8686d00572a974dd5",
+      "license": "MIT",
+      "notice": "Copyright (c) 2014-2021 Alex Forencich",
+      "top": "priority_encoder",
+      "observe": "output_unencoded",
+      "specialize": [[36, "WIDTH = 4", "WIDTH = 8"]],
+      "sites": [
+        [51, ", input_unencoded}", ", ~input_unencoded}"],
+        [61, "|input_padded", "&input_padded"],
+        [67, "n*2+1", "n*2+0"],
+        [74, "|stage_valid", "^stage_valid"],
+        [80, "= stage_valid", "= !stage_valid"],
+        [88, "1 <<", "1 >>"]
+      ]
+    },
+    "serv": {
+      "repo": "olofk/serv",
+      "commit": "f200eb2ed7b69ac1c6b8eddd47654522aeee5ce8",
+      "file": "rtl/serv_alu.v",
+      "sha256": "2e0c31b5b992618e514083aacf10cb38c2229b68b3b1e93d6663104f32143332",
+      "license": "ISC",
+      "notice": "SPDX-License-Identifier: ISC",
+      "notice_file": "LICENSE",
+      "notice_sha256": "d9a1bd691f04280a8369a4aa69b6be20c0e2ee6d164a17ad8a8ef49da8ea0ea9",
+      "top": "serv_alu",
+      "observe": "o_rd",
+      "specialize": [],
+      "sites": [
+        [43, "i_op_b^", "i_op_b|"],
+        [45, "i_rs1+add_b", "i_rs1^add_b"],
+        [65, "i_rs1 ^ i_op_b", "i_rs1 | i_op_b"],
+        [75, "i_rd_sel[0]", "i_rd_sel[1]"],
+        [77, "i_rd_sel[2]", "i_rd_sel[0]"],
+        [81, "? add_cy :", "? ~add_cy :"]
+      ]
+    },
+    "wb2axip": {
+      "repo": "ZipCPU/wb2axip",
+      "commit": "2e8d3bc2d26ddc33d1881022a2a2b9d3f0c16b9b",
+      "file": "rtl/skidbuffer.v",
+      "sha256": "ed1fda9192563fd7fd7033b564e8cf47ad6cb63ba4f578ed2c302037d47a5389",
+      "license": "Apache-2.0",
+      "notice": "Apache License, Version 2.0",
+      "top": "skidbuffer",
+      "observe": "o_data",
+      "specialize": [[83, "OPT_LOWPOWER = 0", "OPT_LOWPOWER = 1"]],
+      "sites": [
+        [137, "o_valid && !i_ready", "o_valid && i_ready"],
+        [141, "<= 0", "<= 1"],
+        [153, "<= i_data", "<= ~i_data"],
+        [198, "i_valid || r_valid", "i_valid && r_valid"],
+        [209, "!o_valid || i_ready", "!o_valid && i_ready"],
+        [212, "if (r_valid)", "if (!r_valid)"]
+      ]
+    }
+  }
+}
