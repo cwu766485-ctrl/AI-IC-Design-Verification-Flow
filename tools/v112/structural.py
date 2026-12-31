@@ -38,7 +38,10 @@ def _storage(src, dut, procs):
         for sym, assignment in drivers(proc,body):
             rhs = unwrap(assignment.right)
             if (sym in ports or not isinstance(rhs,ast.BinaryExpression) or
-                    rhs.op.name not in ('Add','Subtract') or ref(rhs.left) != sym):
+                    rhs.op.name not in ('Add','Subtract')):
+                continue
+            operand = ref(rhs.left)
+            if operand is None or operand != sym:
                 continue
             high = _dimension(sym, src)
             if high is not None:

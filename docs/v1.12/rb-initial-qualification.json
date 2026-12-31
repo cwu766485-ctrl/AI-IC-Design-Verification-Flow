@@ -1,0 +1,102 @@
+{
+  "ee86aa10abe9dd0": {
+    "profile": "strict",
+    "forward_errors": 0,
+    "probe_agreement": true,
+    "checks": {
+      "public": {
+        "width": 11,
+        "points": 179,
+        "fixed_errors": 0,
+        "original_errors": 73
+      },
+      "private": {
+        "width": 11,
+        "points": 331,
+        "fixed_errors": 0,
+        "original_errors": 121
+      },
+      "stress": {
+        "width": 11,
+        "points": 632,
+        "fixed_errors": 0,
+        "original_errors": 235
+      }
+    },
+    "seeds": {
+      "public": 34117,
+      "private": 50363,
+      "stress": 61781
+    }
+  },
+  "e32709e9728dc4b": {
+    "profile": "blocked",
+    "error": "ValueError",
+    "detail": "unknown or unordered observation",
+    "seeds": {
+      "public": 34117,
+      "private": 50363,
+      "stress": 61781
+    }
+  },
+  "19538c3a3bcf66f": {
+    "profile": "strict",
+    "forward_errors": 0,
+    "probe_agreement": true,
+    "checks": {
+      "public": {
+        "width": 28,
+        "points": 10,
+        "fixed_errors": 0,
+        "original_errors": 9
+      },
+      "private": {
+        "width": 28,
+        "points": 15,
+        "fixed_errors": 0,
+        "original_errors": 14
+      },
+      "stress": {
+        "width": 28,
+        "points": 24,
+        "fixed_errors": 0,
+        "original_errors": 23
+      }
+    },
+    "seeds": {
+      "public": 34117,
+      "private": 50363,
+      "stress": 61781
+    }
+  },
+  "a86401031d71cc8": {
+    "profile": "strict",
+    "forward_errors": 0,
+    "probe_agreement": true,
+    "checks": {
+      "public": {
+        "width": 35,
+        "points": 160,
+        "fixed_errors": 0,
+        "original_errors": 31
+      },
+      "private": {
+        "width": 35,
+        "points": 279,
+        "fixed_errors": 0,
+        "original_errors": 68
+      },
+      "stress": {
+        "width": 35,
+        "points": 526,
+        "fixed_errors": 0,
+        "original_errors": 90
+      }
+    },
+    "seeds": {
+      "public": 34117,
+      "private": 50363,
+      "stress": 61781
+    }
+  }
+}

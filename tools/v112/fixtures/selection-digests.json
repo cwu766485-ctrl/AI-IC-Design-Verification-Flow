@@ -1,0 +1,27 @@
+{
+  "a": {
+    "original_artifact": "selection.json",
+    "original_sha256": "c412f2058bafc472dec8e063cf9e226796a0381178c522daeca444f573b55f9c",
+    "portable_artifact": "selection.json",
+    "portable_sha256": "c4dd34c84ad6ccf95a7750966967e8fcd95632e0b1a775ffadbde0cfc1732f22"
+  },
+  "b": {
+    "original_artifact": "selection.json",
+    "original_sha256": "d47a55f614ee1a92298d9b8b4ad2ba5a9f45d6d370cbb6933c2940f3ae893244",
+    "portable_artifact": "selection.json",
+    "portable_sha256": "d47a55f614ee1a92298d9b8b4ad2ba5a9f45d6d370cbb6933c2940f3ae893244"
+  },
+  "challenge": {
+    "original_artifact": "selection.json",
+    "original_sha256": "9025f99efd6430112804ac655bf4aac10fd59a91bc3216aad959af66f4dea983",
+    "portable_artifact": "selection.json",
+    "portable_sha256": "65de97bab4b8161c1d8b3eb0240f9e15074bf1d4d1dfe4de24eb962965435fc6"
+  },
+  "topology": {
+    "original_artifact": "topologies.py",
+    "original_sha256": "b6de0fcd951793a91bce1551e692ac1be98f694899b74c60127cb7ee295cd50e",
+    "portable_artifact": "selection.json",
+    "portable_sha256": "7fe6e959f883b6f262ec11ab383dd45c2e4d80d3cbb13641b7d6ba61ddca38aa",
+    "original_freeze_manifest_sha256": "a79e6cbd5117f6dd9e0433e6d10f2ab87c3d95dc792b56bd4956efacd9e796fc"
+  }
+}

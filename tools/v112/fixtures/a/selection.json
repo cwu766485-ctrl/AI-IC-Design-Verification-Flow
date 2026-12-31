@@ -1,0 +1,151 @@
+{
+  "projects": {
+    "d59ea99b929cdeef": {
+      "kind": "natural",
+      "repo": "BrunoLevy/learn-fpga",
+      "parent": "afda9161fa211ddf12c68528c69be6344906d102",
+      "fix": "ecfed6562666925a9e904f73ab50b625c7df8ca8",
+      "paths": [
+        "FemtoRV/RTL/PROCESSOR/femtorv32_quark.v"
+      ]
+    },
+    "9707cec036f63582": {
+      "kind": "natural",
+      "repo": "asicguy/gplgpu",
+      "parent": "4df26645eead0e7249fb71af921ebfe4e702a90c",
+      "fix": "e85bb0065a2d9e05d344cc3c1301ad7dd49d34be",
+      "paths": [
+        "hdl/lucy_tc/de3d_tc_addr_in.v",
+        "hdl/lucy_tc/de3d_tc_clamp.v"
+      ]
+    },
+    "de03229f5acaa414": {
+      "kind": "natural",
+      "repo": "circuitvalley/mipi_csi_receiver_FPGA",
+      "parent": "413bba9bda4424d61cbb2b329be895cb617b777c",
+      "fix": "a7a513150960b187d27331c5da0e363020a87693",
+      "paths": [
+        "FPGA/debayer_filter.v"
+      ]
+    },
+    "142b0a02eb8c2b39": {
+      "kind": "natural",
+      "repo": "enjoy-digital/litesdcard",
+      "parent": "4fe169f3081d7b9eb8742ed7e5966b8391aabe92",
+      "fix": "7d5ff2bd08c106f1aa972656ed47ecc915f47584",
+      "paths": [
+        "litesdcard/emulator/verilog/sd_link.v",
+        "litesdcard/emulator/verilog/sd_common.v",
+        "litesdcard/emulator/verilog/sd_params.vh",
+        "litesdcard/emulator/verilog/sd_const.vh"
+      ]
+    },
+    "71983b2a6e8a35fd": {
+      "kind": "natural",
+      "repo": "IObundle/py2hwsw",
+      "parent": "d5da478713b8dac476f36bd94943d99e76822451",
+      "fix": "ad113d18ca234c882e006b3cd28dad3f5ea38249",
+      "paths": [
+        "py2hwsw/lib/hardware/memories/regfile/iob_regfile_at2p/hardware/src/iob_regfile_at2p.v"
+      ]
+    }
+  },
+  "designs": {
+    "d59ea99b929cdeef": {
+      "name": "jalr",
+      "reason": "Indirect jump address registration must clear the low target bit."
+    },
+    "9707cec036f63582": {
+      "name": "tag_stage",
+      "reason": "Texture tag address stage accidentally exposed new state before the edge finished."
+    },
+    "de03229f5acaa414": {
+      "name": "video_valid",
+      "reason": "The frame reset leaves the registered sample-valid flag stale."
+    },
+    "142b0a02eb8c2b39": {
+      "name": "card_caps",
+      "reason": "Registered SD function capabilities lose mandatory fields during reset."
+    },
+    "71983b2a6e8a35fd": {
+      "name": "regfile",
+      "reason": "Read-side register returns stale data after an extra two cycles of synchronization."
+    }
+  },
+  "default_history": {
+    "d59ea99b929cdeef": {
+      "ref": "refs/heads/master",
+      "head": "f5ada24ae6cca67d99889daec2c4ee44a6e59417",
+      "origin": "https://github.com/BrunoLevy/learn-fpga.git"
+    },
+    "9707cec036f63582": {
+      "ref": "refs/heads/master",
+      "head": "35a79805f5eb4c9da4d5928c2941ed09ca29fa47",
+      "origin": "https://github.com/asicguy/gplgpu.git"
+    },
+    "de03229f5acaa414": {
+      "ref": "refs/heads/master",
+      "head": "dda15e9a03596b28d50d965b28df66a31de10ed7",
+      "origin": "https://github.com/circuitvalley/mipi_csi_receiver_FPGA.git"
+    },
+    "142b0a02eb8c2b39": {
+      "ref": "refs/heads/master",
+      "head": "376330c56ab83362b2c01b409649c4acd2dda48c",
+      "origin": "https://github.com/enjoy-digital/litesdcard.git"
+    },
+    "71983b2a6e8a35fd": {
+      "ref": "refs/heads/main",
+      "head": "3fa0b626b14dbaac1897797e5e4e5be08d694eb9",
+      "origin": "https://github.com/IObundle/py2hwsw.git"
+    }
+  },
+  "seeds": {
+    "d59ea99b929cdeef": [
+      6691,
+      51131,
+      72109
+    ],
+    "9707cec036f63582": [
+      2897,
+      48817,
+      73823
+    ],
+    "de03229f5acaa414": [
+      8563,
+      36571,
+      98123
+    ],
+    "142b0a02eb8c2b39": [
+      15013,
+      24007,
+      58573
+    ],
+    "71983b2a6e8a35fd": [
+      18773,
+      47129,
+      79531
+    ]
+  },
+  "licenses": {
+    "d59ea99b929cdeef": {
+      "path": "FemtoRV/LICENSE.md",
+      "license": "BSD-3-Clause"
+    },
+    "9707cec036f63582": {
+      "path": "LICENSE",
+      "license": "GPL-3.0-or-later"
+    },
+    "de03229f5acaa414": {
+      "path": "README.md",
+      "license": "CC-BY-3.0; source header"
+    },
+    "142b0a02eb8c2b39": {
+      "path": "LICENSE",
+      "license": "Apache-2.0 source headers; BSD-2-Clause root"
+    },
+    "71983b2a6e8a35fd": {
+      "path": "LICENSE",
+      "license": "MIT"
+    }
+  }
+}

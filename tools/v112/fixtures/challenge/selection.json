@@ -1,0 +1,176 @@
+{
+  "excluded_owner_candidates": [
+    "alexforencich",
+    "analogdevicesinc",
+    "angelojacobo",
+    "aolofsson",
+    "arlet",
+    "asicguy",
+    "avakar",
+    "beaglewire",
+    "ben-marshall",
+    "bespoke-silicon-group",
+    "blackmesalabs",
+    "brunolevy",
+    "chipsalliance",
+    "circuitvalley",
+    "cospandesign",
+    "cwu766485-ctrl",
+    "darklife",
+    "dawsonjon",
+    "dpretet",
+    "efabless",
+    "emard",
+    "enjoy-digital",
+    "ettusresearch",
+    "freecores",
+    "gdevic",
+    "hdl-util",
+    "icebreaker-fpga",
+    "inti-cmnb",
+    "iobundle",
+    "jbush001",
+    "jeras",
+    "jotego",
+    "laforest",
+    "laxer3a",
+    "lowrisc",
+    "mikepopoloski",
+    "mister-devel",
+    "nand2mario",
+    "nandland",
+    "no2fpga",
+    "nukeykt",
+    "obijuan",
+    "olofk",
+    "openhwgroup",
+    "openrisc",
+    "openxiangshan",
+    "osresearch",
+    "pavel-demin",
+    "pconst",
+    "pku-liang",
+    "projf",
+    "pulp-platform",
+    "rbarzic",
+    "realdigitalorg",
+    "redpitaya",
+    "regymm",
+    "rejunity",
+    "ridecore",
+    "riscv-mcu",
+    "rj45",
+    "rombarak",
+    "ryomuk",
+    "s-bear",
+    "seldridge",
+    "sipeed",
+    "stffrdhrn",
+    "suoglu",
+    "svofski",
+    "timrudy",
+    "tinytapeout",
+    "tomas-fryza",
+    "ultraembedded",
+    "wangxuan95",
+    "wissance",
+    "wren6991",
+    "yosyshq",
+    "zipcpu"
+  ],
+  "inputs": {
+    "v1.11 public audit": "69fc59d35520af74b12190bbc5a62a2a28b449bcdb61c9a7d620202e57584a1b",
+    "v1.12 historical cohort A": "c412f2058bafc472dec8e063cf9e226796a0381178c522daeca444f573b55f9c"
+  },
+  "projects": [
+    {
+      "license": {
+        "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "mutation": "move-one-payload-lane-from-byte-accept-to-acknowledge",
+      "paths": {
+        "uart/command_rx.v": "afe52eaccece20dca2eba8888f29bcdf6e746cde",
+        "uart/rx.v": "fb13cafc2c256d12f7a5e8b1da7f5e4379f1823e"
+      },
+      "repo": "tvlad1234/fpga_audio_playground",
+      "revision": "b3d2faaf5e32b9bbba21614f64032584acf7e592",
+      "seeds": [
+        510471,
+        821903,
+        297601
+      ],
+      "top": "command_rx",
+      "uid": "1bf6d0ee97f43313",
+      "url": "https://github.com/tvlad1234/fpga_audio_playground"
+    },
+    {
+      "license": {
+        "blob": "de71801d03eb4a55a014a8a87f363492e62506fa",
+        "path": "License.txt",
+        "spdx": "MIT"
+      },
+      "mutation": "allow-sensor-events-through-priority-boundaries",
+      "paths": {
+        "ip/MotorFeedback_1.0/hdl/posCounter.v": "c9c37f16205a74227982c293150cf543e28e93e6"
+      },
+      "repo": "Digilent/vivado-library",
+      "revision": "0362ce72d39eebc400fdabacff706ee7fa8ad564",
+      "seeds": [
+        262393,
+        477997,
+        516227
+      ],
+      "top": "posCounter",
+      "uid": "a497fd246a0d104c",
+      "url": "https://github.com/Digilent/vivado-library"
+    },
+    {
+      "license": {
+        "blob": "9cecc1d4669ee8af2ca727a5d8cde10cd8b2d7cc",
+        "path": "LICENSE",
+        "spdx": "GPL-3.0-or-later"
+      },
+      "mutation": "split-counter-increment-priority-across-addressed-lanes",
+      "paths": {
+        "examples/riscv/mtimer.v": "3c7d662e763744fe077a1afc57c68fc8f7e70e93"
+      },
+      "repo": "wyvernsemi/vproc",
+      "revision": "ae80e5b5cb43d4e9f82f9d45aa3b614e053f9df4",
+      "seeds": [
+        281083,
+        479363,
+        742547
+      ],
+      "top": "mtimer",
+      "uid": "9bd2fcbb505caa68",
+      "url": "https://github.com/wyvernsemi/vproc"
+    },
+    {
+      "license": {
+        "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "path": "LICENSE",
+        "spdx": "Apache-2.0"
+      },
+      "mutation": "use-last-clock-carry-for-calendar-upper-fields",
+      "paths": {
+        "src/project.v": "79a3553c2ad5fa86585b888c6f02ad052280d75f"
+      },
+      "repo": "will127534/TinyTapeOut_SuperCon2025",
+      "revision": "64e6516c9d222a1d8702c7919849fedff3e2d382",
+      "seeds": [
+        310019,
+        529673,
+        857087
+      ],
+      "top": "time_core_ac_bcd24",
+      "uid": "94f0537a133e2acb",
+      "url": "https://github.com/will127534/TinyTapeOut_SuperCon2025"
+    }
+  ],
+  "recipes": {
+    "designs.py": "e18c9fa2d380e43c5bbbb57a12090649bd80563ae580b00844af190668efe3cd"
+  },
+  "stage": "locked-before-simulation"
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "396e8559b7cf425b",
+    "bench": "timer",
+    "repo": "regymm/quasiSoC",
+    "parent": "69d9a68130f4718de4ae3a7a104eb667d578c58e",
+    "fix": "504b1f3615e54fb2de4e12a0c6cd94abc172976a",
+    "tip": "a5d2abefe7654a6f2d022b20807ca0b4862f732d",
+    "paths": [
+      "rtl/QuasiSoC/interrupt/timer_interrupt.v",
+      "rtl/board-specific/squeakyboard/quasi.vh"
+    ],
+    "kind": "natural",
+    "license": "LICENSE",
+    "spdx": "GPL-3.0-or-later"
+  },
+  {
+    "id": "10cfdae0d6e5a151",
+    "bench": "irq",
+    "repo": "riscv-mcu/e203_hbirdv2",
+    "parent": "c50ede9b2aff413f48fe6781c9571190ecfbdfa4",
+    "fix": "0f9069302b63e968648ff60be6c8603420781bc8",
+    "tip": "9f3e34f337f5d0a1236a285871ffa2032491617a",
+    "paths": [
+      "rtl/e203/perips/apb_uart/uart_interrupt.v"
+    ],
+    "kind": "natural",
+    "license": "LICENSE",
+    "spdx": "SHL-0.51 (RTL header); Apache-2.0 (repository)"
+  },
+  {
+    "id": "6e2a49f4baf642c3",
+    "bench": "network",
+    "repo": "rejunity/tt05-spiking-neural-net",
+    "parent": "58a1b044d6083aefd18623e83f30840d6241fd77",
+    "fix": "7830546812beec8d653630601ccff9edc0fade87",
+    "tip": "1b496c03dff053b283efb6b25eae6cb3a6f1ddb7",
+    "paths": [
+      "src/tt_um_rejunity_snn.v",
+      "src/neuron_lif.v",
+      "src/membrane.v",
+      "src/signed_clamped_adder.v",
+      "src/adder_tree.v",
+      "src/multiplier_accumulator.v"
+    ],
+    "kind": "natural",
+    "license": "LICENSE",
+    "spdx": "Apache-2.0"
+  },
+  {
+    "id": "e739a297bd4b56b4",
+    "bench": "divider",
+    "repo": "styczynski/fpga-verilog",
+    "parent": "6791a4116bd115f793ea3fce888edce0f98c8d93",
+    "fix": "a00085d604a825f2327387b97d5975dcf0601c00",
+    "tip": "840758a1130dd35d09338ef1c206db3c6d0b10bc",
+    "paths": [
+      "components/FreqDivider/FreqDivider.v"
+    ],
+    "kind": "natural",
+    "license": "LICENSE",
+    "spdx": "MIT"
+  },
+  {
+    "id": "f285a8c3f58b6b67",
+    "bench": "pwm",
+    "repo": "Oak-Development-Technologies/ice40_spi_io_expander",
+    "parent": "6f5c7504636c301afe58110a9ae9f7eda5c225a3",
+    "fix": "0e42aa3e8a967e7f5fd10e5e95afd44a8d3ee578",
+    "tip": "5d0f9aa4f3c26e9bdc29f24e79b73c93cfd54c1c",
+    "paths": [
+      "src/pwm.v"
+    ],
+    "kind": "natural",
+    "license": "LICENSE",
+    "spdx": "MIT"
+  }
+]

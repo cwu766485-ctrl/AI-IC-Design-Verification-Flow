@@ -1,0 +1,261 @@
+{
+  "baseline_parity": {
+    "BOTH_ERROR": 1,
+    "MATCH": 44
+  },
+  "receipts": {
+    "a-blobs.json": "3ab98063d65d4051dbbfa895c9c143f5bb8c198b4a1cf8c36f3654d3ebf1c20c",
+    "a-ledger.json": "76b888d0fc99f9606264fa7156ebebd3db5ff426716155d18286a6c128783c13",
+    "a-parity.json": "8cf8fcafca11832438b505f10effd2d60fd7a00283b00ee8e18ae48665112441",
+    "b-blobs.json": "5fe6bd8281555e69dc25deed15f1edb8ecc41578fbc0e0d945b13fbe7000c2aa",
+    "b-ledger.json": "c87fa7496573b1a2fc1ec18754c43ef26c0a36256d18c8211c8e181dc0f8becc",
+    "b-parity.json": "1ecea485e7bfe0aaf4e659f5c3fc343f7abf0d24b494ae10824a4fd2e95362b5",
+    "challenge-ledger.json": "23e5ac5aef2ecdf6427352ad933fa79f978d39947e3fb3e30888824a1aeec4ce",
+    "challenge-parity.json": "67f908a106318740576231d797117b9ee768663a23486dc3c1b65d9081c537d3",
+    "development-ledger.json": "6114d7a43bbb26551ac360d4d3fa7ae21f1ee1fa6a24aa495a027eae684fa862",
+    "development-parity.json": "b1457f24990301f886cd0e7be19da345935744e1ea92da2eedb690cd5e0c97ab",
+    "ra-blobs.json": "beb63ed63e415a9bf53a342ad00f137041d32a07abe1c371b99880ad277654f6",
+    "ra-ledger.json": "2c2e339f1af96f7bdc89bdcecc4c878cdbcc8770c113eb07f4ac16eeb6316040",
+    "ra-parity.json": "c045d033abd61f56fc895a67a367e1727daa0e32e420196f6646bab17278347b",
+    "rb-blobs.json": "0626b1919afce1782f2df53b2178fb4a2dc38e6004ca207f6ae1836cf3fa0991",
+    "rb-ledger.json": "d73d47a4b9034f3da07973d9db231b0c8de71ea01022bed2a2343bc7d393936d",
+    "rb-parity.json": "e853cd3105af6e21093832816674772c03af8b4e062079ab3cb60dd3c5bea3f8",
+    "topology-ledger.json": "45ca24705b35c1caf799c3dd181677d5d067248723a6d474eb86c2a3f8888b88",
+    "topology-parity.json": "47855e55d4a583f34417452b92f1c9b12f6783d18ddba431a9a133c399181d63"
+  },
+  "replication_initial_blocked_as_zero": {
+    "n": 9,
+    "passed": {
+      "A192": 0,
+      "A24": 0,
+      "B192": 0,
+      "B24": 0,
+      "C192": 0,
+      "C24": 0,
+      "D192": 0,
+      "D24": 0
+    }
+  },
+  "structural": {
+    "D192": {
+      "absent_from_baseline": 65,
+      "attempted": 70,
+      "new_public_pass": 1,
+      "public_pass": 2,
+      "selected": 0,
+      "verified": 0
+    },
+    "D24": {
+      "absent_from_baseline": 18,
+      "attempted": 18,
+      "new_public_pass": 0,
+      "public_pass": 0,
+      "selected": 0,
+      "verified": 0
+    }
+  },
+  "structural_by_project": {
+    "grant-olson/fpga9685": {
+      "D192": {
+        "absent_from_baseline": 13,
+        "attempted": 16,
+        "new_public_pass": 1,
+        "public_pass": 2,
+        "selected": 0,
+        "tie": "UNALIGNED_EDITS",
+        "verdict": "AMBIGUOUS",
+        "verified": 0
+      },
+      "D24": {
+        "absent_from_baseline": 4,
+        "attempted": 4,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "generated": 16,
+      "initial_eligible": true
+    },
+    "hamsternz/DisplayPort_Verilog": {
+      "D192": {
+        "absent_from_baseline": 44,
+        "attempted": 44,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "D24": {
+        "absent_from_baseline": 5,
+        "attempted": 5,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "generated": 160,
+      "initial_eligible": true
+    },
+    "ikhansergio/FPGA_UDP_Offloading_Library": {
+      "D192": {
+        "absent_from_baseline": 0,
+        "attempted": 0,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "D24": {
+        "absent_from_baseline": 0,
+        "attempted": 0,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "generated": 0,
+      "initial_eligible": true
+    },
+    "kingyoPiyo/Tang-Nano_I2C_Monitor": {
+      "D192": {
+        "absent_from_baseline": 0,
+        "attempted": 0,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "D24": {
+        "absent_from_baseline": 0,
+        "attempted": 0,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "generated": 0,
+      "initial_eligible": true
+    },
+    "mcgodfrey/i2c-eeprom": {
+      "D192": {
+        "absent_from_baseline": 0,
+        "attempted": 0,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "D24": {
+        "absent_from_baseline": 0,
+        "attempted": 0,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "generated": 0,
+      "initial_eligible": true
+    },
+    "racerxdl/fpga-spi": {
+      "D192": {
+        "absent_from_baseline": 4,
+        "attempted": 6,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "D24": {
+        "absent_from_baseline": 5,
+        "attempted": 5,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "generated": 6,
+      "initial_eligible": true
+    },
+    "rafaelcalcada/rvx": {
+      "D192": {
+        "absent_from_baseline": 4,
+        "attempted": 4,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "D24": {
+        "absent_from_baseline": 4,
+        "attempted": 4,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "generated": 4,
+      "initial_eligible": true
+    },
+    "rbarzic/async_logic": {
+      "D192": {
+        "absent_from_baseline": 0,
+        "attempted": 0,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNIQUE",
+        "verified": 0
+      },
+      "D24": {
+        "absent_from_baseline": 0,
+        "attempted": 0,
+        "new_public_pass": 0,
+        "public_pass": 0,
+        "selected": 0,
+        "tie": null,
+        "verdict": "UNKNOWN",
+        "verified": 0
+      },
+      "generated": 0,
+      "initial_eligible": false
+    },
+    "sergachev/spi_mem_programmer": {
+      "D192": {
+        "error": "TypeError"
+      },
+      "D24": {
+        "error": "TypeError"
+      },
+      "generated": null,
+      "initial_eligible": true
+    }
+  }
+}

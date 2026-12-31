@@ -24,10 +24,9 @@ def manifest():
 
 
 def install(target, doc=DOC, *, source="solver.json"):
+    from tools.v112.snapshot import scored_source
     for rel, expected in read(doc/source).items():
-        path = ROOT/rel
-        require(path.resolve().is_relative_to(ROOT) and '..' not in Path(rel).parts
-                and not Path(rel).is_absolute() and not path.is_symlink(), 'source boundary')
+        path = scored_source(rel, expected)
         dest = target/rel
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(path, dest)

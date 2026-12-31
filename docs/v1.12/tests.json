@@ -1,0 +1,16 @@
+{
+  "tests": 1840,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 90.081,
+  "scope": "Full repository including V1.12, after post-score engineering fixes",
+  "command": "python -B -m pytest -q tests --junitxml=\"$RUN/final.xml\"",
+  "receipt_sha256": "38a86908f2c8d4dd31fb46def3fed0a020974b8fe18db93e4c5cf1873f655e84",
+  "v112": 38,
+  "python": "3.12.13",
+  "pyslang": "12.2.0",
+  "pytest": "9.2.0",
+  "iverilog": "Icarus Verilog version 12.0 (stable) ()",
+  "bwrap": "bubblewrap 0.4.0"
+}

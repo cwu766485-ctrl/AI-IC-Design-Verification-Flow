@@ -1,0 +1,31 @@
+{
+  "designs": [
+    "mosaic_lanes",
+    "raster_refraction",
+    "parcel_carousel",
+    "capacity_ledger",
+    "trim_tiles",
+    "arrival_flags",
+    "flywheel_trim"
+  ],
+  "variants": [
+    "named",
+    "anonymous"
+  ],
+  "splits": {
+    "public": {
+      "seed": 189421,
+      "length": 29
+    },
+    "private": {
+      "seed": 729151,
+      "length": 61
+    },
+    "stress": {
+      "seed": 3267109,
+      "length": 111
+    }
+  },
+  "seed_stride": 3079,
+  "alias_seed_base": 154208
+}

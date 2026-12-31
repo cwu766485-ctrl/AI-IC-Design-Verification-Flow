@@ -1,0 +1,82 @@
+{
+  "807464e9f3b038a6": {
+    "fix": {
+      "blob": "336b7d742623c5a79bcd3afc5c78bb48144799c5",
+      "bytes": 1063,
+      "path": "LICENSE",
+      "sha256": "13eef021dbaad776ffef61f19dc53a33fa39784b1d2acd2a0c4c0f90253c1714",
+      "spdx": "MIT"
+    },
+    "parent": {
+      "blob": "336b7d742623c5a79bcd3afc5c78bb48144799c5",
+      "bytes": 1063,
+      "path": "LICENSE",
+      "sha256": "13eef021dbaad776ffef61f19dc53a33fa39784b1d2acd2a0c4c0f90253c1714",
+      "spdx": "MIT"
+    }
+  },
+  "9742c745b87b32c8": {
+    "fix": {
+      "blob": "2a447f52c23619a304dade7a5af104a1aea41152",
+      "bytes": 1321,
+      "path": "LICENSE",
+      "sha256": "d4ccbb508a302de95740f34a428d70879d43707dabb20727a3411b2772a26bb4",
+      "spdx": "BSD-2-Clause"
+    },
+    "parent": {
+      "blob": "2a447f52c23619a304dade7a5af104a1aea41152",
+      "bytes": 1321,
+      "path": "LICENSE",
+      "sha256": "d4ccbb508a302de95740f34a428d70879d43707dabb20727a3411b2772a26bb4",
+      "spdx": "BSD-2-Clause"
+    }
+  },
+  "9de343594bdf8e67": {
+    "fix": {
+      "blob": "680bd9f1be2865b98bb43bc21690c8b93668a71c",
+      "bytes": 1081,
+      "path": "LICENSE.txt",
+      "sha256": "6a64ba66af0ed03625fded8212fa5a8eaac143bcaad86727aace6531dc7fe2e0",
+      "spdx": "MIT"
+    },
+    "parent": {
+      "blob": "680bd9f1be2865b98bb43bc21690c8b93668a71c",
+      "bytes": 1081,
+      "path": "LICENSE.txt",
+      "sha256": "6a64ba66af0ed03625fded8212fa5a8eaac143bcaad86727aace6531dc7fe2e0",
+      "spdx": "MIT"
+    }
+  },
+  "cb4418602a9c3326": {
+    "fix": {
+      "blob": "86b2c3bc189d564e54fe1a6a2c0f9615f435ce7c",
+      "bytes": 1094,
+      "path": "LICENSE",
+      "sha256": "f5566884a610a73304f96f2fec5b9c5cd834de88642b93fb8d674172d8edb5e7",
+      "spdx": "MIT"
+    },
+    "parent": {
+      "blob": "86b2c3bc189d564e54fe1a6a2c0f9615f435ce7c",
+      "bytes": 1094,
+      "path": "LICENSE",
+      "sha256": "f5566884a610a73304f96f2fec5b9c5cd834de88642b93fb8d674172d8edb5e7",
+      "spdx": "MIT"
+    }
+  },
+  "ffcea896143c6487": {
+    "fix": {
+      "blob": "d8b571266edadc23919e379c90bfb4f984509679",
+      "bytes": 1067,
+      "path": "LICENSE",
+      "sha256": "12bca466a907ca16fad16b0ac24bb8c4bf02b8e0ae6bb245b296a3a6a2709a74",
+      "spdx": "MIT"
+    },
+    "parent": {
+      "blob": "d8b571266edadc23919e379c90bfb4f984509679",
+      "bytes": 1067,
+      "path": "LICENSE",
+      "sha256": "12bca466a907ca16fad16b0ac24bb8c4bf02b8e0ae6bb245b296a3a6a2709a74",
+      "spdx": "MIT"
+    }
+  }
+}

@@ -16,9 +16,11 @@ def _direction(write):
     expr = unwrap(write.expr)
     if not isinstance(expr, ast.BinaryExpression) or expr.op.name not in ('Add','Subtract'):
         return 0
-    if _net(expr.left) == write.target and _const(expr.right) == 1:
+    left, right = _net(expr.left), _net(expr.right)
+    if left is not None and left == write.target and _const(expr.right) == 1:
         return 1 if expr.op.name == 'Add' else -1
-    return int(expr.op.name == 'Add' and _net(expr.right) == write.target and _const(expr.left) == 1)
+    return int(expr.op.name == 'Add' and right is not None and right == write.target
+               and _const(expr.left) == 1)
 
 
 def _branches(tx):

@@ -1,0 +1,13 @@
+{
+  "reason": "Post-score engineering guard for missing direct symbol operands. No rescoring or credit.",
+  "sources": {
+    "tools/v112/structural.py": {
+      "delivered": "6c51033cd86bd0ab8dae915b3993aecf65ae12563eb3892f9a7b3cca9eb17eea",
+      "scored": "112103fc5da448e26626ea2cdbbde2e5220aa97a9447cde071b80c3fd6788efa"
+    },
+    "tools/v112/resource.py": {
+      "delivered": "86af38d0ed7d9535ce8d6a1df504dc89167b878fd1b9d7adf3093dbc6189814e",
+      "scored": "007d0faf2d5679bb14b9e5b9202d97b4718712accc6f77357d877b7cf01e4eea"
+    }
+  }
+}

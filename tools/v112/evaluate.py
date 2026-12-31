@@ -39,7 +39,14 @@ def pins(key):
                 preflight=digest(DOC/(key+'-preflight.json')))
 
 
-def select(root, out, key, ticket, jobs):
+def receipt_output(path, value, replay):
+    if replay:
+        require(path.read_bytes() == encoded(value), f'replay differs from {path.name}')
+    else:
+        save(path, value)
+
+
+def select(root, out, key, ticket, jobs, *, replay=False):
     out.mkdir(mode=0o700)
     with TemporaryDirectory() as tmp:
         code = Path(tmp)
@@ -65,7 +72,7 @@ def select(root, out, key, ticket, jobs):
     require(hashes(root) == ticket['files'], 'fixture drift')
     seal = dict(**pins(key), decisions=decisions)
     save(out/'seal.json', seal)
-    save(DOC/(key+'-seal.json'), seal)
+    receipt_output(DOC/(key+'-seal.json'), seal, replay)
 
 
 def verify_row(root, row, precheck):
@@ -110,7 +117,7 @@ def verify_row(root, row, precheck):
                 errors=row['errors'], simulations=row['simulations'])
 
 
-def verify(root, out, key, ticket, jobs):
+def verify(root, out, key, ticket, jobs, *, replay=False):
     path = DOC/(key+'-seal.json')
     seal = read(path)
     require(digest(out/'seal.json') == digest(path) and seal == dict(**pins(key), decisions=seal['decisions'])
@@ -124,7 +131,7 @@ def verify(root, out, key, ticket, jobs):
     with ThreadPoolExecutor(max_workers=jobs) as executor:
         rows = dict(executor.map(process, ticket['checks']))
     require(hashes(root) == ticket['files'], 'verification drift')
-    save(DOC/(key+'-ledger.json'), dict(rows=rows, seal=digest(path)))
+    receipt_output(DOC/(key+'-ledger.json'), dict(rows=rows, seal=digest(path)), replay)
 
 
 def main():
@@ -134,11 +141,18 @@ def main():
     parser.add_argument('root', type=Path)
     parser.add_argument('out', type=Path)
     parser.add_argument('--jobs', type=int, default=3)
+    parser.add_argument('--replay', action='store_true',
+                        help='compare with immutable published receipts, never write them')
     args = parser.parse_args()
     key, root = args.key, args.root
     receipt = DOC/(key+'-preflight.json')
     if args.action == 'preflight':
-        return preflight(root, receipt)
+        if not args.replay:
+            return preflight(root, receipt)
+        with TemporaryDirectory() as tmp:
+            actual = Path(tmp) / receipt.name
+            preflight(root, actual)
+            return receipt_output(receipt, read(actual), True)
     ticket = read(receipt)
     require(ticket['files'] == hashes(root), 'packet changes')
     if key == 'topology':
@@ -149,7 +163,7 @@ def main():
         audit = read(DOC/report)
         require(ticket['files'] == audit['files'][key] and audit['ownership']['status'] == 'PASS'
                 and all(c['status'] == 'PASS' for c in audit['checks'].values()), 'lineage check')
-    (select if args.action == 'select' else verify)(root, args.out, key, ticket, args.jobs)
+    (select if args.action == 'select' else verify)(root, args.out, key, ticket, args.jobs, replay=args.replay)
 
 
 if __name__ == '__main__':

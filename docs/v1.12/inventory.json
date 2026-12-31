@@ -1,0 +1,164 @@
+{
+  "groups": {
+    "a": {
+      "identical_rebuilt_files": 65,
+      "original_files": 65,
+      "preflight": "2eeb5a415a4175fb9e534c8e7466966fb8c917d64f037ec6ee099a141a90a918",
+      "seal": "0ade9c9c5167ed8de70f796839fcbd4368bc80b0f902dc599495f9d5c88f47be",
+      "verified_decisions": 5
+    },
+    "b": {
+      "identical_rebuilt_files": 65,
+      "original_files": 65,
+      "preflight": "8369b0d5f332e757f661a94b5afe5100a5754e329154a2112a356aa89827a70b",
+      "seal": "803945539331f3e76de609b7ba8d89dec76d859a9188f29bd4b9f6093216c77f",
+      "verified_decisions": 5
+    },
+    "challenge": {
+      "identical_rebuilt_files": 44,
+      "original_files": 44,
+      "preflight": "cf8fd4e0d4a6791e8d6bb42f1ea1dcad7fa515389c0be2662c16ea262278c607",
+      "seal": "d348916b5ce62cef74b861f36cadd1205ca62e5039c255bfd2dba26732978637",
+      "verified_decisions": 4
+    },
+    "development": {
+      "identical_rebuilt_files": null,
+      "original_files": 74,
+      "preflight": "5eff28d7d65a4f1537d444fd0a7a8d6e19705adc6c7b0413d0770a7fa224b632",
+      "seal": "0a5ac06a5baa7309234ecefcaa28de2d7df2ac48d0f1baa146807abe6ec21baa",
+      "verified_decisions": 8
+    },
+    "ra": {
+      "identical_rebuilt_files": 57,
+      "original_files": 57,
+      "preflight": "d8e363ca74341759e2a7e44a95f4f053470fa83b9033f617eeab579556d1a5be",
+      "seal": "fc2a10bfceec3962d11883e7cf7d2ed6116e586e19aa481c380b1a2ab96a92f0",
+      "verified_decisions": 5
+    },
+    "rb": {
+      "identical_rebuilt_files": 55,
+      "original_files": 55,
+      "preflight": "17e14e55c4a9691d4292627ada1a5951a249693e482e47b83023f663d02a8c94",
+      "seal": "48f094f387b146f8ab47615488bdbb1f501eb9602eddbbca1977f34acb94eefd",
+      "verified_decisions": 4
+    },
+    "topology": {
+      "identical_rebuilt_files": 128,
+      "original_files": 128,
+      "preflight": "2677758daf2768d180c2bb751a169615af845a51d47d66b0e05952a55f8a4f3a",
+      "seal": "451db1dda9c5261eaadc87626de5d57534a2b0ac8920475585e3ead4b55abdc8",
+      "verified_decisions": 14
+    }
+  },
+  "public_best_wrong_bits": {
+    "grant-olson/fpga9685": {
+      "A192": 0,
+      "D192": 0,
+      "structural": 0
+    },
+    "hamsternz/DisplayPort_Verilog": {
+      "A192": 278,
+      "D192": 278,
+      "structural": 278
+    },
+    "racerxdl/fpga-spi": {
+      "A192": 32,
+      "D192": 32,
+      "structural": 71
+    },
+    "rafaelcalcada/rvx": {
+      "A192": 43,
+      "D192": 43,
+      "structural": 50
+    }
+  },
+  "rb_preflight_bench_correction": {
+    "e32709e9728dc4b/private/bench.sv": {
+      "frozen": "675a359c958ce0897e2da3bb79c0e5c5d79f6642cf422cdff8c76c07915bbab5",
+      "initial": "d3fd99635d10d047b4797defcc1b8a2f83180889efe778628f26a9b97bd91796"
+    },
+    "e32709e9728dc4b/public/bench.sv": {
+      "frozen": "26d660a5939fb9f644344bad78e93ea9bcdd2033037166991008fa47ea49d0f5",
+      "initial": "12b24f9d9782b694d0dc5bcf1e65877df8f6672c3de92b19a64da52f65dce1cd"
+    },
+    "e32709e9728dc4b/stress/bench.sv": {
+      "frozen": "42cef576aebb30901cd65e5c7057ba16d08cc1521e42217a752eab48fec055fd",
+      "initial": "8199719fcd8afb3a3d0128ef311dc8d009bfc3180c113e66e6eb5bd844784972"
+    }
+  },
+  "replication_git": {
+    "grant-olson/fpga9685": {
+      "first_parent": true,
+      "fix": "639067307d688e91c48cb1b96d1d48246c6bf813",
+      "parent": "1a33a917e396ef62af9ea1575ba24d28cd228a42",
+      "subject": "Remove bad else clause",
+      "tip": "57195ab0c471b9fd6b1cd7f4cc4c3281fabe5895",
+      "verified_blobs": 2
+    },
+    "hamsternz/DisplayPort_Verilog": {
+      "first_parent": true,
+      "fix": "c4cf366f808fdede85b35f6817534512b575ce34",
+      "parent": "6f7cdb2901854b78fc52b517f5ff74f0e01a9ff2",
+      "subject": "Add missing 'switch channel now' flag",
+      "tip": "3d509d41c07a151704f3e7135a032d16d9b6a0b1",
+      "verified_blobs": 2
+    },
+    "ikhansergio/FPGA_UDP_Offloading_Library": {
+      "first_parent": true,
+      "fix": "ddd9b102cc043f864e720f73d487931ed1b44f9f",
+      "parent": "39b01468146e3b7d47bbcac88cf73810b1dc9cf1",
+      "subject": "Fixed Ping read size bug.",
+      "tip": "ca897f5a33ef0903c0fc7f6be71164c1a2c8c44f",
+      "verified_blobs": 2
+    },
+    "kingyoPiyo/Tang-Nano_I2C_Monitor": {
+      "first_parent": true,
+      "fix": "7a28f485919d6837dc496d59f612c84f31510d31",
+      "parent": "8420f4edbefae3cad6625ed962cd81894a0b2513",
+      "subject": "Increase FIFO size.",
+      "tip": "4fca7efbd09372c537bd3e0ace724ebeacca0a59",
+      "verified_blobs": 2
+    },
+    "mcgodfrey/i2c-eeprom": {
+      "first_parent": true,
+      "fix": "6044391ba0a221a04728c1c1cb80c1bbaded8179",
+      "parent": "1efc55f9721dd457519c13031e91d3b2d5519b84",
+      "subject": "simulated and seems to be working in simulator. Loaded onto board and seems to be producing something. Its hard to tell on my analog scope only, but it looks like it is definitely ",
+      "tip": "6044391ba0a221a04728c1c1cb80c1bbaded8179",
+      "verified_blobs": 2
+    },
+    "racerxdl/fpga-spi": {
+      "first_parent": true,
+      "fix": "55e16a2c38638c134708f4a39ab240bb0bcb4209",
+      "parent": "ccad30c93390d140ce87789012b54728261c47a0",
+      "subject": "Changes to SPI Flash Core (working now with variable data length)",
+      "tip": "55e16a2c38638c134708f4a39ab240bb0bcb4209",
+      "verified_blobs": 2
+    },
+    "rafaelcalcada/rvx": {
+      "first_parent": true,
+      "fix": "6a778cea940527e0a88f69e4a2f849b484f9af7c",
+      "parent": "8120aeaa81c946ef82c5d6cde6c52b19da454fb4",
+      "subject": "Keep incrementing counter while registers other than counter register is being written; post timer interrupt regardless of validity of write requests",
+      "tip": "e3540ace7f5cfc0a8af63e30d83b332eca916b9c",
+      "verified_blobs": 4
+    },
+    "rbarzic/async_logic": {
+      "first_parent": true,
+      "fix": "1d4b931c33cb36ee899c86b3d2d60f1342c48ef2",
+      "parent": "fbfcb980ef84132b56a6fb13488080423ca19bc0",
+      "subject": "Fix a bug in decision_wait element",
+      "tip": "4db611e0c7b21bd714c83212acb4316d0ac3bcb1",
+      "verified_blobs": 6
+    },
+    "sergachev/spi_mem_programmer": {
+      "first_parent": true,
+      "fix": "67d1d8bddaba5e96e037b43b5f6fd41697f1959b",
+      "parent": "8f58b8b4b21bc9985373f34536e2889898a48824",
+      "subject": "fix the DWORD interface and its test",
+      "tip": "ef6f32104c5e379d50eeaa9625a5684a74ffbda2",
+      "verified_blobs": 8
+    }
+  },
+  "scope": "Local artifact verification only. No new trials, predictions or scores."
+}

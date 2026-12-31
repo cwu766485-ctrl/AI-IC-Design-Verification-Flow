@@ -84,3 +84,21 @@ def test_resource_events(tmp_path, mode, anonymous):
     assert len(row['edits']) == (1 if mode == 'enable' else 2)
     assert check_answer(public,dict(edits=row['edits'],root_cause='incorrect enable'),
                         tmp_path/'unseen')['status'] == 'VERIFIED'
+
+
+@pytest.mark.parametrize('expr', ["(credit ^ 4'd1) + 1", "1 + (credit ^ 4'd1)"])
+def test_complex_source_not_counted_as_unit_step(tmp_path, expr):
+    from types import SimpleNamespace
+    from pyslang import ast
+    from tools.v14r5.brief import bind
+    from tools.v110.state import occurrences, ref
+    from tools.v112.resource import _direction
+
+    public = tmp_path / 'input'
+    case = build(public, 'transaction')
+    rtl = public / 'unit.sv'
+    rtl.write_text(rtl.read_text().replace("credit - 1'b1", expr))
+    driver, comp, dut = bind(public, case)
+    writes = list(occurrences(dut.body, ast.AssignmentExpression))
+    assert writes
+    assert all(_direction(SimpleNamespace(expr=w.right, target=ref(w.left))) == 0 for w in writes)

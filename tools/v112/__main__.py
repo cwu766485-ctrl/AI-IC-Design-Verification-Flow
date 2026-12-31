@@ -20,9 +20,13 @@ def main(argv=None):
     run = replica.run if args.replication else search.run
     require(not args.out.resolve().is_relative_to(args.packet.resolve()),'output inside input')
     args.out.mkdir(mode=0o700,parents=True)
-    with profile(args.profile):
-        evidence=record(args.packet)
-        report=run(args.packet,evidence,cap=args.cap)
+    try:
+        with profile(args.profile):
+            evidence=record(args.packet)
+            report=run(args.packet,evidence,cap=args.cap)
+    except search.ERRORS as error:
+        save(args.out/'analysis-error.json', dict(status='ERROR', error=type(error).__name__))
+        p.exit(1, f'Analysis failed. No patch proposed ({type(error).__name__}).\n')
     decision=report['decisions'][f'D{args.cap}']
     save(args.out/'search.json',dict(report,profile=args.profile))
     save(args.out/'selection.json',dict(decision,cap=args.cap,inputs=report['inputs']))

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "ee86aa10abe9dd0",
+    "kind": "natural",
+    "repo": "racerxdl/fpga-spi",
+    "tip": "55e16a2c38638c134708f4a39ab240bb0bcb4209",
+    "parent": "ccad30c93390d140ce87789012b54728261c47a0",
+    "fix": "55e16a2c38638c134708f4a39ab240bb0bcb4209",
+    "paths": [
+      "src/spi_controller.v"
+    ],
+    "license": "LICENSE",
+    "spdx": "Apache-2.0",
+    "bench": "spi"
+  },
+  {
+    "id": "e32709e9728dc4b",
+    "kind": "natural",
+    "repo": "rbarzic/async_logic",
+    "tip": "4db611e0c7b21bd714c83212acb4316d0ac3bcb1",
+    "parent": "fbfcb980ef84132b56a6fb13488080423ca19bc0",
+    "fix": "1d4b931c33cb36ee899c86b3d2d60f1342c48ef2",
+    "paths": [
+      "async_lib/misc/decision_wait.v",
+      "async_lib/muller2.v",
+      "misc_lib/std_cells.v"
+    ],
+    "license": "LICENSE",
+    "spdx": "GPL-2.0-only",
+    "bench": "decision"
+  },
+  {
+    "id": "19538c3a3bcf66f",
+    "kind": "natural",
+    "repo": "sergachev/spi_mem_programmer",
+    "tip": "ef6f32104c5e379d50eeaa9625a5684a74ffbda2",
+    "parent": "8f58b8b4b21bc9985373f34536e2889898a48824",
+    "fix": "67d1d8bddaba5e96e037b43b5f6fd41697f1959b",
+    "paths": [
+      "dword_interface.v",
+      "qspi_mem_controller.v",
+      "spi_cmd.v",
+      "defs.vh"
+    ],
+    "license": "license.txt",
+    "spdx": "MIT",
+    "bench": "bridge"
+  },
+  {
+    "id": "a86401031d71cc8",
+    "kind": "natural",
+    "repo": "rafaelcalcada/rvx",
+    "tip": "e3540ace7f5cfc0a8af63e30d83b332eca916b9c",
+    "parent": "8120aeaa81c946ef82c5d6cde6c52b19da454fb4",
+    "fix": "6a778cea940527e0a88f69e4a2f849b484f9af7c",
+    "paths": [
+      "rtl/peripherals/rvx_timer.v",
+      "rtl/rvx_constants.vh"
+    ],
+    "license": "LICENSE",
+    "spdx": "MIT",
+    "bench": "timer"
+  }
+]

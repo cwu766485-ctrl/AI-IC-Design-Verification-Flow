@@ -93,3 +93,12 @@ def test_port_sizing_is_not_changed(tmp_path):
     bench=folder/'bench.sv'
     bench.write_text(bench.read_text().replace('timer dut(clk,clr,pulse);','timer dut(clk,clr,pulse,);'))
     assert not any(row['kind']=='structural-capacity' for row in proposals(folder,case,dict(values=[1])))
+
+
+def test_nested_arithmetic_is_not_a_direct_counter(tmp_path):
+    folder = tmp_path / 'public'
+    case = fixture(folder, 40)
+    src = folder / 'design.sv'
+    src.write_text(src.read_text().replace('count + 1', "(count ^ 3'b001) + 1"))
+    rows = proposals(folder, case, dict(values=[1]))
+    assert not any(row['kind'] == 'structural-capacity' for row in rows)
