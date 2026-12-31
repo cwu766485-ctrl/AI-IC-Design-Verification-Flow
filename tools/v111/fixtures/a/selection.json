@@ -1,0 +1,89 @@
+{
+  "frozen_at": "2026-12-31T09:30:18.359611+00:00",
+  "scope": "Three distinct A\u2013M owners, committed functional RTL changes, no simulations run before selection",
+  "excluded_owner_input_sha256": "35ee70962d2a31d5d9f642d4fde265bef9b645593076086b36e8640196a28c77",
+  "projects": {
+    "b21935415d9d5940": {
+      "kind": "natural",
+      "repo": "avakar/usbcorev",
+      "parent": "2757659d3a47fce776291f45274d0b6157de6e8f",
+      "fix": "b0cab97d3aaf7613260345e480e67ec81bc7a83d",
+      "paths": [
+        "usb_tx.v",
+        "usb_utils.v"
+      ]
+    },
+    "739fe604f2d189dc": {
+      "kind": "natural",
+      "repo": "jbush001/NyuziProcessor",
+      "parent": "705a5cb8e36cf675d4f536133d19c41ca24f7663",
+      "fix": "6628f0a79397851ae793848af3973375d86d6a72",
+      "paths": [
+        "hardware/core/cache_lru.sv",
+        "hardware/core/sram_1r1w.sv",
+        "hardware/core/defines.svh",
+        "hardware/core/config.svh"
+      ]
+    },
+    "1f0aeba24810e0dd": {
+      "kind": "natural",
+      "repo": "Laxer3a/MDEC",
+      "parent": "17127fcffcb7341576b2a0a66ff874ab36cc2d45",
+      "fix": "7f111a148eb9935e4de255f5ea46ffe488795f93",
+      "paths": [
+        "hdlGPU/rtl/MemoryArbitratorFat.v",
+        "hdlGPU/rtl/MultiClockDomain.v",
+        "hdlGPU/rtl/fifo_fwft.v",
+        "hdlGPU/rtl/SSCfifo.v"
+      ]
+    }
+  },
+  "licenses": {
+    "b21935415d9d5940": {
+      "revision": "630f5ea1257228f161fbfbe76a8bf41dc9edaecc",
+      "path": "LICENSE"
+    },
+    "739fe604f2d189dc": {
+      "revision": "6628f0a79397851ae793848af3973375d86d6a72",
+      "path": "LICENSE"
+    },
+    "1f0aeba24810e0dd": {
+      "revision": "7f111a148eb9935e4de255f5ea46ffe488795f93",
+      "path": "LICENSE"
+    }
+  },
+  "default_history": {
+    "b21935415d9d5940": {
+      "head": "8f799bb9f188f0266ff7926fdc93fad0fc754eae",
+      "branch": "refs/heads/master",
+      "first_parent": true
+    },
+    "739fe604f2d189dc": {
+      "head": "55b7220ab456e75359ac0184128920410b11ed3e",
+      "branch": "refs/heads/master",
+      "first_parent": true
+    },
+    "1f0aeba24810e0dd": {
+      "head": "b46c685064f6c3d156ff7a5a2cb5a5163c914c91",
+      "branch": "refs/heads/master",
+      "first_parent": true
+    }
+  },
+  "seeds": {
+    "b21935415d9d5940": [
+      7187,
+      35159,
+      81671
+    ],
+    "739fe604f2d189dc": [
+      5479,
+      29573,
+      86743
+    ],
+    "1f0aeba24810e0dd": [
+      4327,
+      19273,
+      63689
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "fix": "17fd7e9854f84daae87e79bc65027bdf41c0053e",
+    "id": "d645933ec5c7572a",
+    "kind": "natural",
+    "parent": "be77739896f59bda149e010f90707393e7a228f5",
+    "paths": [
+      "ym3438_io.v",
+      "ym_lib.v"
+    ],
+    "repo": "nukeykt/Nuked-MD-FPGA"
+  },
+  {
+    "fix": "37cd6e97b3c29d5bd95fd7ef15b86875b85193bb",
+    "id": "724db6a734a4a303",
+    "kind": "natural",
+    "parent": "fe9281e4e6414af1bbe1a38f7415ca7b01d6e155",
+    "paths": [
+      "hdl/top.v",
+      "hdl/vga_blinkenlights.v"
+    ],
+    "repo": "rj45/rj32"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "blob": "45233b92d08075e9d4b41722469ca17d67c012d5",
+  "fixture": "1f0aeba24810e0dd",
+  "frozen_selection_sha256": "72224ea02d7e10b532cf79ccf89de23836e98cd03a1d1976e088445598d5aaf1",
+  "initial_checks_sha256": "eb79cb0af31033fb36bcc0b4c020c63de36547ddd3aadeba9600272af45fd0da",
+  "kind": "unchanged-public-dependency",
+  "path": "hdlGPU/rtl/simple_dpram_sclk.v",
+  "recorded_at": "2026-12-31T09:36:45.656156+00:00"
+}
