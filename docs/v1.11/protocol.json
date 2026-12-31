@@ -1,0 +1,21 @@
+{
+  "version": "1.11",
+  "parent": "340b01d",
+  "phase": "offline research only",
+  "arms": {
+    "A": "V1.10 current rebuild, unique minimum",
+    "B": "A with all-minimum semantic certification",
+    "C": "weave joint transactions ahead of alternating rebuild entries, unique minimum",
+    "D": "C with all-minimum semantic certification"
+  },
+  "per_trajectory": {"primary":192,"secondary_prefix":24,"max_sites":8,"max_joint":160,
+    "proxy_single":192,"proxy_pairs":64,"trace":1},
+  "selection": "Fewest edited source anchors among public passes. Only PROVED across every minimum admits the first attempt on a tie. DISTINCT and UNKNOWN abstain. No fallback after extra checks.",
+  "freeze": "Freeze solver source and worker before inspecting nominee identities. Commit decisions and cohort digests before applying selected repairs to either extra fixture.",
+  "fresh": "Two independent curators A-M and N-Z, up to three new owners each. Public first-parent functional temporal changes with stand-alone simulation. Lock before fixture checks, no substitution or outcome-driven rerun. Include blocked entries as zero. Require lineage and prior-owner audit for new-project claims.",
+  "controls": "Report all historical V1.10 replica minimum ties retrospectively and any independent authored state/data fixtures separately. No pooling with new natural changes.",
+  "outcome": "Selected public patch must pass both private and stress fixtures at original widths, original must fail and upstream fix must pass all three. No reference edits at inference.",
+  "primary": "D192 vs A192 paired by new project, report all losses, require >=2 wins, zero losses and strictly positive minimum leave-one-project-out gain for replication. Stronger evidence additionally requires two-sided exact paired sign p < 0.05.",
+  "ablation": ["B-A","C-A","D-C","D-B"],
+  "restrictions": ["no private DUT","no sealed nine","no live model","no tuning on new cohorts","no historical score changes"]
+}
