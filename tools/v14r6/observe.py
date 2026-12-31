@@ -79,14 +79,14 @@ def instrument(bench, instance, pins, probes):
     return OBS.sub(insert, bench), fields
 
 
-def record(folder):
+def record(folder, *, planner=None):
     """Elaborate and simulate once. No labels, historical patches or project rules."""
     seal = packet(folder)
     folder = folder.resolve()
     case = read(folder/'case.json')
     driver, comp, dut = bind(folder, case)
     proofs, work = dependency_index(folder, case, driver, dut)
-    pins, probes = sample_plan(dut, proofs)
+    pins, probes = (planner or sample_plan)(dut, proofs)
     bench, fields = instrument((folder/BENCH).read_text(), dut.name, pins, probes)
     with tempfile.TemporaryDirectory() as tmp:
         target = Path(tmp)/'stim'
