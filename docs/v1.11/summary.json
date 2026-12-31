@@ -1,0 +1,1150 @@
+{
+  "natural": {
+    "arms": {
+      "A192": {
+        "arm_errors": 0,
+        "attempts": 768,
+        "joint_successes": 0,
+        "passed": 1,
+        "rejected_on_extra": 0,
+        "selected": 1,
+        "status": {
+          "PREFLIGHT_BLOCKED": 1,
+          "UNIQUE": 1,
+          "UNKNOWN": 3
+        }
+      },
+      "A24": {
+        "arm_errors": 0,
+        "attempts": 96,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "PREFLIGHT_BLOCKED": 1,
+          "UNKNOWN": 4
+        }
+      },
+      "B192": {
+        "arm_errors": 0,
+        "attempts": 768,
+        "joint_successes": 0,
+        "passed": 1,
+        "rejected_on_extra": 0,
+        "selected": 1,
+        "status": {
+          "PREFLIGHT_BLOCKED": 1,
+          "UNIQUE": 1,
+          "UNKNOWN": 3
+        }
+      },
+      "B24": {
+        "arm_errors": 0,
+        "attempts": 96,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "PREFLIGHT_BLOCKED": 1,
+          "UNKNOWN": 4
+        }
+      },
+      "C192": {
+        "arm_errors": 1,
+        "attempts": 576,
+        "joint_successes": 0,
+        "passed": 1,
+        "rejected_on_extra": 0,
+        "selected": 1,
+        "status": {
+          "PREFLIGHT_BLOCKED": 1,
+          "TypeError": 1,
+          "UNIQUE": 1,
+          "UNKNOWN": 2
+        }
+      },
+      "C24": {
+        "arm_errors": 1,
+        "attempts": 72,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "PREFLIGHT_BLOCKED": 1,
+          "TypeError": 1,
+          "UNKNOWN": 3
+        }
+      },
+      "D192": {
+        "arm_errors": 1,
+        "attempts": 576,
+        "joint_successes": 0,
+        "passed": 1,
+        "rejected_on_extra": 0,
+        "selected": 1,
+        "status": {
+          "PREFLIGHT_BLOCKED": 1,
+          "TypeError": 1,
+          "UNIQUE": 1,
+          "UNKNOWN": 2
+        }
+      },
+      "D24": {
+        "arm_errors": 1,
+        "attempts": 72,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "PREFLIGHT_BLOCKED": 1,
+          "TypeError": 1,
+          "UNKNOWN": 3
+        }
+      }
+    },
+    "deltas": {
+      "BA192": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "BA24": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "CA192": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "CA24": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DA192": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DA24": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DB192": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DB24": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DC192": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DC24": {
+        "family_gain_counts": {
+          "Laxer3a/MDEC": 0,
+          "avakar/usbcorev": 0,
+          "jbush001/NyuziProcessor": 0,
+          "nukeykt/Nuked-MD-FPGA": 0,
+          "rj45/rj32": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Laxer3a/MDEC": 0.0,
+          "avakar/usbcorev": 0.0,
+          "jbush001/NyuziProcessor": 0.0,
+          "nukeykt/Nuked-MD-FPGA": 0.0,
+          "rj45/rj32": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      }
+    },
+    "distributed_gain": false,
+    "joint_proposed": 0,
+    "n": 5,
+    "recorded_public_simulations": 772,
+    "stronger_evidence": false,
+    "worker_errors": 0
+  },
+  "replication": {
+    "arms": {
+      "A192": {
+        "arm_errors": 0,
+        "attempts": 768,
+        "joint_successes": 0,
+        "passed": 2,
+        "rejected_on_extra": 0,
+        "selected": 2,
+        "status": {
+          "UNIQUE": 2,
+          "UNKNOWN": 2
+        }
+      },
+      "A24": {
+        "arm_errors": 0,
+        "attempts": 96,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "UNKNOWN": 4
+        }
+      },
+      "B192": {
+        "arm_errors": 0,
+        "attempts": 768,
+        "joint_successes": 0,
+        "passed": 2,
+        "rejected_on_extra": 0,
+        "selected": 2,
+        "status": {
+          "UNIQUE": 2,
+          "UNKNOWN": 2
+        }
+      },
+      "B24": {
+        "arm_errors": 0,
+        "attempts": 96,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "UNKNOWN": 4
+        }
+      },
+      "C192": {
+        "arm_errors": 0,
+        "attempts": 768,
+        "joint_successes": 0,
+        "passed": 2,
+        "rejected_on_extra": 0,
+        "selected": 2,
+        "status": {
+          "UNIQUE": 2,
+          "UNKNOWN": 2
+        }
+      },
+      "C24": {
+        "arm_errors": 0,
+        "attempts": 96,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "UNKNOWN": 4
+        }
+      },
+      "D192": {
+        "arm_errors": 0,
+        "attempts": 768,
+        "joint_successes": 0,
+        "passed": 2,
+        "rejected_on_extra": 0,
+        "selected": 2,
+        "status": {
+          "UNIQUE": 2,
+          "UNKNOWN": 2
+        }
+      },
+      "D24": {
+        "arm_errors": 0,
+        "attempts": 96,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "UNKNOWN": 4
+        }
+      }
+    },
+    "deltas": {
+      "BA192": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "BA24": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "CA192": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "CA24": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "DA192": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "DA24": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "DB192": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "DB24": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "DC192": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "DC24": {
+        "family_gain_counts": {
+          "replication-1/design": 0,
+          "replication-2/design": 0,
+          "replication-3/design": 0,
+          "replication-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "replication-1/design": 0.0,
+          "replication-2/design": 0.0,
+          "replication-3/design": 0.0,
+          "replication-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      }
+    },
+    "distributed_gain": false,
+    "joint_proposed": 0,
+    "n": 4,
+    "recorded_public_simulations": 772,
+    "stronger_evidence": false,
+    "worker_errors": 0
+  },
+  "synthetic": {
+    "arms": {
+      "A192": {
+        "arm_errors": 0,
+        "attempts": 960,
+        "joint_successes": 0,
+        "passed": 1,
+        "rejected_on_extra": 0,
+        "selected": 1,
+        "status": {
+          "AMBIGUOUS": 1,
+          "UNIQUE": 1,
+          "UNKNOWN": 3
+        }
+      },
+      "A24": {
+        "arm_errors": 0,
+        "attempts": 120,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "UNKNOWN": 5
+        }
+      },
+      "B192": {
+        "arm_errors": 0,
+        "attempts": 960,
+        "joint_successes": 0,
+        "passed": 1,
+        "rejected_on_extra": 0,
+        "selected": 1,
+        "status": {
+          "AMBIGUOUS": 1,
+          "UNIQUE": 1,
+          "UNKNOWN": 3
+        }
+      },
+      "B24": {
+        "arm_errors": 0,
+        "attempts": 120,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "UNKNOWN": 5
+        }
+      },
+      "C192": {
+        "arm_errors": 4,
+        "attempts": 192,
+        "joint_successes": 0,
+        "passed": 1,
+        "rejected_on_extra": 0,
+        "selected": 1,
+        "status": {
+          "TypeError": 4,
+          "UNIQUE": 1
+        }
+      },
+      "C24": {
+        "arm_errors": 4,
+        "attempts": 24,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "TypeError": 4,
+          "UNKNOWN": 1
+        }
+      },
+      "D192": {
+        "arm_errors": 4,
+        "attempts": 192,
+        "joint_successes": 0,
+        "passed": 1,
+        "rejected_on_extra": 0,
+        "selected": 1,
+        "status": {
+          "TypeError": 4,
+          "UNIQUE": 1
+        }
+      },
+      "D24": {
+        "arm_errors": 4,
+        "attempts": 24,
+        "joint_successes": 0,
+        "passed": 0,
+        "rejected_on_extra": 0,
+        "selected": 0,
+        "status": {
+          "TypeError": 4,
+          "UNKNOWN": 1
+        }
+      }
+    },
+    "deltas": {
+      "BA192": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "BA24": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "CA192": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "CA24": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DA192": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DA24": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DB192": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DB24": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DC192": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      },
+      "DC24": {
+        "family_gain_counts": {
+          "control-1/design": 0,
+          "control-2/design": 0,
+          "control-3/design": 0,
+          "control-4/design": 0,
+          "control-5/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 5,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "control-1/design": 0.0,
+          "control-2/design": 0.0,
+          "control-3/design": 0.0,
+          "control-4/design": 0.0,
+          "control-5/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 5,
+        "wins": 0
+      }
+    },
+    "distributed_gain": false,
+    "joint_proposed": 0,
+    "n": 5,
+    "recorded_public_simulations": 965,
+    "stronger_evidence": false,
+    "worker_errors": 0
+  }
+}
