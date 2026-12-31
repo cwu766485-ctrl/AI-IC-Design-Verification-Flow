@@ -1,0 +1,1 @@
+{"holdout_lock":"3174d64550a6af330daccf1994b3ab2687f91e9541f09d517a65e28527c2e180","upstream_selection":"ced618544f8709019c9d067bfa4b6ba86af9c04b883678f8047cf45f7ae95d88","scope":"Independent fixture builders sealed their selections before solver evaluation. All tasks retained, including masked interactions. No model fitting or exposure of verifier data to the solver."}

@@ -7,6 +7,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "skills/eda-tool-engine
 from eda import main
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "complex-repair":
+        from tools.v17.assist import main as complex_repair
+        sys.exit(complex_repair(sys.argv[2:]))
     if len(sys.argv) > 1 and sys.argv[1] == "check-repair":
         from tools.v161.check import main as check_repair
         sys.exit(check_repair(sys.argv[2:]))
