@@ -1,6 +1,6 @@
 # 使用与重放
 
-本轮为 V1.6 收口提交 `0349e72` 上的研究补丁。需要 Python 3.12、pyslang 12.2、仓库测试依赖、Icarus Verilog 12 和可用的 bubblewrap 用户/网络命名空间。所有命令在版本库根目录执行，均不启动真实模型。只处理来源可信的公开 RTL 和测试台。
+本轮为 V1.6 收口提交 `0349e72` 上的研究补丁。需要 Python 3.12、pyslang 12.2、仓库测试依赖、Icarus Verilog 12 和可用的 bubblewrap 用户/网络命名空间。下列复核命令在版本库根目录执行，均不启动真实模型。只处理来源可信的公开 RTL 和测试台。
 
 ## 在一个项目上使用
 
@@ -80,3 +80,23 @@ python -B -m tools.v161.reach history "$PUBLIC_DATA" "$RUN/historical" | diff -u
 ```
 
 反馈 ZIP 是基于 `0349e72` 的增量包。可在该版本干净副本根目录覆盖解压包内的 AICFlow_V161 目录内容，再核对 SHA256SUMS。封存的 V1.6 原始会话、第三方 RTL、参考实现及私有绝对路径均不随包分发。
+
+## 真实三组对照的只读复核
+
+三题九次授权已全部使用。以下命令不会调用真实模型。公开复核验证封签内的预检、逐次预算、判分、成对统计和 CSV 一致性。原始凭据、提示、答卷、会话标识和事件流不随反馈包分发。
+
+```bash
+python -B -m tools.v161.score --public docs/v1.6.1/trial
+```
+
+令 LIVE 为受限原始归档中的 run 目录。以下检查器会核对事件摘要、模型返回、同一份输入和补丁、工具计数、时序及各配置上的检查结果。最后一条会执行本地 Icarus 仿真，验证补丁在第三套刺激下的行为。若需要单独从上游重建刺激并预检，可运行 `python -B -m tools.v161.robust "$REPOS" "$RUN/robust"`。真实会话执行器与这些离线命令分离，本批授权已经结束。
+
+```bash
+python -B -m tools.v161.score --trial "$LIVE/trial" --out "$RUN/verified"
+for f in "$RUN"/verified/*; do cmp "$f" "docs/v1.6.1/trial/$(basename "$f")"; done
+python -B -m tools.v161.timing "$LIVE/trial" | diff -u docs/v1.6.1/trial/timing.json -
+python -B -m tools.v161.holdcheck "$LIVE/trial" "$LIVE/robust" \
+  7056f2fbcdfc8362c71a8ccb66fddf2addf2921d45ecb0924043b1b0f5d4b395 | diff -u docs/v1.6.1/trial/holdcheck.json -
+```
+
+原始对照归档中 224 个文件的摘要清单 SHA-256 为 `aafbb4172e6f9de0d7723f9f35a8af2347653c4b8047a528bd67c858e0c407d4`。该清单与离线实验的 795 个文件分开保存。

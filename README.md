@@ -6,7 +6,11 @@ Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, 
 
 [中文报告](docs/v1.6.1/REPORT_CN.md) · [命令与重放](docs/v1.6.1/REPRODUCE.md) · [提交复核](docs/v1.6.1/binding.md) · [第三套压力检查](docs/v1.6.1/challenge.md)
 
-新增可选命令 `repair-assist` 和 `check-repair`。修正空白行定位和多配置输出位宽校验后，V1.6 四组旧答卷事后均通过 6/6。下方原始记录保留。离线单点搜索在五个开源样本中通过 1 例，在 24 个合成单点故障上通过三套检查的有 19 例。冻结 AI 相对结构排序没有新增通过。未新增真实模型会话。
+[三组真实实测](docs/v1.6.1/trial/REPORT_CN.md) · [九次会话计量](docs/v1.6.1/trial/sessions.csv)
+
+三道新开源历史缺陷中，原生 Codex、V1.5 与 V1.6.1 均修复 3/3，并通过第三套边界检查。新策略相对原生合计总 Token 少 41.66%，未缓存输入少 39.32%，耗时少 18.36%，工具调用从 14 次降至 4 次。相对 V1.5 的总 Token 收益集中在一题，跨项目修复率增益未证实。
+
+新增可选命令 `repair-assist` 和 `check-repair`。修正空白行定位和多配置位宽校验后，V1.6 四组旧答卷事后均通过 6/6。下方原始记录保留。独立离线单点搜索仅在五道开源题中修复 1 例，学习排序未增加通过数。默认流程不变。
 
 ## AICFlow V1.6 · 冻结探针策略与四组实测 · 2026-12-31
 

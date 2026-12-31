@@ -1,0 +1,201 @@
+{
+  "additional_seal": "7056f2fbcdfc8362c71a8ccb66fddf2addf2921d45ecb0924043b1b0f5d4b395",
+  "both": {
+    "A": 3,
+    "B": 3,
+    "G": 3
+  },
+  "fixtures": {
+    "1": {
+      "bench.sv": "27e2a18907b3618f4aaf8257b2d4a7dd5c16c32f7adfb297da3216441dde9801",
+      "case.json": "6f38ad23725ebf421446c1dc5e7425f0003e1c374f1a23e84f0d1698545d29ef"
+    },
+    "2": {
+      "bench.sv": "49c54728e0ee59233cc56b194c089691607638618e4da955cacb9c992cc64d3c",
+      "case.json": "69ea22a4e12016f679fcea9254e0ace43a204b30dacce475dbff11a92277c53d"
+    },
+    "4": {
+      "bench.sv": "83576a89c6d8094acff111486aba9f897ad757995d1979682374357401118d09",
+      "case.json": "bb8ae6db990612dda8d68f5d8f67307173681af9a71da3a849c3fc0f4c5c31bf"
+    }
+  },
+  "results": {
+    "1": {
+      "arms": {
+        "A": {
+          "matches_reference": false,
+          "passed": true,
+          "primary": true,
+          "result": {
+            "checked": 1152,
+            "failures": 0,
+            "outcomes": "de2b04507194a8f90accdd95f6c6f7b8a4734f8c36275ffa22a5ad396d57d6d1",
+            "width": 12
+          },
+          "status": "TESTED",
+          "tree": "a99df67a0a2ffdb295edfa9250ea4fb5c70c0a26a52fac0ef336e5cdb248c2d5"
+        },
+        "B": {
+          "matches_reference": true,
+          "passed": true,
+          "primary": true,
+          "result": {
+            "checked": 1152,
+            "failures": 0,
+            "outcomes": "de2b04507194a8f90accdd95f6c6f7b8a4734f8c36275ffa22a5ad396d57d6d1",
+            "width": 12
+          },
+          "status": "TESTED",
+          "tree": "2f20746732d3a74d3b3b5b872f7d1ef6a770dbf71684de45c01b1b81204977fc"
+        },
+        "G": {
+          "matches_reference": false,
+          "passed": true,
+          "primary": true,
+          "result": {
+            "checked": 1152,
+            "failures": 0,
+            "outcomes": "de2b04507194a8f90accdd95f6c6f7b8a4734f8c36275ffa22a5ad396d57d6d1",
+            "width": 12
+          },
+          "status": "TESTED",
+          "tree": "a99df67a0a2ffdb295edfa9250ea4fb5c70c0a26a52fac0ef336e5cdb248c2d5"
+        }
+      },
+      "controls": {
+        "original": {
+          "checked": 1152,
+          "failures": 546,
+          "outcomes": "ccb96a8ce0f59b63cce214c631abc700b2e3fb7ef426e3c7c4178a4ab893f365",
+          "width": 12
+        },
+        "reference": {
+          "checked": 1152,
+          "failures": 0,
+          "outcomes": "de2b04507194a8f90accdd95f6c6f7b8a4734f8c36275ffa22a5ad396d57d6d1",
+          "width": 12
+        }
+      },
+      "unique_submissions": 2
+    },
+    "2": {
+      "arms": {
+        "A": {
+          "matches_reference": true,
+          "passed": true,
+          "primary": true,
+          "result": {
+            "checked": 450,
+            "failures": 0,
+            "outcomes": "1ecaa3e2bb3e8666d58c41767a837e43fa69bb7934d3deab0d7703c78be4006b",
+            "width": 45
+          },
+          "status": "TESTED",
+          "tree": "b1145ad885f4ae0c4a04aee66788ab36496adf9d35c6f8d611436ebe719fa889"
+        },
+        "B": {
+          "matches_reference": true,
+          "passed": true,
+          "primary": true,
+          "result": {
+            "checked": 450,
+            "failures": 0,
+            "outcomes": "1ecaa3e2bb3e8666d58c41767a837e43fa69bb7934d3deab0d7703c78be4006b",
+            "width": 45
+          },
+          "status": "TESTED",
+          "tree": "b1145ad885f4ae0c4a04aee66788ab36496adf9d35c6f8d611436ebe719fa889"
+        },
+        "G": {
+          "matches_reference": false,
+          "passed": true,
+          "primary": true,
+          "result": {
+            "checked": 450,
+            "failures": 0,
+            "outcomes": "1ecaa3e2bb3e8666d58c41767a837e43fa69bb7934d3deab0d7703c78be4006b",
+            "width": 45
+          },
+          "status": "TESTED",
+          "tree": "0fc01833e2008dbcac3ec60f8ea26d4fc076e2183c8992bb5d91d8842cfb3321"
+        }
+      },
+      "controls": {
+        "original": {
+          "checked": 450,
+          "failures": 216,
+          "outcomes": "befc332b5da727009f68a77dba85f8bc3193e9fd747c4a2f2eccc11499afc9ad",
+          "width": 45
+        },
+        "reference": {
+          "checked": 450,
+          "failures": 0,
+          "outcomes": "1ecaa3e2bb3e8666d58c41767a837e43fa69bb7934d3deab0d7703c78be4006b",
+          "width": 45
+        }
+      },
+      "unique_submissions": 2
+    },
+    "4": {
+      "arms": {
+        "A": {
+          "matches_reference": false,
+          "passed": true,
+          "primary": true,
+          "result": {
+            "checked": 80,
+            "failures": 0,
+            "outcomes": "2eae2b99c42c60f4e91309dee94d0e4abef5f398552a20de2d83876d44992d52",
+            "width": 35
+          },
+          "status": "TESTED",
+          "tree": "a384ec1775a46d060b3d6b2f94c244116c6e74deb21c6f81e19e1350e0161847"
+        },
+        "B": {
+          "matches_reference": false,
+          "passed": true,
+          "primary": true,
+          "result": {
+            "checked": 80,
+            "failures": 0,
+            "outcomes": "2eae2b99c42c60f4e91309dee94d0e4abef5f398552a20de2d83876d44992d52",
+            "width": 35
+          },
+          "status": "TESTED",
+          "tree": "9b359395ed307b2b490bec0a1a591b78b2c73c7b6effb64197121a4d85e4882e"
+        },
+        "G": {
+          "matches_reference": false,
+          "passed": true,
+          "primary": true,
+          "result": {
+            "checked": 80,
+            "failures": 0,
+            "outcomes": "2eae2b99c42c60f4e91309dee94d0e4abef5f398552a20de2d83876d44992d52",
+            "width": 35
+          },
+          "status": "TESTED",
+          "tree": "e59572dc21e0fa9856d7ef2be677cb23248675757dffdf3087166809b672538c"
+        }
+      },
+      "controls": {
+        "original": {
+          "checked": 80,
+          "failures": 40,
+          "outcomes": "7e010bb8edbe143348cb605570f213ccce24d1d93030afd01cf69c723fd16b7e",
+          "width": 35
+        },
+        "reference": {
+          "checked": 80,
+          "failures": 0,
+          "outcomes": "2eae2b99c42c60f4e91309dee94d0e4abef5f398552a20de2d83876d44992d52",
+          "width": 35
+        }
+      },
+      "unique_submissions": 3
+    }
+  },
+  "scope": "SECONDARY_ONLY",
+  "simulations": 13,
+  "trial_seal": "5f2f327609cf90c11a30f611ba777dd5f226585b8e59afd9df54b9bb13b3bf3b"
+}

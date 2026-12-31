@@ -1,20 +1,23 @@
 {
-  "command": "python -B -m pytest -q tests --junitxml=\"$RUN/final.xml\"",
+  "command": "python -B -m pytest -q tests --junitxml=\"$RUN/all.xml\"",
   "errors": 0,
   "failures": 0,
-  "new_model_sessions": 0,
+  "model_sessions_during_pytest": 0,
+  "new_model_sessions": 9,
   "new_modules": {
     "test_v161_assist": 14,
     "test_v161_audit": 8,
     "test_v161_challenge": 4,
     "test_v161_fresh": 8,
+    "test_v161_holdcheck": 5,
     "test_v161_repair": 39,
+    "test_v161_score": 22,
     "test_v161_stress": 9
   },
-  "passed": 1288,
+  "passed": 1315,
   "previous": 1206,
-  "raw_junit_sha256": "4d92c943b9653077dc6193d7181a5d68f72d7c12e2a66220bf67573a1c840ac1",
-  "seconds": 34.493,
+  "raw_junit_sha256": "6481394e2f43625bb925c5c509efc1c1ed4de07c54f9fb97521390c82a82b50c",
+  "seconds": 45.498,
   "skipped": 0,
-  "tests": 1288
+  "tests": 1315
 }
