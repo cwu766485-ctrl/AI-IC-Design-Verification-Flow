@@ -1,0 +1,105 @@
+{
+  "rows": {
+    "1A": {
+      "model_list_warnings": 0,
+      "timeline": {
+        "exit": 37.8319512320013,
+        "first_event": 2.0151470500004507,
+        "first_response": 10.690019742000004,
+        "last_event": 25.158174038000652,
+        "launch": 0.31336570600069535,
+        "validated": 37.97020051600157
+      }
+    },
+    "1B": {
+      "model_list_warnings": 0,
+      "timeline": {
+        "exit": 38.022291358000075,
+        "first_event": 2.0083331929999986,
+        "first_response": 6.9599047120009345,
+        "last_event": 17.545916696999484,
+        "launch": 0.4451265349998721,
+        "validated": 38.110734465999485
+      }
+    },
+    "1G": {
+      "model_list_warnings": 0,
+      "timeline": {
+        "exit": 19.188798077000683,
+        "first_event": 2.005207148000409,
+        "first_response": 7.833344683000178,
+        "last_event": 17.803421386999617,
+        "launch": 0.4888525850001315,
+        "validated": 19.27726634300052
+      }
+    },
+    "2A": {
+      "model_list_warnings": 0,
+      "timeline": {
+        "exit": 78.82122697799969,
+        "first_event": 1.9692285459987033,
+        "first_response": 14.768464920000042,
+        "last_event": 77.55952232399977,
+        "launch": 0.3538011739983631,
+        "validated": 79.00544363699919
+      }
+    },
+    "2B": {
+      "model_list_warnings": 0,
+      "timeline": {
+        "exit": 61.58337009800016,
+        "first_event": 1.8629489579998335,
+        "first_response": 6.3992377369995666,
+        "last_event": 58.62630449400058,
+        "launch": 0.38842195500001253,
+        "validated": 61.717855156999576
+      }
+    },
+    "2G": {
+      "model_list_warnings": 0,
+      "timeline": {
+        "exit": 64.97767355799988,
+        "first_event": 2.257952291000038,
+        "first_response": 15.006509843000458,
+        "last_event": 62.72530972200002,
+        "launch": 0.5246012259995041,
+        "validated": 65.33140442100012
+      }
+    },
+    "3A": {
+      "model_list_warnings": 0,
+      "timeline": {
+        "exit": 21.020526349999272,
+        "first_event": 1.7831971249997878,
+        "first_response": 5.922827607999352,
+        "last_event": 19.132212958998934,
+        "launch": 0.28436760700060404,
+        "validated": 21.292981423999663
+      }
+    },
+    "3B": {
+      "model_list_warnings": 0,
+      "timeline": {
+        "exit": 21.201693154000168,
+        "first_event": 1.7851343849997647,
+        "first_response": 10.706320613000571,
+        "last_event": 19.639726092000274,
+        "launch": 0.2764552469998307,
+        "validated": 21.456074437999632
+      }
+    },
+    "3G": {
+      "model_list_warnings": 0,
+      "timeline": {
+        "exit": 16.749344015999668,
+        "first_event": 1.657389943000453,
+        "first_response": 6.334071565999693,
+        "last_event": 15.122437050998997,
+        "launch": 0.3666945629993279,
+        "validated": 16.835126768999544
+      }
+    }
+  },
+  "seal": "aef87f25cc1e69baecbb96c636de6677a5a81c801b2c9f68f7a3bf92eed8a91a",
+  "warning_projects": []
+}

@@ -1,0 +1,10 @@
+case,repository,arm,order,eligible,bound,passed,input,uncached,cached,output,total,tools,seconds,preparation,prompt_bytes,simulations,edits,bad_quotes,isolated,public_checked,public_failures,public_width,public_passed,extra_checked,extra_failures,extra_width,extra_passed
+1,laforest/FPGADesignElements,A,ABG,True,True,True,79411,19096,60315,512,79923,6,37.97020051600157,0.15487642500011134,1781,2,2,0,True,72,0,11,True,154,0,8,True
+1,laforest/FPGADesignElements,B,ABG,True,True,True,47781,7307,40474,444,48225,3,38.110734465999485,0.2828222509997431,14846,2,2,0,True,72,0,11,True,154,0,8,True
+1,laforest/FPGADesignElements,G,ABG,True,True,True,51193,10461,40732,430,51623,3,19.27726634300052,0.2875185339999007,15327,2,2,0,True,72,0,11,True,154,0,8,True
+2,jeras/sockit_owm,B,BGA,True,True,True,99994,25712,74282,2476,102470,5,61.717855156999576,0.22544524200020533,11616,2,14,0,True,817,0,5,True,1723,0,5,True
+2,jeras/sockit_owm,G,BGA,True,True,True,90022,30551,59471,2208,92230,4,65.33140442100012,0.34614379100094084,12071,2,14,0,True,817,0,5,True,1723,0,5,True
+2,jeras/sockit_owm,A,BGA,True,True,True,67277,12712,54565,2970,70247,6,79.00544363699919,0.18134825199922489,1780,2,15,0,True,817,0,5,True,1723,0,5,True
+3,WangXuan95/FPGA-UART,G,GAB,True,True,True,43260,6889,36371,348,43608,5,16.835126768999544,0.19721780399959243,6507,2,1,0,True,24,0,9,True,66,0,9,True
+3,WangXuan95/FPGA-UART,A,GAB,True,True,True,38467,15269,23198,308,38775,5,21.292981423999663,0.12367250199895352,1778,2,1,0,True,24,0,9,True,66,0,9,True
+3,WangXuan95/FPGA-UART,B,GAB,True,True,True,43418,7353,36065,328,43746,4,21.456074437999632,0.14714579000064987,5968,2,1,0,True,24,0,9,True,66,0,9,True

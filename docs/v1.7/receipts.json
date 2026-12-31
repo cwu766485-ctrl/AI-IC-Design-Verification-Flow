@@ -1,0 +1,228 @@
+{
+  "archive_manifest_sha256": "5a6e3f7f81762e3994c4cf3597e4222362e0afbaffe36005c4b384f583017921",
+  "base": {
+    "errors": 0,
+    "failures": 0,
+    "junit_sha256": "d38f55d4fb3872c5f39b12970a5bfbe5ecb5029a01cef8386b9027a5872b7368",
+    "skipped": 0,
+    "tests": 1315,
+    "v17_cases": 0
+  },
+  "controls": {
+    "strict_distinct": 15,
+    "strict_status": "FAIL",
+    "strict_total": 16,
+    "synthetic_runs": 384
+  },
+  "data": {
+    "dev": "6f4a163e87da339342d0602757a61fdf77fd4e841dc8395b77636bf2b7334f12",
+    "live": "73a45bde2753bfec0661e952cb15b511c268db7f7f12b644b9949cc6b6a7fce6",
+    "syn": "14d6d22c7c43d41a6079936b63a2f4d7135caea36f753fba2bbd31b29576e0de",
+    "trial": "aef87f25cc1e69baecbb96c636de6677a5a81c801b2c9f68f7a3bf92eed8a91a"
+  },
+  "final": {
+    "errors": 0,
+    "failures": 0,
+    "junit_sha256": "d7960499ff89870323f0460b6dea660bb4a35292ba5d6cea165882301873bda2",
+    "skipped": 0,
+    "tests": 1427,
+    "v17_cases": 112
+  },
+  "pairwise_lineage": {
+    "1-2": {
+      "blocking": [],
+      "counts": {
+        "blocked_pairs": 0,
+        "development": 1,
+        "review_pairs": 0,
+        "test": 1,
+        "test_clusters": 1,
+        "test_owners": 1,
+        "test_repositories": 1
+      },
+      "manifest_sha256": "519ec91be98538d86f302e8ed967612377e4847c11e48f109bb5a496aacbd045",
+      "policy": {
+        "larger_coverage_percent": 55,
+        "min_active": 3,
+        "min_body_tokens": 48,
+        "min_tokens": 96,
+        "min_windows": 40,
+        "overlap_percent": 85,
+        "version": 1,
+        "window": 9
+      },
+      "review": [],
+      "status": "PASS",
+      "test_clusters": [
+        [
+          "156297206ffcd760"
+        ]
+      ]
+    },
+    "1-3": {
+      "blocking": [],
+      "counts": {
+        "blocked_pairs": 0,
+        "development": 1,
+        "review_pairs": 0,
+        "test": 1,
+        "test_clusters": 1,
+        "test_owners": 1,
+        "test_repositories": 1
+      },
+      "manifest_sha256": "c6ffd65afb3604f853182a28e213ba3588e5d4a782633f89e4103040b87525d4",
+      "policy": {
+        "larger_coverage_percent": 55,
+        "min_active": 3,
+        "min_body_tokens": 48,
+        "min_tokens": 96,
+        "min_windows": 40,
+        "overlap_percent": 85,
+        "version": 1,
+        "window": 9
+      },
+      "review": [],
+      "status": "PASS",
+      "test_clusters": [
+        [
+          "1254d6b328d6c580"
+        ]
+      ]
+    },
+    "2-3": {
+      "blocking": [],
+      "counts": {
+        "blocked_pairs": 0,
+        "development": 1,
+        "review_pairs": 0,
+        "test": 1,
+        "test_clusters": 1,
+        "test_owners": 1,
+        "test_repositories": 1
+      },
+      "manifest_sha256": "bfc796822d792bd456413d918b6e4554a4323d0e5b495433a904a4d45df6097b",
+      "policy": {
+        "larger_coverage_percent": 55,
+        "min_active": 3,
+        "min_body_tokens": 48,
+        "min_tokens": 96,
+        "min_windows": 40,
+        "overlap_percent": 85,
+        "version": 1,
+        "window": 9
+      },
+      "review": [],
+      "status": "PASS",
+      "test_clusters": [
+        [
+          "1254d6b328d6c580"
+        ]
+      ]
+    }
+  },
+  "toolchain": {
+    "binary_sha256": {
+      "bwrap": "eb767688b8224d8d3dbe1f8cb30ac3dff9ae8b02ff0452eaec9f94874d4e0011",
+      "iverilog": "a6cd9a5cab47d230539fb205f777b0f85fffd445955bcd236e55d506e4bf1709",
+      "python": "f5b1f24989453ad4430d5f15c8feafdfc3d918022086687c96a1917169e7f49d",
+      "vvp": "675b0b29a757dc9aafe5afd01a6321bc8e6f7cf16c576614258a9c975fa5a9f5"
+    },
+    "bwrap": "bubblewrap 0.4.0",
+    "iverilog": "Icarus Verilog version 12.0 (stable) ()",
+    "pyslang": "12.2.0",
+    "pytest": "9.2.0",
+    "python": "3.12.13",
+    "pyvcd": "0.5.2",
+    "vvp": "Icarus Verilog runtime version 12.0 (stable) ()"
+  },
+  "training": {
+    "private_dut": false,
+    "sealed_nine": false,
+    "updated": false
+  },
+  "trial": {
+    "attempts": {
+      "1A": {
+        "eligible": true,
+        "event_sha": "6cfa2a92e85e17d34223e85c5dcc5c4d0bab70f017a9c3b3d4872fb42810d37f",
+        "exit_code": 0,
+        "intact": true,
+        "metered": true,
+        "model_catalog_warnings": 0
+      },
+      "1B": {
+        "eligible": true,
+        "event_sha": "582f659944b5fbf3f47f178cc88ef4e829fe7aeeb1fdf92a45d5e189af5515ec",
+        "exit_code": 0,
+        "intact": true,
+        "metered": true,
+        "model_catalog_warnings": 0
+      },
+      "1G": {
+        "eligible": true,
+        "event_sha": "38f1bd274426600e0c36c18c4c374873d52a72a1600ab9ce58f984933043e046",
+        "exit_code": 0,
+        "intact": true,
+        "metered": true,
+        "model_catalog_warnings": 0
+      },
+      "2A": {
+        "eligible": true,
+        "event_sha": "fae850612dc29efc414d34e9a5fe43d07f737c98902d9866328abae8e7a643ee",
+        "exit_code": 0,
+        "intact": true,
+        "metered": true,
+        "model_catalog_warnings": 0
+      },
+      "2B": {
+        "eligible": true,
+        "event_sha": "39c35caebd39b9efd598f3614212c2f7d8fcfe9e4311c00105167b92faf908e5",
+        "exit_code": 0,
+        "intact": true,
+        "metered": true,
+        "model_catalog_warnings": 0
+      },
+      "2G": {
+        "eligible": true,
+        "event_sha": "4a9f4ea201efc1d35ab00d1d27ea22b95d2b01040edbb855532e3d84cfea62d4",
+        "exit_code": 0,
+        "intact": true,
+        "metered": true,
+        "model_catalog_warnings": 0
+      },
+      "3A": {
+        "eligible": true,
+        "event_sha": "36737058923fce8eb05e430523e9a042e6840a551ee77417f4b2e7d080eff071",
+        "exit_code": 0,
+        "intact": true,
+        "metered": true,
+        "model_catalog_warnings": 0
+      },
+      "3B": {
+        "eligible": true,
+        "event_sha": "0ea204764c243decd46191a7704f33fd97f0a47228504305f66b086b6d4deabf",
+        "exit_code": 0,
+        "intact": true,
+        "metered": true,
+        "model_catalog_warnings": 0
+      },
+      "3G": {
+        "eligible": true,
+        "event_sha": "37079d98077287b293247064d98c70687452c7ab5ee27263fd134aa1ec6992cd",
+        "exit_code": 0,
+        "intact": true,
+        "metered": true,
+        "model_catalog_warnings": 0
+      }
+    },
+    "close_marker": "closed 9",
+    "closed": {
+      "1": "d58c0fc1c395b7f5656a55f7978d398fa9b3586e85810a5b9766a6b1aef0c9c7",
+      "2": "e86ef8e9aea1d194737be24a8c0ee5c951d1b116b44a818e5cf974950f294034",
+      "3": "fc17eb8fde201d2fddb29c1361f8b39c6c48d9a3c768bd84e9b350c873ccd3c9"
+    },
+    "closed_sha256": "37c26e67c0e92bcba05d32c391daa531bb86d14cf362f165116d49f6cb1c83cd",
+    "outer_exit": 143,
+    "private_recount_matches_export": true
+  }
+}

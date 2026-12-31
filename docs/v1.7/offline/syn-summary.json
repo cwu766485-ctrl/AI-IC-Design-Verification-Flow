@@ -1,0 +1,654 @@
+{
+  "diagnostic_72": {
+    "arms": {
+      "joint": {
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "packer": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          }
+        },
+        "family_macro_rate": 0.0625,
+        "n": 16,
+        "naming": {
+          "anonymous": 1,
+          "discordant": 0,
+          "named": 1
+        },
+        "passed": 1,
+        "rate": 0.0625,
+        "raw": {
+          "attempts": 1844,
+          "attempts_paired": 768,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 2,
+          "verified_representations": 2,
+          "verified_two_site": 2
+        },
+        "statuses": {
+          "AMBIGUOUS": 2,
+          "UNIQUE": 2,
+          "UNKNOWN": 28
+        }
+      },
+      "single": {
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "packer": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 16,
+        "naming": {
+          "anonymous": 0,
+          "discordant": 0,
+          "named": 0
+        },
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 1152,
+          "attempts_paired": 0,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 32
+        }
+      },
+      "static": {
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "packer": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 16,
+        "naming": {
+          "anonymous": 0,
+          "discordant": 0,
+          "named": 0
+        },
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 1844,
+          "attempts_paired": 768,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 32
+        }
+      }
+    },
+    "cap": 72,
+    "joint_vs": {
+      "single": {
+        "family_gain_counts": {
+          "contrast": 0,
+          "credits": 0,
+          "elastic": 0,
+          "integrator": 0,
+          "packer": 0,
+          "roundrobin": 0,
+          "scratchpad": 0,
+          "watchdog": 1
+        },
+        "family_macro_gain_pp": 6.25,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 7,
+          "wins": 1
+        },
+        "gain_pp": 6.25,
+        "leave_one_family_out_pp": {
+          "contrast": 7.142857142857143,
+          "credits": 7.142857142857143,
+          "elastic": 7.142857142857143,
+          "integrator": 7.142857142857143,
+          "packer": 7.142857142857143,
+          "roundrobin": 7.142857142857143,
+          "scratchpad": 7.142857142857143,
+          "watchdog": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 15,
+        "wins": 1
+      },
+      "static": {
+        "family_gain_counts": {
+          "contrast": 0,
+          "credits": 0,
+          "elastic": 0,
+          "integrator": 0,
+          "packer": 0,
+          "roundrobin": 0,
+          "scratchpad": 0,
+          "watchdog": 1
+        },
+        "family_macro_gain_pp": 6.25,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 7,
+          "wins": 1
+        },
+        "gain_pp": 6.25,
+        "leave_one_family_out_pp": {
+          "contrast": 7.142857142857143,
+          "credits": 7.142857142857143,
+          "elastic": 7.142857142857143,
+          "integrator": 7.142857142857143,
+          "packer": 7.142857142857143,
+          "roundrobin": 7.142857142857143,
+          "scratchpad": 7.142857142857143,
+          "watchdog": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 15,
+        "wins": 1
+      }
+    }
+  },
+  "families": 8,
+  "fixtures": [
+    "private",
+    "stress"
+  ],
+  "n": 16,
+  "paired": true,
+  "pin": "14d6d22c7c43d41a6079936b63a2f4d7135caea36f753fba2bbd31b29576e0de",
+  "primary": {
+    "arms": {
+      "joint": {
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "packer": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0625,
+        "n": 16,
+        "naming": {
+          "anonymous": 1,
+          "discordant": 0,
+          "named": 1
+        },
+        "passed": 1,
+        "rate": 0.0625,
+        "raw": {
+          "attempts": 768,
+          "attempts_paired": 256,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 2,
+          "verified_representations": 2,
+          "verified_two_site": 2
+        },
+        "statuses": {
+          "UNIQUE": 2,
+          "UNKNOWN": 30
+        }
+      },
+      "legacy": {
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "packer": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 16,
+        "naming": {
+          "anonymous": 0,
+          "discordant": 0,
+          "named": 0
+        },
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 700,
+          "attempts_paired": 0,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 32
+        }
+      },
+      "single": {
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "packer": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 16,
+        "naming": {
+          "anonymous": 0,
+          "discordant": 0,
+          "named": 0
+        },
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 762,
+          "attempts_paired": 0,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 32
+        }
+      },
+      "static": {
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "packer": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 16,
+        "naming": {
+          "anonymous": 0,
+          "discordant": 0,
+          "named": 0
+        },
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 768,
+          "attempts_paired": 256,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 32
+        }
+      }
+    },
+    "cap": 24,
+    "joint_vs": {
+      "legacy": {
+        "family_gain_counts": {
+          "contrast": 0,
+          "credits": 1,
+          "elastic": 0,
+          "integrator": 0,
+          "packer": 0,
+          "roundrobin": 0,
+          "scratchpad": 0,
+          "watchdog": 0
+        },
+        "family_macro_gain_pp": 6.25,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 7,
+          "wins": 1
+        },
+        "gain_pp": 6.25,
+        "leave_one_family_out_pp": {
+          "contrast": 7.142857142857143,
+          "credits": 0.0,
+          "elastic": 7.142857142857143,
+          "integrator": 7.142857142857143,
+          "packer": 7.142857142857143,
+          "roundrobin": 7.142857142857143,
+          "scratchpad": 7.142857142857143,
+          "watchdog": 7.142857142857143
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 15,
+        "wins": 1
+      },
+      "single": {
+        "family_gain_counts": {
+          "contrast": 0,
+          "credits": 1,
+          "elastic": 0,
+          "integrator": 0,
+          "packer": 0,
+          "roundrobin": 0,
+          "scratchpad": 0,
+          "watchdog": 0
+        },
+        "family_macro_gain_pp": 6.25,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 7,
+          "wins": 1
+        },
+        "gain_pp": 6.25,
+        "leave_one_family_out_pp": {
+          "contrast": 7.142857142857143,
+          "credits": 0.0,
+          "elastic": 7.142857142857143,
+          "integrator": 7.142857142857143,
+          "packer": 7.142857142857143,
+          "roundrobin": 7.142857142857143,
+          "scratchpad": 7.142857142857143,
+          "watchdog": 7.142857142857143
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 15,
+        "wins": 1
+      },
+      "static": {
+        "family_gain_counts": {
+          "contrast": 0,
+          "credits": 1,
+          "elastic": 0,
+          "integrator": 0,
+          "packer": 0,
+          "roundrobin": 0,
+          "scratchpad": 0,
+          "watchdog": 0
+        },
+        "family_macro_gain_pp": 6.25,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 7,
+          "wins": 1
+        },
+        "gain_pp": 6.25,
+        "leave_one_family_out_pp": {
+          "contrast": 7.142857142857143,
+          "credits": 0.0,
+          "elastic": 7.142857142857143,
+          "integrator": 7.142857142857143,
+          "packer": 7.142857142857143,
+          "roundrobin": 7.142857142857143,
+          "scratchpad": 7.142857142857143,
+          "watchdog": 7.142857142857143
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 15,
+        "wins": 1
+      }
+    }
+  },
+  "representations": 32,
+  "shared_cost": {
+    "complete": true,
+    "evaluator_runs": 16,
+    "originals": 32,
+    "public_runs_including_original": 2680,
+    "unique_selected": 4
+  },
+  "worker_errors": {}
+}

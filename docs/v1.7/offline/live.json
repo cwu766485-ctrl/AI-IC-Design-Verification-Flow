@@ -1,0 +1,225 @@
+{
+  "fixtures": [
+    "private",
+    "stress"
+  ],
+  "pin": "73a45bde2753bfec0661e952cb15b511c268db7f7f12b644b9949cc6b6a7fce6",
+  "rows": {
+    "1": {
+      "arms": {
+        "joint_24": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "joint_72": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "legacy_24": {
+          "attempts": 24,
+          "attempts_paired": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "single_24": {
+          "attempts": 24,
+          "attempts_paired": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "single_72": {
+          "attempts": 72,
+          "attempts_paired": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "static_24": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "static_72": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "legacy_pool": 91,
+      "pool": 130,
+      "public_runs": 121,
+      "unique_selected": 0
+    },
+    "2": {
+      "arms": {
+        "joint_24": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "joint_72": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "legacy_24": {
+          "attempts": 24,
+          "attempts_paired": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "single_24": {
+          "attempts": 24,
+          "attempts_paired": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "single_72": {
+          "attempts": 72,
+          "attempts_paired": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "static_24": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "static_72": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "legacy_pool": 226,
+      "pool": 307,
+      "public_runs": 119,
+      "unique_selected": 0
+    },
+    "3": {
+      "arms": {
+        "joint_24": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "joint_72": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "legacy_24": {
+          "attempts": 24,
+          "attempts_paired": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "single_24": {
+          "attempts": 24,
+          "attempts_paired": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "single_72": {
+          "attempts": 72,
+          "attempts_paired": 0,
+          "extra": {
+            "private": {
+              "checked": 66,
+              "mismatches": 0,
+              "original_failed": 43,
+              "outcomes": "ecdbe7487d9ec6b483e21a8496536537131e82a79df165c3932f29b662c6ea70",
+              "passed": true,
+              "width": 9
+            },
+            "stress": {
+              "checked": 153,
+              "mismatches": 0,
+              "original_failed": 109,
+              "outcomes": "70eb5c7a085a89d75f53cdb14f528cdd3c480bb9613be0d4b8bf12c0bafbc3f4",
+              "passed": true,
+              "width": 9
+            }
+          },
+          "files": 1,
+          "kinds": [
+            "boundary"
+          ],
+          "passed": true,
+          "public_passes": 1,
+          "selected": "acda77d5dc9437ce4931133eab8e624392c88ed242438b129438b84c66a2e793",
+          "sites": 1,
+          "status": "UNIQUE",
+          "tree": "22c4b5ad559096222ebbad5e7d986d2f5317454a88c6047cb6eb8b29da47afb4"
+        },
+        "static_24": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "static_72": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "legacy_pool": 108,
+      "pool": 153,
+      "public_runs": 108,
+      "unique_selected": 1
+    }
+  }
+}

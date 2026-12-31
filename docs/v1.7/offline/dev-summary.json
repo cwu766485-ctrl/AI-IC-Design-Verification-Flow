@@ -1,0 +1,1304 @@
+{
+  "diagnostic_72": {
+    "arms": {
+      "joint": {
+        "families": {
+          "Wren6991/Hazard3": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "YosysHQ/picorv32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wb2axip": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wbuart32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/zipcpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-axi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-ethernet": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-uart": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-wishbone": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "darklife/darkriscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dawsonjon/fpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dpretet/async_fifo": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/uart16550": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "hdl-util/hdmi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "olofk/serv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "openrisc/mor1kx": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "projf/projf-explore": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/apb_timer": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/common_cells": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "stffrdhrn/sdram-controller": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ultraembedded/riscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.08695652173913043,
+        "n": 23,
+        "passed": 2,
+        "rate": 0.08695652173913043,
+        "raw": {
+          "attempts": 1653,
+          "attempts_paired": 552,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 2,
+          "verified_two_site": 1
+        },
+        "statuses": {
+          "AMBIGUOUS": 1,
+          "UNIQUE": 2,
+          "UNKNOWN": 20
+        }
+      },
+      "single": {
+        "families": {
+          "Wren6991/Hazard3": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "YosysHQ/picorv32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wb2axip": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wbuart32": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "ZipCPU/zipcpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-axi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-ethernet": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-uart": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-wishbone": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "darklife/darkriscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dawsonjon/fpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dpretet/async_fifo": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/uart16550": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "hdl-util/hdmi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "olofk/serv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "openrisc/mor1kx": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "projf/projf-explore": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/apb_timer": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/common_cells": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "stffrdhrn/sdram-controller": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ultraembedded/riscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.08695652173913043,
+        "n": 23,
+        "passed": 2,
+        "rate": 0.08695652173913043,
+        "raw": {
+          "attempts": 1613,
+          "attempts_paired": 0,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 2,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "AMBIGUOUS": 1,
+          "UNIQUE": 2,
+          "UNKNOWN": 20
+        }
+      },
+      "static": {
+        "families": {
+          "Wren6991/Hazard3": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "YosysHQ/picorv32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wb2axip": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wbuart32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/zipcpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-axi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-ethernet": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-uart": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-wishbone": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "darklife/darkriscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dawsonjon/fpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dpretet/async_fifo": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/uart16550": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "hdl-util/hdmi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "olofk/serv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "openrisc/mor1kx": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "projf/projf-explore": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/apb_timer": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/common_cells": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "stffrdhrn/sdram-controller": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ultraembedded/riscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.08695652173913043,
+        "n": 23,
+        "passed": 2,
+        "rate": 0.08695652173913043,
+        "raw": {
+          "attempts": 1653,
+          "attempts_paired": 552,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 2,
+          "verified_two_site": 1
+        },
+        "statuses": {
+          "AMBIGUOUS": 1,
+          "UNIQUE": 2,
+          "UNKNOWN": 20
+        }
+      }
+    },
+    "cap": 72,
+    "joint_vs": {
+      "single": {
+        "family_gain_counts": {
+          "Wren6991/Hazard3": 0,
+          "YosysHQ/picorv32": 0,
+          "ZipCPU/wb2axip": 0,
+          "ZipCPU/wbuart32": -1,
+          "ZipCPU/zipcpu": 0,
+          "alexforencich/verilog-axi": 0,
+          "alexforencich/verilog-ethernet": 0,
+          "alexforencich/verilog-i2c": 0,
+          "alexforencich/verilog-uart": 0,
+          "alexforencich/verilog-wishbone": 1,
+          "darklife/darkriscv": 0,
+          "dawsonjon/fpu": 0,
+          "dpretet/async_fifo": 0,
+          "freecores/i2c": 0,
+          "freecores/uart16550": 0,
+          "hdl-util/hdmi": 0,
+          "olofk/serv": 0,
+          "openrisc/mor1kx": 0,
+          "projf/projf-explore": 0,
+          "pulp-platform/apb_timer": 0,
+          "pulp-platform/common_cells": 0,
+          "stffrdhrn/sdram-controller": 0,
+          "ultraembedded/riscv": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 1,
+          "ties": 21,
+          "wins": 1
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Wren6991/Hazard3": 0.0,
+          "YosysHQ/picorv32": 0.0,
+          "ZipCPU/wb2axip": 0.0,
+          "ZipCPU/wbuart32": 4.545454545454546,
+          "ZipCPU/zipcpu": 0.0,
+          "alexforencich/verilog-axi": 0.0,
+          "alexforencich/verilog-ethernet": 0.0,
+          "alexforencich/verilog-i2c": 0.0,
+          "alexforencich/verilog-uart": 0.0,
+          "alexforencich/verilog-wishbone": -4.545454545454546,
+          "darklife/darkriscv": 0.0,
+          "dawsonjon/fpu": 0.0,
+          "dpretet/async_fifo": 0.0,
+          "freecores/i2c": 0.0,
+          "freecores/uart16550": 0.0,
+          "hdl-util/hdmi": 0.0,
+          "olofk/serv": 0.0,
+          "openrisc/mor1kx": 0.0,
+          "projf/projf-explore": 0.0,
+          "pulp-platform/apb_timer": 0.0,
+          "pulp-platform/common_cells": 0.0,
+          "stffrdhrn/sdram-controller": 0.0,
+          "ultraembedded/riscv": 0.0
+        },
+        "losses": 1,
+        "min_leave_one_family_out_pp": -4.545454545454546,
+        "ties": 21,
+        "wins": 1
+      },
+      "static": {
+        "family_gain_counts": {
+          "Wren6991/Hazard3": 0,
+          "YosysHQ/picorv32": 0,
+          "ZipCPU/wb2axip": 0,
+          "ZipCPU/wbuart32": 0,
+          "ZipCPU/zipcpu": 0,
+          "alexforencich/verilog-axi": 0,
+          "alexforencich/verilog-ethernet": 0,
+          "alexforencich/verilog-i2c": 0,
+          "alexforencich/verilog-uart": 0,
+          "alexforencich/verilog-wishbone": 0,
+          "darklife/darkriscv": 0,
+          "dawsonjon/fpu": 0,
+          "dpretet/async_fifo": 0,
+          "freecores/i2c": 0,
+          "freecores/uart16550": 0,
+          "hdl-util/hdmi": 0,
+          "olofk/serv": 0,
+          "openrisc/mor1kx": 0,
+          "projf/projf-explore": 0,
+          "pulp-platform/apb_timer": 0,
+          "pulp-platform/common_cells": 0,
+          "stffrdhrn/sdram-controller": 0,
+          "ultraembedded/riscv": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 23,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Wren6991/Hazard3": 0.0,
+          "YosysHQ/picorv32": 0.0,
+          "ZipCPU/wb2axip": 0.0,
+          "ZipCPU/wbuart32": 0.0,
+          "ZipCPU/zipcpu": 0.0,
+          "alexforencich/verilog-axi": 0.0,
+          "alexforencich/verilog-ethernet": 0.0,
+          "alexforencich/verilog-i2c": 0.0,
+          "alexforencich/verilog-uart": 0.0,
+          "alexforencich/verilog-wishbone": 0.0,
+          "darklife/darkriscv": 0.0,
+          "dawsonjon/fpu": 0.0,
+          "dpretet/async_fifo": 0.0,
+          "freecores/i2c": 0.0,
+          "freecores/uart16550": 0.0,
+          "hdl-util/hdmi": 0.0,
+          "olofk/serv": 0.0,
+          "openrisc/mor1kx": 0.0,
+          "projf/projf-explore": 0.0,
+          "pulp-platform/apb_timer": 0.0,
+          "pulp-platform/common_cells": 0.0,
+          "stffrdhrn/sdram-controller": 0.0,
+          "ultraembedded/riscv": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 23,
+        "wins": 0
+      }
+    }
+  },
+  "families": 23,
+  "fixtures": [
+    "private"
+  ],
+  "n": 23,
+  "paired": false,
+  "pin": "6f4a163e87da339342d0602757a61fdf77fd4e841dc8395b77636bf2b7334f12",
+  "primary": {
+    "arms": {
+      "joint": {
+        "families": {
+          "Wren6991/Hazard3": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "YosysHQ/picorv32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wb2axip": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wbuart32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/zipcpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-axi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-ethernet": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-uart": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-wishbone": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "darklife/darkriscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dawsonjon/fpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dpretet/async_fifo": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/uart16550": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "hdl-util/hdmi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "olofk/serv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "openrisc/mor1kx": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "projf/projf-explore": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/apb_timer": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/common_cells": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "stffrdhrn/sdram-controller": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ultraembedded/riscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.08695652173913043,
+        "n": 23,
+        "passed": 2,
+        "rate": 0.08695652173913043,
+        "raw": {
+          "attempts": 552,
+          "attempts_paired": 184,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 2,
+          "verified_two_site": 1
+        },
+        "statuses": {
+          "AMBIGUOUS": 1,
+          "UNIQUE": 2,
+          "UNKNOWN": 20
+        }
+      },
+      "legacy": {
+        "families": {
+          "Wren6991/Hazard3": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "YosysHQ/picorv32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wb2axip": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wbuart32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/zipcpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-axi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-ethernet": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-uart": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-wishbone": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "darklife/darkriscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dawsonjon/fpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dpretet/async_fifo": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/uart16550": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "hdl-util/hdmi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "olofk/serv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "openrisc/mor1kx": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "projf/projf-explore": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/apb_timer": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/common_cells": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "stffrdhrn/sdram-controller": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ultraembedded/riscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.043478260869565216,
+        "n": 23,
+        "passed": 1,
+        "rate": 0.043478260869565216,
+        "raw": {
+          "attempts": 552,
+          "attempts_paired": 0,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 1,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "AMBIGUOUS": 1,
+          "UNIQUE": 1,
+          "UNKNOWN": 21
+        }
+      },
+      "single": {
+        "families": {
+          "Wren6991/Hazard3": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "YosysHQ/picorv32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wb2axip": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wbuart32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/zipcpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-axi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-ethernet": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-uart": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-wishbone": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "darklife/darkriscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dawsonjon/fpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dpretet/async_fifo": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/uart16550": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "hdl-util/hdmi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "olofk/serv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "openrisc/mor1kx": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "projf/projf-explore": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/apb_timer": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/common_cells": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "stffrdhrn/sdram-controller": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ultraembedded/riscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.043478260869565216,
+        "n": 23,
+        "passed": 1,
+        "rate": 0.043478260869565216,
+        "raw": {
+          "attempts": 552,
+          "attempts_paired": 0,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 1,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "AMBIGUOUS": 1,
+          "UNIQUE": 1,
+          "UNKNOWN": 21
+        }
+      },
+      "static": {
+        "families": {
+          "Wren6991/Hazard3": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "YosysHQ/picorv32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wb2axip": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/wbuart32": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ZipCPU/zipcpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-axi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-ethernet": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-uart": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "alexforencich/verilog-wishbone": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "darklife/darkriscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dawsonjon/fpu": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "dpretet/async_fifo": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/i2c": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "freecores/uart16550": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "hdl-util/hdmi": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "olofk/serv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "openrisc/mor1kx": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "projf/projf-explore": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/apb_timer": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pulp-platform/common_cells": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "stffrdhrn/sdram-controller": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "ultraembedded/riscv": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.08695652173913043,
+        "n": 23,
+        "passed": 2,
+        "rate": 0.08695652173913043,
+        "raw": {
+          "attempts": 552,
+          "attempts_paired": 184,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 2,
+          "verified_two_site": 1
+        },
+        "statuses": {
+          "AMBIGUOUS": 1,
+          "UNIQUE": 2,
+          "UNKNOWN": 20
+        }
+      }
+    },
+    "cap": 24,
+    "joint_vs": {
+      "legacy": {
+        "family_gain_counts": {
+          "Wren6991/Hazard3": 0,
+          "YosysHQ/picorv32": 0,
+          "ZipCPU/wb2axip": 0,
+          "ZipCPU/wbuart32": 0,
+          "ZipCPU/zipcpu": 0,
+          "alexforencich/verilog-axi": 0,
+          "alexforencich/verilog-ethernet": 0,
+          "alexforencich/verilog-i2c": 0,
+          "alexforencich/verilog-uart": 0,
+          "alexforencich/verilog-wishbone": 1,
+          "darklife/darkriscv": 0,
+          "dawsonjon/fpu": 0,
+          "dpretet/async_fifo": 0,
+          "freecores/i2c": 0,
+          "freecores/uart16550": 0,
+          "hdl-util/hdmi": 0,
+          "olofk/serv": 0,
+          "openrisc/mor1kx": 0,
+          "projf/projf-explore": 0,
+          "pulp-platform/apb_timer": 0,
+          "pulp-platform/common_cells": 0,
+          "stffrdhrn/sdram-controller": 0,
+          "ultraembedded/riscv": 0
+        },
+        "family_macro_gain_pp": 4.3478260869565215,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 22,
+          "wins": 1
+        },
+        "gain_pp": 4.3478260869565215,
+        "leave_one_family_out_pp": {
+          "Wren6991/Hazard3": 4.545454545454546,
+          "YosysHQ/picorv32": 4.545454545454546,
+          "ZipCPU/wb2axip": 4.545454545454546,
+          "ZipCPU/wbuart32": 4.545454545454546,
+          "ZipCPU/zipcpu": 4.545454545454546,
+          "alexforencich/verilog-axi": 4.545454545454546,
+          "alexforencich/verilog-ethernet": 4.545454545454546,
+          "alexforencich/verilog-i2c": 4.545454545454546,
+          "alexforencich/verilog-uart": 4.545454545454546,
+          "alexforencich/verilog-wishbone": 0.0,
+          "darklife/darkriscv": 4.545454545454546,
+          "dawsonjon/fpu": 4.545454545454546,
+          "dpretet/async_fifo": 4.545454545454546,
+          "freecores/i2c": 4.545454545454546,
+          "freecores/uart16550": 4.545454545454546,
+          "hdl-util/hdmi": 4.545454545454546,
+          "olofk/serv": 4.545454545454546,
+          "openrisc/mor1kx": 4.545454545454546,
+          "projf/projf-explore": 4.545454545454546,
+          "pulp-platform/apb_timer": 4.545454545454546,
+          "pulp-platform/common_cells": 4.545454545454546,
+          "stffrdhrn/sdram-controller": 4.545454545454546,
+          "ultraembedded/riscv": 4.545454545454546
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 22,
+        "wins": 1
+      },
+      "single": {
+        "family_gain_counts": {
+          "Wren6991/Hazard3": 0,
+          "YosysHQ/picorv32": 0,
+          "ZipCPU/wb2axip": 0,
+          "ZipCPU/wbuart32": 0,
+          "ZipCPU/zipcpu": 0,
+          "alexforencich/verilog-axi": 0,
+          "alexforencich/verilog-ethernet": 0,
+          "alexforencich/verilog-i2c": 0,
+          "alexforencich/verilog-uart": 0,
+          "alexforencich/verilog-wishbone": 1,
+          "darklife/darkriscv": 0,
+          "dawsonjon/fpu": 0,
+          "dpretet/async_fifo": 0,
+          "freecores/i2c": 0,
+          "freecores/uart16550": 0,
+          "hdl-util/hdmi": 0,
+          "olofk/serv": 0,
+          "openrisc/mor1kx": 0,
+          "projf/projf-explore": 0,
+          "pulp-platform/apb_timer": 0,
+          "pulp-platform/common_cells": 0,
+          "stffrdhrn/sdram-controller": 0,
+          "ultraembedded/riscv": 0
+        },
+        "family_macro_gain_pp": 4.3478260869565215,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 22,
+          "wins": 1
+        },
+        "gain_pp": 4.3478260869565215,
+        "leave_one_family_out_pp": {
+          "Wren6991/Hazard3": 4.545454545454546,
+          "YosysHQ/picorv32": 4.545454545454546,
+          "ZipCPU/wb2axip": 4.545454545454546,
+          "ZipCPU/wbuart32": 4.545454545454546,
+          "ZipCPU/zipcpu": 4.545454545454546,
+          "alexforencich/verilog-axi": 4.545454545454546,
+          "alexforencich/verilog-ethernet": 4.545454545454546,
+          "alexforencich/verilog-i2c": 4.545454545454546,
+          "alexforencich/verilog-uart": 4.545454545454546,
+          "alexforencich/verilog-wishbone": 0.0,
+          "darklife/darkriscv": 4.545454545454546,
+          "dawsonjon/fpu": 4.545454545454546,
+          "dpretet/async_fifo": 4.545454545454546,
+          "freecores/i2c": 4.545454545454546,
+          "freecores/uart16550": 4.545454545454546,
+          "hdl-util/hdmi": 4.545454545454546,
+          "olofk/serv": 4.545454545454546,
+          "openrisc/mor1kx": 4.545454545454546,
+          "projf/projf-explore": 4.545454545454546,
+          "pulp-platform/apb_timer": 4.545454545454546,
+          "pulp-platform/common_cells": 4.545454545454546,
+          "stffrdhrn/sdram-controller": 4.545454545454546,
+          "ultraembedded/riscv": 4.545454545454546
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 22,
+        "wins": 1
+      },
+      "static": {
+        "family_gain_counts": {
+          "Wren6991/Hazard3": 0,
+          "YosysHQ/picorv32": 0,
+          "ZipCPU/wb2axip": 0,
+          "ZipCPU/wbuart32": 0,
+          "ZipCPU/zipcpu": 0,
+          "alexforencich/verilog-axi": 0,
+          "alexforencich/verilog-ethernet": 0,
+          "alexforencich/verilog-i2c": 0,
+          "alexforencich/verilog-uart": 0,
+          "alexforencich/verilog-wishbone": 0,
+          "darklife/darkriscv": 0,
+          "dawsonjon/fpu": 0,
+          "dpretet/async_fifo": 0,
+          "freecores/i2c": 0,
+          "freecores/uart16550": 0,
+          "hdl-util/hdmi": 0,
+          "olofk/serv": 0,
+          "openrisc/mor1kx": 0,
+          "projf/projf-explore": 0,
+          "pulp-platform/apb_timer": 0,
+          "pulp-platform/common_cells": 0,
+          "stffrdhrn/sdram-controller": 0,
+          "ultraembedded/riscv": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 23,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Wren6991/Hazard3": 0.0,
+          "YosysHQ/picorv32": 0.0,
+          "ZipCPU/wb2axip": 0.0,
+          "ZipCPU/wbuart32": 0.0,
+          "ZipCPU/zipcpu": 0.0,
+          "alexforencich/verilog-axi": 0.0,
+          "alexforencich/verilog-ethernet": 0.0,
+          "alexforencich/verilog-i2c": 0.0,
+          "alexforencich/verilog-uart": 0.0,
+          "alexforencich/verilog-wishbone": 0.0,
+          "darklife/darkriscv": 0.0,
+          "dawsonjon/fpu": 0.0,
+          "dpretet/async_fifo": 0.0,
+          "freecores/i2c": 0.0,
+          "freecores/uart16550": 0.0,
+          "hdl-util/hdmi": 0.0,
+          "olofk/serv": 0.0,
+          "openrisc/mor1kx": 0.0,
+          "projf/projf-explore": 0.0,
+          "pulp-platform/apb_timer": 0.0,
+          "pulp-platform/common_cells": 0.0,
+          "stffrdhrn/sdram-controller": 0.0,
+          "ultraembedded/riscv": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 23,
+        "wins": 0
+      }
+    }
+  },
+  "representations": 23,
+  "shared_cost": {
+    "complete": true,
+    "evaluator_runs": 6,
+    "originals": 23,
+    "public_runs_including_original": 2540,
+    "unique_selected": 3
+  },
+  "worker_errors": {}
+}

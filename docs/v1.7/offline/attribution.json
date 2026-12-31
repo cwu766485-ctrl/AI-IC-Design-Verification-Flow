@@ -1,0 +1,499 @@
+{
+  "counts": {
+    "24": {
+      "outside_exact_vocabulary": 20,
+      "pair_cutoff": 2,
+      "single_cutoff": 8,
+      "verified": 2
+    },
+    "72": {
+      "outside_exact_vocabulary": 22,
+      "pair_cutoff": 6,
+      "single_cutoff": 2,
+      "verified": 2
+    }
+  },
+  "pin": "14d6d22c7c43d41a6079936b63a2f4d7135caea36f753fba2bbd31b29576e0de",
+  "representations": {
+    "025acc5b6230e3eb": {
+      "24": {
+        "exact_available": 0,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 0,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 0
+    },
+    "03cc7127e015fc5b": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "05c71460c273a4bd": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "single_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": true,
+        "exact_singles": 2,
+        "first": "verified"
+      },
+      "legacy_available": 2
+    },
+    "1456e1188fbcc2dd": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "single_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 2,
+        "first": "pair_cutoff"
+      },
+      "legacy_available": 2
+    },
+    "17b5b035969bc8d7": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "single_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "single_cutoff"
+      },
+      "legacy_available": 2
+    },
+    "18f4cec1d912f9a8": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 0
+    },
+    "1fba4a04fd9da57a": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "2cdc403794086d4e": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "3d2894f84782bff8": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "3e4ade625ab64637": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "single_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 2,
+        "first": "pair_cutoff"
+      },
+      "legacy_available": 1
+    },
+    "3e51615b59a166c5": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "verified"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "45c4353892c38389": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "4c6648f9fefb8672": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "single_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": true,
+        "exact_singles": 2,
+        "first": "verified"
+      },
+      "legacy_available": 2
+    },
+    "53c3a0714ce9ac5a": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "56b7575249815160": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "5dd892b52d07720f": {
+      "24": {
+        "exact_available": 0,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 0,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 0
+    },
+    "5f3c2a3ae9db6c9e": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "single_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 2,
+        "first": "pair_cutoff"
+      },
+      "legacy_available": 1
+    },
+    "64f671870575c2db": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "6d908a7026fae995": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "single_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 2,
+        "first": "pair_cutoff"
+      },
+      "legacy_available": 2
+    },
+    "6ebb25255c021324": {
+      "24": {
+        "exact_available": 0,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 0,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 0
+    },
+    "709dfd38ed891ef5": {
+      "24": {
+        "exact_available": 0,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 0,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 0
+    },
+    "9f003504949f0a1c": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "b54bf4fedf8eb353": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "verified"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "b9f4f0966c89d75b": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "c0497ef3c9db0d59": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "c9a287ea431c344b": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "d24092626e4bc21a": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 2,
+        "first": "pair_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 2,
+        "first": "pair_cutoff"
+      },
+      "legacy_available": 2
+    },
+    "d331fdf8a77639eb": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    },
+    "e1dba883f46de341": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 0,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 0
+    },
+    "ec138be30d6ca96a": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 2,
+        "first": "pair_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 2,
+        "first": "pair_cutoff"
+      },
+      "legacy_available": 2
+    },
+    "f8ea0b216d43696d": {
+      "24": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "single_cutoff"
+      },
+      "72": {
+        "exact_available": 2,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "single_cutoff"
+      },
+      "legacy_available": 2
+    },
+    "fdab0a49b45e7951": {
+      "24": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "72": {
+        "exact_available": 1,
+        "exact_pair": false,
+        "exact_singles": 1,
+        "first": "outside_exact_vocabulary"
+      },
+      "legacy_available": 1
+    }
+  }
+}

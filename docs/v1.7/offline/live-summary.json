@@ -1,0 +1,392 @@
+{
+  "diagnostic_72": {
+    "arms": {
+      "joint": {
+        "families": {
+          "WangXuan95/FPGA-UART": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "jeras/sockit_owm": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "laforest/FPGADesignElements": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 216,
+          "attempts_paired": 72,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 3
+        }
+      },
+      "single": {
+        "families": {
+          "WangXuan95/FPGA-UART": {
+            "n": 1,
+            "passed": 1,
+            "rate": 1.0
+          },
+          "jeras/sockit_owm": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "laforest/FPGADesignElements": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.3333333333333333,
+        "n": 3,
+        "passed": 1,
+        "rate": 0.3333333333333333,
+        "raw": {
+          "attempts": 216,
+          "attempts_paired": 0,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 1,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNIQUE": 1,
+          "UNKNOWN": 2
+        }
+      },
+      "static": {
+        "families": {
+          "WangXuan95/FPGA-UART": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "jeras/sockit_owm": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "laforest/FPGADesignElements": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 216,
+          "attempts_paired": 72,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 3
+        }
+      }
+    },
+    "cap": 72,
+    "joint_vs": {
+      "single": {
+        "family_gain_counts": {
+          "WangXuan95/FPGA-UART": -1,
+          "jeras/sockit_owm": 0,
+          "laforest/FPGADesignElements": 0
+        },
+        "family_macro_gain_pp": -33.333333333333336,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 1,
+          "ties": 2,
+          "wins": 0
+        },
+        "gain_pp": -33.333333333333336,
+        "leave_one_family_out_pp": {
+          "WangXuan95/FPGA-UART": 0.0,
+          "jeras/sockit_owm": -50.0,
+          "laforest/FPGADesignElements": -50.0
+        },
+        "losses": 1,
+        "min_leave_one_family_out_pp": -50.0,
+        "ties": 2,
+        "wins": 0
+      },
+      "static": {
+        "family_gain_counts": {
+          "WangXuan95/FPGA-UART": 0,
+          "jeras/sockit_owm": 0,
+          "laforest/FPGADesignElements": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "WangXuan95/FPGA-UART": 0.0,
+          "jeras/sockit_owm": 0.0,
+          "laforest/FPGADesignElements": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 0
+      }
+    }
+  },
+  "families": 3,
+  "fixtures": [
+    "private",
+    "stress"
+  ],
+  "n": 3,
+  "paired": false,
+  "pin": "73a45bde2753bfec0661e952cb15b511c268db7f7f12b644b9949cc6b6a7fce6",
+  "primary": {
+    "arms": {
+      "joint": {
+        "families": {
+          "WangXuan95/FPGA-UART": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "jeras/sockit_owm": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "laforest/FPGADesignElements": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 3
+        }
+      },
+      "legacy": {
+        "families": {
+          "WangXuan95/FPGA-UART": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "jeras/sockit_owm": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "laforest/FPGADesignElements": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 72,
+          "attempts_paired": 0,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 3
+        }
+      },
+      "single": {
+        "families": {
+          "WangXuan95/FPGA-UART": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "jeras/sockit_owm": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "laforest/FPGADesignElements": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 72,
+          "attempts_paired": 0,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 3
+        }
+      },
+      "static": {
+        "families": {
+          "WangXuan95/FPGA-UART": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "jeras/sockit_owm": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "laforest/FPGADesignElements": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "statuses": {
+          "UNKNOWN": 3
+        }
+      }
+    },
+    "cap": 24,
+    "joint_vs": {
+      "legacy": {
+        "family_gain_counts": {
+          "WangXuan95/FPGA-UART": 0,
+          "jeras/sockit_owm": 0,
+          "laforest/FPGADesignElements": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "WangXuan95/FPGA-UART": 0.0,
+          "jeras/sockit_owm": 0.0,
+          "laforest/FPGADesignElements": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 0
+      },
+      "single": {
+        "family_gain_counts": {
+          "WangXuan95/FPGA-UART": 0,
+          "jeras/sockit_owm": 0,
+          "laforest/FPGADesignElements": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "WangXuan95/FPGA-UART": 0.0,
+          "jeras/sockit_owm": 0.0,
+          "laforest/FPGADesignElements": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 0
+      },
+      "static": {
+        "family_gain_counts": {
+          "WangXuan95/FPGA-UART": 0,
+          "jeras/sockit_owm": 0,
+          "laforest/FPGADesignElements": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "WangXuan95/FPGA-UART": 0.0,
+          "jeras/sockit_owm": 0.0,
+          "laforest/FPGADesignElements": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 0
+      }
+    }
+  },
+  "representations": 3,
+  "shared_cost": {
+    "complete": true,
+    "evaluator_runs": 4,
+    "originals": 3,
+    "public_runs_including_original": 348,
+    "unique_selected": 1
+  },
+  "worker_errors": {}
+}
