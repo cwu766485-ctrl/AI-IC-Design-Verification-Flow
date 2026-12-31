@@ -395,6 +395,324 @@
     "stronger_evidence": false,
     "worker_errors": 0
   },
+  "paired_transfer": {
+    "arms": {
+      "A192": {
+        "anonymous": 0,
+        "discordant": 0,
+        "named": 0,
+        "paired": 0
+      },
+      "A24": {
+        "anonymous": 0,
+        "discordant": 0,
+        "named": 0,
+        "paired": 0
+      },
+      "B192": {
+        "anonymous": 0,
+        "discordant": 0,
+        "named": 0,
+        "paired": 0
+      },
+      "B24": {
+        "anonymous": 0,
+        "discordant": 0,
+        "named": 0,
+        "paired": 0
+      },
+      "C192": {
+        "anonymous": 1,
+        "discordant": 0,
+        "named": 1,
+        "paired": 1
+      },
+      "C24": {
+        "anonymous": 1,
+        "discordant": 0,
+        "named": 1,
+        "paired": 1
+      },
+      "D192": {
+        "anonymous": 1,
+        "discordant": 0,
+        "named": 1,
+        "paired": 1
+      },
+      "D24": {
+        "anonymous": 1,
+        "discordant": 0,
+        "named": 1,
+        "paired": 1
+      }
+    },
+    "joint_proposed": 2,
+    "paired_deltas": {
+      "BA192": {
+        "family_gain_counts": {
+          "transfer-1/design": 0,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 0.0,
+          "transfer-3/design": 0.0,
+          "transfer-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "BA24": {
+        "family_gain_counts": {
+          "transfer-1/design": 0,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 0.0,
+          "transfer-3/design": 0.0,
+          "transfer-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "CA192": {
+        "family_gain_counts": {
+          "transfer-1/design": 1,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 25.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 1
+        },
+        "gain_pp": 25.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 33.333333333333336,
+          "transfer-3/design": 33.333333333333336,
+          "transfer-4/design": 33.333333333333336
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 1
+      },
+      "CA24": {
+        "family_gain_counts": {
+          "transfer-1/design": 1,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 25.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 1
+        },
+        "gain_pp": 25.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 33.333333333333336,
+          "transfer-3/design": 33.333333333333336,
+          "transfer-4/design": 33.333333333333336
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 1
+      },
+      "DA192": {
+        "family_gain_counts": {
+          "transfer-1/design": 1,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 25.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 1
+        },
+        "gain_pp": 25.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 33.333333333333336,
+          "transfer-3/design": 33.333333333333336,
+          "transfer-4/design": 33.333333333333336
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 1
+      },
+      "DA24": {
+        "family_gain_counts": {
+          "transfer-1/design": 1,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 25.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 1
+        },
+        "gain_pp": 25.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 33.333333333333336,
+          "transfer-3/design": 33.333333333333336,
+          "transfer-4/design": 33.333333333333336
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 1
+      },
+      "DB192": {
+        "family_gain_counts": {
+          "transfer-1/design": 1,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 25.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 1
+        },
+        "gain_pp": 25.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 33.333333333333336,
+          "transfer-3/design": 33.333333333333336,
+          "transfer-4/design": 33.333333333333336
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 1
+      },
+      "DB24": {
+        "family_gain_counts": {
+          "transfer-1/design": 1,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 25.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 1
+        },
+        "gain_pp": 25.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 33.333333333333336,
+          "transfer-3/design": 33.333333333333336,
+          "transfer-4/design": 33.333333333333336
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 1
+      },
+      "DC192": {
+        "family_gain_counts": {
+          "transfer-1/design": 0,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 0.0,
+          "transfer-3/design": 0.0,
+          "transfer-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      },
+      "DC24": {
+        "family_gain_counts": {
+          "transfer-1/design": 0,
+          "transfer-2/design": 0,
+          "transfer-3/design": 0,
+          "transfer-4/design": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 4,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "transfer-1/design": 0.0,
+          "transfer-2/design": 0.0,
+          "transfer-3/design": 0.0,
+          "transfer-4/design": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 4,
+        "wins": 0
+      }
+    },
+    "recorded_public_simulations": 1552,
+    "representations": 8,
+    "topologies": 4
+  },
   "replication": {
     "arms": {
       "A192": {

@@ -1,1 +1,22 @@
-{"a":{"equal":true,"files":48},"b":{"equal":true,"files":29},"control":{"equal":true,"files":47}}
+{
+  "a": {
+    "equal": true,
+    "files": 48
+  },
+  "b": {
+    "equal": true,
+    "files": 29
+  },
+  "control": {
+    "equal": true,
+    "files": 47
+  },
+  "replication": {
+    "files": 38,
+    "equal": true
+  },
+  "transfer": {
+    "files": 74,
+    "equal": true
+  }
+}

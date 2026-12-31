@@ -103,8 +103,8 @@ def load_group(doc, group):
     seal_path = doc/(group+'-seal.json')
     seal = read(seal_path)
     ledger = read(doc/(group+'-ledger.json'))
-    code = 'solver-r2.json' if group == 'replication' else 'solver.json'
-    protocol = 'replication-protocol.json' if group == 'replication' else 'protocol.json'
+    code = {'replication':'solver-r2.json', 'transfer':'solver-r3.json'}.get(group, 'solver.json')
+    protocol = group+'-protocol.json' if group in ('replication','transfer') else 'protocol.json'
     check(ledger['seal'] == digest(seal_path) and seal['preflight'] == digest(ticket_path)
           and seal['solver'] == digest(doc/code) and seal['protocol'] == digest(doc/protocol)
           and all(HEX.fullmatch(h) for h in seal['decisions'].values()), 'unbound receipt')
@@ -113,7 +113,10 @@ def load_group(doc, group):
           'incomplete cohort')
     for uid,row in rows.items():
         validate_row(row, ticket['checks'][uid])
-    if group == 'replication':
+    if group == 'transfer':
+        check(all(p['kind'] == 'synthetic' for p in ticket['projects'].values()),
+              'invalid transfer cohort')
+    elif group == 'replication':
         folder = ROOT/'tools/v111/fixtures/replication'
         plan = folder/'FROZEN.sha256'
         entries = dict(line.split('  ', 1)[::-1] for line in plan.read_text().splitlines())
@@ -181,13 +184,59 @@ def summarize(tag, cases, names, writer):
                 worker_errors=sum('error' in v and v['error'] != 'PREFLIGHT_BLOCKED' for v in cases.values()))
 
 
+def paired_transfer(doc, writer):
+    rows, names = load_group(doc, 'transfer')
+    base = ROOT/'tools/v111/fixtures/transfer'
+    files = read(base/'freeze.json')
+    ticket = read(doc/'transfer-preflight.json')
+    check(files.pop('transfer.py') == digest(base/'transfer.py') and
+          files == {'data/'+k:v for k,v in ticket['files'].items()}, 'transfer drift')
+    eligibility = read(doc/'transfer-qualification.json')
+    check(eligibility['cases'] == ticket['checks'] and set(eligibility['pairs']) == set(names.values())
+          and all(x['qualified'] and x['equivalent'] for x in eligibility['pairs'].values()),
+          'non-equivalent inputs')
+    cases = [dict(id=uid, variant=info['variant'], family=info['repo'], pair=info['repo'])
+             for uid, info in ticket['projects'].items()]
+    pairs = mapping(cases)[1]
+    check(len(pairs) == 4, 'unexpected topology count')
+    arms, flags = {}, {}
+    for a in sorted(KEYS):
+        flags[a] = {}
+        outcomes = Counter()
+        for project, (_, variants) in sorted(pairs.items()):
+            result = []
+            for uid, label in zip(variants, ('named','anonymous'), strict=True):
+                row = rows[uid]
+                arm = row.get('arms',{}).get(a,{})
+                trajectory = row.get('arms',{}).get(('A' if a[0] in 'AB' else 'C')+a[1:], {})
+                h = arm.get('selected')
+                ok = bool(h) and all(v['passed'] for v in row['extra'][h].values())
+                result.append(ok)
+                outcomes[label] += ok
+                kind = trajectory.get('kinds',{}).get(h,'')
+                writer.writerow(['transfer-'+label,project,uid,a,len(trajectory.get('attempts',[])),
+                                 arm.get('passing',0),arm.get('status', arm.get('error', row.get('error'))),
+                                 kind, arm.get('proof',{}).get('status',''), int(ok), h or ''])
+            flags[a][project] = all(result)
+            outcomes['paired'] += all(result)
+            outcomes['discordant'] += result[0] != result[1]
+        arms[a] = dict(outcomes)
+    return dict(topologies=len(pairs), representations=len(rows), arms=arms,
+                joint_proposed=sum(v.get('joint',0) for v in rows.values()),
+                recorded_public_simulations=sum(v.get('simulations',0) for v in rows.values()),
+                paired_deltas={k+str(n):compare(pairs, flags[k[0]+str(n)], flags[k[1]+str(n)])
+                               for k in ('DA','BA','CA','DC','DB') for n in CAPS})
+
+
 def recount(doc=DOC):
     frozen = read(doc/'solver.json')
     updates = read(doc/'delivery.json')['overrides']
     check(set(updates) <= set(frozen) and frozen | updates == read(doc/'solver-r2.json'),
           'unbound delivery')
-    for path, value in frozen.items():
-        check(digest(ROOT/path) == updates.get(path, value), 'delivered source changed')
+    delivered = read(doc/'solver-r3.json')
+    check(frozen.keys() == delivered.keys(), 'solver scope')
+    for path, value in delivered.items():
+        check(digest(ROOT/path) == value, 'delivered source changed')
     audit = read(doc/'audit.json')
     n = len(audit['projects'])
     counts = audit['checks']['history']['counts']
@@ -212,6 +261,7 @@ def recount(doc=DOC):
         if tag == 'natural':
             check(names.keys() == audit['projects'].keys(), 'missing owner')
         summary[tag] = summarize(tag, cases, names, writer)
+    summary['paired_transfer'] = paired_transfer(doc, writer)
     return json.dumps(summary, indent=2, sort_keys=True)+'\n', buf.getvalue()
 
 

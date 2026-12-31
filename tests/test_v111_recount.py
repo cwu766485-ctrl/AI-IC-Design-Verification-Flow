@@ -45,3 +45,17 @@ def test_cached_attempt_removal_and_budget_drift():
 def test_blocked_projects_count_as_zero():
     with pytest.raises(ValueError):
         validate_row(dict(error='SKIPPED'), dict(profile='blocked'))
+
+
+def test_all_released_historical_ties_and_safety_diagnostics_are_accounted_for():
+    original = read(DOC/'old-ties.json')
+    updated = read(DOC/'old-ties-r2.json')
+    def outcomes(data):
+        return [(v['id'],v['arm'],v['selected'],v.get('extra')) for v in data]
+    assert len(original) == 14 and outcomes(original) == outcomes(updated)
+    diagnostics = read(DOC/'diagnostics.json')
+    failures = {(key, uid) for key in ('a','b','control')
+                for uid,row in read(DOC/(key+'-ledger.json'))['rows'].items()
+                if row.get('arms', {}).get('D192', {}).get('error') == 'TypeError'}
+    assert failures == {(r['group'],r['id']) for r in diagnostics['exceptions'] if r['generator_completed']}
+    assert all(r['same_selection'] for r in diagnostics['ties'])

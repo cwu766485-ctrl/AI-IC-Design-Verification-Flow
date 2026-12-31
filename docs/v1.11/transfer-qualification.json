@@ -1,0 +1,222 @@
+{
+  "cases": {
+    "7bccea928c1a27c4": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 14,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 12
+        },
+        "private": {
+          "width": 14,
+          "points": 62,
+          "fixed_errors": 0,
+          "original_errors": 38
+        },
+        "stress": {
+          "width": 14,
+          "points": 105,
+          "fixed_errors": 0,
+          "original_errors": 50
+        }
+      }
+    },
+    "56d78c8fb6627035": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 14,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 12
+        },
+        "private": {
+          "width": 14,
+          "points": 62,
+          "fixed_errors": 0,
+          "original_errors": 38
+        },
+        "stress": {
+          "width": 14,
+          "points": 105,
+          "fixed_errors": 0,
+          "original_errors": 50
+        }
+      }
+    },
+    "cd067886c8abd8ca": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 14,
+          "points": 35,
+          "fixed_errors": 0,
+          "original_errors": 16
+        },
+        "private": {
+          "width": 14,
+          "points": 60,
+          "fixed_errors": 0,
+          "original_errors": 32
+        },
+        "stress": {
+          "width": 14,
+          "points": 103,
+          "fixed_errors": 0,
+          "original_errors": 49
+        }
+      }
+    },
+    "5fd863f042758b46": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 14,
+          "points": 35,
+          "fixed_errors": 0,
+          "original_errors": 16
+        },
+        "private": {
+          "width": 14,
+          "points": 60,
+          "fixed_errors": 0,
+          "original_errors": 32
+        },
+        "stress": {
+          "width": 14,
+          "points": 103,
+          "fixed_errors": 0,
+          "original_errors": 49
+        }
+      }
+    },
+    "a26ff6875a122658": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 16,
+          "points": 35,
+          "fixed_errors": 0,
+          "original_errors": 19
+        },
+        "private": {
+          "width": 16,
+          "points": 60,
+          "fixed_errors": 0,
+          "original_errors": 25
+        },
+        "stress": {
+          "width": 16,
+          "points": 103,
+          "fixed_errors": 0,
+          "original_errors": 44
+        }
+      }
+    },
+    "a07a2ae3db14315a": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 16,
+          "points": 35,
+          "fixed_errors": 0,
+          "original_errors": 19
+        },
+        "private": {
+          "width": 16,
+          "points": 60,
+          "fixed_errors": 0,
+          "original_errors": 25
+        },
+        "stress": {
+          "width": 16,
+          "points": 103,
+          "fixed_errors": 0,
+          "original_errors": 44
+        }
+      }
+    },
+    "f5f03b1ee2985786": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 14,
+          "points": 36,
+          "fixed_errors": 0,
+          "original_errors": 18
+        },
+        "private": {
+          "width": 14,
+          "points": 61,
+          "fixed_errors": 0,
+          "original_errors": 36
+        },
+        "stress": {
+          "width": 14,
+          "points": 104,
+          "fixed_errors": 0,
+          "original_errors": 62
+        }
+      }
+    },
+    "3ba5c7311041adbb": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 14,
+          "points": 36,
+          "fixed_errors": 0,
+          "original_errors": 18
+        },
+        "private": {
+          "width": 14,
+          "points": 61,
+          "fixed_errors": 0,
+          "original_errors": 36
+        },
+        "stress": {
+          "width": 14,
+          "points": 104,
+          "fixed_errors": 0,
+          "original_errors": 62
+        }
+      }
+    }
+  },
+  "pairs": {
+    "transfer-1/design": {
+      "qualified": true,
+      "equivalent": true
+    },
+    "transfer-2/design": {
+      "qualified": true,
+      "equivalent": true
+    },
+    "transfer-3/design": {
+      "qualified": true,
+      "equivalent": true
+    },
+    "transfer-4/design": {
+      "qualified": true,
+      "equivalent": true
+    }
+  }
+}
