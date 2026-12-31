@@ -1,0 +1,11 @@
+{
+ "base":"0349e72ac32512fc7e9bfcb7748e591c5bf97826",
+ "old":"Use only the 24 prior answers for compatibility diagnostics. Rebuild 23 hashes without rerunning; separately test the previously rejected submission without rewriting. No replacement of prior verdicts.",
+ "offline":"Generate syntactic single-site alternatives from elaborated RTL. Compare encounter order, backward dependency distance, and depth then frozen model. Identical maximum 24 trial candidates per strategy on only public stimuli. Reuse simulations of shared candidates. Select first public-pass proposal, report ambiguity and strict unique yields. Evaluate selected proposals only on untouched extra fixtures after all choices are committed. No fitting or dataset-specific exceptions.",
+ "stress":"Six unseen multi-file families, four site mutations each, each paired with an anonymized variant. Count named once, report paired differences. Keep invalid cases in denominators. Public expected outputs are allowed; no private fixtures, file names, task IDs or positions as ranking features.",
+ "sources":["pulp-platform/common_cells@554ebbcdd3d4d55f9d94dbee47f957af93a835a8","alexforencich/verilog-wishbone@f47ef6245cc7f0c99ed0f86d5fc7f93a2d7a5a0e","alexforencich/verilog-uart@db0017a22c57731d69a4a2844bc1e4f3f36abd10","stffrdhrn/sdram-controller@cd6c4c511fae5f5f4df1e234037a40dde9b6b7ab","YosysHQ/picorv32@7b6aa21f344c0482cb3f88b44bb47230bbf23882"],
+ "external":"All five in order, including protocol change 3 and previously seen upstream 5 separately. No replacement or tuning.",
+ "online":"Only with fresh approval. Fixed three independent upstream defects 1,2,4 in this order. A native, B V1.5, G guided brief without patch search. Identical common repair contract and evaluator. Fixed ABC Latin rotation using G for third arm. Each max 2 public simulations, 600s, 50 commands, 500000 total tokens post-hoc. Stop on service, isolation or metering anomaly. No replacement or retry. Preserve all failures.",
+ "order":["ABG","BGA","GAB"],
+ "limits":{"candidate_cap":24,"max_arms":9,"brief":18000}
+}
