@@ -48,6 +48,18 @@
           "source": "https://raw.githubusercontent.com/spdx/license-list-data/v3.27.0/text/SHL-0.51.txt"
         }
       },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 41
+        },
+        "parent": {
+          "compile_warning_count": 0,
+          "mismatches": 28,
+          "observations": 41
+        }
+      },
       "repo": "riscv-mcu/e203_hbirdv2",
       "support_modules": [],
       "testbench": "Drives causes, clears, priority, and reset through ports and observes the IRQ and IIR outputs.",
@@ -101,6 +113,18 @@
         "public_observations": 4,
         "public_rtl_matches_parent": true
       },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 4
+        },
+        "parent": {
+          "compile_warning_count": 0,
+          "mismatches": 4,
+          "observations": 4
+        }
+      },
       "repo": "enjoy-digital/litesdcard",
       "support_modules": [],
       "testbench": "Drives SD link commands and checks a packed subset of payload and transfer control through ports.",
@@ -150,6 +174,18 @@
         "license_exports_match_git": true,
         "public_observations": 130,
         "public_rtl_matches_parent": true
+      },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 130
+        },
+        "parent": {
+          "compile_warning_count": 0,
+          "mismatches": 40,
+          "observations": 130
+        }
       },
       "repo": "regymm/quasiSoC",
       "support_modules": [],
@@ -204,6 +240,18 @@
         "public_observations": 131,
         "public_rtl_matches_parent": true
       },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 131
+        },
+        "parent": {
+          "compile_warning_count": 0,
+          "mismatches": 45,
+          "observations": 131
+        }
+      },
       "repo": "rejunity/tt05-spiking-neural-net",
       "support_modules": [],
       "testbench": "Loads weights over the input ports and observes the final-layer spike output. The public bench uses eight input bits and tests the combined revision behavior.",
@@ -251,6 +299,18 @@
         "license_exports_match_git": true,
         "public_observations": 74,
         "public_rtl_matches_parent": true
+      },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 74
+        },
+        "parent": {
+          "compile_warning_count": 0,
+          "mismatches": 31,
+          "observations": 74
+        }
       },
       "repo": "IObundle/py2hwsw",
       "support_modules": [
@@ -305,6 +365,18 @@
         "public_observations": 70,
         "public_rtl_matches_parent": true
       },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 70
+        },
+        "parent": {
+          "compile_warning_count": 0,
+          "mismatches": 16,
+          "observations": 70
+        }
+      },
       "repo": "asicguy/gplgpu",
       "support_modules": [],
       "testbench": "The bench samples four output ports in the inactive region via #0 and again at the falling edge. This tests HDL event ordering; it does not establish a synthesized datapath difference.",
@@ -355,6 +427,18 @@
         "public_observations": 36,
         "public_rtl_matches_parent": true
       },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 36
+        },
+        "parent": {
+          "compile_warning_count": 0,
+          "mismatches": 5,
+          "observations": 36
+        }
+      },
       "repo": "BrunoLevy/learn-fpga",
       "support_modules": [],
       "testbench": "Checks fetch addresses with even and odd indirect targets. One hierarchical write initializes dut.aluShamt to idle, so the setup is not strictly black-box.",
@@ -403,6 +487,18 @@
         "license_exports_match_git": true,
         "public_observations": 158,
         "public_rtl_matches_parent": true
+      },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 158
+        },
+        "parent": {
+          "compile_warning_count": 0,
+          "mismatches": 5,
+          "observations": 158
+        }
       },
       "repo": "circuitvalley/mipi_csi_receiver_FPGA",
       "support_modules": [
@@ -454,6 +550,18 @@
         "public_observations": 137,
         "public_rtl_matches_parent": true
       },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 137
+        },
+        "parent": {
+          "compile_warning_count": 0,
+          "mismatches": 22,
+          "observations": 137
+        }
+      },
       "repo": "styczynski/fpga-verilog",
       "support_modules": [],
       "testbench": "Tests the square-wave and clock-enable ports with integer rates and reset/restart stimuli.",
@@ -502,6 +610,18 @@
         "public_observations": 239,
         "public_rtl_matches_parent": true
       },
+      "public_replay": {
+        "fix": {
+          "compile_warning_count": 0,
+          "mismatches": 0,
+          "observations": 239
+        },
+        "parent": {
+          "compile_warning_count": 1,
+          "mismatches": 115,
+          "observations": 239
+        }
+      },
       "repo": "Oak-Development-Technologies/ice40_spi_io_expander",
       "support_modules": [],
       "testbench": "Checks the output waveform through the PWM port. Its six-bit duty signal is zero-extended when connected to the historical seven-bit input, so the qualification includes an interface-width transition.",
@@ -511,7 +631,28 @@
   },
   "cross_case_identical_rtl_sha256": [],
   "distinct_public_repositories": 10,
-  "fixture_validation": "Testbench review and byte checks are static. No third-party scripts or copied private fixed fixtures were run or inspected.",
+  "fixture_validation": "No third-party project scripts or copied private fixed fixtures were run or inspected.",
+  "public_replay": {
+    "compile": [
+      "iverilog",
+      "-g2012",
+      "-s",
+      "tb",
+      "-I",
+      ".",
+      "-o",
+      "bench.vvp",
+      "bench.sv",
+      "<case.json files>"
+    ],
+    "inputs": "Original public bench and expected values, plus parent and fixed RTL and headers extracted directly from verified Git objects into separate temporary directories.",
+    "run": [
+      "vvp",
+      "-n",
+      "bench.vvp"
+    ],
+    "simulator": "Icarus Verilog version 12.0 (stable) ()"
+  },
   "related_cases": "QuasiSoC and FreqDivider both use dividers, but their bugs concern counter reachability and enable phase respectively. QuasiSoC and Hbirdv2 both contain interrupt logic, but the selected timer fixture observes only bus timekeeping. No duplicate selected source blob or evident copied affected implementation was found among the ten.",
   "selection_sha256": {
     "a": "c412f2058bafc472dec8e063cf9e226796a0381178c522daeca444f573b55f9c",

@@ -1,0 +1,134 @@
+{
+  "schema": "v112-secondary-audit-1",
+  "scope": {
+    "method": "只读静态核对作者脚本、清单、非私有夹具摘要及公开仓库的本地 Git 对象元数据。未运行夹具脚本、项目脚本或仿真，未读取求解过程、未判定分数或私有 DUT 文件。",
+    "interpretation": "qualify 收据属于夹具的预检证据，独立审计并未重跑仿真。"
+  },
+  "challenge": {
+    "classification": "四个项目各贡献一套固定上游 RTL。公开候选均为作者注入时序缺陷的夹具，正常行为参照选定的上游版本。",
+    "projects": [
+      {
+        "repo": "tvlad1234/fpga_audio_playground",
+        "revision": "b3d2faaf5e32b9bbba21614f64032584acf7e592",
+        "license": "Apache-2.0",
+        "mechanism": "UART 命令载荷低字节的更新从字节接收移动到确认状态。",
+        "changed_public_rtl": "command_rx.v",
+        "byte_identical_upstream_dependency": "rx.v"
+      },
+      {
+        "repo": "Digilent/vivado-library",
+        "revision": "0362ce72d39eebc400fdabacff706ee7fa8ad564",
+        "license": "MIT",
+        "mechanism": "传感器事件越过清除和减法操作的正常优先级。",
+        "changed_public_rtl": "posCounter.v"
+      },
+      {
+        "repo": "wyvernsemi/vproc",
+        "revision": "ae80e5b5cb43d4e9f82f9d45aa3b614e053f9df4",
+        "license": "GPL-3.0-or-later",
+        "mechanism": "按地址和字宽拆分机器计时器递增与寄存器写入的优先级。",
+        "changed_public_rtl": "mtimer.v"
+      },
+      {
+        "repo": "will127534/TinyTapeOut_SuperCon2025",
+        "revision": "64e6516c9d222a1d8702c7919849fedff3e2d382",
+        "license": "Apache-2.0",
+        "mechanism": "BCD 时钟的分、小时进位推迟到下一拍。",
+        "changed_public_rtl": "project.v"
+      }
+    ],
+    "verified": {
+      "selection_sha256_matches": true,
+      "selected_design_recipe_sha256_matches": true,
+      "matching_nonprivate_file_hashes": 31,
+      "pinned_commits_in_declared_public_origin_mirrors": 4,
+      "pinned_source_tree_blobs": 5,
+      "exported_license_blob_matches": 4,
+      "changed_public_primary_rtl_files": 4,
+      "unchanged_public_dependency_rtl_files": 1,
+      "fixture_qualification_cases_reported_strict": 4
+    },
+    "historical_overlap": {
+      "method": "使用历史清单公开项目、HWE 项目和当期项目的仓库名，与两批历史提名清单的实际入选仓库名分别比对。将完整仓库名和所有者统一转换为小写，逐一求交集，并重新计算历史清单的 SHA-256。",
+      "historical_corpora": [
+        {
+          "label": "v1.11 已审计清单",
+          "distinct_repositories": 79,
+          "distinct_owners": 67,
+          "repository_overlap": 0,
+          "owner_overlap": 0,
+          "selection_input": true,
+          "sha256": "69fc59d35520af74b12190bbc5a62a2a28b449bcdb61c9a7d620202e57584a1b"
+        },
+        {
+          "label": "v1.12 历史库 A 入选清单",
+          "distinct_repositories": 5,
+          "distinct_owners": 5,
+          "repository_overlap": 0,
+          "owner_overlap": 0,
+          "selection_input": true,
+          "sha256": "c412f2058bafc472dec8e063cf9e226796a0381178c522daeca444f573b55f9c"
+        },
+        {
+          "label": "v1.12 历史库 B 入选清单",
+          "distinct_repositories": 5,
+          "distinct_owners": 5,
+          "repository_overlap": 0,
+          "owner_overlap": 0,
+          "selection_input": false,
+          "sha256": "d47a55f614ee1a92298d9b8b4ad2ba5a9f45d6d370cbb6933c2940f3ae893244"
+        }
+      ],
+      "limitations": [
+        "B 库由后附 ownership.json 记录。其五个入选所有者中有两个未出现在 selection.json 的排除名单，实际重算仍无所有者交叠。",
+        "重用了提名阶段建立的公开镜像。核对的是入选项目及上游所有者，无法据此判定候选池、代码谱系、作者身份或模型训练数据是否相互独立。"
+      ]
+    },
+    "limitations": [
+      "run.py 以固定 Git blob 为基准，只对每题首个 RTL 文件应用 designs.py 描述的替换。fixture 所用上游提交提供参考行为，这四个故障没有对应的上游修复记录可据。",
+      "本地摘要能检出相对已提供清单的内容漂移。选题清单自述在仿真前锁定，同目录摘要无法独立证明封存时间，预选摘要也只绑定 designs.py，未绑定 benches.py 或 run.py。",
+      "四题覆盖四种时序修改，均为作者挑选并设计测试的观察窗口。两题涉及同时到达的操作优先级，样本量和选法限制总体推广。"
+    ],
+    "evidence": {
+      "selection.json": "9025f99efd6430112804ac655bf4aac10fd59a91bc3216aad959af66f4dea983",
+      "designs.py": "e18c9fa2d380e43c5bbbb57a12090649bd80563ae580b00844af190668efe3cd",
+      "files.json": "de5aa51101fb6167e8e0d738fabe6591c9b284e09e1355e60e7524a2d49539e3",
+      "ownership.json": "e1061ab27f6724db93653d57ef3ecfe2e308158e30b99bc57f34a95b3b952a67",
+      "checks.json": "46e2779d54efe462490f5c378edfda54c42c178b9b82740fc0f0ed1e10b37fb5"
+    }
+  },
+  "topology": {
+    "classification": "作者脚本合成的七个 RTL 设计，每个提供可读名称和匿名名称两个版本。清单的 repo 值是配对标识。",
+    "design_count": 7,
+    "case_count": 14,
+    "mechanisms": [
+      "固定重叠的寄存器位段写入和逐位段优先级",
+      "三拍有效数据与运算结果流水线",
+      "深度为二的 FIFO 在满载时同拍出入队",
+      "双向资源转移及退休计数",
+      "索引驱动且跨相邻位置的半字节局部覆盖",
+      "异步清零、冻结、确认与到达掩码",
+      "有界有符号算术及接收和拒绝计数"
+    ],
+    "verified": {
+      "matching_nonprivate_file_hashes": 87,
+      "public_rtl_distinct_after_identifier_normalization": 7,
+      "pairs_matching_public_rtl_under_consistent_one_to_one_identifier_rename": 7,
+      "pairs_matching_spec_public_and_stress_benches_under_same_rename": 7,
+      "pairs_matching_public_and_stress_expected_outputs": 7,
+      "all_split_trace_equal_pairs_reported_by_author_qualification": 7,
+      "fixture_qualification_cases_reported_strict": 14
+    },
+    "limitations": [
+      "可读名称和匿名名称两个版本共享同一实现、缺陷、刺激及预期结果，统计单位为七个设计对。匿名词法替换保留接口宽度、结构、常量和规格语义，配对在内部清单和作者脚本中可复原。",
+      "七种匿名化后公开 RTL token 序列各异，支持排除单一模板纯改名。该方式未作门级结构等价或广义代码同源证明。重叠位段和索引半字节覆盖共享局部写入和优先级机制。",
+      "所有题共享生成器、端口和采样约定、每题两个注入点以及同一个层级的激励设计。每个 split 更换随机种子和长度，并重复插入该设计的同一段定向见证。三种 split 的结果仍受共同见证和共同设计相关性影响。",
+      "合成设计不调用历史库源代码，作者脚本中的 Python 参考模型与 RTL 由同一夹具方案共同定义。脚本内含构建输入、注入规则和配对映射，公开后无法继续把这些输入视为盲测材料。"
+    ],
+    "evidence": {
+      "topologies.py": "b6de0fcd951793a91bce1551e692ac1be98f694899b74c60127cb7ee295cd50e",
+      "freeze.json": "a79e6cbd5117f6dd9e0433e6d10f2ab87c3d95dc792b56bd4956efacd9e796fc",
+      "qualification.json": "18458bf5b30724ba89f29622ac36e484025153ca2ec4a3b2b11a845d54828c8a"
+    }
+  }
+}

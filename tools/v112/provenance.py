@@ -4,7 +4,9 @@
 Supply --cache-root a=PATH and --cache-root b=PATH for Git caches laid out
 as OWNER/REPO. If py2hwsw lives separately, add --cache-root a-iobundle=PATH.
 Optional --fixture-root a=PATH / b=PATH adds byte checks for each group's
-public data and license sidecars. No private fixture paths are opened.
+public data and license sidecars. Supply --iverilog-dir PATH to replay those
+public benches against Git-extracted parent and fix versions of the RTL.
+No private fixture paths are opened.
 """
 
 import argparse
@@ -14,6 +16,7 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import tempfile
 
 
 CASES = [{'group': 'a',
@@ -283,7 +286,42 @@ def verify_public(root, case, records, licenses, review):
     return details
 
 
-def audit_case(case, cache_roots, fixture_roots):
+def replay_public(repo, root, case, records, simulator):
+    uid = case['uid']
+    public = Path('data') / uid / 'public'
+    metadata = json.loads(read_fixture(root, public / 'case.json'))
+    bench_data = read_fixture(root, public / 'bench.sv')
+    expected = metadata['expected']
+    results = {}
+    for side in ['parent', 'fix']:
+        with tempfile.TemporaryDirectory(prefix='history-provenance-') as directory:
+            run_root = Path(directory)
+            (run_root / 'bench.sv').write_bytes(bench_data)
+            for path, entry in records[side].items():
+                (run_root / Path(path).name).write_bytes(git(repo, 'cat-file', 'blob', entry['blob']))
+            compile_result = subprocess.run(
+                [str(simulator / 'iverilog'), '-g2012', '-s', 'tb', '-I', '.', '-o', 'bench.vvp', 'bench.sv', *metadata['files']],
+                cwd=run_root, capture_output=True, text=True, timeout=30,
+            )
+            require(compile_result.returncode == 0, f'{uid}: {side} simulation failed to compile: {compile_result.stderr}')
+            run_result = subprocess.run(
+                [str(simulator / 'vvp'), '-n', 'bench.vvp'],
+                cwd=run_root, capture_output=True, text=True, timeout=30,
+            )
+            require(run_result.returncode == 0, f'{uid}: {side} simulation failed: {run_result.stderr}')
+        samples = re.findall(r'^OBS (\d+) ([01xzXZ]+)$', run_result.stdout, flags=re.MULTILINE)
+        require([int(index) for index, _ in samples] == list(range(len(expected))), f'{uid}: {side} observations are missing, reordered, or duplicated')
+        actual = [int(bits, 2) if re.fullmatch('[01]+', bits) else bits for _, bits in samples]
+        results[side] = {
+            'observations': len(actual),
+            'mismatches': sum(observed != reference for observed, reference in zip(actual, expected)),
+            'compile_warning_count': compile_result.stderr.lower().count('warning:'),
+        }
+    require(results['parent']['mismatches'] > 0 and results['fix']['mismatches'] == 0, f'{uid}: public observations do not qualify both historical revisions')
+    return results
+
+
+def audit_case(case, cache_roots, fixture_roots, simulator):
     uid, group = case['uid'], case['group']
     root = cache_roots[group]
     if case['repo'] == 'IObundle/py2hwsw':
@@ -319,6 +357,8 @@ def audit_case(case, cache_roots, fixture_roots):
     }
     if group in fixture_roots:
         details['public_fixture'] = verify_public(fixture_roots[group], case, records, licenses, review)
+    if simulator:
+        details['public_replay'] = replay_public(repo, fixture_roots[group], case, records, simulator)
     if group == 'a':
         records['license'] = licenses['fix']
     return records, details
@@ -341,12 +381,20 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--cache-root', action='append', required=True, metavar='GROUP=PATH')
     parser.add_argument('--fixture-root', action='append', default=[], metavar='GROUP=PATH')
+    parser.add_argument('--iverilog-dir', type=Path, help='directory with Icarus Verilog iverilog and vvp binaries')
     parser.add_argument('--out', type=Path, default=Path.cwd(), help='directory for the three JSON outputs')
     args = parser.parse_args()
     try:
         cache_roots = parse_roots(args.cache_root, {'a', 'a-iobundle', 'b'})
         fixture_roots = parse_roots(args.fixture_root, {'a', 'b'})
         require({'a', 'b'} <= cache_roots.keys(), 'Supply cache roots for both cohorts a and b')
+        simulator = args.iverilog_dir.resolve(strict=True) if args.iverilog_dir else None
+        if simulator:
+            require({'a', 'b'} <= fixture_roots.keys(), 'Supply fixture roots for both cohorts to replay the public benches')
+            version = subprocess.run(
+                [str(simulator / 'iverilog'), '-V'], stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                text=True, timeout=30, check=True,
+            ).stdout.splitlines()[0].strip()
         for group, root in fixture_roots.items():
             require(sha256(read_fixture(root, Path('selection.json'))) == SELECTION_SHA256[group], f'{group}: selection receipt hash differs')
         ledgers = {'a': {}, 'b': {}}
@@ -355,7 +403,7 @@ def main():
         shared = set()
         for case in CASES:
             uid, group = case['uid'], case['group']
-            records, details = audit_case(case, cache_roots, fixture_roots)
+            records, details = audit_case(case, cache_roots, fixture_roots, simulator)
             ledgers[group][uid] = records
             notes[uid] = details
             for side in ['parent', 'fix']:
@@ -368,16 +416,24 @@ def main():
         args.out.mkdir(parents=True, exist_ok=True)
         for group, ledger in ledgers.items():
             write_json(args.out / f'{group}-blobs.json', ledger)
-        write_json(args.out / 'audit-notes.json', {
+        audit = {
             'audit_scope': 'Pinned public Git objects and optional staged public fixtures. Fixed hashes come from Git objects. Private DUT, hidden benches, solver code and results are outside this audit.',
             'selection_sha256': SELECTION_SHA256,
             'cases': notes,
             'distinct_public_repositories': len(CASES),
             'cross_case_identical_rtl_sha256': sorted(shared),
             'related_cases': 'QuasiSoC and FreqDivider both use dividers, but their bugs concern counter reachability and enable phase respectively. QuasiSoC and Hbirdv2 both contain interrupt logic, but the selected timer fixture observes only bus timekeeping. No duplicate selected source blob or evident copied affected implementation was found among the ten.',
-            'fixture_validation': 'Testbench review and byte checks are static. No third-party scripts or copied private fixed fixtures were run or inspected.',
-        })
-    except (OSError, ValueError, subprocess.CalledProcessError) as error:
+            'fixture_validation': 'No third-party project scripts or copied private fixed fixtures were run or inspected.',
+        }
+        if simulator:
+            audit['public_replay'] = {
+                'simulator': version,
+                'compile': ['iverilog', '-g2012', '-s', 'tb', '-I', '.', '-o', 'bench.vvp', 'bench.sv', '<case.json files>'],
+                'run': ['vvp', '-n', 'bench.vvp'],
+                'inputs': 'Original public bench and expected values, plus parent and fixed RTL and headers extracted directly from verified Git objects into separate temporary directories.',
+            }
+        write_json(args.out / 'audit-notes.json', audit)
+    except (OSError, ValueError, subprocess.SubprocessError) as error:
         parser.exit(1, f'{error}\n')
 
 

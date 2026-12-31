@@ -1,0 +1,12 @@
+{
+  "study": "V1.12 separate exploratory replication on further new natural history only",
+  "first_study": "763a26e1d3fb6e9409851d9ae2bd154584304c74",
+  "trigger": "The primary study failed. Neither new generator emitted a proposal on any completed external case. Preserve all results. No additional trials or rescoring on these inputs.",
+  "hypothesis": "Relax dependence on visible register fields by using structural bank transfers, register storage constraints and scheduling hypotheses. Keep public simulation as the arbiter.",
+  "recruitment": "Two independent curators, 0-M and N-Z, aim for at least four owners each. First-parent synchronous functional changes with standalone simulation. No substitution after nomination. No new recruitment after this batch.",
+  "independence": "No prior owners, normalized RTL matches or discovery cohort. Check against all prior data including first V1.12 cohorts. Only public failure information and RTL available at inference.",
+  "arms": {"A":"V1.11 final","B":"V1.12 frozen first study","C":"A plus structural hypotheses","D":"B plus structural hypotheses"},
+  "outcome": "D192 vs A192. Also report D192 vs B192. Same 24-prefix, 192-attempt, 8-anchor caps, proof rule, three benches and validation rules as protocol.json. No cross-arm fallback. Blocked cases stay zero. Run A independently to audit for lost baseline decisions.",
+  "gates": "Same >=2 winning owners, zero losses, minimum leave-one-out gain >0, exact paired sign p < 0.05 for stronger evidence. No pooling with prior data. Results cannot change primary verdict.",
+  "freeze": "Commit sources and candidate manifest before opening new project identities. Seal decisions before verifying selected patches. New code is experimental only."
+}
