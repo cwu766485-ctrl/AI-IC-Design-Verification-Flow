@@ -2,6 +2,9 @@
 from pathlib import Path
 import shlex
 import hashlib
+from contextvars import ContextVar
+
+ALLOW_FORWARD_REFERENCES = ContextVar("allow_forward_references", default=False)
 
 
 def compile_rtl(root, manifest):
@@ -13,6 +16,8 @@ def compile_rtl(root, manifest):
     d = driver.Driver()
     d.addStandardArgs()
     args = ["slang", "--top", manifest.top]
+    if ALLOW_FORWARD_REFERENCES.get():
+        args.append("--allow-use-before-declare")
     if manifest.timescale:
         args += ["--timescale", manifest.timescale]
     args += ["-D" + value for value in manifest.defines]

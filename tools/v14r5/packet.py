@@ -1,5 +1,6 @@
 """Fixed flat source manifests and isolated multi-file simulation, without agent access."""
 from collections import defaultdict
+from contextvars import ContextVar
 from hashlib import sha256
 from pathlib import Path
 import re
@@ -18,6 +19,7 @@ SCHEMA = record(dict(root_cause=TEXT, edits=dict(type='array', items=record(dict
     file=TEXT, line={'type': 'integer'}, before=TEXT, after=TEXT)))))
 NAME = re.compile(r'[A-Za-z_0-9][A-Za-z_0-9.-]{0,127}')
 BENCH = 'bench.sv'
+OBS_DESCRIPTOR = ContextVar('obs_descriptor', default=None)
 
 
 def sources(case):
@@ -76,20 +78,46 @@ def apply_answer(folder, answer):
 
 
 _WORKER = """
-import resource, subprocess, sys
+import resource, subprocess, sys, re
 resource.setrlimit(resource.RLIMIT_FSIZE, (8388608, 8388608))
 resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
 resource.setrlimit(resource.RLIMIT_AS, (2147483648, 2147483648))
-subprocess.run(['iverilog','-g2012','-I/input','-s','tb','-o','sim',*sys.argv[1:]],
+separate = sys.argv[1] == 'descriptor'
+files = sys.argv[2:] if sys.argv[1] in ('descriptor','stdout') else sys.argv[1:]
+subprocess.run(['iverilog','-g2012','-I/input','-s','tb','-o','sim',*files],
                check=True,timeout=12,stdout=subprocess.DEVNULL)
 with open('raw','wb') as f:
-    subprocess.run(['vvp','-N','sim'],check=True,timeout=12,stdout=f)
+    if separate:
+        with open('messages','wb') as log:
+            subprocess.run(['vvp','-N','sim'],check=True,timeout=12,stdout=log,stderr=f)
+        with open('messages','rb') as log:
+            if re.search(b'(?i)(?:fatal|error|assertion|failed|OBS )',log.read()):
+                raise ValueError('unexpected simulation diagnostics')
+    else:
+        subprocess.run(['vvp','-N','sim'],check=True,timeout=12,stdout=f)
 with open('raw','rb') as f:
     sys.stdout.buffer.write(f.read())
 """
 
 
 def measure(folder):
+    adapter = OBS_DESCRIPTOR.get()
+    if adapter is None:
+        return _measure(folder)
+    # For explicit evaluation contexts only. Route bench observations to their
+    # own stream without mutating any source, stimulus, timing or expectation.
+    from tempfile import TemporaryDirectory
+    original = packet(folder)
+    with TemporaryDirectory() as tmp:
+        target = Path(tmp)/'fixture'
+        shutil.copytree(folder,target)
+        (target/BENCH).write_text(adapter((target/BENCH).read_text()))
+        output = _measure(target,separate=True)
+    require(packet(folder) == original, 'input drift')
+    return output
+
+
+def _measure(folder, separate=False):
     seal = packet(folder)
     case = read(folder/'case.json')
     exe, vvp = shutil.which('iverilog'), shutil.which('vvp')
@@ -104,7 +132,7 @@ def measure(folder):
     files = ['/input/'+n for n in [*case['files'], BENCH]]
     command = sandbox(mounts) + ['--symlink', 'usr/bin', '/bin', '--chdir', '/tmp',
         '--setenv', 'PATH', str(base/'bin')+':/usr/bin', '--', sys.executable, '-I', '-B',
-        '-c', _WORKER, *files]
+        '-c', _WORKER, 'descriptor' if separate else 'stdout', *files]
     result = subprocess.run(command, check=True, stdin=subprocess.DEVNULL, capture_output=True,
                             timeout=30, env={'PATH': '/usr/bin', 'LANG': 'C.UTF-8'})
     require(packet(folder) == seal, 'input drift')
