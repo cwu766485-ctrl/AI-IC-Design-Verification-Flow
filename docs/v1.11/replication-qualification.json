@@ -1,0 +1,669 @@
+{
+  "cases": {
+    "6fec4d3920c05a16": {
+      "private_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 258,
+        "tree": "6ff8375281399d8916b06b752054df53342ad317a8d5547610f5ae7a3032c2de",
+        "width": 18
+      },
+      "private_isolated_1": {
+        "by_output": [
+          0,
+          0,
+          0,
+          220,
+          0
+        ],
+        "errors": 220,
+        "points": 258,
+        "tree": "06366b9524e5b7898c3a37b44dcfab8fc27f5591c47adccdcef8fcd2446450a7",
+        "width": 18
+      },
+      "private_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          219
+        ],
+        "errors": 219,
+        "points": 258,
+        "tree": "78181c953ddedc9c8cb546797259c865878f7e53c2c38f4888a1cf5a61f3b0c9",
+        "width": 18
+      },
+      "private_original": {
+        "by_output": [
+          0,
+          0,
+          0,
+          220,
+          219
+        ],
+        "errors": 222,
+        "points": 258,
+        "tree": "39b9b0b7ff8445363aa397bd97870fdc4680a3c1e4d1498aa1e2490c9c70b2fe",
+        "width": 18
+      },
+      "public_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 168,
+        "tree": "6ff8375281399d8916b06b752054df53342ad317a8d5547610f5ae7a3032c2de",
+        "width": 18
+      },
+      "public_isolated_1": {
+        "by_output": [
+          0,
+          0,
+          0,
+          144,
+          0
+        ],
+        "errors": 144,
+        "points": 168,
+        "tree": "06366b9524e5b7898c3a37b44dcfab8fc27f5591c47adccdcef8fcd2446450a7",
+        "width": 18
+      },
+      "public_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          144
+        ],
+        "errors": 144,
+        "points": 168,
+        "tree": "78181c953ddedc9c8cb546797259c865878f7e53c2c38f4888a1cf5a61f3b0c9",
+        "width": 18
+      },
+      "public_original": {
+        "by_output": [
+          0,
+          0,
+          0,
+          144,
+          144
+        ],
+        "errors": 144,
+        "points": 168,
+        "tree": "39b9b0b7ff8445363aa397bd97870fdc4680a3c1e4d1498aa1e2490c9c70b2fe",
+        "width": 18
+      },
+      "stress_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 348,
+        "tree": "6ff8375281399d8916b06b752054df53342ad317a8d5547610f5ae7a3032c2de",
+        "width": 18
+      },
+      "stress_isolated_1": {
+        "by_output": [
+          0,
+          0,
+          0,
+          300,
+          0
+        ],
+        "errors": 300,
+        "points": 348,
+        "tree": "06366b9524e5b7898c3a37b44dcfab8fc27f5591c47adccdcef8fcd2446450a7",
+        "width": 18
+      },
+      "stress_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          300
+        ],
+        "errors": 300,
+        "points": 348,
+        "tree": "78181c953ddedc9c8cb546797259c865878f7e53c2c38f4888a1cf5a61f3b0c9",
+        "width": 18
+      },
+      "stress_original": {
+        "by_output": [
+          0,
+          0,
+          0,
+          300,
+          300
+        ],
+        "errors": 300,
+        "points": 348,
+        "tree": "39b9b0b7ff8445363aa397bd97870fdc4680a3c1e4d1498aa1e2490c9c70b2fe",
+        "width": 18
+      }
+    },
+    "8e19ecdedbdb2ff4": {
+      "private_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 258,
+        "tree": "0d668b679731c6cbb0f60e34585b3d15925bd098cbb073ad76929356db7ce140",
+        "width": 16
+      },
+      "private_isolated_1": {
+        "by_output": [
+          0,
+          0,
+          222,
+          0
+        ],
+        "errors": 222,
+        "points": 258,
+        "tree": "421936a99143c13daf9b4927706ffcb6a2349a27de3ccf9b63dadc4b9e6ceb5c",
+        "width": 16
+      },
+      "private_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          0,
+          222
+        ],
+        "errors": 222,
+        "points": 258,
+        "tree": "e2521769a8818a1d1f300019c61b3d16e96fe225840554ead11251341c318c03",
+        "width": 16
+      },
+      "private_original": {
+        "by_output": [
+          0,
+          0,
+          222,
+          222
+        ],
+        "errors": 222,
+        "points": 258,
+        "tree": "3ada3bb7ae62e20b899899bff612111d53a2d4c57e96883e1c58b5bbf422c27e",
+        "width": 16
+      },
+      "public_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 168,
+        "tree": "0d668b679731c6cbb0f60e34585b3d15925bd098cbb073ad76929356db7ce140",
+        "width": 16
+      },
+      "public_isolated_1": {
+        "by_output": [
+          0,
+          0,
+          144,
+          0
+        ],
+        "errors": 144,
+        "points": 168,
+        "tree": "421936a99143c13daf9b4927706ffcb6a2349a27de3ccf9b63dadc4b9e6ceb5c",
+        "width": 16
+      },
+      "public_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          0,
+          144
+        ],
+        "errors": 144,
+        "points": 168,
+        "tree": "e2521769a8818a1d1f300019c61b3d16e96fe225840554ead11251341c318c03",
+        "width": 16
+      },
+      "public_original": {
+        "by_output": [
+          0,
+          0,
+          144,
+          144
+        ],
+        "errors": 144,
+        "points": 168,
+        "tree": "3ada3bb7ae62e20b899899bff612111d53a2d4c57e96883e1c58b5bbf422c27e",
+        "width": 16
+      },
+      "stress_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 348,
+        "tree": "0d668b679731c6cbb0f60e34585b3d15925bd098cbb073ad76929356db7ce140",
+        "width": 16
+      },
+      "stress_isolated_1": {
+        "by_output": [
+          0,
+          0,
+          300,
+          0
+        ],
+        "errors": 300,
+        "points": 348,
+        "tree": "421936a99143c13daf9b4927706ffcb6a2349a27de3ccf9b63dadc4b9e6ceb5c",
+        "width": 16
+      },
+      "stress_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          0,
+          298
+        ],
+        "errors": 298,
+        "points": 348,
+        "tree": "e2521769a8818a1d1f300019c61b3d16e96fe225840554ead11251341c318c03",
+        "width": 16
+      },
+      "stress_original": {
+        "by_output": [
+          0,
+          0,
+          300,
+          298
+        ],
+        "errors": 300,
+        "points": 348,
+        "tree": "3ada3bb7ae62e20b899899bff612111d53a2d4c57e96883e1c58b5bbf422c27e",
+        "width": 16
+      }
+    },
+    "be5493a4dbf56d0d": {
+      "private_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 258,
+        "tree": "ef238908056ad8b915ba4ee0a42562025b07a26579c0ee1fd743680cc886b58c",
+        "width": 17
+      },
+      "private_isolated_1": {
+        "by_output": [
+          114,
+          66,
+          152,
+          152
+        ],
+        "errors": 181,
+        "points": 258,
+        "tree": "156c1c06c7b47ab1dfe376978550849902f7d94fd695944738a548bc698f4ca2",
+        "width": 17
+      },
+      "private_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          55,
+          55
+        ],
+        "errors": 55,
+        "points": 258,
+        "tree": "7c77917ec781f8c0475f7de9758b3cb98baa900fcf15575674ba2b7cfa40de0a",
+        "width": 17
+      },
+      "private_original": {
+        "by_output": [
+          114,
+          66,
+          165,
+          165
+        ],
+        "errors": 193,
+        "points": 258,
+        "tree": "654a117215708b5f4336a86d753a5331f4f26c285c396718a3c3a616f3fe1430",
+        "width": 17
+      },
+      "public_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 168,
+        "tree": "ef238908056ad8b915ba4ee0a42562025b07a26579c0ee1fd743680cc886b58c",
+        "width": 17
+      },
+      "public_isolated_1": {
+        "by_output": [
+          81,
+          47,
+          102,
+          102
+        ],
+        "errors": 121,
+        "points": 168,
+        "tree": "156c1c06c7b47ab1dfe376978550849902f7d94fd695944738a548bc698f4ca2",
+        "width": 17
+      },
+      "public_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          37,
+          37
+        ],
+        "errors": 37,
+        "points": 168,
+        "tree": "7c77917ec781f8c0475f7de9758b3cb98baa900fcf15575674ba2b7cfa40de0a",
+        "width": 17
+      },
+      "public_original": {
+        "by_output": [
+          81,
+          47,
+          107,
+          107
+        ],
+        "errors": 125,
+        "points": 168,
+        "tree": "654a117215708b5f4336a86d753a5331f4f26c285c396718a3c3a616f3fe1430",
+        "width": 17
+      },
+      "stress_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 348,
+        "tree": "ef238908056ad8b915ba4ee0a42562025b07a26579c0ee1fd743680cc886b58c",
+        "width": 17
+      },
+      "stress_isolated_1": {
+        "by_output": [
+          149,
+          87,
+          174,
+          176
+        ],
+        "errors": 218,
+        "points": 348,
+        "tree": "156c1c06c7b47ab1dfe376978550849902f7d94fd695944738a548bc698f4ca2",
+        "width": 17
+      },
+      "stress_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          54,
+          54
+        ],
+        "errors": 54,
+        "points": 348,
+        "tree": "7c77917ec781f8c0475f7de9758b3cb98baa900fcf15575674ba2b7cfa40de0a",
+        "width": 17
+      },
+      "stress_original": {
+        "by_output": [
+          149,
+          87,
+          192,
+          194
+        ],
+        "errors": 232,
+        "points": 348,
+        "tree": "654a117215708b5f4336a86d753a5331f4f26c285c396718a3c3a616f3fe1430",
+        "width": 17
+      }
+    },
+    "e9c69ccc28234691": {
+      "private_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 306,
+        "tree": "a31ae16c9304b949173e5fb88a15f421a5cab59c6063e413e705d335ab24c761",
+        "width": 19
+      },
+      "private_isolated_1": {
+        "by_output": [
+          31,
+          1,
+          2,
+          22,
+          73,
+          73
+        ],
+        "errors": 104,
+        "points": 306,
+        "tree": "b9fee62b312c31ccda92eee708c1254f2c9675a916ca4eff5b1163003fcbd5ed",
+        "width": 19
+      },
+      "private_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          185,
+          0
+        ],
+        "errors": 185,
+        "points": 306,
+        "tree": "7e1adaeebe127ae56beeebf621e97c05eb29182870f02137e93b13d0650245d1",
+        "width": 19
+      },
+      "private_isolated_3": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          231
+        ],
+        "errors": 231,
+        "points": 306,
+        "tree": "05ab276e354feece7d3491c3c2893ed2e725141e25bb918399d0a12221ed4e71",
+        "width": 19
+      },
+      "private_original": {
+        "by_output": [
+          31,
+          1,
+          2,
+          22,
+          185,
+          231
+        ],
+        "errors": 258,
+        "points": 306,
+        "tree": "f98084c5b37a39a56a49b62f7a7b5e0df82bef73487e27959bf39a71eea7e532",
+        "width": 19
+      },
+      "public_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 200,
+        "tree": "a31ae16c9304b949173e5fb88a15f421a5cab59c6063e413e705d335ab24c761",
+        "width": 19
+      },
+      "public_isolated_1": {
+        "by_output": [
+          27,
+          1,
+          3,
+          13,
+          52,
+          54
+        ],
+        "errors": 78,
+        "points": 200,
+        "tree": "b9fee62b312c31ccda92eee708c1254f2c9675a916ca4eff5b1163003fcbd5ed",
+        "width": 19
+      },
+      "public_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          128,
+          0
+        ],
+        "errors": 128,
+        "points": 200,
+        "tree": "7e1adaeebe127ae56beeebf621e97c05eb29182870f02137e93b13d0650245d1",
+        "width": 19
+      },
+      "public_isolated_3": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          152
+        ],
+        "errors": 152,
+        "points": 200,
+        "tree": "05ab276e354feece7d3491c3c2893ed2e725141e25bb918399d0a12221ed4e71",
+        "width": 19
+      },
+      "public_original": {
+        "by_output": [
+          27,
+          1,
+          3,
+          13,
+          128,
+          152
+        ],
+        "errors": 168,
+        "points": 200,
+        "tree": "f98084c5b37a39a56a49b62f7a7b5e0df82bef73487e27959bf39a71eea7e532",
+        "width": 19
+      },
+      "stress_fixed": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "errors": 0,
+        "points": 412,
+        "tree": "a31ae16c9304b949173e5fb88a15f421a5cab59c6063e413e705d335ab24c761",
+        "width": 19
+      },
+      "stress_isolated_1": {
+        "by_output": [
+          44,
+          5,
+          6,
+          36,
+          151,
+          151
+        ],
+        "errors": 195,
+        "points": 412,
+        "tree": "b9fee62b312c31ccda92eee708c1254f2c9675a916ca4eff5b1163003fcbd5ed",
+        "width": 19
+      },
+      "stress_isolated_2": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          264,
+          0
+        ],
+        "errors": 264,
+        "points": 412,
+        "tree": "7e1adaeebe127ae56beeebf621e97c05eb29182870f02137e93b13d0650245d1",
+        "width": 19
+      },
+      "stress_isolated_3": {
+        "by_output": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          302
+        ],
+        "errors": 302,
+        "points": 412,
+        "tree": "05ab276e354feece7d3491c3c2893ed2e725141e25bb918399d0a12221ed4e71",
+        "width": 19
+      },
+      "stress_original": {
+        "by_output": [
+          44,
+          5,
+          6,
+          36,
+          264,
+          304
+        ],
+        "errors": 348,
+        "points": 412,
+        "tree": "f98084c5b37a39a56a49b62f7a7b5e0df82bef73487e27959bf39a71eea7e532",
+        "width": 19
+      }
+    }
+  },
+  "freeze": "e141a24793e07b235ad715eca34b073e65e1c5cabf68479524fc294ae519b136",
+  "isolation": "repository packet.measure, bwrap network and process namespaces",
+  "iverilog": "Icarus Verilog version 12.0 (stable) ()"
+}
