@@ -1,0 +1,7 @@
+{
+  "scope": "Independent synthetic mechanism replication only. No pooling with primary cohorts or development tests.",
+  "changes": ["Check symbol type before equality", "Require observed qualifier and underlying register, never treat hidden output as a register label", "Compare ordered nonblocking writes in addition to settled state", "Allow full process proof when local inequality is unreachable"],
+  "design": "Independent author, four fresh single-clock synthetic tasks targeting handshake, multi-field capture, pipeline and one harder case. Test author has no access to solver or other fixtures. All failures retained.",
+  "comparison": "A/B/C/D, 24 prefix and 192 maximum attempted edits, exactly the same four-arm rules and extra suites. Re-freeze before seeing designs. No re-scoring the original samples.",
+  "claims": "Diagnostic only. Does not qualify as an additional independent open-source project."
+}

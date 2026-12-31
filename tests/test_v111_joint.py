@@ -228,3 +228,34 @@ def test_reject_single_field_and_already_passing_design(tmp_path):
     trace = record(public)
     assert proposals(public, case, trace) == []
     assert proposals(public, dict(case, expected=measure(public)[0]), trace) == []
+
+
+def test_conditional_output_is_not_a_direct_alias(tmp_path):
+    rtl = PIPELINE.replace('output reg [3:0] lo, hi', 'output [3:0] lo, hi').replace(
+        'reg [3:0] r0, r1;', '''reg [3:0] r0, r1, x, z;
+assign lo = go ? x : 0;
+assign hi = z ^ p;''').replace('lo <=', 'x <=').replace('hi <=', 'z <=')
+    folder, case = fixture(tmp_path/'public', 'pipeline', rtl=rtl)
+    assert proposals(folder, case, record(folder)) == []
+
+
+def test_visible_samples_only_for_gated_fields(tmp_path):
+    from tools.v111.transaction import Transaction
+    from tools.v14r5.brief import bind
+    from tools.v19.source import Source
+    rtl = PIPELINE.replace('output reg [3:0] lo, hi', 'output [3:0] lo, hi, output active').replace(
+        'reg [3:0] r0, r1;', '''reg [3:0] r0, r1, x, z;
+assign active = ack;
+assign lo = active ? x : 0;
+assign hi = active ? z : 0;''').replace('lo <=', 'x <=').replace('hi <=', 'z <=')
+    folder, case = fixture(tmp_path/'public', 'pipeline', rtl=rtl)
+    driver, compilation, dut = bind(folder.resolve(), case)
+    source = Source(folder, case, driver)
+    case.update(outputs=['lo','hi','active'], expected=[0, 0x176]*4)
+    trace = dict(probes=[dict(lo=0,hi=0,x=4,z=8,active=0),
+                         dict(lo=4,hi=8,x=4,z=8,active=1)]*4,
+                 values=[0,0x184]*4,width=9)
+    tx = Transaction(source, dut, case, trace)
+    assert {k.name:v[2] for k,v in tx.fields.items()} == {'x':[None,6]*4,'z':[None,7]*4}
+    case['expected'][1] = 0x76
+    assert not Transaction(source, dut, case, trace).fields

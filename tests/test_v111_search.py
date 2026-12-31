@@ -15,10 +15,11 @@ def test_full_tie_and_fallback(tmp_path):
     rtl = """module unit(input clk,e,output reg y);
 always @(posedge clk) begin
   if (e) y <= 1'b1;
-  if (!e) y <= y;
+  ;
+  ;
 end
 endmodule"""
-    _, folder, rows = _prove(tmp_path, rtl, {3: "if (e) y <= 1'b0;"}, {4: "if (e) y <= 1'b0;"})
+    _, folder, rows = _prove(tmp_path, rtl, {4: "if (e) y <= 1'b0;"}, {5: "if (e) y <= 1'b0;"})
     results = {sha256(encoded(r['edits'])).hexdigest():r for r in rows}
     strict = dict(attempts=list(results), **choose(list(results), results))
     final = search.admit(folder, strict, results)
@@ -56,3 +57,30 @@ def test_baseline_stays_intact_and_budget_is_shared(tmp_path):
         assert sides[raw]['attempts'] == sides[other]['attempts']
         assert len(sides[raw]['attempts']) <= 24
     assert report['simulations'] == 1 + sum(r['simulations'] for r in report['results'].values())
+
+
+def test_local_difference_outside_branch_can_be_proved_unobservable(tmp_path):
+    rtl = """module unit(input clk,e, output reg y);
+always @(posedge clk) begin
+  if (e) y <= 1'b1;
+end
+endmodule"""
+    _, folder, rows = _prove(tmp_path, rtl, {3: 'if (e) y <= e ^ e;'}, {3: 'if (e) y <= !e;'})
+    results = dict(zip('ab', rows))
+    final = search.admit(folder, dict(attempts=list(results), **choose(list(results), results)), results)
+    assert final['status'] == 'EQUIVALENT'
+    assert final['proof']['proofs'][0]['ordered_writes_equal']
+
+
+def test_no_admission_after_transient_nba_pulse(tmp_path):
+    rtl = """module unit(input clk,e, output reg y);
+always @(posedge clk) begin
+  if (e) y <= 1'b1;
+  ;
+end
+endmodule"""
+    _, folder, rows = _prove(tmp_path, rtl, {3: "if (e) y <= 1'b0;"}, {4: "if (e) y <= 1'b0;"})
+    results = dict(zip('ab', rows))
+    final = search.admit(folder, dict(attempts=list(results), **choose(list(results), results)), results)
+    assert final['status'] == 'AMBIGUOUS' and final['selected'] is None
+    assert final['proof']['transition_reason'] == 'NBA_SCHEDULE_MISMATCH'

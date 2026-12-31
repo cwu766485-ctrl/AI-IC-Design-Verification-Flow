@@ -23,8 +23,8 @@ def manifest():
     return {k:digest(ROOT/k) for k in sorted(files)}
 
 
-def install(target, doc=DOC):
-    for rel, expected in read(doc/'solver.json').items():
+def install(target, doc=DOC, *, source="solver.json"):
+    for rel, expected in read(doc/source).items():
         path = ROOT/rel
         require(path.resolve().is_relative_to(ROOT) and '..' not in Path(rel).parts
                 and not Path(rel).is_absolute() and not path.is_symlink(), 'source boundary')
@@ -35,4 +35,5 @@ def install(target, doc=DOC):
 
 
 if __name__ == '__main__':
-    save(DOC/'solver.json', manifest())
+    target = 'solver-r2.json' if '--replication' in sys.argv else 'solver.json'
+    save(DOC/target, manifest())

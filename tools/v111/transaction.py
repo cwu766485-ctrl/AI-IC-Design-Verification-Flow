@@ -252,13 +252,50 @@ class Transaction:
                     if len(rows) != 1 or rows[0].sequential or rows[0].path:
                         break
                     source = _net(rows[0].expr)
-                    if source == signal or not isinstance(source, VALUED) or source in self.fields:
+                    if not isinstance(source, VALUED) or source == signal or source in self.fields:
                         break
                     if source.type.bitWidth != signal.type.bitWidth or source in self.inputs:
                         break
                     signal = source
                 if signal and signal in self.writes and self.writes[signal][0].sequential:
                     self.fields[signal] = output[p.name]
+
+            # Reconstruct a partially observed register only through an explicit
+            # output qualifier. Never fabricate a label for a masked sample.
+            for p in dut.body.portList:
+                if p.direction.name == 'Out' and p.name in output:
+                    self._qualified(p.internalSymbol, output[p.name], output)
+
+    def _qualified(self, port, field, outputs):
+        writes = self.writes.get(port, ())
+        if len(writes) != 1 or writes[0].sequential or writes[0].path:
+            return
+        expr = unwrap(writes[0].expr)
+        if not isinstance(expr, ast.ConditionalExpression) or len(expr.conditions) != 1:
+            return
+        gate = _net(expr.conditions[0].expr)
+        if not isinstance(gate, VALUED) or gate.name not in outputs:
+            return
+        width, actual_gate, expected_gate = outputs[gate.name]
+        if width != 1 or actual_gate != expected_gate or set(actual_gate) != {0, 1}:
+            return
+        for branch, literal, active in ((expr.left, expr.right, 1), (expr.right, expr.left, 0)):
+            source = _net(branch)
+            constant = _const(literal)
+            if (not isinstance(source, VALUED) or source not in self.writes or
+                    source in self.fields or not self.writes[source][0].sequential or
+                    source.type.bitWidth != field[0] or constant is None):
+                continue
+            raw = [row.get(source.name) for row in self.trace['probes']]
+            if len(raw) != len(actual_gate) or None in raw:
+                continue
+            inactive = constant & mask(source)
+            if [x if g == active else inactive for x,g in zip(raw,actual_gate)] != field[1]:
+                continue
+            if any(x != inactive for x,g in zip(field[2],actual_gate) if g != active):
+                continue
+            visible = [x if g == active else None for x,g in zip(field[2],actual_gate)]
+            self.fields[source] = field[0], raw, visible
 
     def read(self, row, symbol, *, expected=False):
         if row < 0:
@@ -333,8 +370,8 @@ class Transaction:
     def _fit_target(self, target, phase, stop, gates, swaps, bank):
         _, actual, expected = self.fields[target]
         baseline = [self.eval(target, i, phase) for i in range(1, stop)]
-        if baseline != actual[1:stop] or sum(x != y for x, y in zip(actual[1:stop], expected[1:stop])) < 2:
+        if baseline != actual[1:stop] or sum(y is not None and x != y for x, y in zip(actual[1:stop], expected[1:stop])) < 2:
             return False
         revised = [self.eval(target, i, phase, expected=True, gates=gates, swaps=swaps, bank=bank)
                    for i in range(1, stop)]
-        return revised == expected[1:stop]
+        return all(y is None or x == y for x, y in zip(revised, expected[1:stop], strict=True))

@@ -28,7 +28,7 @@ def admit(folder, strict, results):
     keys = minimum(tried, results)
     candidates = [results[h] for h in keys]
     evidence = certify(folder, candidates)
-    if evidence['status'] == 'UNKNOWN':
+    if evidence['status'] != 'PROVED':
         full = certify_transition(folder, candidates)
         if full['status'] == 'UNKNOWN':
             evidence['transition_reason'] = full['reason']

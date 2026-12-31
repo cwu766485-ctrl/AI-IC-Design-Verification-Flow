@@ -108,7 +108,7 @@ def _shadow(tx, sites, pins, transition):
 
         def witness(overrides):
             return sum(tx.eval(target, i, phase, expected=True, held=overrides) != tx.fields[target][2][i]
-                       for target in targets for i in range(1, stop))
+                       for target in targets for i in range(1, stop) if tx.fields[target][2][i] is not None)
 
         if witness(changes) == 0 and all(
             witness({site: {s: vals for s, vals in entries.items() if s != pin}

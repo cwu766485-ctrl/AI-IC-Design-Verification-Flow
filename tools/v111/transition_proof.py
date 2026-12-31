@@ -45,8 +45,9 @@ class _Process:
         # Every RHS reads the pre-edge locals. Only the pending NBA values
         # change while walking the process in its lexical execution order.
         pending = dict(zip(self.symbols[self.state_start:], values[self.state_start:], strict=True))
-        _execute(self.body, context, pending)
-        return tuple(_bits(value) for value in pending.values())
+        schedule = []
+        _execute(self.body, context, pending, schedule)
+        return tuple(_bits(value) for value in pending.values()), schedule
 
 
 def _bits(constant):
@@ -56,24 +57,26 @@ def _bits(constant):
     return value.toString(LiteralBase.Binary, False)
 
 
-def _execute(instruction, context, pending):
+def _execute(instruction, context, pending, schedule):
     op, *args = instruction
     if op == 'seq':
         for child in args:
-            _execute(child, context, pending)
+            _execute(child, context, pending, schedule)
     elif op == 'if':
         expr, yes, no = args
         value = expr.eval(context).value
         if not isinstance(value, SVInt):
             raise _Unsupported('EVALUATION_FAILED')
         chosen = yes if bool(value.reductionOr()) else no
-        _execute(chosen, context, pending)
+        _execute(chosen, context, pending, schedule)
     else:
         symbol, expr, spec = args
         value = expr.eval(context)
         if not isinstance(value.value, SVInt):
             raise _Unsupported('EVALUATION_FAILED')
         pending[symbol] = value.convertToInt(*spec)
+        # An intermediate write may trigger an external edge-sensitive observer.
+        schedule.append((symbol.name, _bits(pending[symbol])))
 
 
 def _instructions(stmt, scope, state):
@@ -201,8 +204,8 @@ def _process(folder, case):
 
 
 def certify_transition(folder: Path, candidates: list[dict]) -> dict:
-    """Prove equal complete next state over all four-state valuations of a fixed frame."""
-    evidence = dict(version=1, candidates=len(candidates))
+    """Prove identical settled state and ordered NBA writes across the whole input domain."""
+    evidence = dict(version=2, candidates=len(candidates))
     if not 2 <= len(candidates) <= 24:
         return dict(status='UNKNOWN', reason='INVALID_CANDIDATES', **evidence)
     try:
@@ -234,16 +237,23 @@ def certify_transition(folder: Path, candidates: list[dict]) -> dict:
                     raise _Unsupported('FRAME_MISMATCH')
                 processes.append(candidate)
 
-            equivalent = True
+            equivalent = schedule_equal = True
             valuations = product(*map(_cases, original.specs))
             for steps, values in enumerate(valuations, 1):
-                expected = processes[0].next_state(values)
-                if any(proc.next_state(values) != expected for proc in processes[1:]):
-                    equivalent = False
+                expected, events = processes[0].next_state(values)
+                for proc in processes[1:]:
+                    result, writes = proc.next_state(values)
+                    equivalent &= result == expected
+                    schedule_equal &= events == writes
+                if not equivalent:
                     break
         if packet(folder) != seal:
             raise _Unsupported('PACKET_DRIFT')
-        proof = dict(method='COMPLETE_FOUR_STATE_NEXT_STATE', evaluations=steps, equivalent=equivalent)
+        proof = dict(method='COMPLETE_FOUR_STATE_NEXT_STATE', evaluations=steps,
+                     equivalent=equivalent, ordered_writes_equal=schedule_equal)
+        if equivalent and not schedule_equal:
+            return dict(status='UNKNOWN', reason='NBA_SCHEDULE_MISMATCH',
+                        sites=1, proofs=[proof], **evidence)
         return dict(status='PROVED' if equivalent else 'DISTINCT', reason='COMPARED_NEXT_STATE',
                     sites=1, proofs=[proof], **evidence)
     except _Unsupported as exc:

@@ -23,8 +23,13 @@ CAPS = (24, 192)
 FIXTURES = ('private','stress')
 
 
+def source(key):
+    return 'solver-r2.json' if key == 'replication' else 'solver.json'
+
+
 def pins(key):
-    return dict(solver=digest(DOC/'solver.json'), protocol=digest(DOC/'protocol.json'),
+    protocol = 'replication-protocol.json' if key == 'replication' else 'protocol.json'
+    return dict(solver=digest(DOC/source(key)), protocol=digest(DOC/protocol),
                 launcher=sha256(WORKER.encode()).hexdigest(),
                 preflight=digest(DOC/(key+'-preflight.json')))
 
@@ -33,7 +38,7 @@ def select(root, out, key, ticket, jobs):
     out.mkdir(mode=0o700)
     with TemporaryDirectory() as tmp:
         code = Path(tmp)
-        install(code)
+        install(code, source=source(key))
         def process(uid):
             mode = ticket['checks'][uid]['profile']
             if mode == 'blocked':
@@ -125,7 +130,7 @@ def verify(root, out, key, ticket, jobs):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=['preflight','select','verify'])
-    parser.add_argument('key', choices=['a','b','control'])
+    parser.add_argument('key', choices=['a','b','control','replication'])
     parser.add_argument('root', type=Path)
     parser.add_argument('out', type=Path)
     parser.add_argument('--jobs', type=int, default=3)
@@ -136,7 +141,7 @@ def main():
         return preflight(root, receipt)
     ticket = read(receipt)
     require(ticket['files'] == hashes(root), 'packet changes')
-    if key != 'control':
+    if key in ('a','b'):
         audit = read(DOC/'audit.json')
         require(ticket['files'] == audit['files'][key] and audit['ownership']['status'] == 'PASS'
                 and all(c['status'] == 'PASS' for c in audit['checks'].values()), 'lineage check')
