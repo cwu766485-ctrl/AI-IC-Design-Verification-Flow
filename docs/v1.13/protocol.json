@@ -1,0 +1,14 @@
+{
+  "version":"1.13",
+  "parent":"6f5299334164d1ad60633cd74fb078e746ef3833",
+  "scope":"Offline public RTL only. Historical data through V1.12 is development. No live model, sealed tasks, private DUT, default changes or releases.",
+  "sampling":"One batch. Two independent curators nominate first-parent functional historical defects from distinct new public owners 0-M and N-Z, aim 4 to 6 per stratum. Independently authored synthetic designs with named and anonymous variants form secondary stress tests, aim 8 or more pairs. No replacements. Qualification failures remain zero. Freeze source before opening identities. No tuning on the new results.",
+  "lineage":"Check all 225 previous study inputs, repository owners, normalized RTL, pairwise comparisons and paired identity. Unresolved reviews block generalization claims. No access to tests, references, other cohorts, names of projects or Git metadata from inference.",
+  "methods":{"A":"V1.12 delivered research solver with structural channel enabled","B":"A plus constrained transition and expression induction","C":"A plus transaction and datapath alternatives","D":"A plus both"},
+  "constraints":"New inference uses only the DUT and its public packet. Do not generate lookup tables, trace constants, sample indices, absolute line preferences, name keywords or project rules. For induction require original behavior replay, distinct witness segments and a bounded grammar based on existing signals. No ambiguous ties without complete conservative certification. Frozen before score, share identical trials only.",
+  "attempts":[24,192],
+  "limits":{"anchor_lines":8,"each_channel":160,"proxy_single":192,"proxy_pairs":64,"original_trace":1},
+  "success":"Every original must fail and upstream pass public and both additional checks. Select on public only. Freeze decisions before testing selected patches at unchanged widths on two additional suites. Errors and undecided are zero. Each synthetic pair is one unit and both variants must pass.",
+  "primary":"D192 vs A192 on distinct natural owners only, report every case including initial qualification failures. Positive transfer requires at least eight natural owners, >=2 wins, zero regressions, positive worst leave-one-owner-out gain, clean audit, no budget or measurement violation. Strong evidence additionally requires two-sided exact paired sign p < 0.05. No pooling with synthetic tests. A24/B/C are diagnostics, never substituted for D192.",
+  "overfit":"Report named/anonymous discordance, raw attempts and novel public/verified successes, failure attribution and project deletion sensitivity. Do not promote a failed or inconclusive method. No claim about all projects or superiority to Codex."
+}
