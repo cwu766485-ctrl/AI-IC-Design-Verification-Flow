@@ -1,0 +1,8 @@
+V1.9 A fixed selection of three independently maintained public hardware components.
+Functional history and first-parent diagnostics only. Select without solver or previous outcomes.
+All members retained if blocked. No replacement. No old evaluation owner or known shared implementation.
+Use three independent public/withheld/stress stimuli per case, with distinct parameters where supported.
+Test reset, reconfiguration and simultaneous events where defined. Preserve standalone original blobs.
+1964c2fb19294a6e analogdevicesinc/hdl db94628cc604c56bf456cf19e9847f67b7500bf2 15e9c65c834118a003ee5795572bb8a35dea55e8 library/common/util_pulse_gen.v
+aa3fdbcf95350e71 efabless/EF_TMR32 a12e9a0a666f2e136ab8cc4b96d03f5fa3bf45f4 9b9c9c3e6761670a6609e21bda16bbef90624958 hdl/rtl/EF_TMR32.v verify/uvm-python/aucohl_rtl.vh verify/uvm-python/aucohl_lib.v
+dffe274355a27564 Arlet/verilog-6502 ae653ab68868ba9454a05aa571a8c6c5c6aea418 a11631082b20e8a0746cd5cc4ae8bbe68bff79c4 cpu.v ALU.v

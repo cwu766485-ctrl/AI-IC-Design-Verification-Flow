@@ -1,0 +1,9 @@
+V1.9 history B. All four samples frozen before solver access or any simulation.
+Distinct public repositories in the N-Z owner stratum, no old owners. Functional fixes,
+unchanged RTL, builds limited to public HDL blobs. Purposeful sample of components:
+streaming block, parallel to serial conversion, dual issue, and serial transmitter.
+Retain every precheck failure and never replace a project based on solver performance.
+ce3e3301213ae655 pavel-demin/red-pitaya-notes 4724e35ef37cf123e11edc0752bbeb507698334b 91e0bab57485f26b172382d61e9e852f15e0cff9 cores/axis_maxabs_finder.v modules/output_buffer.v
+3910d59f5b1ed695 suoglu/Verilog-Utilty-Modules c7d5e150bea105b12fcc3390c49b6958b68cca23 31c59cc09f5f5d493d56d053e1d102fa13a1b7ec Modules/parallel_to_serial.v
+7ae2e3533cdcf989 ridecore/ridecore 112a9bf24bf137344e89436c930c8d1220aaef60 200c6a663e01cb2231004bb2543e7ce8b1c92cca src/fpga/rs_mul.v src/fpga/src_manager.v src/fpga/constants.vh src/fpga/alu_ops.vh
+b7d777ccf868a7b3 seldridge/verilog 4e24852221f5f6867225661fb15d0884e7bf02c7 67dc1dff85ba531d8ca8738269a7cf217e3bccd1 src/uart_tx.v
