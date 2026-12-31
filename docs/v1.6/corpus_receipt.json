@@ -1,0 +1,33 @@
+{
+  "candidate_status": {
+    "above_quota": 1702,
+    "accepted": 1020,
+    "duplicate_response": 568,
+    "no_mismatch": 70
+  },
+  "checkpoints_per_design": 128,
+  "design_sha": "1703ae3cdb34e6910b69dc5f76efd66951392e3e7d6a71de71c22aeed024032b",
+  "distinct_input_expected_observed": 1020,
+  "distinct_observed_only": 1010,
+  "edits": {
+    "operand": 821,
+    "operator": 199
+  },
+  "faults_by_partition": {
+    "test": 204,
+    "train": 612,
+    "validation": 204
+  },
+  "generator_sha": "61d121bd7808aa11fa120f76ca7d103bf3c79938c277d7d879708f24c2387c48",
+  "manifest_sha": "de013ac47c2c933a2b8434641ed088362318b6c8acfa742a3a30adbaf67af172",
+  "mismatches": 0,
+  "normalized_mutant_sources": 1020,
+  "operand_or_operator_sites": 815,
+  "presentations": 2040,
+  "replay_batches": 60,
+  "replay_instances": 6780,
+  "replay_order": "reversed",
+  "split_sha": "d94c86d482170f1842751ed8d28b51e60d5550e12f74674cd2727424861d2418",
+  "statement_sites": 278,
+  "tool": "Icarus Verilog version 12.0 (stable) ()"
+}
