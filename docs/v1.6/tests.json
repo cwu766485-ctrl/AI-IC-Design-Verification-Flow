@@ -1,0 +1,22 @@
+{
+  "command": "python -B -m pytest -q tests --junitxml=<private>/final-tests.xml",
+  "errors": 0,
+  "failures": 0,
+  "junit_sha256": "020da6e00fcd508fe9d7a2690c65c0e3830e5070544c008c0e5a5000ff7f1197",
+  "model_trials_in_regression": 0,
+  "prior_tests": 1086,
+  "seconds": 38.502,
+  "skipped": 0,
+  "tests": 1206,
+  "v16": {
+    "test_v16_bench": 15,
+    "test_v16_corpus": 6,
+    "test_v16_learning_audit": 5,
+    "test_v16_policy": 6,
+    "test_v16_project": 27,
+    "test_v16_score": 15,
+    "test_v16_trace": 34,
+    "test_v16_trace_graph": 2,
+    "test_v16_transfer": 10
+  }
+}

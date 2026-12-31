@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.6 · 冻结探针策略与四组实测 · 2026-12-31
+
+[中文研究报告](docs/v1.6/REPORT_CN.md) · [使用与离线复核](docs/v1.6/REPRODUCE.md) · [24 次会话](docs/v1.6/trial/sessions.csv) · [补丁复核](docs/v1.6/patch-review.md)
+
+新入口 `python -B aicflow active --help` 可从已有检查点选择一个探针。六个合成留出族上，学习策略命中 59/204，固定规则命中 23/204。在另六个公开历史缺陷上，V1.5 保持了原生组的通过数，总 Token 少 60.51%，六题均更快。V1.6 学习组少通过一题，未达到预登记目标。保留研究入口与全部负结果，默认流程不变。
+
 ## AICFlow V1.5 · 从首错位提取调试证据 · 2026-12-30
 
 [实测与边界](docs/v1.5/REPORT_CN.md) · [Agent 设计与示例](docs/v1.5/DESIGN_CN.md) · [用法和复核](docs/v1.5/REPRODUCE.md) · [逐次计量](docs/v1.5/sessions.csv)

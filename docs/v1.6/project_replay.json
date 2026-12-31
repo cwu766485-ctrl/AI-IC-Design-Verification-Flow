@@ -1,0 +1,155 @@
+{
+  "slang": "12.2.0",
+  "preflight_without_default_timescale": [
+    {
+      "packet": 5,
+      "rejection": "elaboration rejected DiagCode(MissingTimeScale)"
+    }
+  ],
+  "checks": [
+    {
+      "packet": 1,
+      "configuration": "dut",
+      "input_seal": "8f0f43340313dae629b23c87b9523f456b006decdc0c0602616f65bd40b8a894",
+      "top": "hazard3_apb_async_bridge",
+      "errors": 0,
+      "warnings": 0,
+      "files": 2,
+      "elaborated": 3,
+      "scopes": 0,
+      "report_sha": "36b3b5cbfc0f025afaa161939f1616f06bcf4c6eb76b2b5e2e19e3623136fb59"
+    },
+    {
+      "packet": 1,
+      "configuration": "testbench",
+      "input_seal": "1d86bbb1a12bf619c308edde2602eb14558d12beb0615c2b092b0ae3759e8723",
+      "top": "tb",
+      "errors": 0,
+      "warnings": 9,
+      "files": 3,
+      "elaborated": 4,
+      "scopes": 0,
+      "report_sha": "8878891106ec3a76e7c9f6299706ebe56f138db1e8dcbcc72fffc1719046eb7c"
+    },
+    {
+      "packet": 2,
+      "configuration": "dut",
+      "input_seal": "1fc7092e43971c866eb60267f8e1a080a914ec3cd28de52e64546b02d4892f68",
+      "top": "serv_immdec",
+      "errors": 0,
+      "warnings": 2,
+      "files": 1,
+      "elaborated": 1,
+      "scopes": 1,
+      "report_sha": "1de09aaf12eec5c236cad0add09d4ffeed2c67ca1c7c9e5785a0f4c206e30509"
+    },
+    {
+      "packet": 2,
+      "configuration": "testbench",
+      "input_seal": "b93294c9a0eb8afff30bedfde2e67a1aa0bcea4e9288670240d056e900ba9a70",
+      "top": "tb",
+      "errors": 0,
+      "warnings": 6,
+      "files": 2,
+      "elaborated": 2,
+      "scopes": 1,
+      "report_sha": "2b89a750c0ff68b7e1d15e848a6878ceb1fee45038d0fdb452e301e798ad9079"
+    },
+    {
+      "packet": 3,
+      "configuration": "dut",
+      "input_seal": "5aec4b4e446d6ba3615cd7b5e5f5fdbe6f1e33ac205771bd38ecd90247f82b5e",
+      "top": "axilupsz",
+      "errors": 0,
+      "warnings": 3,
+      "files": 3,
+      "elaborated": 5,
+      "scopes": 8,
+      "report_sha": "50997e9264792a940fe333f47bbef6ef35bbff5949598b855cc6d65c1fdfe375"
+    },
+    {
+      "packet": 3,
+      "configuration": "testbench",
+      "input_seal": "4a712d4f7da474313983a07a00e5345ada7ffe350ae72a626d716217ecac91ce",
+      "top": "tb",
+      "errors": 0,
+      "warnings": 18,
+      "files": 4,
+      "elaborated": 6,
+      "scopes": 8,
+      "report_sha": "fdf04a5e5a023860f377d0b8c2b2a9fc1cd6625884a8dead6a348d73987e71ba"
+    },
+    {
+      "packet": 4,
+      "configuration": "dut",
+      "input_seal": "79488b5c1435890fd417a49e3217ee9dfd79e586e33d85df4bc8dffa7a6d27c4",
+      "top": "timer",
+      "errors": 0,
+      "warnings": 3,
+      "files": 1,
+      "elaborated": 1,
+      "scopes": 0,
+      "report_sha": "48eafa255ccb6e38062b175897fe7c4c64c1edf6ad3e04c5fad93446848d18f7"
+    },
+    {
+      "packet": 4,
+      "configuration": "testbench",
+      "input_seal": "20a72bb09cdf474b6a3eec28c78d6d7ab0b5290ca4ca6ebe245953888c4c0ded",
+      "top": "tb",
+      "errors": 0,
+      "warnings": 8,
+      "files": 2,
+      "elaborated": 2,
+      "scopes": 0,
+      "report_sha": "8033efa0e65c51df6b7a6ea3fdc817708a0b5cba734ac75947c3a79624f82a02"
+    },
+    {
+      "packet": 5,
+      "configuration": "dut",
+      "input_seal": "e441822b6be8ab2a8a0dbd79ee9976bb54ca37d76b995a2a9af0a6338be9ed1b",
+      "top": "double_multiplier",
+      "errors": 0,
+      "warnings": 6,
+      "files": 1,
+      "elaborated": 1,
+      "scopes": 0,
+      "report_sha": "e3af6172c33e0ac6691844d975f82d48242f92a094b1c89b485dc5c83ca6102d"
+    },
+    {
+      "packet": 5,
+      "configuration": "testbench",
+      "input_seal": "58a302262a2939ee26ea70f20c1ad216ae169870b7a6bb9adf9f626aa73e32e1",
+      "top": "tb",
+      "errors": 0,
+      "warnings": 6,
+      "files": 2,
+      "elaborated": 2,
+      "scopes": 0,
+      "report_sha": "743af67a8493d8583addd3e5d044635c1e05cc6762679f66a0af38565312c96a"
+    },
+    {
+      "packet": 6,
+      "configuration": "dut",
+      "input_seal": "d90904d2e20747906a336243998ec4f724aa997312667ef8b92fa81bc13533c8",
+      "top": "axil_interconnect",
+      "errors": 0,
+      "warnings": 38,
+      "files": 3,
+      "elaborated": 16,
+      "scopes": 36,
+      "report_sha": "e43cb4d5284681bc862012ce92ea102f7c0acf2c3d4abb46a1af27d02692ec38"
+    },
+    {
+      "packet": 6,
+      "configuration": "testbench",
+      "input_seal": "9a7539a14f06eb37182b84196eea648ba45001429803df1b10a028ee7a002c8c",
+      "top": "tb",
+      "errors": 0,
+      "warnings": 50,
+      "files": 4,
+      "elaborated": 17,
+      "scopes": 36,
+      "report_sha": "961fe57caa0ff949d4aaf2ede5ba1e9ab34c6e60db4a9f0ca3bdc2350dfe89ce"
+    }
+  ]
+}
