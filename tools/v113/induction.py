@@ -103,17 +103,38 @@ def _symbols(dut, tx=None):
         yield from (s for s in tx.writes if tx.writes[s][0].sequential)
 
 
+def _separate(columns):
+    """Reject repeated replay and incomplete evidence, never replace a missing term.
+
+    Even a fresh half is only a public consistency check. Independent tests
+    remain mandatory. A transition counts only when both ends are in a half.
+    """
+    if not columns:
+        return []
+    rows = list(zip(*(v for _, _, v in columns), strict=True))
+    if any(None in row for row in rows):
+        return []
+    cut = len(rows) // 2
+    first, second = rows[:cut], rows[cut:]
+    def transitions(block):
+        return set(zip(block, block[1:]))
+    if first == second or not transitions(second) - transitions(first):
+        return []
+    return columns
+
+
 def _columns(dut, readers, tx=None):
     result = []
     for s in _symbols(dut, tx):
         if not _local(dut.body, s) or not s.type.isSimpleBitVector or s.type.isSigned:
             continue
         vs = [read(s) for read in readers]
-        if None not in vs and len(set(vs[:len(vs)//2])) >= 2 and s.type.bitWidth <= 128:
+        head = vs[:len(vs)//2]
+        if None not in head and len(set(head)) >= 2 and s.type.bitWidth <= 128:
             result.append((s.name, s.type.bitWidth, vs))
         if len(result) == MAX_TERMS:
             break
-    return result
+    return _separate(result)
 
 
 def _sequence(tx, target, read, override=None, forced=None):

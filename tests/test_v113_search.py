@@ -114,3 +114,36 @@ def test_comparator_exact_and_bounded(tmp_path):
     assert not study['errors'] and study['decisions']['D24']['selected']
     assert all(len(r['attempts']) <= 24 for r in study['decisions'].values())
     assert run(path, trace, cap=24)['decisions']['D24'] == study['decisions']['D24']
+
+
+def test_incomplete_suffix_or_repeated_stimuli_cannot_promote_other_rules():
+    from tools.v113.induction import _separate
+    head = [1, 0, 1, 0, 1, 0]
+    fresh = [('bus', 4, list(range(12)))]
+    assert _separate(fresh) == fresh
+    assert not _separate([('a', 1, head * 2)])
+    assert not _separate([('a', 1, head + head[:-1] + [None]), *fresh])
+    assert not _separate([('a', 1, head + head[::-1])])
+
+
+def test_no_postfix_column_substitution(monkeypatch):
+    from types import SimpleNamespace as NS
+    from tools.v113 import induction
+    symbols = [NS(name=n, type=NS(bitWidth=4, isSimpleBitVector=True, isSigned=False))
+               for n in ('a', 'b', 'c')]
+    monkeypatch.setattr(induction, '_symbols', lambda *args: symbols)
+    monkeypatch.setattr(induction, '_local', lambda *args: True)
+    readers = [lambda s, i=i: None if i == 11 and s.name == 'a' else i for i in range(12)]
+    assert induction._columns(NS(body=None), readers) == []
+
+
+def test_cli_reports_unsupported_evidence_without_proposal(tmp_path, monkeypatch):
+    from tools.v113 import __main__ as cli
+    def unsupported(_):
+        raise ValueError('no valid observations')
+    monkeypatch.setattr(cli, 'record', unsupported)
+    out = tmp_path / 'out'
+    with pytest.raises(SystemExit) as failed:
+        cli.main(['--packet', str(tmp_path / 'public'), '--out', str(out)])
+    assert failed.value.code == 1 and not (out / 'proposal.json').exists()
+    assert json.loads((out / 'analysis-error.json').read_text())['error'] == 'ValueError'

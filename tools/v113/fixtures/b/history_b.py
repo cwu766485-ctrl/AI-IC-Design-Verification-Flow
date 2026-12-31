@@ -60,7 +60,7 @@ def verified_blob(repo, rev, path, expected):
     return payload, receipt
 
 
-def generate(out, roots, checksums, bench_attempt=3):
+def generate(out, roots, checksums, bench_attempt=1):
     pinned = selection()
     builders, specs = BUILDERS, SPECS
     if bench_attempt != 3:

@@ -3,7 +3,7 @@ from pathlib import Path
 import shutil
 import sys
 
-from tools.v14r2.isolation import digest, read, save
+from tools.v14r2.isolation import digest, read
 from tools.v14r2.spectrum import require
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -26,7 +26,9 @@ def manifest():
         path = Path(obj.__file__).resolve()
         if path.is_relative_to(ROOT) and path.suffix == '.py' and path != Path(__file__).resolve():
             files.add(str(path.relative_to(ROOT)))
-    result = {key: digest(ROOT / key) for key in sorted(files)}
+    from tools.v113.snapshot import frozen
+    scored = read(DOC / 'solver.json')
+    result = {key: digest(frozen(key, scored[key])) for key in sorted(files)}
     require(old.items() <= result.items(), 'baseline drift')
     require(set(result) - set(old) == {'tools/v113/' + key + '.py' for key in
             ('__init__', 'worker', 'search', 'induction', 'transactions')}, 'unregistered dependency')
@@ -34,9 +36,10 @@ def manifest():
 
 
 def install(target, previous=False):
+    from tools.v113.snapshot import frozen
     manifest = read(DOC / ('baseline.json' if previous else 'solver.json'))
     for name, expected in manifest.items():
-        path = ROOT / name
+        path = frozen(name, expected)
         require(not Path(name).is_absolute() and '..' not in Path(name).parts and
                 not path.is_symlink() and path.resolve().is_relative_to(ROOT), 'unsafe source')
         dest = target / name
@@ -47,5 +50,6 @@ def install(target, previous=False):
 
 if __name__ == '__main__':
     old, new = manifest()
-    save(DOC / 'baseline.json', old)
-    save(DOC / 'solver.json', new)
+    require(old == read(DOC / 'baseline.json') and new == read(DOC / 'solver.json'),
+            'scored source roster drift')
+    print('PASS: immutable baseline and scored worker')

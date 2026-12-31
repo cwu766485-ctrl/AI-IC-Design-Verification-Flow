@@ -1,0 +1,5 @@
+{
+  "scope": "Post-hoc sensitivity diagnostic. The V1.13 primary comparison has already failed. It will stay closed. Do not admit, test on extra stimuli, select or report any new repair from this audit.",
+  "cohort": "All original historical nominations. Exclude only the three original preflight failures, retaining their rows. One deterministic bijection per original public DUT. Keep file paths, macros, strings, comments and tb intact. Rename ordinary HDL identifiers including DUT module, top pins and internals, with public bench connections and observation metadata updated. Require lexical reversibility and identical original public observations.",
+  "analysis": "One isolated run of the immutable scored worker per compatible renamed public input. Compare each recorded original trajectory against the renamed trajectory at 24 and 192, normalizing edit identifiers. Report order, set overlap, outcomes and ambiguity separately. Count conversion or measurement failures, without replacement or retries. No candidate is applied outside the public sandbox. This is not independent evidence of repair quality."
+}
