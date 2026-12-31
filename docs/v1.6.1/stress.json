@@ -1,0 +1,1756 @@
+{
+  "anonymized": {
+    "encounter": {
+      "ambiguous": 0,
+      "extra": 19,
+      "n": 24,
+      "public": 19,
+      "tested": 576,
+      "unique_pass": 19
+    },
+    "guided": {
+      "ambiguous": 0,
+      "extra": 20,
+      "n": 24,
+      "public": 20,
+      "tested": 576,
+      "unique_pass": 20
+    },
+    "structure": {
+      "ambiguous": 0,
+      "extra": 20,
+      "n": 24,
+      "public": 20,
+      "tested": 576,
+      "unique_pass": 20
+    }
+  },
+  "by_family": {
+    "commutator": {
+      "encounter": {
+        "ambiguous": 0,
+        "extra": 3,
+        "n": 4,
+        "public": 3,
+        "tested": 96,
+        "unique_pass": 3
+      },
+      "guided": {
+        "ambiguous": 0,
+        "extra": 4,
+        "n": 4,
+        "public": 4,
+        "tested": 96,
+        "unique_pass": 4
+      },
+      "structure": {
+        "ambiguous": 0,
+        "extra": 4,
+        "n": 4,
+        "public": 4,
+        "tested": 96,
+        "unique_pass": 4
+      }
+    },
+    "debouncer": {
+      "encounter": {
+        "ambiguous": 0,
+        "extra": 4,
+        "n": 4,
+        "public": 4,
+        "tested": 96,
+        "unique_pass": 4
+      },
+      "guided": {
+        "ambiguous": 0,
+        "extra": 4,
+        "n": 4,
+        "public": 4,
+        "tested": 96,
+        "unique_pass": 4
+      },
+      "structure": {
+        "ambiguous": 0,
+        "extra": 4,
+        "n": 4,
+        "public": 4,
+        "tested": 96,
+        "unique_pass": 4
+      }
+    },
+    "event_capture": {
+      "encounter": {
+        "ambiguous": 0,
+        "extra": 2,
+        "n": 4,
+        "public": 2,
+        "tested": 96,
+        "unique_pass": 2
+      },
+      "guided": {
+        "ambiguous": 0,
+        "extra": 2,
+        "n": 4,
+        "public": 2,
+        "tested": 96,
+        "unique_pass": 2
+      },
+      "structure": {
+        "ambiguous": 0,
+        "extra": 2,
+        "n": 4,
+        "public": 2,
+        "tested": 96,
+        "unique_pass": 2
+      }
+    },
+    "gray_position": {
+      "encounter": {
+        "ambiguous": 0,
+        "extra": 3,
+        "n": 4,
+        "public": 3,
+        "tested": 96,
+        "unique_pass": 3
+      },
+      "guided": {
+        "ambiguous": 0,
+        "extra": 3,
+        "n": 4,
+        "public": 3,
+        "tested": 96,
+        "unique_pass": 3
+      },
+      "structure": {
+        "ambiguous": 0,
+        "extra": 3,
+        "n": 4,
+        "public": 3,
+        "tested": 96,
+        "unique_pass": 3
+      }
+    },
+    "pwm": {
+      "encounter": {
+        "ambiguous": 0,
+        "extra": 3,
+        "n": 4,
+        "public": 3,
+        "tested": 96,
+        "unique_pass": 3
+      },
+      "guided": {
+        "ambiguous": 0,
+        "extra": 3,
+        "n": 4,
+        "public": 3,
+        "tested": 96,
+        "unique_pass": 3
+      },
+      "structure": {
+        "ambiguous": 0,
+        "extra": 3,
+        "n": 4,
+        "public": 3,
+        "tested": 96,
+        "unique_pass": 3
+      }
+    },
+    "raster": {
+      "encounter": {
+        "ambiguous": 0,
+        "extra": 4,
+        "n": 4,
+        "public": 4,
+        "tested": 96,
+        "unique_pass": 4
+      },
+      "guided": {
+        "ambiguous": 0,
+        "extra": 4,
+        "n": 4,
+        "public": 4,
+        "tested": 96,
+        "unique_pass": 4
+      },
+      "structure": {
+        "ambiguous": 0,
+        "extra": 4,
+        "n": 4,
+        "public": 4,
+        "tested": 96,
+        "unique_pass": 4
+      }
+    }
+  },
+  "rows": {
+    "06b174ab73db9fe8": {
+      "additional_runs": 1,
+      "extra_count": 160,
+      "extra_original_failures": 57,
+      "family": "pwm",
+      "pair": "c4e96f6d58f0",
+      "public_runs": 30,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      },
+      "variant": "named"
+    },
+    "0b4a815ef6d4d46e": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 1,
+      "family": "debouncer",
+      "pair": "df37b9a6ce9c",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 18,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 18,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 18,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "0c52988afa26876c": {
+      "additional_runs": 1,
+      "extra_count": 160,
+      "extra_original_failures": 159,
+      "family": "gray_position",
+      "pair": "cb89a63e5269",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      },
+      "variant": "anonymous"
+    },
+    "0e831b27235914c0": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 25,
+      "family": "pwm",
+      "pair": "961d20d44a6d",
+      "public_runs": 29,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 8,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 8,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 8,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "1798bfdd67de4d9e": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 124,
+      "family": "raster",
+      "pair": "d4109f4b7921",
+      "public_runs": 25,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "2b1f93fc6b576f5c": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 9,
+      "family": "pwm",
+      "pair": "e55af725b49c",
+      "public_runs": 29,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "2ce5147a27b6b4a8": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 121,
+      "family": "debouncer",
+      "pair": "75707d97c64b",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "2da0249ba09a9e12": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 137,
+      "family": "debouncer",
+      "pair": "6d344b515158",
+      "public_runs": 27,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 0,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 0,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 0,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "3266ceae71f8db49": {
+      "additional_runs": 1,
+      "extra_count": 160,
+      "extra_original_failures": 33,
+      "family": "event_capture",
+      "pair": "d986cd9dc936",
+      "public_runs": 32,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      },
+      "variant": "anonymous"
+    },
+    "409c70d5f244b4c6": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 121,
+      "family": "commutator",
+      "pair": "28e6401dda22",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 10,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 10,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 10,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "433d8c4844f47ff5": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 160,
+      "family": "event_capture",
+      "pair": "b76120a7265b",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "441554e5dde23c5f": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 157,
+      "family": "event_capture",
+      "pair": "443135b146ca",
+      "public_runs": 32,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "55b8371eabe4208f": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 43,
+      "family": "commutator",
+      "pair": "eef5d6a94bd3",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 20,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 20,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 20,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "583f45875d59616d": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 136,
+      "family": "raster",
+      "pair": "4a74e6a1e380",
+      "public_runs": 25,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "5d4f483a8c5a4f30": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 152,
+      "family": "raster",
+      "pair": "d423ef3b25db",
+      "public_runs": 25,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "5ed436a9686da3ba": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 130,
+      "family": "gray_position",
+      "pair": "37dd55800ab1",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "5fa77d088310f9b8": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 133,
+      "family": "raster",
+      "pair": "017c1dac6145",
+      "public_runs": 25,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 22,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 22,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 22,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "609c7668804007f3": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 160,
+      "family": "gray_position",
+      "pair": "13386b9f130d",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "64c626729f50618b": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 9,
+      "family": "pwm",
+      "pair": "e55af725b49c",
+      "public_runs": 29,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "6b4f3431fcd5f38d": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 139,
+      "family": "debouncer",
+      "pair": "b310402b3fc9",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "6c3635f68fc55c68": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 69,
+      "family": "commutator",
+      "pair": "2e59f50bbee7",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "6eceff066dbd040e": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 124,
+      "family": "raster",
+      "pair": "d4109f4b7921",
+      "public_runs": 25,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "760faf439a62b95a": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 153,
+      "family": "gray_position",
+      "pair": "5469da5f4aa7",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "7944fe5bfeecd2de": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 130,
+      "family": "gray_position",
+      "pair": "37dd55800ab1",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 5,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "7a21e7add0ee8c46": {
+      "additional_runs": 1,
+      "extra_count": 160,
+      "extra_original_failures": 159,
+      "family": "event_capture",
+      "pair": "db00d942c16c",
+      "public_runs": 33,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      },
+      "variant": "anonymous"
+    },
+    "7da4fdd238634eb4": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 137,
+      "family": "debouncer",
+      "pair": "6d344b515158",
+      "public_runs": 27,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 0,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 0,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 0,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "7df89e1135c71f48": {
+      "additional_runs": 1,
+      "extra_count": 160,
+      "extra_original_failures": 33,
+      "family": "event_capture",
+      "pair": "d986cd9dc936",
+      "public_runs": 32,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      },
+      "variant": "named"
+    },
+    "8395fa332022ac22": {
+      "additional_runs": 1,
+      "extra_count": 160,
+      "extra_original_failures": 159,
+      "family": "gray_position",
+      "pair": "cb89a63e5269",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      },
+      "variant": "named"
+    },
+    "879cd367e4491b39": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 34,
+      "family": "commutator",
+      "pair": "9601733e9969",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": true,
+          "first": 24,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 24,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "8a75c9db9417c3a6": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 152,
+      "family": "raster",
+      "pair": "d423ef3b25db",
+      "public_runs": 25,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "8bf4334d8d518e39": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 136,
+      "family": "raster",
+      "pair": "4a74e6a1e380",
+      "public_runs": 25,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 15,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "95d56f2766648578": {
+      "additional_runs": 1,
+      "extra_count": 160,
+      "extra_original_failures": 57,
+      "family": "pwm",
+      "pair": "c4e96f6d58f0",
+      "public_runs": 30,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      },
+      "variant": "anonymous"
+    },
+    "9d803cbce0ddf147": {
+      "additional_runs": 1,
+      "extra_count": 160,
+      "extra_original_failures": 159,
+      "family": "event_capture",
+      "pair": "db00d942c16c",
+      "public_runs": 33,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      },
+      "variant": "named"
+    },
+    "a8ada63435bb5809": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 160,
+      "family": "event_capture",
+      "pair": "b76120a7265b",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "ac0dab581fa274c3": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 121,
+      "family": "commutator",
+      "pair": "28e6401dda22",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 10,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 10,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 10,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "ad0a822090a811bc": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 139,
+      "family": "debouncer",
+      "pair": "b310402b3fc9",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "ad2daeca9852a8f4": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 43,
+      "family": "commutator",
+      "pair": "eef5d6a94bd3",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 20,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 20,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 20,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "ae9a699f1a142d96": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 121,
+      "family": "debouncer",
+      "pair": "75707d97c64b",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "af24af1f4b6914e4": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 133,
+      "family": "raster",
+      "pair": "017c1dac6145",
+      "public_runs": 25,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 22,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 22,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 22,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "b18d991b31027f9b": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 153,
+      "family": "gray_position",
+      "pair": "5469da5f4aa7",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 3,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "b6c81005fa81670c": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 48,
+      "family": "pwm",
+      "pair": "2c3324558098",
+      "public_runs": 29,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 2,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 2,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 2,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "badd8fe15a02d419": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 34,
+      "family": "commutator",
+      "pair": "9601733e9969",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": true,
+          "first": 24,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 24,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "dcb3ecebaa2ea1a1": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 160,
+      "family": "gray_position",
+      "pair": "13386b9f130d",
+      "public_runs": 31,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 14,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "ed83a638ec29d053": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 157,
+      "family": "event_capture",
+      "pair": "443135b146ca",
+      "public_runs": 32,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 9,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "f537b24613943058": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 25,
+      "family": "pwm",
+      "pair": "961d20d44a6d",
+      "public_runs": 29,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 8,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 8,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 8,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "named"
+    },
+    "faa1dfd62aa33756": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 48,
+      "family": "pwm",
+      "pair": "2c3324558098",
+      "public_runs": 29,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 2,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 2,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 2,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "fc872e4a2c90633e": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 1,
+      "family": "debouncer",
+      "pair": "df37b9a6ce9c",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 18,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 18,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 18,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    },
+    "fd158d2c7ab83c59": {
+      "additional_runs": 2,
+      "extra_count": 160,
+      "extra_original_failures": 69,
+      "family": "commutator",
+      "pair": "2e59f50bbee7",
+      "public_runs": 26,
+      "results": {
+        "encounter": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "guided": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        },
+        "structure": {
+          "extra": true,
+          "first": 1,
+          "public": 1,
+          "tested": 24,
+          "unique_pass": true
+        }
+      },
+      "variant": "anonymous"
+    }
+  },
+  "same": {
+    "encounter": 24,
+    "guided": 24,
+    "structure": 24
+  },
+  "seal": "f20a8d3746c36456b6c1a2c3a5d59afa943f5d4e7d855a08a7daa400e32891bb",
+  "summary": {
+    "encounter": {
+      "ambiguous": 0,
+      "extra": 19,
+      "n": 24,
+      "public": 19,
+      "tested": 576,
+      "unique_pass": 19
+    },
+    "guided": {
+      "ambiguous": 0,
+      "extra": 20,
+      "n": 24,
+      "public": 20,
+      "tested": 576,
+      "unique_pass": 20
+    },
+    "structure": {
+      "ambiguous": 0,
+      "extra": 20,
+      "n": 24,
+      "public": 20,
+      "tested": 576,
+      "unique_pass": 20
+    }
+  }
+}

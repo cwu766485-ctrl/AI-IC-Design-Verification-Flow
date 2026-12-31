@@ -1,0 +1,58 @@
+{
+  "exact": 1,
+  "pools": 740,
+  "rows": {
+    "1": {
+      "count": 39,
+      "exact_tree_found": true,
+      "exact_tree_tried": {
+        "encounter": true,
+        "guided": true,
+        "structure": true
+      },
+      "rejected": 0
+    },
+    "2": {
+      "count": 277,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "3": {
+      "count": 155,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "4": {
+      "count": 174,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "5": {
+      "count": 95,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    }
+  },
+  "scope": "post_selection_exact_source_only",
+  "seal": "10f78da946577a3f1cd101aea7248a8b5c12be3cb6e52854958a0f8c2eceb38c"
+}

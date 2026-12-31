@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.6.1 · 修复提交与迁移复核 · 2026-12-31
+
+[中文报告](docs/v1.6.1/REPORT_CN.md) · [命令与重放](docs/v1.6.1/REPRODUCE.md) · [提交复核](docs/v1.6.1/binding.md) · [第三套压力检查](docs/v1.6.1/challenge.md)
+
+新增可选命令 `repair-assist` 和 `check-repair`。修正空白行定位和多配置输出位宽校验后，V1.6 四组旧答卷事后均通过 6/6。下方原始记录保留。离线单点搜索在五个开源样本中通过 1 例，在 24 个合成单点故障上通过三套检查的有 19 例。冻结 AI 相对结构排序没有新增通过。未新增真实模型会话。
+
 ## AICFlow V1.6 · 冻结探针策略与四组实测 · 2026-12-31
 
 [中文研究报告](docs/v1.6/REPORT_CN.md) · [使用与离线复核](docs/v1.6/REPRODUCE.md) · [24 次会话](docs/v1.6/trial/sessions.csv) · [补丁复核](docs/v1.6/patch-review.md)

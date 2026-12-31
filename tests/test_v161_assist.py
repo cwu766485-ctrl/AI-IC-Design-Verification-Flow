@@ -83,3 +83,89 @@ def test_no_changes_when_passing(tmp_path):
     trace=record(p)
     r=assist.search(p,trace)
     assert r['simulations']==0 and r['choices']['guided']['status']=='UNKNOWN'
+
+
+def test_check_repair_four_sims_distinct_widths(tmp_path):
+    from tools.v161.check import check_answer
+    p=packet_for(tmp_path/'example')
+    first=packet(p)
+    change=dict(root_cause='operator',edits=[dict(file='unit.v',line=3,
+        before="assign z = x - 4'd1;",after="assign z = x + 4'd1;")])
+    q=tmp_path/'extra'
+    q.mkdir()
+    (q/'case.json').write_bytes((p/'case.json').read_bytes())
+    (q/'bench.sv').write_bytes((p/'bench.sv').read_bytes())
+    with pytest.raises(ValueError,match='duplicate public'):
+        check_answer(p,change,q)
+    (q/'bench.sv').write_text((p/'bench.sv').read_text().replace('i,result','i,{4\'b0,result}'))
+    r=check_answer(p,change,q)
+    assert r['status']=='VERIFIED' and r['simulations']==4
+    assert [v['original_width'] for v in r['fixtures'].values()]==[4,8]
+    assert packet(p)==first
+    assert check_answer(p,change)['status']=='PUBLIC_ONLY'
+    change['edits'][0]['after']="assign z = x & 4'd1;"
+    assert check_answer(p,change,q)['status']=='FAILED'
+
+
+def test_unknown_or_ambiguity_no_auto_apply(tmp_path,monkeypatch):
+    p=packet_for(tmp_path/'example')
+    out=tmp_path/'report'
+    spec=tmp_path/'spec.md'
+    spec.write_text('Increment.')
+    monkeypatch.setattr(assist,'experiment',lambda *x:dict(status='PASS',simulations=1))
+    assist.main(['--packet',str(p),'--spec',str(spec),'--out',str(out),'--search'])
+    assert json.loads((out/'selection.json').read_bytes())['status']=='AMBIGUOUS'
+    assert not (out/'proposal.json').exists()
+
+
+def test_no_reference_staging(tmp_path):
+    from tools.v161.check import check_answer
+    p=packet_for(tmp_path/'example')
+    malformed=dict(root_cause='bad',edits=[dict(file='bench.sv',line=1,
+                    before='module tb;', after='')])
+    with pytest.raises(ValueError,match='outside manifest'):
+        check_answer(p,malformed)
+
+
+def test_additional_panel_can_veto_a_public_pass(tmp_path):
+    from tools.v161.check import check_answer
+    p=packet_for(tmp_path/'case')
+    change=dict(root_cause='operator',edits=[dict(file='unit.v',line=3,
+        before="assign z = x - 4'd1;",after="assign z = x + 4'd1;")])
+    extras=[]
+    for n in (2,3):
+        folder=tmp_path/str(n)
+        folder.mkdir()
+        (folder/'bench.sv').write_text((p/'bench.sv').read_text().replace('q=i+1;',f'q=i+{n};'))
+        obj=json.loads((p/'case.json').read_text())
+        obj['expected']=[3,4,5,6]
+        (folder/'case.json').write_text(json.dumps(obj))
+        extras.append(folder)
+    report=check_answer(p,change,extras)
+    assert report['simulations']==6 and report['status']=='FAILED'
+    assert [f['passed'] for f in report['fixtures'].values()]==[True,True,False]
+
+
+def test_exact_source_reach_distinguishes_budget_from_vocabulary(tmp_path):
+    import shutil
+    from tools.v14r5.packet import identity
+    from tools.v161.reach import compare
+    from tools.v161.repair import apply_answer
+
+    folder = packet_for(tmp_path / 'failing')
+    ref = tmp_path / 'fixed'
+    shutil.copytree(folder, ref)
+    pool = edits.alternatives(folder, edits.read(folder / 'case.json'))
+    goal = apply_answer(ref, assist.answer(pool[0]))
+    decision = dict(inputs=packet(folder), count=len(pool), candidates={},
+                    choices={'selected': {'tried': [0]}, 'other': {'tried': [1]}})
+    checks = {prefix + k: {'tree': t} for prefix in ('public_', 'private_')
+              for k, t in [('fixed', goal), ('original', identity(folder))]}
+    assert compare(folder, decision, checks)['exact_tree_tried'] == {'selected': True, 'other': False}
+    (ref / 'unit.v').write_text((ref / 'unit.v').read_text() + '// Different text\n')
+    for prefix in ('public_', 'private_'):
+        checks[prefix + 'fixed']['tree'] = identity(ref)
+    assert not compare(folder, decision, checks)['exact_tree_found']
+    checks['public_fixed']['tree'] = goal
+    with pytest.raises(ValueError, match='fixture identity'):
+        compare(folder, decision, checks)

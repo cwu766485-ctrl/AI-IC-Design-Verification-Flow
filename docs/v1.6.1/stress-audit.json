@@ -1,0 +1,1047 @@
+{
+  "counts": {
+    "budget_sensitivity": {
+      "encounter": {
+        "1": 1,
+        "12": 12,
+        "16": 16,
+        "2": 3,
+        "20": 17,
+        "24": 19,
+        "4": 6,
+        "8": 8
+      },
+      "guided": {
+        "1": 1,
+        "12": 12,
+        "16": 15,
+        "2": 2,
+        "20": 19,
+        "24": 20,
+        "4": 2,
+        "8": 6
+      },
+      "structure": {
+        "1": 1,
+        "12": 12,
+        "16": 15,
+        "2": 2,
+        "20": 19,
+        "24": 20,
+        "4": 2,
+        "8": 6
+      }
+    },
+    "differences": {
+      "added_by_model": 0,
+      "added_by_structure": 1,
+      "lost_by_model": 0,
+      "lost_by_structure": 0
+    },
+    "extra_runs": 88,
+    "public_runs": 1356
+  },
+  "details": {
+    "06b174ab73db9fe8": {
+      "pool": 1600,
+      "status": {
+        "FAIL": 29
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "0b4a815ef6d4d46e": {
+      "pool": 112,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 19,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 10,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 10,
+          "kind": "boundary"
+        }
+      }
+    },
+    "0c52988afa26876c": {
+      "pool": 102,
+      "status": {
+        "FAIL": 30
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "0e831b27235914c0": {
+      "pool": 1601,
+      "status": {
+        "FAIL": 27,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 9,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 10,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 9,
+          "kind": "boundary"
+        }
+      }
+    },
+    "1798bfdd67de4d9e": {
+      "pool": 1607,
+      "status": {
+        "FAIL": 23,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 6,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 19,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 19,
+          "kind": "boundary"
+        }
+      }
+    },
+    "2b1f93fc6b576f5c": {
+      "pool": 1601,
+      "status": {
+        "FAIL": 27,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 16,
+          "kind": "operator"
+        },
+        "guided": {
+          "first_index": 1,
+          "kind": "operator"
+        },
+        "structure": {
+          "first_index": 1,
+          "kind": "operator"
+        }
+      }
+    },
+    "2ce5147a27b6b4a8": {
+      "pool": 112,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 10,
+          "kind": "operator"
+        },
+        "guided": {
+          "first_index": 18,
+          "kind": "operator"
+        },
+        "structure": {
+          "first_index": 18,
+          "kind": "operator"
+        }
+      }
+    },
+    "2da0249ba09a9e12": {
+      "pool": 113,
+      "status": {
+        "FAIL": 25,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 1,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 6,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 6,
+          "kind": "boundary"
+        }
+      }
+    },
+    "3266ceae71f8db49": {
+      "pool": 101,
+      "status": {
+        "FAIL": 31
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "409c70d5f244b4c6": {
+      "pool": 1608,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 11,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 24,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 24,
+          "kind": "boundary"
+        }
+      }
+    },
+    "433d8c4844f47ff5": {
+      "pool": 103,
+      "status": {
+        "FAIL": 29,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 15,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 11,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 11,
+          "kind": "boundary"
+        }
+      }
+    },
+    "441554e5dde23c5f": {
+      "pool": 100,
+      "status": {
+        "FAIL": 30,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 10,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 7,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 8,
+          "kind": "boundary"
+        }
+      }
+    },
+    "55b8371eabe4208f": {
+      "pool": 1608,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 21,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 19,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 19,
+          "kind": "boundary"
+        }
+      }
+    },
+    "583f45875d59616d": {
+      "pool": 1607,
+      "status": {
+        "FAIL": 23,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 16,
+          "kind": "polarity"
+        },
+        "guided": {
+          "first_index": 7,
+          "kind": "polarity"
+        },
+        "structure": {
+          "first_index": 7,
+          "kind": "polarity"
+        }
+      }
+    },
+    "5d4f483a8c5a4f30": {
+      "pool": 1607,
+      "status": {
+        "FAIL": 23,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 2,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 12,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 12,
+          "kind": "boundary"
+        }
+      }
+    },
+    "5ed436a9686da3ba": {
+      "pool": 102,
+      "status": {
+        "FAIL": 29,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 6,
+          "kind": "operator"
+        },
+        "guided": {
+          "first_index": 8,
+          "kind": "operator"
+        },
+        "structure": {
+          "first_index": 8,
+          "kind": "operator"
+        }
+      }
+    },
+    "5fa77d088310f9b8": {
+      "pool": 1607,
+      "status": {
+        "FAIL": 23,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 23,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 9,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 11,
+          "kind": "boundary"
+        }
+      }
+    },
+    "609c7668804007f3": {
+      "pool": 102,
+      "status": {
+        "FAIL": 29,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 15,
+          "kind": "polarity"
+        },
+        "guided": {
+          "first_index": 2,
+          "kind": "polarity"
+        },
+        "structure": {
+          "first_index": 2,
+          "kind": "polarity"
+        }
+      }
+    },
+    "64c626729f50618b": {
+      "pool": 1601,
+      "status": {
+        "FAIL": 27,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 16,
+          "kind": "operator"
+        },
+        "guided": {
+          "first_index": 1,
+          "kind": "operator"
+        },
+        "structure": {
+          "first_index": 1,
+          "kind": "operator"
+        }
+      }
+    },
+    "6b4f3431fcd5f38d": {
+      "pool": 112,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 4,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 17,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 17,
+          "kind": "boundary"
+        }
+      }
+    },
+    "6c3635f68fc55c68": {
+      "pool": 1608,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 2,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 14,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 14,
+          "kind": "boundary"
+        }
+      }
+    },
+    "6eceff066dbd040e": {
+      "pool": 1607,
+      "status": {
+        "FAIL": 23,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 6,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 19,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 19,
+          "kind": "boundary"
+        }
+      }
+    },
+    "760faf439a62b95a": {
+      "pool": 102,
+      "status": {
+        "FAIL": 29,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 4,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 15,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 15,
+          "kind": "boundary"
+        }
+      }
+    },
+    "7944fe5bfeecd2de": {
+      "pool": 102,
+      "status": {
+        "FAIL": 29,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 6,
+          "kind": "operator"
+        },
+        "guided": {
+          "first_index": 8,
+          "kind": "operator"
+        },
+        "structure": {
+          "first_index": 8,
+          "kind": "operator"
+        }
+      }
+    },
+    "7a21e7add0ee8c46": {
+      "pool": 99,
+      "status": {
+        "FAIL": 32
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "7da4fdd238634eb4": {
+      "pool": 113,
+      "status": {
+        "FAIL": 25,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 1,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 6,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 6,
+          "kind": "boundary"
+        }
+      }
+    },
+    "7df89e1135c71f48": {
+      "pool": 101,
+      "status": {
+        "FAIL": 31
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "8395fa332022ac22": {
+      "pool": 102,
+      "status": {
+        "FAIL": 30
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "879cd367e4491b39": {
+      "pool": 1608,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": 11,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 11,
+          "kind": "boundary"
+        }
+      }
+    },
+    "8a75c9db9417c3a6": {
+      "pool": 1607,
+      "status": {
+        "FAIL": 23,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 2,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 12,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 12,
+          "kind": "boundary"
+        }
+      }
+    },
+    "8bf4334d8d518e39": {
+      "pool": 1607,
+      "status": {
+        "FAIL": 23,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 16,
+          "kind": "polarity"
+        },
+        "guided": {
+          "first_index": 7,
+          "kind": "polarity"
+        },
+        "structure": {
+          "first_index": 7,
+          "kind": "polarity"
+        }
+      }
+    },
+    "95d56f2766648578": {
+      "pool": 1600,
+      "status": {
+        "FAIL": 29
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "9d803cbce0ddf147": {
+      "pool": 99,
+      "status": {
+        "FAIL": 32
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "a8ada63435bb5809": {
+      "pool": 103,
+      "status": {
+        "FAIL": 29,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 15,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 11,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 11,
+          "kind": "boundary"
+        }
+      }
+    },
+    "ac0dab581fa274c3": {
+      "pool": 1608,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 11,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 24,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 24,
+          "kind": "boundary"
+        }
+      }
+    },
+    "ad0a822090a811bc": {
+      "pool": 112,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 4,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 17,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 17,
+          "kind": "boundary"
+        }
+      }
+    },
+    "ad2daeca9852a8f4": {
+      "pool": 1608,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 21,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 19,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 19,
+          "kind": "boundary"
+        }
+      }
+    },
+    "ae9a699f1a142d96": {
+      "pool": 112,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 10,
+          "kind": "operator"
+        },
+        "guided": {
+          "first_index": 18,
+          "kind": "operator"
+        },
+        "structure": {
+          "first_index": 18,
+          "kind": "operator"
+        }
+      }
+    },
+    "af24af1f4b6914e4": {
+      "pool": 1607,
+      "status": {
+        "FAIL": 23,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 23,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 9,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 11,
+          "kind": "boundary"
+        }
+      }
+    },
+    "b18d991b31027f9b": {
+      "pool": 102,
+      "status": {
+        "FAIL": 29,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 4,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 15,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 15,
+          "kind": "boundary"
+        }
+      }
+    },
+    "b6c81005fa81670c": {
+      "pool": 1601,
+      "status": {
+        "FAIL": 27,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 3,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 16,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 16,
+          "kind": "boundary"
+        }
+      }
+    },
+    "badd8fe15a02d419": {
+      "pool": 1608,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": 11,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 11,
+          "kind": "boundary"
+        }
+      }
+    },
+    "dcb3ecebaa2ea1a1": {
+      "pool": 102,
+      "status": {
+        "FAIL": 29,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 15,
+          "kind": "polarity"
+        },
+        "guided": {
+          "first_index": 2,
+          "kind": "polarity"
+        },
+        "structure": {
+          "first_index": 2,
+          "kind": "polarity"
+        }
+      }
+    },
+    "ed83a638ec29d053": {
+      "pool": 100,
+      "status": {
+        "FAIL": 30,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 10,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 7,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 8,
+          "kind": "boundary"
+        }
+      }
+    },
+    "f537b24613943058": {
+      "pool": 1601,
+      "status": {
+        "FAIL": 27,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 9,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 10,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 9,
+          "kind": "boundary"
+        }
+      }
+    },
+    "faa1dfd62aa33756": {
+      "pool": 1601,
+      "status": {
+        "FAIL": 27,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 3,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 16,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 16,
+          "kind": "boundary"
+        }
+      }
+    },
+    "fc872e4a2c90633e": {
+      "pool": 112,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 19,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 10,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 10,
+          "kind": "boundary"
+        }
+      }
+    },
+    "fd158d2c7ab83c59": {
+      "pool": 1608,
+      "status": {
+        "FAIL": 24,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 2,
+          "kind": "boundary"
+        },
+        "guided": {
+          "first_index": 14,
+          "kind": "boundary"
+        },
+        "structure": {
+          "first_index": 14,
+          "kind": "boundary"
+        }
+      }
+    }
+  },
+  "seal": "f20a8d3746c36456b6c1a2c3a5d59afa943f5d4e7d855a08a7daa400e32891bb"
+}

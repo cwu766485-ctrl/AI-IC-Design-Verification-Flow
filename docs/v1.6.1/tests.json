@@ -1,0 +1,20 @@
+{
+  "command": "python -B -m pytest -q tests --junitxml=\"$RUN/final.xml\"",
+  "errors": 0,
+  "failures": 0,
+  "new_model_sessions": 0,
+  "new_modules": {
+    "test_v161_assist": 14,
+    "test_v161_audit": 8,
+    "test_v161_challenge": 4,
+    "test_v161_fresh": 8,
+    "test_v161_repair": 39,
+    "test_v161_stress": 9
+  },
+  "passed": 1288,
+  "previous": 1206,
+  "raw_junit_sha256": "4d92c943b9653077dc6193d7181a5d68f72d7c12e2a66220bf67573a1c840ac1",
+  "seconds": 34.493,
+  "skipped": 0,
+  "tests": 1288
+}

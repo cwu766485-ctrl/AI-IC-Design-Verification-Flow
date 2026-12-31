@@ -1,0 +1,128 @@
+{
+  "exact": 0,
+  "pools": 8372,
+  "rows": {
+    "r5-1": {
+      "count": 751,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "r5-2": {
+      "count": 590,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "r5-3": {
+      "count": 160,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 11
+    },
+    "r5-4": {
+      "count": 2309,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "r5-5": {
+      "count": 435,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 43
+    },
+    "r5-6": {
+      "count": 755,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "r6-1": {
+      "count": 1381,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "r6-2": {
+      "count": 182,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "r6-3": {
+      "count": 1543,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "r6-4": {
+      "count": 83,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "r6-5": {
+      "count": 110,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    },
+    "r6-6": {
+      "count": 73,
+      "exact_tree_found": false,
+      "exact_tree_tried": {
+        "encounter": false,
+        "guided": false,
+        "structure": false
+      },
+      "rejected": 0
+    }
+  },
+  "scope": "post_selection_exact_source_only",
+  "seal": "52aac025b32669b61a75b6d61f7e342f074a7dbb457348cd4cbd2fe8bcecefc9"
+}

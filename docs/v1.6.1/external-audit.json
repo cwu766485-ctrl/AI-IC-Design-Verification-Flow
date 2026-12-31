@@ -1,0 +1,153 @@
+{
+  "counts": {
+    "budget_sensitivity": {
+      "encounter": {
+        "1": 0,
+        "12": 1,
+        "16": 1,
+        "2": 0,
+        "20": 1,
+        "24": 1,
+        "4": 0,
+        "8": 1
+      },
+      "guided": {
+        "1": 0,
+        "12": 1,
+        "16": 1,
+        "2": 0,
+        "20": 1,
+        "24": 1,
+        "4": 1,
+        "8": 1
+      },
+      "structure": {
+        "1": 0,
+        "12": 1,
+        "16": 1,
+        "2": 0,
+        "20": 1,
+        "24": 1,
+        "4": 1,
+        "8": 1
+      }
+    },
+    "differences": {
+      "added_by_model": 0,
+      "added_by_structure": 0,
+      "lost_by_model": 0,
+      "lost_by_structure": 0
+    },
+    "extra_runs": 6,
+    "public_runs": 225
+  },
+  "details": {
+    "1": {
+      "pool": 39,
+      "status": {
+        "FAIL": 34,
+        "PASS": 1
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": 6,
+          "kind": "polarity"
+        },
+        "guided": {
+          "first_index": 3,
+          "kind": "polarity"
+        },
+        "structure": {
+          "first_index": 3,
+          "kind": "polarity"
+        }
+      }
+    },
+    "2": {
+      "pool": 277,
+      "status": {
+        "CalledProcessError": 21,
+        "FAIL": 24,
+        "ValueError": 3
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "3": {
+      "pool": 155,
+      "status": {
+        "CalledProcessError": 8,
+        "FAIL": 37
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "4": {
+      "pool": 174,
+      "status": {
+        "CalledProcessError": 3,
+        "FAIL": 44,
+        "ValueError": 3
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    },
+    "5": {
+      "pool": 95,
+      "status": {
+        "FAIL": 42
+      },
+      "strategy": {
+        "encounter": {
+          "first_index": null,
+          "kind": null
+        },
+        "guided": {
+          "first_index": null,
+          "kind": null
+        },
+        "structure": {
+          "first_index": null,
+          "kind": null
+        }
+      }
+    }
+  },
+  "seal": "10f78da946577a3f1cd101aea7248a8b5c12be3cb6e52854958a0f8c2eceb38c"
+}

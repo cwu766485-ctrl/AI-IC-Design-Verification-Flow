@@ -1,0 +1,38 @@
+{
+  "answer_sha": "fbe6e720d958a5087077eed20036f5d6bfa6e4b1f6c7569826169421a15a594a",
+  "candidate": "2f20746732d3a74d3b3b5b872f7d1ef6a770dbf71684de45c01b1b81204977fc",
+  "fixtures": {
+    "extra": {
+      "checked": 96,
+      "failures": 0,
+      "inputs": {
+        "bench.sv": "0c6163f69524e232a505d4e8a218aa0befedd988a930ed2434527f9f368c4aab",
+        "case.json": "5934de57a3420907d4edbe23b0c0080f2ec02fcff33670198dd46ca5e3b1f5ce",
+        "counter.sv": "b7a9b5fc11ce4def51133f27ec0470a18ae7c8c6b1161f21c948ae848b693f58",
+        "delta_counter.sv": "afcbe19f525fd22e87a9c109236edb9cabf8ab5b8ce0617dcab39aeb967b666b"
+      },
+      "original_failures": 48,
+      "original_width": 8,
+      "outcomes": "454a7c633ede35d23f2e3e90db4cb4d8983234872fe0201d34ec26d350a3ff29",
+      "passed": true,
+      "width": 8
+    },
+    "public": {
+      "checked": 48,
+      "failures": 0,
+      "inputs": {
+        "bench.sv": "36f912b675a2f1a8049dd192f52bce8e74ff6b0357d53b1f47a74e478fae4fb3",
+        "case.json": "f0d19687f34764133e11a730d644a7b317e4c299a9ccf554a5629d0505d7120d",
+        "counter.sv": "b7a9b5fc11ce4def51133f27ec0470a18ae7c8c6b1161f21c948ae848b693f58",
+        "delta_counter.sv": "afcbe19f525fd22e87a9c109236edb9cabf8ab5b8ce0617dcab39aeb967b666b"
+      },
+      "original_failures": 24,
+      "original_width": 5,
+      "outcomes": "8194324179a76e8c9a5dc919e0780135ad659eab4d5db5e0bf5597498dcdd468",
+      "passed": true,
+      "width": 5
+    }
+  },
+  "simulations": 4,
+  "status": "VERIFIED"
+}

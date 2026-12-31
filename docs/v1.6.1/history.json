@@ -1,0 +1,379 @@
+{
+  "rows": {
+    "r5-1": {
+      "additional_runs": 1,
+      "extra_count": 288,
+      "extra_original_failures": 55,
+      "public_runs": 49,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r5-2": {
+      "additional_runs": 1,
+      "extra_count": 144,
+      "extra_original_failures": 126,
+      "public_runs": 51,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r5-3": {
+      "additional_runs": 1,
+      "extra_count": 640,
+      "extra_original_failures": 167,
+      "public_runs": 41,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r5-4": {
+      "additional_runs": 1,
+      "extra_count": 640,
+      "extra_original_failures": 64,
+      "public_runs": 50,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r5-5": {
+      "additional_runs": 1,
+      "extra_count": 65,
+      "extra_original_failures": 65,
+      "public_runs": 44,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r5-6": {
+      "additional_runs": 1,
+      "extra_count": 172,
+      "extra_original_failures": 30,
+      "public_runs": 48,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r6-1": {
+      "additional_runs": 1,
+      "extra_count": 243,
+      "extra_original_failures": 134,
+      "public_runs": 50,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r6-2": {
+      "additional_runs": 1,
+      "extra_count": 189,
+      "extra_original_failures": 188,
+      "public_runs": 50,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r6-3": {
+      "additional_runs": 1,
+      "extra_count": 360,
+      "extra_original_failures": 314,
+      "public_runs": 46,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r6-4": {
+      "additional_runs": 1,
+      "extra_count": 252,
+      "extra_original_failures": 19,
+      "public_runs": 39,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r6-5": {
+      "additional_runs": 1,
+      "extra_count": 96,
+      "extra_original_failures": 16,
+      "public_runs": 39,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    },
+    "r6-6": {
+      "additional_runs": 1,
+      "extra_count": 800,
+      "extra_original_failures": 800,
+      "public_runs": 49,
+      "results": {
+        "encounter": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "guided": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        },
+        "structure": {
+          "extra": false,
+          "first": null,
+          "public": 0,
+          "tested": 24,
+          "unique_pass": false
+        }
+      }
+    }
+  },
+  "seal": "52aac025b32669b61a75b6d61f7e342f074a7dbb457348cd4cbd2fe8bcecefc9",
+  "summary": {
+    "encounter": {
+      "ambiguous": 0,
+      "extra": 0,
+      "n": 12,
+      "public": 0,
+      "tested": 288,
+      "unique_pass": 0
+    },
+    "guided": {
+      "ambiguous": 0,
+      "extra": 0,
+      "n": 12,
+      "public": 0,
+      "tested": 288,
+      "unique_pass": 0
+    },
+    "structure": {
+      "ambiguous": 0,
+      "extra": 0,
+      "n": 12,
+      "public": 0,
+      "tested": 288,
+      "unique_pass": 0
+    }
+  }
+}
