@@ -1,0 +1,8 @@
+V1.10 history A. Four distinct GitHub public RTL repositories from the A–M/digit owner stratum.
+Selected by first-parent functional history, old-project exclusion and bounded independent bench feasibility.
+Retain all locked projects even if precheck fails. No model access or outcomes used during selection.
+Pinned parent and fixed files are extracted as unchanged blobs. Three independently generated bench suites.
+f291a71e40c5841f EttusResearch/fpga 519fb44355020172e78478c5486bbf4eab2b2515 b0f88e242bee5f96fe57f21276a95d56681470ab usrp3/lib/axi/axi_dma_master.v usrp3/lib/axi/axi_defs.v
+bbe0628c1ea0d69a emard/ulx3s-misc ef37a45eea8e10e4f1b468a6c455d24312a72bb8 73cc264483ca1099735c9436e0835c66af829af7 examples/lcd_st7789/micropython/st7789_240x240_spi_slave/proj/hdl/draw_line.v
+9a8c36a1cec5a5a0 aolofsson/oh cdef6141b4e0ab350b49d5cf0321cb60b5b0335b d246529b4b0bd0920f460a570ff6f6f6fcc2c1e3 common/hdl/oh_iddr.v
+c80283926aeb1201 MiSTer-devel/Template_MiSTer e901a9fa6548f4eb024619357b89d48be94fd9f8 d6324f239f43d3b357ddcd82326e10533e32af6e sys/arcade_video.v

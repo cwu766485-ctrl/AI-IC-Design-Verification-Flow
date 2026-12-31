@@ -1,0 +1,7 @@
+V1.10 并行历史队列 B。四个公开 RTL 项目，维护者账号首字母 N–Z。
+根据公开提交的功能修复、第一父提交、模块接口及可独立验证的行为预先选择。
+冻结时未运行仿真、未访问求解器。保留所有预检失败。
+1bd2f3dd5c4e2da7 no2fpga/no2usb 97caf1fe84f5655b61044c89096ee5a8ac36b236 46f81a0ad19176bc90a479d771ce47be27e7be5e rtl/usb_tx_ll.v rtl/usb_defs.vh
+cc5c7363a24da013 Sipeed/TangPrimer-20K-example 65e5888af4574d582d0cbc4d2f9b0c807b133551 e5da52fb619b105ac2287f32b95a705197448f4c RGB_lcd/800x480_5inch_lcd/src/vga_timing.v
+618ab2100fbd35dd TimRudy/uart-verilog cee44e1a9f6454df2497a830235709fd76ef766b 453e51c2eae7aa82e6eaacc436e734d5b44ba34f Uart8Receiver.v UartStates.vh
+8dcbd5be5c3c2321 ryomuk/TangNanoDCJ11MEM 6524f350bfe4c334a76bb9d204215fc99892aca3 c3d734b86df1db1f6c148492a0a22b58b9d04aff TangNanoDCJ11MEM_project/src/sdtape.v
