@@ -1,0 +1,17 @@
+{
+  "train": [
+    "symmetric_fir", "peak_envelope", "moving_average", "iir_smoother",
+    "dc_blocker", "integrate_dump", "credit_ledger", "retry_timer",
+    "token_bucket", "phase_divider", "quadrature_decoder", "rotating_grant",
+    "sort_four", "permutation_network", "fractional_product", "sad_tree",
+    "decimal_adder", "max_pool"
+  ],
+  "validation": [
+    "masked_bank", "write_forward", "two_word_stack", "bypass_slot",
+    "shift_fifo", "ping_pong"
+  ],
+  "test": [
+    "escaped_frame", "parity_collector", "bit_destuff", "run_length",
+    "serial_window", "nibble_pack"
+  ]
+}

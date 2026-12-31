@@ -1,0 +1,16 @@
+{
+  "schema": "aicflow-v16-preregister-1",
+  "base": "012b187d40b9754f468b70886cb2f80ec4007e77",
+  "corpus_split_sha256": "d94c86d482170f1842751ed8d28b51e60d5550e12f74674cd2727424861d2418",
+  "history": "HWE-Bench v1.1 catalog and separate upstream parent/fix replays. Count independent verified fail-to-pass instances only. Never feed solutions, test changes or hidden checks to a learner or solver.",
+  "fit": "Train only named synthetic training samples. Frozen tree ensemble. No project names, task numbers, paths, positions, identifier text, reference outputs of internal probes or labels at inference. Never refit after validation or test. Pair variants by fault and hold out full families.",
+  "action": "Select one signal and up to eight checkpoint observations. Compare fixed structural, uniform, greedy information gain and learned actions. Reward is exact fault writer AND an observed divergence in selected checkpoints. Report zero for missing actions. No claim of causal identification.",
+  "arms": {"A":"native", "B":"v15", "C":"v16-fixed", "D":"v16-frozen"},
+  "order": ["ABDC","BCAD","CDBA","DACB","DCAB","BACD"],
+  "independent_faults": ["Wren6991/Hazard3@c15bffd","olofk/serv@b10a871","ZipCPU/wb2axip@4414539","pulp-platform/apb_timer@03eba2e","dawsonjon/fpu@5f0e0fb","alexforencich/verilog-axi@b0cda50"],
+  "budget": {"max_sessions":24,"wall_seconds":600,"simulations":2,"tool_calls":50,"postcheck_tokens":500000},
+  "primary":"D vs A on all 6, no substitution or retry. Stop on isolation, service or metering failure. Identical raw packet, spec, public failure and trace. Verify each submitted fix on public and evaluator-only stimuli. Keep all unfavorable results. B vs A, C vs B and D vs C secondary.",
+  "minimum": {"repair_percentage_points":10,"total_pct":30,"uncached_pct":25,"seconds_pct":20,"tools_pct":40},
+  "maximum": {"citation_errors":0,"budget_excess":0,"leakage":0},
+  "statistics":"Paired ratio of sums, paired repair-rate difference. Exact empirical paired bootstrap by project, report each and leave-one-project-out. Six projects only exploratory. No promotion to default."
+}
