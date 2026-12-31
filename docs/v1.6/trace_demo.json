@@ -1,0 +1,548 @@
+{
+  "bindings": {
+    "fsm": {
+      "events": [
+        {
+          "after": 1,
+          "before": 0,
+          "edge": 1
+        },
+        {
+          "after": 2,
+          "before": 1,
+          "edge": 2
+        }
+      ],
+      "status": "OBSERVED",
+      "stop": "boundary"
+    },
+    "memory": {
+      "address": 0,
+      "at": 4,
+      "sources": [
+        {
+          "bits": 15,
+          "edge": 3
+        }
+      ],
+      "status": "BOUND",
+      "value": 3
+    },
+    "register": {
+      "address": null,
+      "at": 4,
+      "sources": [
+        {
+          "bits": 15,
+          "edge": 2
+        }
+      ],
+      "status": "BOUND",
+      "value": 2
+    },
+    "transaction": {
+      "accepted": 1,
+      "latency": 3,
+      "retired": 4,
+      "status": "BOUND",
+      "tag": null
+    }
+  },
+  "checkpoint_actions": {
+    "bits": "Checkpoints before and at first mismatch #2, hex. Masked to first differing bits 2.\n#0 observed 0 expected 0\n#1 observed 0 expected 0\n#2 observed 2 expected 0",
+    "contrast": "Passing #1 vs failing #2. Sampled net differences, hex. Transactions may differ.\nq 1->3",
+    "history": "Last observed changes up to #2 in hex. Samples do not identify writes.\ntake #0=1 -> #1=0\nq #1=1 -> #2=3\nphase #0=1 -> #1=2\naccept #0=1 -> #1=0",
+    "transition": "Same sampled value, different successor (hex). Checkpoints may skip cycles.\nq #0->#1 1->1, #1->#2 1->3"
+  },
+  "control": {
+    "changed": 0,
+    "clock": "tick",
+    "deltas": [],
+    "edge": 4,
+    "inputs": {
+      "bench.sv": "3c3cc9d58daa93ecb18d8bdc036274d70795d648757759b6434503f5c5016bdf",
+      "case.json": "81f26ea1bbfad04d148b46bbac0ef07ff645bfb873e02fe56a16277fffa499ef",
+      "queue.sv": "7a378243c65e82269d844810cc8632bb221342365fab7d3005b4c2360c19ac7a"
+    },
+    "observers": [
+      "7ec164b4c2ae46e36ca5cce48553f643c06d09bbc0a6fabe1f1dbac126d24d77",
+      "f9a019071348d3995c259026c54fff8475ff65905b8500f950266c3291a532bf"
+    ],
+    "original": 1,
+    "recovered": 0,
+    "regressed": 0,
+    "signal": "write_en",
+    "simulations": 3,
+    "status": "INTERVENTION_ONLY",
+    "value": 0
+  },
+  "edges": {
+    "clock": "tick",
+    "edges": 7,
+    "inputs": {
+      "bench.sv": "3c3cc9d58daa93ecb18d8bdc036274d70795d648757759b6434503f5c5016bdf",
+      "case.json": "81f26ea1bbfad04d148b46bbac0ef07ff645bfb873e02fe56a16277fffa499ef",
+      "queue.sv": "7a378243c65e82269d844810cc8632bb221342365fab7d3005b4c2360c19ac7a"
+    },
+    "monitor": "423cdfd6d02740c2c4978e259e81f1aef5fd15607db3072b0a1f3824ec516b50",
+    "phase": "pre-NBA",
+    "reset": "clear",
+    "reset_level": 1,
+    "simulations": 1,
+    "widths": {
+      "accept": 1,
+      "clear": 1,
+      "d": 4,
+      "drain": 1,
+      "h": 1,
+      "last": 4,
+      "phase": 2,
+      "q": 4,
+      "req": 1,
+      "t": 1,
+      "take": 1,
+      "valid": 1,
+      "write_en": 1
+    }
+  },
+  "indexed_probes": [
+    "take at checker samples (hex, ? unknown): #0=1 #1=0 #2=0 #3=1\nStatic references only. No write, clock or transaction inferred.\nqueue.sv:8-8 assignment for take",
+    "valid at checker samples (hex, ? unknown): #0=1 #1=1 #2=1 #3=1\nStatic references only. No write, clock or transaction inferred.\nqueue.sv:11-11 assignment for valid",
+    "q at checker samples (hex, ? unknown): #0=1 #1=1 #2=3 #3=2\nStatic references only. No write, clock or transaction inferred.\nqueue.sv:12-12 assignment for q",
+    "phase at checker samples (hex, ? unknown): #0=1 #1=2 #2=2 #3=2\nStatic references only. No write, clock or transaction inferred.\nqueue.sv:15-15 assignment for phase\nqueue.sv:22-22 assignment for phase\nqueue.sv:23-23 assignment for phase\nqueue.sv:24-24 assignment for phase\nqueue.sv:14-14 condition for phase\nqueue.sv:21-21 condition for phase",
+    "pop at checker samples (hex, ? unknown): #0=0 #1=0 #2=0 #3=1\nStatic references only. No write, clock or transaction inferred.\nqueue.sv:7-7 assignment for pop",
+    "h at checker samples (hex, ? unknown): #0=0 #1=0 #2=0 #3=1\nStatic references only. No write, clock or transaction inferred.\nqueue.sv:20-20 assignment for h",
+    "accept at checker samples (hex, ? unknown): #0=1 #1=0 #2=0 #3=1\nStatic references only. No write, clock or transaction inferred.\nqueue.sv:21-21 condition for phase\nqueue.sv:9-9 assignment for accept",
+    "write_en at checker samples (hex, ? unknown): #0=1 #1=1 #2=1 #3=1\nStatic references only. No write, clock or transaction inferred.\nqueue.sv:10-10 assignment for write_en"
+  ],
+  "intervention": {
+    "changed": 1,
+    "clock": "tick",
+    "deltas": [
+      {
+        "expected": 17,
+        "index": 2,
+        "intervened": 17,
+        "original": 19
+      }
+    ],
+    "edge": 3,
+    "inputs": {
+      "bench.sv": "3c3cc9d58daa93ecb18d8bdc036274d70795d648757759b6434503f5c5016bdf",
+      "case.json": "81f26ea1bbfad04d148b46bbac0ef07ff645bfb873e02fe56a16277fffa499ef",
+      "queue.sv": "7a378243c65e82269d844810cc8632bb221342365fab7d3005b4c2360c19ac7a"
+    },
+    "observers": [
+      "c0cea5ab54573cda6464df6000eb52822a549906862be79ab18a9d8249b3c0ef",
+      "6b90e6e50503ae1157b135c3802acb5eb8df2a2d72494351050b484ec1c67929"
+    ],
+    "original": 1,
+    "recovered": 1,
+    "regressed": 0,
+    "signal": "write_en",
+    "simulations": 3,
+    "status": "INTERVENTION_ONLY",
+    "value": 0
+  },
+  "logs": [
+    [
+      0,
+      {
+        "accept": 0,
+        "clear": 1,
+        "d": 0,
+        "drain": 0,
+        "h": null,
+        "last": null,
+        "phase": null,
+        "q": null,
+        "req": 0,
+        "t": null,
+        "take": null,
+        "valid": null,
+        "write_en": 0
+      }
+    ],
+    [
+      1,
+      {
+        "accept": 1,
+        "clear": 0,
+        "d": 1,
+        "drain": 0,
+        "h": 0,
+        "last": 0,
+        "phase": 0,
+        "q": 0,
+        "req": 1,
+        "t": 0,
+        "take": 1,
+        "valid": 0,
+        "write_en": 1
+      }
+    ],
+    [
+      2,
+      {
+        "accept": 1,
+        "clear": 0,
+        "d": 2,
+        "drain": 0,
+        "h": 0,
+        "last": 1,
+        "phase": 1,
+        "q": 1,
+        "req": 1,
+        "t": 1,
+        "take": 1,
+        "valid": 1,
+        "write_en": 1
+      }
+    ],
+    [
+      3,
+      {
+        "accept": 0,
+        "clear": 0,
+        "d": 3,
+        "drain": 0,
+        "h": 0,
+        "last": 2,
+        "phase": 2,
+        "q": 1,
+        "req": 1,
+        "t": 0,
+        "take": 0,
+        "valid": 1,
+        "write_en": 1
+      }
+    ],
+    [
+      4,
+      {
+        "accept": 1,
+        "clear": 0,
+        "d": 3,
+        "drain": 1,
+        "h": 0,
+        "last": 2,
+        "phase": 2,
+        "q": 3,
+        "req": 1,
+        "t": 0,
+        "take": 1,
+        "valid": 1,
+        "write_en": 1
+      }
+    ],
+    [
+      5,
+      {
+        "accept": 0,
+        "clear": 0,
+        "d": 0,
+        "drain": 1,
+        "h": 1,
+        "last": 3,
+        "phase": 2,
+        "q": 2,
+        "req": 0,
+        "t": 1,
+        "take": 1,
+        "valid": 1,
+        "write_en": 0
+      }
+    ],
+    [
+      6,
+      {
+        "accept": 0,
+        "clear": 0,
+        "d": 0,
+        "drain": 0,
+        "h": 0,
+        "last": 3,
+        "phase": 1,
+        "q": 3,
+        "req": 0,
+        "t": 1,
+        "take": 1,
+        "valid": 1,
+        "write_en": 0
+      }
+    ]
+  ],
+  "panel": {
+    "healthy": {
+      "assessment": {
+        "compatible": 1,
+        "reason": "ambiguous, outside dictionary or weak evidence",
+        "status": "UNKNOWN"
+      },
+      "inputs": [
+        {
+          "bench.sv": "663dbfa028dcbe86dba9f9dc0dfa51c8177ab91b80bd587e59a7b6edf4b764be",
+          "case.json": "697f8101774883cc4b9da6c117603dfa6aa13fa95732263452a34dfdda63486f",
+          "queue.sv": "122f920bc951b5d9c2f5fc1ae71ff4d22a4ddac1522d16d3c724524d393df53b"
+        },
+        {
+          "bench.sv": "485f1802e9659b1df19b203e985255e6c7768c6e11d3e8e5f473584357e90b68",
+          "case.json": "d9f7039a0edf62d0f469038ee6c53e2aac8c05243dbeb00909ade25aa4f15c99",
+          "queue.sv": "122f920bc951b5d9c2f5fc1ae71ff4d22a4ddac1522d16d3c724524d393df53b"
+        }
+      ],
+      "observed": [
+        [
+          32,
+          49,
+          17,
+          17,
+          17
+        ],
+        [
+          32,
+          49,
+          17,
+          17,
+          50
+        ]
+      ]
+    },
+    "outside_alias": {
+      "assessment": {
+        "hypothesis": "overwrite",
+        "outside_possible": true,
+        "status": "CONDITIONAL"
+      },
+      "inputs": [
+        {
+          "bench.sv": "663dbfa028dcbe86dba9f9dc0dfa51c8177ab91b80bd587e59a7b6edf4b764be",
+          "case.json": "697f8101774883cc4b9da6c117603dfa6aa13fa95732263452a34dfdda63486f",
+          "queue.sv": "48628d12ffbbcba3bfa5e915ed0c9e4d8a9d6e25880b144195f5b1c198149249"
+        },
+        {
+          "bench.sv": "485f1802e9659b1df19b203e985255e6c7768c6e11d3e8e5f473584357e90b68",
+          "case.json": "d9f7039a0edf62d0f469038ee6c53e2aac8c05243dbeb00909ade25aa4f15c99",
+          "queue.sv": "48628d12ffbbcba3bfa5e915ed0c9e4d8a9d6e25880b144195f5b1c198149249"
+        }
+      ],
+      "observed": [
+        [
+          32,
+          49,
+          17,
+          18,
+          18
+        ],
+        [
+          32,
+          49,
+          17,
+          18,
+          50
+        ]
+      ]
+    },
+    "outside_distinct": {
+      "assessment": {
+        "compatible": 0,
+        "reason": "ambiguous, outside dictionary or weak evidence",
+        "status": "UNKNOWN"
+      },
+      "inputs": [
+        {
+          "bench.sv": "663dbfa028dcbe86dba9f9dc0dfa51c8177ab91b80bd587e59a7b6edf4b764be",
+          "case.json": "697f8101774883cc4b9da6c117603dfa6aa13fa95732263452a34dfdda63486f",
+          "queue.sv": "b9c0bfe1d2b9bad759afb8b5ba1fd213c51bde62000bdb4f21a2818367b27c5b"
+        },
+        {
+          "bench.sv": "485f1802e9659b1df19b203e985255e6c7768c6e11d3e8e5f473584357e90b68",
+          "case.json": "d9f7039a0edf62d0f469038ee6c53e2aac8c05243dbeb00909ade25aa4f15c99",
+          "queue.sv": "b9c0bfe1d2b9bad759afb8b5ba1fd213c51bde62000bdb4f21a2818367b27c5b"
+        }
+      ],
+      "observed": [
+        [
+          32,
+          52,
+          20,
+          21,
+          21
+        ],
+        [
+          32,
+          52,
+          20,
+          21,
+          53
+        ]
+      ]
+    },
+    "overwrite": {
+      "assessment": {
+        "hypothesis": "overwrite",
+        "outside_possible": true,
+        "status": "CONDITIONAL"
+      },
+      "inputs": [
+        {
+          "bench.sv": "663dbfa028dcbe86dba9f9dc0dfa51c8177ab91b80bd587e59a7b6edf4b764be",
+          "case.json": "697f8101774883cc4b9da6c117603dfa6aa13fa95732263452a34dfdda63486f",
+          "queue.sv": "7a378243c65e82269d844810cc8632bb221342365fab7d3005b4c2360c19ac7a"
+        },
+        {
+          "bench.sv": "485f1802e9659b1df19b203e985255e6c7768c6e11d3e8e5f473584357e90b68",
+          "case.json": "d9f7039a0edf62d0f469038ee6c53e2aac8c05243dbeb00909ade25aa4f15c99",
+          "queue.sv": "7a378243c65e82269d844810cc8632bb221342365fab7d3005b4c2360c19ac7a"
+        }
+      ],
+      "observed": [
+        [
+          32,
+          49,
+          17,
+          18,
+          18
+        ],
+        [
+          32,
+          49,
+          17,
+          18,
+          50
+        ]
+      ]
+    }
+  },
+  "plan": {
+    "discriminating": 6784,
+    "plan": [
+      {
+        "newly_separated": 6,
+        "predicted": {
+          "advance": [
+            32,
+            49,
+            17,
+            18,
+            17
+          ],
+          "contract": [
+            32,
+            49,
+            17,
+            17,
+            17
+          ],
+          "invert": [
+            32,
+            48,
+            16,
+            16,
+            16
+          ],
+          "overwrite": [
+            32,
+            49,
+            17,
+            18,
+            18
+          ]
+        },
+        "separated": 6,
+        "stimulus": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "newly_separated": 0,
+        "predicted": {
+          "advance": [
+            32,
+            49,
+            17,
+            18,
+            49
+          ],
+          "contract": [
+            32,
+            49,
+            17,
+            17,
+            50
+          ],
+          "invert": [
+            32,
+            48,
+            16,
+            16,
+            51
+          ],
+          "overwrite": [
+            32,
+            49,
+            17,
+            18,
+            50
+          ]
+        },
+        "separated": 6,
+        "stimulus": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ]
+      }
+    ],
+    "unresolved": 0
+  },
+  "schema": 1,
+  "simulations": 17,
+  "study": "single two-slot FIFO mechanism check; no model"
+}
