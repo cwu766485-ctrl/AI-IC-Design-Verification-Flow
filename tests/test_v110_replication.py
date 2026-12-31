@@ -65,3 +65,36 @@ def test_no_clocked_channel_on_continuous_assign(tmp_path):
     (tmp_path/'unit.sv').write_text('module unit(input a,b,output y);assign y=a||b;endmodule')
     (tmp_path/'bench.sv').write_text('module tb; reg c,a;wire y;unit dut(c,a,y);endmodule')
     assert not any(updates.channels(tmp_path,dict(files=['unit.sv'],top='unit')).values())
+
+
+def test_procedure_local_variable_is_not_a_module_capture(tmp_path):
+    from tools.v110.capture import _local
+    from tools.v110.state import occurrences
+    from pyslang import ast
+    (tmp_path/'unit.sv').write_text('''module unit(input c,a, output reg y);
+    always @(posedge c) begin
+        reg t;
+        t = a;
+        y <= t;
+    end
+    endmodule''')
+    (tmp_path/'bench.sv').write_text('module tb;reg c,a;wire y;unit dut(c,a,y);endmodule')
+    driver,comp,dut=updates.bind(tmp_path,dict(files=['unit.sv'],top='unit'))
+    inner=next(x for x in occurrences(dut.body,ast.VariableSymbol) if x.name=='t')
+    assert _local(dut.body,inner) is False
+
+
+def test_public_budgets_do_not_leak_trials(tmp_path):
+    from tests.test_v110_state import pattern
+    from tools.v110.replica.observer import record
+    from tools.v110.replica.__main__ import main
+
+    path,case=pattern(tmp_path/'public')
+    output=tmp_path/'reply'
+    main(['--packet',str(path),'--out',str(output)])
+    report=read(output/'search.json')
+    assert set(report['decisions'])=={'rebuild24'}
+    assert len(report['results'])<=24
+    assert report['decisions']['rebuild24']==search.run(path,record(path))['decisions']['rebuild24']
+    with pytest.raises(ValueError):
+        main(['--packet',str(path),'--out',str(path/'inside')])

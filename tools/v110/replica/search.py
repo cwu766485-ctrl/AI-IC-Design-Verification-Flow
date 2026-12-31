@@ -33,7 +33,8 @@ def extension(extra,names):
     return list(proposals.values())
 
 
-def run(folder,trace,*,compare=False):
+def run(folder,trace,*,compare=False,cap=192):
+    require(cap in (24,192) and (not compare or cap==192),'unsupported trial budget')
     seal=packet(folder)
     require(trace['inputs']==seal,'input drift')
     case=read(folder/'case.json')
@@ -148,6 +149,8 @@ def run(folder,trace,*,compare=False):
             decisions[arm+str(cap)]=dict(attempts=list(tried),kinds=dict(kinds),blocked=forbidden,
                 proxy_pairs=proxy.count-pair_start,**choose(tried,results))
         finish(24)
+        if cap==24:
+            continue
         # Both arms spend up to 48 slots on disjoint single-site hypotheses
         # ranked by the residuals of that arm alone.
         remaining=[dict(kind=r['kind'],edits=[r['edit']]) for r in merged

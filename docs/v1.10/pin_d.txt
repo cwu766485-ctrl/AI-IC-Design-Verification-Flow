@@ -1,0 +1,6 @@
+V1.10 独立复现历史队列 D。三个维护者账号 N–Z 的公开 RTL 项目。
+依据公开修复与第一父关系、独立可验证的单时钟时序行为选样。
+锁定在首次仿真及求解器访问之前，保留每项原始结果和预检失败。
+176c6b3354faa996 nand2mario/snestang a3bf873e488971b668801adf1991805cc9386dc3 620ab26ed4d1d8d6dadb0e6a178fce200378fcf9 src/mega138k/sdram_snes_2ch.v
+5c87b455333f5f00 svofski/vector06cc 02424b1a2ebbac5c8772ff7bb09788e0241009f9 74865bf88e3dec1dcd46a1c590c4960abf22a664 src/i8253/8253.v
+8dd7e380ad168ee7 Wissance/QuickSPI 75e4baf7d77bd746d1d83d20b889bbdb0e8d33b9 d82244f519c06158797126ff4f7e82eee3bc065a src/quick_spi.v

@@ -95,7 +95,10 @@ def _effectful(expr):
 
 
 def _local(body, sym):
-    return sym is not None and NAME.fullmatch(sym.name) and body.lookupName(sym.name) == sym
+    if sym is None or not NAME.fullmatch(sym.name):
+        return False
+    visible = body.lookupName(sym.name)
+    return visible is not None and visible == sym
 
 
 def _predicate(src, body, expr):

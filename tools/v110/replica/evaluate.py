@@ -39,7 +39,7 @@ def preflight(root, destination):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('action',choices=['preflight','select','verify'])
-    p.add_argument('key',choices=['a','b','c','d','inject'])
+    p.add_argument('key',choices=['a','b','c','d','inject','e','f','phase'])
     p.add_argument('data',type=Path)
     p.add_argument('--selected',type=Path)
     p.add_argument('--jobs',type=int,default=4)

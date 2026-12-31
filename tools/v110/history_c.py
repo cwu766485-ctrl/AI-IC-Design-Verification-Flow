@@ -278,7 +278,7 @@ def check_all(out):
                     try:
                         group[split][side] = check_split(root, row, build, n, side, control=control)
                     except (ValueError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
-                        group[split][side] = {'error': str(error), 'stderr': (getattr(error, 'stderr', b'') or b'').decode()}
+                        group[split][side] = {'error': type(error).__name__, 'stderr': (getattr(error, 'stderr', b'') or b'').decode()}
         results[key] = dict(checks=checks, controls=controls)
     return results
 
