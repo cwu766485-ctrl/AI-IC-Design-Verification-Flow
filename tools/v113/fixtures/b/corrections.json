@@ -1,0 +1,34 @@
+{
+  "primary": {
+    "data": "attempts/data_attempt1",
+    "report": "qualification_attempt1.json",
+    "strict": 3,
+    "blocked": 3
+  },
+  "attempts": [
+    {
+      "attempt": 2,
+      "case_ordinal": 6,
+      "data": "attempts/data_attempt2",
+      "report": "attempts/qualification_attempt2.json",
+      "correction": "Provide a bench model of the assertion-only unused-signal sink. Place the companion parameter configuration in a wrapper so probe binding has a unique direct DUT. Preserve stimulus and expected values.",
+      "qualification_before": "blocked: missing support module at elaboration",
+      "qualification_after": "strict: all three splits distinguish the historical revisions"
+    },
+    {
+      "attempt": 3,
+      "case_ordinal": 5,
+      "data": "data",
+      "report": "qualification.json",
+      "correction": "Sample each driven bus cycle before the rising edge and advance to the next drive edge once per step. Check the error response before the replay address phase.",
+      "qualification_before": "blocked: Icarus rejects an enum-valued assignment in the upstream RTL",
+      "qualification_after": "blocked: same upstream compilation error"
+    }
+  ],
+  "selection_changes": 0,
+  "upstream_rtl_changes": 0,
+  "revised": {
+    "strict": 4,
+    "blocked": 2
+  }
+}

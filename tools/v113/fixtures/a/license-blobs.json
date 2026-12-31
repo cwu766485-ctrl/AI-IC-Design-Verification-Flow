@@ -1,0 +1,92 @@
+{
+  "0435c6239aae1b03": {
+    "fix": {
+      "blob": "4fe041e077a8179e50d8d068fb5803cf1f80abba",
+      "bytes": 8852,
+      "path": "hw/LICENSE",
+      "ref": "b6d915cb2bde9e7186ce69a7075961797487cda8",
+      "sha256": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded",
+      "spdx": "CERN-OHL-P-2.0"
+    },
+    "parent": {
+      "blob": "4fe041e077a8179e50d8d068fb5803cf1f80abba",
+      "bytes": 8852,
+      "path": "hw/LICENSE",
+      "ref": "189b6bc14f9ec04d02ea49ee0741b27da6fd70c6",
+      "sha256": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded",
+      "spdx": "CERN-OHL-P-2.0"
+    }
+  },
+  "52b49cc01aa0bbfb": {
+    "fix": {
+      "blob": "2777182d5bc4c5f2d6fb28509db7cfc1bb7d8610",
+      "bytes": 1070,
+      "path": "LICENSE",
+      "ref": "01af08a8de82c1fe9a48b5d36bcdb5ae126b1d10",
+      "sha256": "20c4122993fb009e8607401561180da06324c0909e93014c19ced976e19b79f2",
+      "spdx": "MIT"
+    },
+    "parent": {
+      "blob": "2777182d5bc4c5f2d6fb28509db7cfc1bb7d8610",
+      "bytes": 1070,
+      "path": "LICENSE",
+      "ref": "01af08a8de82c1fe9a48b5d36bcdb5ae126b1d10",
+      "sha256": "20c4122993fb009e8607401561180da06324c0909e93014c19ced976e19b79f2",
+      "spdx": "MIT"
+    }
+  },
+  "5803915ee5db57f3": {
+    "fix": {
+      "blob": "f1c909d30719bffe23746102ebb01eeaf8cb2899",
+      "bytes": 1067,
+      "path": "LICENSE",
+      "ref": "f3e53b130633305bff7ff7d52ae4dcc218bcec5c",
+      "sha256": "97fcd299216eb985fa3804a51e7ac5cacd1b92ee3ce27bf1ace772897a3dafcd",
+      "spdx": "MIT"
+    },
+    "parent": {
+      "blob": "f1c909d30719bffe23746102ebb01eeaf8cb2899",
+      "bytes": 1067,
+      "path": "LICENSE",
+      "ref": "f3e53b130633305bff7ff7d52ae4dcc218bcec5c",
+      "sha256": "97fcd299216eb985fa3804a51e7ac5cacd1b92ee3ce27bf1ace772897a3dafcd",
+      "spdx": "MIT"
+    }
+  },
+  "6490f5745da9c52a": {
+    "fix": {
+      "blob": "a612ad9813b006ce81d1ee438dd784da99a54007",
+      "bytes": 16725,
+      "path": "LICENSE",
+      "ref": "c0a11f49bdddb760f9a508b1522fa0c270dcb52b",
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "spdx": "MPL-2.0"
+    },
+    "parent": {
+      "blob": "a612ad9813b006ce81d1ee438dd784da99a54007",
+      "bytes": 16725,
+      "path": "LICENSE",
+      "ref": "c0a11f49bdddb760f9a508b1522fa0c270dcb52b",
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "spdx": "MPL-2.0"
+    }
+  },
+  "ea0fdcaf84894439": {
+    "fix": {
+      "blob": "76896d89478fd02e0588f16e4137272e5f3e0084",
+      "bytes": 1071,
+      "path": "LICENSE",
+      "ref": "d89023632b475a1338dcf0bbca16fd05cdffb28f",
+      "sha256": "5e63a4605eefb82fe8deb522218282f449387eeff17125bc08d7b3a144587893",
+      "spdx": "MIT"
+    },
+    "parent": {
+      "blob": "76896d89478fd02e0588f16e4137272e5f3e0084",
+      "bytes": 1071,
+      "path": "LICENSE",
+      "ref": "5c8e0c9d551179011f3402c2f4e28c2c0bab152d",
+      "sha256": "5e63a4605eefb82fe8deb522218282f449387eeff17125bc08d7b3a144587893",
+      "spdx": "MIT"
+    }
+  }
+}

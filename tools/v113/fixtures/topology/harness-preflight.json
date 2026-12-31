@@ -1,0 +1,456 @@
+{
+  "freeze_sha256": "7d23038bbd5a847d695a0c8cb530e896c9604a5dd47dc09a03f880208fa6395a",
+  "strict_count": 18,
+  "cases": {
+    "683e53267a3f5bde": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 10,
+          "points": 38,
+          "fixed_errors": 0,
+          "original_errors": 26
+        },
+        "private": {
+          "width": 10,
+          "points": 75,
+          "fixed_errors": 0,
+          "original_errors": 29
+        },
+        "stress": {
+          "width": 10,
+          "points": 118,
+          "fixed_errors": 0,
+          "original_errors": 77
+        }
+      }
+    },
+    "d66dcb34b3c4f60b": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 10,
+          "points": 38,
+          "fixed_errors": 0,
+          "original_errors": 26
+        },
+        "private": {
+          "width": 10,
+          "points": 75,
+          "fixed_errors": 0,
+          "original_errors": 29
+        },
+        "stress": {
+          "width": 10,
+          "points": 118,
+          "fixed_errors": 0,
+          "original_errors": 77
+        }
+      }
+    },
+    "0d9c1ff229aeb384": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 12,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 20
+        },
+        "private": {
+          "width": 12,
+          "points": 74,
+          "fixed_errors": 0,
+          "original_errors": 45
+        },
+        "stress": {
+          "width": 12,
+          "points": 116,
+          "fixed_errors": 0,
+          "original_errors": 62
+        }
+      }
+    },
+    "d6e0e7c129db253a": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 12,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 20
+        },
+        "private": {
+          "width": 12,
+          "points": 74,
+          "fixed_errors": 0,
+          "original_errors": 45
+        },
+        "stress": {
+          "width": 12,
+          "points": 116,
+          "fixed_errors": 0,
+          "original_errors": 62
+        }
+      }
+    },
+    "ab0260bf5a2776e0": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 11,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 11
+        },
+        "private": {
+          "width": 11,
+          "points": 74,
+          "fixed_errors": 0,
+          "original_errors": 38
+        },
+        "stress": {
+          "width": 11,
+          "points": 116,
+          "fixed_errors": 0,
+          "original_errors": 63
+        }
+      }
+    },
+    "e936cc9bb70d0f2c": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 11,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 11
+        },
+        "private": {
+          "width": 11,
+          "points": 74,
+          "fixed_errors": 0,
+          "original_errors": 38
+        },
+        "stress": {
+          "width": 11,
+          "points": 116,
+          "fixed_errors": 0,
+          "original_errors": 63
+        }
+      }
+    },
+    "cbd96e7192f8e69b": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 6,
+          "points": 40,
+          "fixed_errors": 0,
+          "original_errors": 22
+        },
+        "private": {
+          "width": 6,
+          "points": 76,
+          "fixed_errors": 0,
+          "original_errors": 48
+        },
+        "stress": {
+          "width": 6,
+          "points": 118,
+          "fixed_errors": 0,
+          "original_errors": 47
+        }
+      }
+    },
+    "f55c1e14f6e5fb56": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 6,
+          "points": 40,
+          "fixed_errors": 0,
+          "original_errors": 22
+        },
+        "private": {
+          "width": 6,
+          "points": 76,
+          "fixed_errors": 0,
+          "original_errors": 48
+        },
+        "stress": {
+          "width": 6,
+          "points": 118,
+          "fixed_errors": 0,
+          "original_errors": 47
+        }
+      }
+    },
+    "6c6ee942614b2082": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 9,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 16
+        },
+        "private": {
+          "width": 9,
+          "points": 74,
+          "fixed_errors": 0,
+          "original_errors": 28
+        },
+        "stress": {
+          "width": 9,
+          "points": 116,
+          "fixed_errors": 0,
+          "original_errors": 52
+        }
+      }
+    },
+    "7eb127512729c18f": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 9,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 16
+        },
+        "private": {
+          "width": 9,
+          "points": 74,
+          "fixed_errors": 0,
+          "original_errors": 28
+        },
+        "stress": {
+          "width": 9,
+          "points": 116,
+          "fixed_errors": 0,
+          "original_errors": 52
+        }
+      }
+    },
+    "c271efa0fa703dc8": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 4,
+          "points": 45,
+          "fixed_errors": 0,
+          "original_errors": 8
+        },
+        "private": {
+          "width": 4,
+          "points": 83,
+          "fixed_errors": 0,
+          "original_errors": 40
+        },
+        "stress": {
+          "width": 4,
+          "points": 128,
+          "fixed_errors": 0,
+          "original_errors": 75
+        }
+      }
+    },
+    "3e8b9d308aa9a044": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 4,
+          "points": 45,
+          "fixed_errors": 0,
+          "original_errors": 8
+        },
+        "private": {
+          "width": 4,
+          "points": 83,
+          "fixed_errors": 0,
+          "original_errors": 40
+        },
+        "stress": {
+          "width": 4,
+          "points": 128,
+          "fixed_errors": 0,
+          "original_errors": 75
+        }
+      }
+    },
+    "8c93eaae7a5a4b2f": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 2,
+          "points": 50,
+          "fixed_errors": 0,
+          "original_errors": 21
+        },
+        "private": {
+          "width": 2,
+          "points": 84,
+          "fixed_errors": 0,
+          "original_errors": 43
+        },
+        "stress": {
+          "width": 2,
+          "points": 127,
+          "fixed_errors": 0,
+          "original_errors": 63
+        }
+      }
+    },
+    "3fb3e826926da8c1": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 2,
+          "points": 50,
+          "fixed_errors": 0,
+          "original_errors": 21
+        },
+        "private": {
+          "width": 2,
+          "points": 84,
+          "fixed_errors": 0,
+          "original_errors": 43
+        },
+        "stress": {
+          "width": 2,
+          "points": 127,
+          "fixed_errors": 0,
+          "original_errors": 63
+        }
+      }
+    },
+    "184feb2e23241b2a": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 10,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 24
+        },
+        "private": {
+          "width": 10,
+          "points": 74,
+          "fixed_errors": 0,
+          "original_errors": 28
+        },
+        "stress": {
+          "width": 10,
+          "points": 116,
+          "fixed_errors": 0,
+          "original_errors": 57
+        }
+      }
+    },
+    "c539c6827c040de2": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 10,
+          "points": 37,
+          "fixed_errors": 0,
+          "original_errors": 24
+        },
+        "private": {
+          "width": 10,
+          "points": 74,
+          "fixed_errors": 0,
+          "original_errors": 28
+        },
+        "stress": {
+          "width": 10,
+          "points": 116,
+          "fixed_errors": 0,
+          "original_errors": 57
+        }
+      }
+    },
+    "6516adc5705be926": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 9,
+          "points": 38,
+          "fixed_errors": 0,
+          "original_errors": 33
+        },
+        "private": {
+          "width": 9,
+          "points": 75,
+          "fixed_errors": 0,
+          "original_errors": 62
+        },
+        "stress": {
+          "width": 9,
+          "points": 118,
+          "fixed_errors": 0,
+          "original_errors": 93
+        }
+      }
+    },
+    "c51461a13c19f625": {
+      "profile": "strict",
+      "forward_errors": 0,
+      "probe_agreement": true,
+      "checks": {
+        "public": {
+          "width": 9,
+          "points": 38,
+          "fixed_errors": 0,
+          "original_errors": 33
+        },
+        "private": {
+          "width": 9,
+          "points": 75,
+          "fixed_errors": 0,
+          "original_errors": 62
+        },
+        "stress": {
+          "width": 9,
+          "points": 118,
+          "fixed_errors": 0,
+          "original_errors": 93
+        }
+      }
+    }
+  }
+}

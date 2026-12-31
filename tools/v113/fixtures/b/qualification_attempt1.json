@@ -1,0 +1,122 @@
+{
+  "2f31331872379d51": {
+    "detail": "unsupported elaboration",
+    "error": "ValueError",
+    "profile": "blocked",
+    "seeds": {
+      "private": 34159,
+      "public": 23981,
+      "stress": 61757
+    }
+  },
+  "3929fe90c99ba836": {
+    "detail": "/input/uart_comm.v:23: error: Superfluous comma in port declaration list.\nTraceback (most recent call last):\n  File \"<string>\", line 8, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart_comm.v', '/input/uart.v', '/input/bench.sv']' returned non-zero exit status 1.\n",
+    "error": "CalledProcessError",
+    "profile": "blocked",
+    "seeds": {
+      "private": 34159,
+      "public": 23981,
+      "stress": 61757
+    }
+  },
+  "83d99e713c8b71e0": {
+    "detail": "/input/scr1_dmem_ahb.sv:221: error: This assignment requires an explicit cast.\n1 error(s) during elaboration.\nTraceback (most recent call last):\n  File \"<string>\", line 8, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/scr1_dmem_ahb.sv', '/input/bench.sv']' returned non-zero exit status 1.\n",
+    "error": "CalledProcessError",
+    "profile": "blocked",
+    "seeds": {
+      "private": 34159,
+      "public": 23981,
+      "stress": 61757
+    }
+  },
+  "9717520ca2ec751d": {
+    "checks": {
+      "private": {
+        "fixed_errors": 0,
+        "original_errors": 19,
+        "points": 76,
+        "width": 8
+      },
+      "public": {
+        "fixed_errors": 0,
+        "original_errors": 10,
+        "points": 44,
+        "width": 8
+      },
+      "stress": {
+        "fixed_errors": 0,
+        "original_errors": 31,
+        "points": 135,
+        "width": 8
+      }
+    },
+    "forward_errors": 0,
+    "probe_agreement": true,
+    "profile": "strict",
+    "seeds": {
+      "private": 34159,
+      "public": 23981,
+      "stress": 61757
+    }
+  },
+  "b91886d653ba95b9": {
+    "checks": {
+      "private": {
+        "fixed_errors": 0,
+        "original_errors": 64,
+        "points": 144,
+        "width": 143
+      },
+      "public": {
+        "fixed_errors": 0,
+        "original_errors": 16,
+        "points": 56,
+        "width": 143
+      },
+      "stress": {
+        "fixed_errors": 0,
+        "original_errors": 144,
+        "points": 264,
+        "width": 143
+      }
+    },
+    "forward_errors": 0,
+    "probe_agreement": true,
+    "profile": "strict",
+    "seeds": {
+      "private": 34159,
+      "public": 23981,
+      "stress": 61757
+    }
+  },
+  "f7222e3480a3c3dc": {
+    "checks": {
+      "private": {
+        "fixed_errors": 0,
+        "original_errors": 111,
+        "points": 256,
+        "width": 4
+      },
+      "public": {
+        "fixed_errors": 0,
+        "original_errors": 57,
+        "points": 128,
+        "width": 4
+      },
+      "stress": {
+        "fixed_errors": 0,
+        "original_errors": 139,
+        "points": 416,
+        "width": 4
+      }
+    },
+    "forward_errors": 0,
+    "probe_agreement": true,
+    "profile": "strict",
+    "seeds": {
+      "private": 34159,
+      "public": 23981,
+      "stress": 61757
+    }
+  }
+}

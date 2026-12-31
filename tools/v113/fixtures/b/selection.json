@@ -1,0 +1,376 @@
+{
+  "cases": [
+    {
+      "bench": "pixel",
+      "blobs": {
+        "fix": {
+          "verilog/cga_attrib.v": {
+            "blob": "3c2b13bb5d90b39d345d90937c767757fc8a0d16",
+            "bytes": 2835,
+            "sha256": "4664513e47e2f6733ffeedc814b673b1f598b1bb2ec40de8bff7e9b8447dadae"
+          },
+          "verilog/cga_pixel.v": {
+            "blob": "04e18a0c282a2c4423321f7538241461f461f27d",
+            "bytes": 5800,
+            "sha256": "9fda80770856579173ccbeaf159fc0ee0e057e419f2f16400ba2ba11eacf1263"
+          }
+        },
+        "parent": {
+          "verilog/cga_attrib.v": {
+            "blob": "3c2b13bb5d90b39d345d90937c767757fc8a0d16",
+            "bytes": 2835,
+            "sha256": "4664513e47e2f6733ffeedc814b673b1f598b1bb2ec40de8bff7e9b8447dadae"
+          },
+          "verilog/cga_pixel.v": {
+            "blob": "9c834d57bdd67ae91fc2ee236a8f24471fd94250",
+            "bytes": 5735,
+            "sha256": "4b93119b3cc5a9fc80f5cf572bf4edc5a732688051405f63c7af84a2942b6956"
+          }
+        }
+      },
+      "evidence": "https://github.com/schlae/graphics-gremlin/commit/5ab7a1e9182e4c35af47c34c065e7f72542ee91f",
+      "fix": "5ab7a1e9182e4c35af47c34c065e7f72542ee91f",
+      "id": "f7222e3480a3c3dc",
+      "kind": "natural",
+      "license": "LICENSE",
+      "license_receipt": {
+        "blob": "3b7b82d0da2db857eda1a798dbd908ea136f07b5",
+        "bytes": 20131,
+        "sha256": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
+      },
+      "license_ref": "tip",
+      "lineage": "schlae/graphics-gremlin",
+      "notice": "Fix CGA text mode pixel mux bug",
+      "parent": "28b2509b67dd0296aff994733f18b52075d49706",
+      "paths": [
+        "verilog/cga_pixel.v",
+        "verilog/cga_attrib.v"
+      ],
+      "repo": "schlae/graphics-gremlin",
+      "spdx": "CC-BY-SA-4.0",
+      "tip": "709f624a88ad0fcc28c9d35fa2edae3fe0859ef6"
+    },
+    {
+      "bench": "serial",
+      "blobs": {
+        "fix": {
+          "uart.v": {
+            "blob": "fe66ba73aba14d2cd709f1ec5db4f538bf570a7a",
+            "bytes": 12039,
+            "sha256": "1c3b6f23d653d7de62120903e768c49f36d3fe54774054f7b4c37a6409b85d51"
+          },
+          "uart_comm.v": {
+            "blob": "8d4448241616a7567987ca73fcc60ca7ee9ec635",
+            "bytes": 5076,
+            "sha256": "64f571a2dfad590d45d6e95a2d13139043b3cab77fed398d4bf5021f5c4062d0"
+          }
+        },
+        "parent": {
+          "uart.v": {
+            "blob": "fe66ba73aba14d2cd709f1ec5db4f538bf570a7a",
+            "bytes": 12039,
+            "sha256": "1c3b6f23d653d7de62120903e768c49f36d3fe54774054f7b4c37a6409b85d51"
+          },
+          "uart_comm.v": {
+            "blob": "06fb9b68065c8e985fe2af547c0ab22344ef4fb4",
+            "bytes": 5067,
+            "sha256": "b5365de796c2c740c66b53fbddaf2796cf5073c7902a520a0817153c5b0f8b64"
+          }
+        }
+      },
+      "evidence": "https://github.com/xtrinch/icestick-fpga-uart/commit/cb7b52be75dc53acbbaa70dfa682fa3b21e96931",
+      "fix": "cb7b52be75dc53acbbaa70dfa682fa3b21e96931",
+      "id": "3929fe90c99ba836",
+      "kind": "natural",
+      "license": "LICENSE",
+      "license_receipt": {
+        "blob": "7460bc338e1b388038d4b975f0b0648ade04dd28",
+        "bytes": 1106,
+        "sha256": "324b8dbaee43d201ed52ec1914bbc7a33d547ec8dda384e4fcbba76afb56f059"
+      },
+      "license_ref": "fix",
+      "lineage": "xtrinch/icestick-fpga-uart",
+      "notice": "Fix a crazy mistake in reg indexing",
+      "parent": "83c9d637e6cf45de22b2f7f222f7148542fc1c65",
+      "paths": [
+        "uart_comm.v",
+        "uart.v"
+      ],
+      "repo": "xtrinch/icestick-fpga-uart",
+      "spdx": "MIT",
+      "tip": "ecfb42c327a526f967d30c5fbccdd6aa78f683ab"
+    },
+    {
+      "bench": "lcd",
+      "blobs": {
+        "fix": {
+          "rtl/ppu.v": {
+            "blob": "bf4e1e8b439691379db49fcd4b5fa980121d0c76",
+            "bytes": 37873,
+            "sha256": "14e8cccd13e1f3eefa102dc7958cf82746d9b448aa15a5f5f0260644070af982"
+          },
+          "rtl/singleport_ram.v": {
+            "blob": "0c8d63026e8c08575b0ec632d904dd30b3d15a48",
+            "bytes": 435,
+            "sha256": "14c1650c3b330ccbb7ebcc9eaab5b430a0b7fc9c012cf3ce910be546f9ecc265"
+          }
+        },
+        "parent": {
+          "rtl/ppu.v": {
+            "blob": "38dbda9a98571352de10c3b5938a24c809b28fd3",
+            "bytes": 37835,
+            "sha256": "4f45a06cc34734134c58abc4206c5ce9b41d619ee6658f910cc1151cc0d9b40a"
+          },
+          "rtl/singleport_ram.v": {
+            "blob": "0c8d63026e8c08575b0ec632d904dd30b3d15a48",
+            "bytes": 435,
+            "sha256": "14c1650c3b330ccbb7ebcc9eaab5b430a0b7fc9c012cf3ce910be546f9ecc265"
+          }
+        }
+      },
+      "evidence": "https://github.com/zephray/VerilogBoy/commit/904424cde29fac5f9e8eb242f03b267272d28979",
+      "fix": "904424cde29fac5f9e8eb242f03b267272d28979",
+      "id": "9717520ca2ec751d",
+      "kind": "natural",
+      "license": "LICENSE",
+      "license_receipt": {
+        "blob": "da508848ad5aa493de6e263b21b825ed1aa80a12",
+        "bytes": 17128,
+        "sha256": "0bf06350b0970949b796166cc91966e35ffe334beb93d0b5b139f3db1d87493c"
+      },
+      "license_ref": "fix",
+      "lineage": "zephray/verilogboy",
+      "notice": "Merge pull request #30 from blazer82/fix-ppu-disable-bug",
+      "parent": "fd3231c4ec76a2dc8d933c94d7596c6f48271b9a",
+      "paths": [
+        "rtl/ppu.v",
+        "rtl/singleport_ram.v"
+      ],
+      "repo": "zephray/VerilogBoy",
+      "spdx": "OHDL-1.0",
+      "tip": "ba256042fbd3274090df86828d84d09527559113"
+    },
+    {
+      "bench": "mux",
+      "blobs": {
+        "fix": {
+          "src/verilog/rtl/vgpr/wr_port_mux_9to1.v": {
+            "blob": "1ece90678ca90aef19dd224c073f87f343c027a5",
+            "bytes": 5581,
+            "sha256": "2df10c39ee78ef260c658bbcd6bd5a3a8b3ab1c619e017c5a9bf9d33fbe1626e"
+          }
+        },
+        "parent": {
+          "src/verilog/rtl/vgpr/wr_port_mux_9to1.v": {
+            "blob": "bbf2a253f196a74308b058ea1807a91888b6921a",
+            "bytes": 6345,
+            "sha256": "172c67cfcae5a46b2d97c8fff6e33bb9f6e77e64c8c5274d1f9b55f38cb1f8d1"
+          }
+        }
+      },
+      "evidence": "https://github.com/VerticalResearchGroup/miaow/commit/da12f1c58015285f3deead0fb48653b9a3d3419f",
+      "fix": "da12f1c58015285f3deead0fb48653b9a3d3419f",
+      "id": "b91886d653ba95b9",
+      "kind": "natural",
+      "license": "COPYING",
+      "license_receipt": {
+        "blob": "36ff132343774a783f6c9b9bf3dbf82deb234b73",
+        "bytes": 1541,
+        "sha256": "ac442696da265021d917373d771b32a500d4d81f592badc063ce0cf0bd6c4e20"
+      },
+      "license_ref": "fix",
+      "lineage": "verticalresearchgroup/miaow",
+      "notice": "Explicitly zero out write lines to register file in the default case. Fixes cbranch_vccz unit test.",
+      "parent": "fc36ba107ed1a77423e2612cd5749c6e2eb491cb",
+      "paths": [
+        "src/verilog/rtl/vgpr/wr_port_mux_9to1.v"
+      ],
+      "repo": "VerticalResearchGroup/miaow",
+      "spdx": "BSD-3-Clause",
+      "tip": "dbc5d7cc6e5fd58828239b59491eeb4f66503074"
+    },
+    {
+      "bench": "bus",
+      "blobs": {
+        "fix": {
+          "src/includes/scr1_ahb.svh": {
+            "blob": "d6d38c0bf56b35e972982fcdb3f2b4d4b59ceb84",
+            "bytes": 1273,
+            "sha256": "f8a0e8e6dc6b5fc656aaf13c4cc066afa04878db298dbcfb47fa3695b4b926f3"
+          },
+          "src/includes/scr1_arch_description.svh": {
+            "blob": "4fcfe54dc1a033877d0e2f42f1b4e2989a13ab8b",
+            "bytes": 7804,
+            "sha256": "b6c22afe20d725b919ac0d23567379d5a0fe7735e5092fa14594e6e58304153b"
+          },
+          "src/includes/scr1_memif.svh": {
+            "blob": "0a9dbd5afe299ae61cfd2a6fd64cd796b7e9f9d5",
+            "bytes": 1360,
+            "sha256": "1b9782398bda3f88bcc7afed08d52ec97c8aa6fd9ab3c8d888c5fc68f9d98cbf"
+          },
+          "src/top/scr1_dmem_ahb.sv": {
+            "blob": "027b69e609e3269677e9d4b17233dbfb38ab8a64",
+            "bytes": 15567,
+            "sha256": "c3dcdab8072ac61a0da730466c90b16ffe7a71aa9528a95e2fa29190ad979d87"
+          }
+        },
+        "parent": {
+          "src/includes/scr1_ahb.svh": {
+            "blob": "d6d38c0bf56b35e972982fcdb3f2b4d4b59ceb84",
+            "bytes": 1273,
+            "sha256": "f8a0e8e6dc6b5fc656aaf13c4cc066afa04878db298dbcfb47fa3695b4b926f3"
+          },
+          "src/includes/scr1_arch_description.svh": {
+            "blob": "025277fd661b7a50650f55eea0d1db1673f302c7",
+            "bytes": 7804,
+            "sha256": "3190c6637a914382b34fcb952bcedc9cf9010493e4106569979b05ef7cba3030"
+          },
+          "src/includes/scr1_memif.svh": {
+            "blob": "0a9dbd5afe299ae61cfd2a6fd64cd796b7e9f9d5",
+            "bytes": 1360,
+            "sha256": "1b9782398bda3f88bcc7afed08d52ec97c8aa6fd9ab3c8d888c5fc68f9d98cbf"
+          },
+          "src/top/scr1_dmem_ahb.sv": {
+            "blob": "094b6f972095a9ba4c18baecdc28a0a5fb6fcbec",
+            "bytes": 15538,
+            "sha256": "24a6e55bafc6076348c470ecc3121b8c00445a053028f94d8a75055cda770743"
+          }
+        }
+      },
+      "evidence": "https://github.com/syntacore/scr1/commit/19fcc6cdfd6f2ed7d3ff5fa2ed135df554f4c12e",
+      "fix": "19fcc6cdfd6f2ed7d3ff5fa2ed135df554f4c12e",
+      "id": "83d99e713c8b71e0",
+      "kind": "natural",
+      "license": "LICENSE",
+      "license_receipt": {
+        "blob": "6000d7415b2d5e79e0a4a54991917619601f8ad6",
+        "bytes": 633,
+        "sha256": "1e1d74ea8123b416d2274af491af177626d4336549761d4c8cfef4d2dcf8288a"
+      },
+      "license_ref": "fix",
+      "lineage": "syntacore/scr1",
+      "notice": "Fixed memory error response bug in the AHB bridge",
+      "parent": "3308ded671d5ac66ff03645320f58fff326daaaa",
+      "paths": [
+        "src/top/scr1_dmem_ahb.sv",
+        "src/includes/scr1_ahb.svh",
+        "src/includes/scr1_memif.svh",
+        "src/includes/scr1_arch_description.svh"
+      ],
+      "repo": "syntacore/scr1",
+      "spdx": "SHL-0.51",
+      "tip": "6a4ed70df7f45f639d9b066e44d13eff760357eb"
+    },
+    {
+      "bench": "join",
+      "blobs": {
+        "fix": {
+          "flow/rtl/br_flow_join_select_multihot.sv": {
+            "blob": "dd961a6345f524366c8b5b66cccf7367fd0c1754",
+            "bytes": 5302,
+            "sha256": "25b4bddfd712e207d554fe0c3b0c663c134296772c3163c57ac3c83d0cc2bd44"
+          },
+          "flow/rtl/internal/br_flow_checks_valid_data_impl.sv": {
+            "blob": "d71d7e655d1f428c9d8f20643443d8451e44ee7a",
+            "bytes": 4805,
+            "sha256": "00a795ace783b048dc1e59a9e9ebda89de007a5075fec185bb253c3876bf124a"
+          },
+          "flow/rtl/internal/br_flow_checks_valid_data_intg.sv": {
+            "blob": "85e250bb7e0fddc40ab1a0cb00f37daba20bbb31",
+            "bytes": 4417,
+            "sha256": "2e64467714e660d1d45cbf342782d6635fe3b674cf47eca153a0f02bbc09222a"
+          },
+          "macros/br_asserts.svh": {
+            "blob": "6637eda486ac9d986ab9820f75241570f1b285c5",
+            "bytes": 18704,
+            "sha256": "c493618e452852b2e10f52b130f5c2c15c4248536d9ffbb08a282a441ff959a0"
+          },
+          "macros/br_asserts_internal.svh": {
+            "blob": "5858a6628a76f0abb3377e11ab19b1e38fac4951",
+            "bytes": 11644,
+            "sha256": "e615c2591e69e57a9523e6b0ec73985767dbae26283626855b3f53849e4be894"
+          },
+          "macros/br_registers.svh": {
+            "blob": "5fcf4cdd95a3772c58afec2d7d734cddcb76c76d",
+            "bytes": 10766,
+            "sha256": "ede7af96afa967302346dbac78deaa42c19c0411d4b2fdf1245fe640196476bd"
+          },
+          "macros/br_unused.svh": {
+            "blob": "999eddc6fa8a5068ede7705b323b8a6b17255335",
+            "bytes": 716,
+            "sha256": "66938e4f4794396d7b3a89a50048f2fe9cd1cb86eda59626285290bf03cdfbb8"
+          }
+        },
+        "parent": {
+          "flow/rtl/br_flow_join_select_multihot.sv": {
+            "blob": "1d653c70902a41494367c190353f5142b20f9885",
+            "bytes": 5230,
+            "sha256": "d0f73b37bb645ded07c425b21e5aa34949fd54a53a4009ef88200585e51b583d"
+          },
+          "flow/rtl/internal/br_flow_checks_valid_data_impl.sv": {
+            "blob": "d71d7e655d1f428c9d8f20643443d8451e44ee7a",
+            "bytes": 4805,
+            "sha256": "00a795ace783b048dc1e59a9e9ebda89de007a5075fec185bb253c3876bf124a"
+          },
+          "flow/rtl/internal/br_flow_checks_valid_data_intg.sv": {
+            "blob": "85e250bb7e0fddc40ab1a0cb00f37daba20bbb31",
+            "bytes": 4417,
+            "sha256": "2e64467714e660d1d45cbf342782d6635fe3b674cf47eca153a0f02bbc09222a"
+          },
+          "macros/br_asserts.svh": {
+            "blob": "6637eda486ac9d986ab9820f75241570f1b285c5",
+            "bytes": 18704,
+            "sha256": "c493618e452852b2e10f52b130f5c2c15c4248536d9ffbb08a282a441ff959a0"
+          },
+          "macros/br_asserts_internal.svh": {
+            "blob": "5858a6628a76f0abb3377e11ab19b1e38fac4951",
+            "bytes": 11644,
+            "sha256": "e615c2591e69e57a9523e6b0ec73985767dbae26283626855b3f53849e4be894"
+          },
+          "macros/br_registers.svh": {
+            "blob": "5fcf4cdd95a3772c58afec2d7d734cddcb76c76d",
+            "bytes": 10766,
+            "sha256": "ede7af96afa967302346dbac78deaa42c19c0411d4b2fdf1245fe640196476bd"
+          },
+          "macros/br_unused.svh": {
+            "blob": "999eddc6fa8a5068ede7705b323b8a6b17255335",
+            "bytes": 716,
+            "sha256": "66938e4f4794396d7b3a89a50048f2fe9cd1cb86eda59626285290bf03cdfbb8"
+          }
+        }
+      },
+      "evidence": "https://github.com/xlsynth/bedrock-rtl/commit/12bfeb1301e8d69f271a68fe5f8f861ec0a9f315",
+      "fix": "12bfeb1301e8d69f271a68fe5f8f861ec0a9f315",
+      "id": "2f31331872379d51",
+      "kind": "natural",
+      "license": "LICENSE",
+      "license_receipt": {
+        "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "license_ref": "fix",
+      "lineage": "xlsynth/bedrock-rtl",
+      "notice": "Fix behavior of br_flow_join_select_multihot on empty select (#1354)",
+      "parent": "b226b38fe656f61b58df4004071e35414a940d3b",
+      "paths": [
+        "flow/rtl/br_flow_join_select_multihot.sv",
+        "flow/rtl/internal/br_flow_checks_valid_data_impl.sv",
+        "flow/rtl/internal/br_flow_checks_valid_data_intg.sv",
+        "macros/br_asserts.svh",
+        "macros/br_asserts_internal.svh",
+        "macros/br_unused.svh",
+        "macros/br_registers.svh"
+      ],
+      "repo": "xlsynth/bedrock-rtl",
+      "spdx": "Apache-2.0",
+      "tip": "fb18567dcf4c422df9fec927afa8004f35619867"
+    }
+  ],
+  "scope": "Public Git first-parent history, one previously unused owner per case.",
+  "seeds": {
+    "private": 34159,
+    "public": 23981,
+    "stress": 61757
+  }
+}

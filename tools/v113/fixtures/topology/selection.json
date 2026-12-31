@@ -1,0 +1,20 @@
+{
+  "designs": [
+    "packet_annotator",
+    "triplet_ranker",
+    "coefficient_integrator",
+    "fair_dispatch",
+    "history_store",
+    "triangle_carrier",
+    "contact_filter",
+    "decimal_ticket_total",
+    "split_edge_assembler"
+  ],
+  "splits": {
+    "public": {"seed": 2311597, "random_cycles": 31},
+    "private": {"seed": 4138439, "random_cycles": 68},
+    "stress": {"seed": 14118487, "random_cycles": 109}
+  },
+  "seed_stride": 4591,
+  "alias_seed": 5591729
+}

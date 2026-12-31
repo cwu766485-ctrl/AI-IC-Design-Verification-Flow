@@ -1,0 +1,365 @@
+{
+  "0435c6239aae1b03": {
+    "builder": "register_read",
+    "evidence": {
+      "commit": "https://github.com/cclienti/verilog-ip/commit/b6d915cb2bde9e7186ce69a7075961797487cda8",
+      "defect": "Register reads incorrectly returned the earlier selected word.",
+      "title": "fix(uart_reg_if): read the word of the register being selected"
+    },
+    "files": [
+      "uart_reg_if.sv"
+    ],
+    "head": "9505d2f43ae908525442f381cc0a1a18c467e883",
+    "headers": [],
+    "license": {
+      "fix": {
+        "blob": "4fe041e077a8179e50d8d068fb5803cf1f80abba",
+        "bytes": 8852,
+        "sha256": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+      },
+      "parent": {
+        "blob": "4fe041e077a8179e50d8d068fb5803cf1f80abba",
+        "bytes": 8852,
+        "sha256": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+      },
+      "path": "hw/LICENSE",
+      "ref": {
+        "fix": "b6d915cb2bde9e7186ce69a7075961797487cda8",
+        "parent": "189b6bc14f9ec04d02ea49ee0741b27da6fd70c6"
+      },
+      "spdx": "CERN-OHL-P-2.0"
+    },
+    "project": {
+      "fix": "b6d915cb2bde9e7186ce69a7075961797487cda8",
+      "fixed_paths": [
+        "hw/motor_control/uart_reg_if/src/uart_reg_if.sv"
+      ],
+      "group": "na",
+      "id": "0435c6239aae1b03",
+      "kind": "natural",
+      "lineage": "cclienti/verilog-ip",
+      "parent": "189b6bc14f9ec04d02ea49ee0741b27da6fd70c6",
+      "paths": [
+        "hw/motor_control/uart_reg_if/src/uart_reg_if.v"
+      ],
+      "repo": "cclienti/verilog-ip"
+    },
+    "seeds": [
+      367674488548661188,
+      10609658907961038280,
+      12476549722440294792
+    ],
+    "source_exclusion_audits": {
+      "audit": "86ff473d80d1d5ffc9efdda5b7c222e290ea7ec7c243275accecfdf682dbfeaf",
+      "challenge-audit": "d62eaba60eb16837017df73e009ec8c61d59e99c0ad709a36bf236e8a1c11454",
+      "replication-audit": "d0b574ecc1b6883f7c7bb5913375757b6ea1e798ce4b17ccae2559ec5498b869"
+    },
+    "sources": {
+      "fix": {
+        "hw/motor_control/uart_reg_if/src/uart_reg_if.sv": {
+          "blob": "03069681a4b09111b6f2bcf4b52bb134c95b9b30",
+          "bytes": 9907,
+          "sha256": "00c234dc840503a769c5a505a035d99043da3c7b51aa5ee9044dd4bfc1dbe84b"
+        }
+      },
+      "parent": {
+        "hw/motor_control/uart_reg_if/src/uart_reg_if.v": {
+          "blob": "945598d0feb23a74a544c5d347a8fa49f79dd136",
+          "bytes": 10853,
+          "sha256": "51622c8fd64083f84352892e5f7c671c9366186109f2f7bfa196d17f123dd61a"
+        }
+      }
+    }
+  },
+  "52b49cc01aa0bbfb": {
+    "builder": "camera_raster",
+    "evidence": {
+      "commit": "https://github.com/lachlanhurst/fpga-lcd-cam/commit/45b53e651ca8e4430a2ad266368ed139afedc2cd",
+      "defect": "LCD began its active rows during the camera vertical blanking interval.",
+      "title": "fix: was a line of garbage pixels at base of display"
+    },
+    "files": [
+      "lcd.ctrl.v"
+    ],
+    "head": "01af08a8de82c1fe9a48b5d36bcdb5ae126b1d10",
+    "headers": [],
+    "license": {
+      "fix": {
+        "blob": "2777182d5bc4c5f2d6fb28509db7cfc1bb7d8610",
+        "bytes": 1070,
+        "sha256": "20c4122993fb009e8607401561180da06324c0909e93014c19ced976e19b79f2"
+      },
+      "parent": {
+        "blob": "2777182d5bc4c5f2d6fb28509db7cfc1bb7d8610",
+        "bytes": 1070,
+        "sha256": "20c4122993fb009e8607401561180da06324c0909e93014c19ced976e19b79f2"
+      },
+      "path": "LICENSE",
+      "ref": {
+        "fix": "01af08a8de82c1fe9a48b5d36bcdb5ae126b1d10",
+        "parent": "01af08a8de82c1fe9a48b5d36bcdb5ae126b1d10"
+      },
+      "spdx": "MIT"
+    },
+    "project": {
+      "fix": "45b53e651ca8e4430a2ad266368ed139afedc2cd",
+      "group": "na",
+      "id": "52b49cc01aa0bbfb",
+      "kind": "natural",
+      "lineage": "lachlanhurst/fpga-lcd-cam",
+      "parent": "8077d409e8ccb0b2bd7a59d67415c042c526a260",
+      "paths": [
+        "lcd.ctrl.v"
+      ],
+      "repo": "lachlanhurst/fpga-lcd-cam"
+    },
+    "seeds": [
+      3492769031615011476,
+      13160848791914606559,
+      7638901197977707045
+    ],
+    "source_exclusion_audits": {
+      "audit": "86ff473d80d1d5ffc9efdda5b7c222e290ea7ec7c243275accecfdf682dbfeaf",
+      "challenge-audit": "d62eaba60eb16837017df73e009ec8c61d59e99c0ad709a36bf236e8a1c11454",
+      "replication-audit": "d0b574ecc1b6883f7c7bb5913375757b6ea1e798ce4b17ccae2559ec5498b869"
+    },
+    "sources": {
+      "fix": {
+        "lcd.ctrl.v": {
+          "blob": "547992cb86de71f26ea84621eb10d3940e8a134b",
+          "bytes": 5722,
+          "sha256": "0d1788a718218b20d6c15eb58d4b8740690ad16e050e5e3d15c50a9a55a6f69e"
+        }
+      },
+      "parent": {
+        "lcd.ctrl.v": {
+          "blob": "3fae103752e5922736e6f07fca1dd1d607c980a6",
+          "bytes": 5361,
+          "sha256": "cfb50645a2223906d30adf122744fe950632e74f927f409539e5f5b6d6f7e239"
+        }
+      }
+    }
+  },
+  "5803915ee5db57f3": {
+    "builder": "clip_transfer",
+    "evidence": {
+      "commit": "https://github.com/diaoenmao/FPGA-CNN/commit/4a4f9746c124c3ae164ac8513a9f7abef01ac7ab",
+      "defect": "The activation combined magnitudes by addition instead of subtraction.",
+      "title": "function error fixed, 4x4 CNN complete, Edge Detection successful"
+    },
+    "files": [
+      "eq2.v"
+    ],
+    "head": "f3e53b130633305bff7ff7d52ae4dcc218bcec5c",
+    "headers": [],
+    "license": {
+      "fix": {
+        "blob": "f1c909d30719bffe23746102ebb01eeaf8cb2899",
+        "bytes": 1067,
+        "sha256": "97fcd299216eb985fa3804a51e7ac5cacd1b92ee3ce27bf1ace772897a3dafcd"
+      },
+      "parent": {
+        "blob": "f1c909d30719bffe23746102ebb01eeaf8cb2899",
+        "bytes": 1067,
+        "sha256": "97fcd299216eb985fa3804a51e7ac5cacd1b92ee3ce27bf1ace772897a3dafcd"
+      },
+      "path": "LICENSE",
+      "ref": {
+        "fix": "f3e53b130633305bff7ff7d52ae4dcc218bcec5c",
+        "parent": "f3e53b130633305bff7ff7d52ae4dcc218bcec5c"
+      },
+      "spdx": "MIT"
+    },
+    "project": {
+      "fix": "4a4f9746c124c3ae164ac8513a9f7abef01ac7ab",
+      "group": "na",
+      "id": "5803915ee5db57f3",
+      "kind": "natural",
+      "lineage": "diaoenmao/fpga-cnn",
+      "parent": "f29f724341b1fe7900e3069afaecec19eaabbba1",
+      "paths": [
+        "Quartus/eq2.v"
+      ],
+      "repo": "diaoenmao/FPGA-CNN"
+    },
+    "seeds": [
+      5629645587162089,
+      16860818949123409796,
+      9875861500626675955
+    ],
+    "source_exclusion_audits": {
+      "audit": "86ff473d80d1d5ffc9efdda5b7c222e290ea7ec7c243275accecfdf682dbfeaf",
+      "challenge-audit": "d62eaba60eb16837017df73e009ec8c61d59e99c0ad709a36bf236e8a1c11454",
+      "replication-audit": "d0b574ecc1b6883f7c7bb5913375757b6ea1e798ce4b17ccae2559ec5498b869"
+    },
+    "sources": {
+      "fix": {
+        "Quartus/eq2.v": {
+          "blob": "43da068eb74b0738825a5e56a49d0248781700ee",
+          "bytes": 653,
+          "sha256": "13f4402a1d999e71416245a1c3d7592c184bee908b35716d0ad7bd677b082c34"
+        }
+      },
+      "parent": {
+        "Quartus/eq2.v": {
+          "blob": "4d4df7fe5aa9e0677689f15fa7d4230cc84229a2",
+          "bytes": 653,
+          "sha256": "48318a9f7a93148961b28e58eb77539d01e0c89be7ade2ab9de7dcf0ce58e389"
+        }
+      }
+    }
+  },
+  "6490f5745da9c52a": {
+    "builder": "serial_init",
+    "evidence": {
+      "commit": "https://github.com/damdoy/ice40_ultraplus_examples/commit/6ea20200575f7c5b177b3bf8a420f9fec7cbdfd3",
+      "defect": "Initialization frame response used to omit a receive-ready acknowledgement.",
+      "title": "Fix slave spi didn't return status when received init message"
+    },
+    "files": [
+      "spi_slave.v"
+    ],
+    "head": "c0a11f49bdddb760f9a508b1522fa0c270dcb52b",
+    "headers": [],
+    "license": {
+      "fix": {
+        "blob": "a612ad9813b006ce81d1ee438dd784da99a54007",
+        "bytes": 16725,
+        "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+      },
+      "parent": {
+        "blob": "a612ad9813b006ce81d1ee438dd784da99a54007",
+        "bytes": 16725,
+        "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+      },
+      "path": "LICENSE",
+      "ref": {
+        "fix": "c0a11f49bdddb760f9a508b1522fa0c270dcb52b",
+        "parent": "c0a11f49bdddb760f9a508b1522fa0c270dcb52b"
+      },
+      "spdx": "MPL-2.0"
+    },
+    "project": {
+      "fix": "6ea20200575f7c5b177b3bf8a420f9fec7cbdfd3",
+      "group": "na",
+      "id": "6490f5745da9c52a",
+      "kind": "natural",
+      "lineage": "damdoy/ice40_ultraplus_examples",
+      "parent": "81eeaae5bd1a408304c2fa146a5dccc4a8f5ec44",
+      "paths": [
+        "spi/spi_slave.v"
+      ],
+      "repo": "damdoy/ice40_ultraplus_examples"
+    },
+    "seeds": [
+      13236064166051054855,
+      10765627213762599347,
+      3107772548026697000
+    ],
+    "source_exclusion_audits": {
+      "audit": "86ff473d80d1d5ffc9efdda5b7c222e290ea7ec7c243275accecfdf682dbfeaf",
+      "challenge-audit": "d62eaba60eb16837017df73e009ec8c61d59e99c0ad709a36bf236e8a1c11454",
+      "replication-audit": "d0b574ecc1b6883f7c7bb5913375757b6ea1e798ce4b17ccae2559ec5498b869"
+    },
+    "sources": {
+      "fix": {
+        "spi/spi_slave.v": {
+          "blob": "deac4c0ba7b00f5406acadb9961e4514f8e706e0",
+          "bytes": 5614,
+          "sha256": "a329a9d962e21049a22aad61b81ce8a2d2bacea2495a8384e00ebdaa36b43835"
+        }
+      },
+      "parent": {
+        "spi/spi_slave.v": {
+          "blob": "00fd307ab7a8f08c061cd69dce8cd3a5916dbee6",
+          "bytes": 5464,
+          "sha256": "6010925da63930e1f899c800092c19e786d52fa72e78e2ac35031eda3586ada9"
+        }
+      }
+    }
+  },
+  "ea0fdcaf84894439": {
+    "builder": "shift_keys",
+    "evidence": {
+      "commit": "https://github.com/hrvach/fpg1/commit/d89023632b475a1338dcf0bbca16fd05cdffb28f",
+      "defect": "Independent left/right shift state was corrected by the first-parent merge.",
+      "original_fix": "683e3f637378ad7ebdad17286590a8160df0468b",
+      "title": "Merge pull request #3 from pvanschendel/various_fixes"
+    },
+    "files": [
+      "keyboard.v",
+      "definitions.v"
+    ],
+    "head": "d89023632b475a1338dcf0bbca16fd05cdffb28f",
+    "headers": [
+      "definitions.v"
+    ],
+    "license": {
+      "fix": {
+        "blob": "76896d89478fd02e0588f16e4137272e5f3e0084",
+        "bytes": 1071,
+        "sha256": "5e63a4605eefb82fe8deb522218282f449387eeff17125bc08d7b3a144587893"
+      },
+      "parent": {
+        "blob": "76896d89478fd02e0588f16e4137272e5f3e0084",
+        "bytes": 1071,
+        "sha256": "5e63a4605eefb82fe8deb522218282f449387eeff17125bc08d7b3a144587893"
+      },
+      "path": "LICENSE",
+      "ref": {
+        "fix": "d89023632b475a1338dcf0bbca16fd05cdffb28f",
+        "parent": "5c8e0c9d551179011f3402c2f4e28c2c0bab152d"
+      },
+      "spdx": "MIT"
+    },
+    "project": {
+      "fix": "d89023632b475a1338dcf0bbca16fd05cdffb28f",
+      "group": "na",
+      "id": "ea0fdcaf84894439",
+      "kind": "natural",
+      "lineage": "hrvach/fpg1",
+      "parent": "5c8e0c9d551179011f3402c2f4e28c2c0bab152d",
+      "paths": [
+        "src/keyboard.v",
+        "src/definitions.v"
+      ],
+      "repo": "hrvach/fpg1"
+    },
+    "seeds": [
+      12271121197388844010,
+      9917268052555826821,
+      13116838476196273706
+    ],
+    "source_exclusion_audits": {
+      "audit": "86ff473d80d1d5ffc9efdda5b7c222e290ea7ec7c243275accecfdf682dbfeaf",
+      "challenge-audit": "d62eaba60eb16837017df73e009ec8c61d59e99c0ad709a36bf236e8a1c11454",
+      "replication-audit": "d0b574ecc1b6883f7c7bb5913375757b6ea1e798ce4b17ccae2559ec5498b869"
+    },
+    "sources": {
+      "fix": {
+        "src/definitions.v": {
+          "blob": "23119457949801bb87958b2c6ef6052fe5bb6668",
+          "bytes": 2219,
+          "sha256": "8011161faf35207799e2427ff722f8d590466da644a48e84c2ed2262a794a216"
+        },
+        "src/keyboard.v": {
+          "blob": "d3de9406cd5ec8a8f2167032de052beabba883bf",
+          "bytes": 8481,
+          "sha256": "9436c9321abf3a63a3154040cf09cec5f6ddd4d019506995dd6b51df53fa6e36"
+        }
+      },
+      "parent": {
+        "src/definitions.v": {
+          "blob": "23119457949801bb87958b2c6ef6052fe5bb6668",
+          "bytes": 2219,
+          "sha256": "8011161faf35207799e2427ff722f8d590466da644a48e84c2ed2262a794a216"
+        },
+        "src/keyboard.v": {
+          "blob": "8d8b10e00bd6cf31c371df99ce72741199033cf9",
+          "bytes": 8674,
+          "sha256": "9eb56b7fd81dd6ffed85bb77157dae49a336de4852ee214ae86c8c8b8337fa2b"
+        }
+      }
+    }
+  }
+}

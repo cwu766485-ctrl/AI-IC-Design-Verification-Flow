@@ -1,0 +1,6734 @@
+{
+  "simulator": "Icarus Verilog version 12.0 (stable) ()",
+  "freeze_sha256": "7d23038bbd5a847d695a0c8cb530e896c9604a5dd47dc09a03f880208fa6395a",
+  "checks_attempted": 54,
+  "checks_passed": 54,
+  "pairs_passed": 9,
+  "case_receipts": {
+    "683e53267a3f5bde": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 38,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "c588cd3b17c84682749b7ec0f2624fc03f0acc6d10f1140af554f47d98d01d4e",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 38,
+            "width": 10,
+            "differences": 26,
+            "observation_sha256": "547ac2b90af1acd11c8b133008d841a9ca997da413490731577073735cbb9c73",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 38,
+            "width": 10,
+            "differences": 13,
+            "observation_sha256": "9569f0e815c5fa1f6219adb68fc10667e6fa891e57fab57763333c7ea0acaca2",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 38,
+            "width": 10,
+            "differences": 26,
+            "observation_sha256": "1e90a11bdf27ced871c01e67472962f271072446944ba56e130e224b18d79d3f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 75,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "decee3be48c7ab14520b478dae4aba9e433ad031ebe42955eb8a09adacb795fa",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 75,
+            "width": 10,
+            "differences": 29,
+            "observation_sha256": "bd7e109105ae05e3c086f5000cd9ed2701b1210f37f42e83a22ad87de3c94c70",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 75,
+            "width": 10,
+            "differences": 18,
+            "observation_sha256": "015771db58159d6e8fa153c62f72b1ba8c1d761ca253ffaf8890d83dac110574",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 75,
+            "width": 10,
+            "differences": 29,
+            "observation_sha256": "a20d1896067e205dc5e872a0cf222b25a8234c70d5c86042856cefb72edb1f57",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 118,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "f86c507b613377b37271791cc40e80e441cffe08ad047bd281383d298cf32e9c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 118,
+            "width": 10,
+            "differences": 77,
+            "observation_sha256": "be081c783fcc452757e0161b82b59cedab00d0ad627a9779089761a3901fcf42",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 118,
+            "width": 10,
+            "differences": 56,
+            "observation_sha256": "d68b8c595f78cfe9b10833ce7f9ff5ff38ce4842012147e15ceb71c080b1e0ac",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 118,
+            "width": 10,
+            "differences": 77,
+            "observation_sha256": "7960375fd7d4afd5ef62d73a27ab9eeebe768f78b2d178ff885501beb0c9a770",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "d66dcb34b3c4f60b": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 38,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "c588cd3b17c84682749b7ec0f2624fc03f0acc6d10f1140af554f47d98d01d4e",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 38,
+            "width": 10,
+            "differences": 26,
+            "observation_sha256": "547ac2b90af1acd11c8b133008d841a9ca997da413490731577073735cbb9c73",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 38,
+            "width": 10,
+            "differences": 13,
+            "observation_sha256": "9569f0e815c5fa1f6219adb68fc10667e6fa891e57fab57763333c7ea0acaca2",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 38,
+            "width": 10,
+            "differences": 26,
+            "observation_sha256": "1e90a11bdf27ced871c01e67472962f271072446944ba56e130e224b18d79d3f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 75,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "decee3be48c7ab14520b478dae4aba9e433ad031ebe42955eb8a09adacb795fa",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 75,
+            "width": 10,
+            "differences": 29,
+            "observation_sha256": "bd7e109105ae05e3c086f5000cd9ed2701b1210f37f42e83a22ad87de3c94c70",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 75,
+            "width": 10,
+            "differences": 18,
+            "observation_sha256": "015771db58159d6e8fa153c62f72b1ba8c1d761ca253ffaf8890d83dac110574",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 75,
+            "width": 10,
+            "differences": 29,
+            "observation_sha256": "a20d1896067e205dc5e872a0cf222b25a8234c70d5c86042856cefb72edb1f57",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 118,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "f86c507b613377b37271791cc40e80e441cffe08ad047bd281383d298cf32e9c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 118,
+            "width": 10,
+            "differences": 77,
+            "observation_sha256": "be081c783fcc452757e0161b82b59cedab00d0ad627a9779089761a3901fcf42",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 118,
+            "width": 10,
+            "differences": 56,
+            "observation_sha256": "d68b8c595f78cfe9b10833ce7f9ff5ff38ce4842012147e15ceb71c080b1e0ac",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 118,
+            "width": 10,
+            "differences": 77,
+            "observation_sha256": "7960375fd7d4afd5ef62d73a27ab9eeebe768f78b2d178ff885501beb0c9a770",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "0d9c1ff229aeb384": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 37,
+            "width": 12,
+            "differences": 0,
+            "observation_sha256": "d8e1f5684cb2108a74d4449fe6005d50124c2db7c7f4528e49da78d49ccdcbba",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 37,
+            "width": 12,
+            "differences": 20,
+            "observation_sha256": "34b1fafe5fb5475a06f40157675aaeb83ca96b91c7f8e248ba1c6ecd78d0f5a9",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 37,
+            "width": 12,
+            "differences": 7,
+            "observation_sha256": "6057c63d894c3e1d50f8783e8744a9fbbcafe713f26c9240a6e29837940949b6",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 37,
+            "width": 12,
+            "differences": 13,
+            "observation_sha256": "773eccc5646cce209a1586298c5935d9c5fd1516590214d029ed9320498a4481",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 74,
+            "width": 12,
+            "differences": 0,
+            "observation_sha256": "74335ec9b0d0fd570983cb3407e58fe99527e582c7e5ffe0b3afa29e7bf599f3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 74,
+            "width": 12,
+            "differences": 45,
+            "observation_sha256": "6199513ebf3e0cb85c2eb29b637037a46545e01abb4c643025d9947237b5efc4",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 74,
+            "width": 12,
+            "differences": 19,
+            "observation_sha256": "b82b54a7f7c40fcbfea6c436a552d5bb2587b4ea52d94ecf100edd3c7f992b00",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 74,
+            "width": 12,
+            "differences": 26,
+            "observation_sha256": "d50dfc1455a57ed1822ada23ae53913e9755942d6aaccfedb65272a83e2e3546",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 116,
+            "width": 12,
+            "differences": 0,
+            "observation_sha256": "3edc3ae5cf63ca05db23c49f178ea5d16a78917ce08e184c3089365f05a7675d",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 116,
+            "width": 12,
+            "differences": 62,
+            "observation_sha256": "1f64802e2e68ac656fb0988afd3c26696296e18751c77dd02f7650379b17f808",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 116,
+            "width": 12,
+            "differences": 26,
+            "observation_sha256": "139b7130424d16c377bd32af7dd37c1acf90838e07655ac5b40b0d351168748b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 116,
+            "width": 12,
+            "differences": 36,
+            "observation_sha256": "88335975858f7454f7a944c5f5b1b2198c0efc9784a65ad3b6893c7dddefd2f6",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "d6e0e7c129db253a": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 37,
+            "width": 12,
+            "differences": 0,
+            "observation_sha256": "d8e1f5684cb2108a74d4449fe6005d50124c2db7c7f4528e49da78d49ccdcbba",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 37,
+            "width": 12,
+            "differences": 20,
+            "observation_sha256": "34b1fafe5fb5475a06f40157675aaeb83ca96b91c7f8e248ba1c6ecd78d0f5a9",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 37,
+            "width": 12,
+            "differences": 7,
+            "observation_sha256": "6057c63d894c3e1d50f8783e8744a9fbbcafe713f26c9240a6e29837940949b6",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 37,
+            "width": 12,
+            "differences": 13,
+            "observation_sha256": "773eccc5646cce209a1586298c5935d9c5fd1516590214d029ed9320498a4481",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 74,
+            "width": 12,
+            "differences": 0,
+            "observation_sha256": "74335ec9b0d0fd570983cb3407e58fe99527e582c7e5ffe0b3afa29e7bf599f3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 74,
+            "width": 12,
+            "differences": 45,
+            "observation_sha256": "6199513ebf3e0cb85c2eb29b637037a46545e01abb4c643025d9947237b5efc4",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 74,
+            "width": 12,
+            "differences": 19,
+            "observation_sha256": "b82b54a7f7c40fcbfea6c436a552d5bb2587b4ea52d94ecf100edd3c7f992b00",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 74,
+            "width": 12,
+            "differences": 26,
+            "observation_sha256": "d50dfc1455a57ed1822ada23ae53913e9755942d6aaccfedb65272a83e2e3546",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 116,
+            "width": 12,
+            "differences": 0,
+            "observation_sha256": "3edc3ae5cf63ca05db23c49f178ea5d16a78917ce08e184c3089365f05a7675d",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 116,
+            "width": 12,
+            "differences": 62,
+            "observation_sha256": "1f64802e2e68ac656fb0988afd3c26696296e18751c77dd02f7650379b17f808",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 116,
+            "width": 12,
+            "differences": 26,
+            "observation_sha256": "139b7130424d16c377bd32af7dd37c1acf90838e07655ac5b40b0d351168748b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 116,
+            "width": 12,
+            "differences": 36,
+            "observation_sha256": "88335975858f7454f7a944c5f5b1b2198c0efc9784a65ad3b6893c7dddefd2f6",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "ab0260bf5a2776e0": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 37,
+            "width": 11,
+            "differences": 0,
+            "observation_sha256": "1560139c587ada7db26a597342dd34e6dd17760b350d07e2dbf407014d650d04",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 37,
+            "width": 11,
+            "differences": 11,
+            "observation_sha256": "8b1fa5b91029d3263f4bbf45a33f5d0b0e9d4a7780aad491fc6d75dfda806571",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 37,
+            "width": 11,
+            "differences": 2,
+            "observation_sha256": "d905280102de9068f5806377cff2523c8ea085937744a596613e139ae5d56d4a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 37,
+            "width": 11,
+            "differences": 9,
+            "observation_sha256": "67905e0ab2f2e28deb6fdc631b4403bbcf6a4eb7655cdc70ab4895c743854136",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 74,
+            "width": 11,
+            "differences": 0,
+            "observation_sha256": "7b7e2ebf97dadf13bcad93d486a357b1ae6f8621efe09c55ea58bc3b9b1acb0b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 74,
+            "width": 11,
+            "differences": 38,
+            "observation_sha256": "82a265e38434e5404c829f67ba7a818b24c37b8fcfe8a7de17be2982d95f8deb",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 74,
+            "width": 11,
+            "differences": 17,
+            "observation_sha256": "81a376e92183e3457952fb4a5ac607a309b8fc852a095fe71ba9d237724cc137",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 74,
+            "width": 11,
+            "differences": 35,
+            "observation_sha256": "60310f247feaa3e63fdd57adcb244bdffe23f9059450b8de49bfa2a2fb4768ac",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 116,
+            "width": 11,
+            "differences": 0,
+            "observation_sha256": "b5db1f1ad87cdc0ca9917238f78025455ed9967c527a9473aafb3aea02236f68",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 116,
+            "width": 11,
+            "differences": 63,
+            "observation_sha256": "21199b7a4cb440ac23d5f8530f4758254e876f08714cf4e9dcde11c37216215a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 116,
+            "width": 11,
+            "differences": 33,
+            "observation_sha256": "c6855568c507de51e6384b9ae9c4bb4df2a6fef966b8c23713da4c49aaac683d",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 116,
+            "width": 11,
+            "differences": 60,
+            "observation_sha256": "6a98132b4a96fc7d137999808961117f3e69acbdf139f73c602fe235b1c64366",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "e936cc9bb70d0f2c": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 37,
+            "width": 11,
+            "differences": 0,
+            "observation_sha256": "1560139c587ada7db26a597342dd34e6dd17760b350d07e2dbf407014d650d04",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 37,
+            "width": 11,
+            "differences": 11,
+            "observation_sha256": "8b1fa5b91029d3263f4bbf45a33f5d0b0e9d4a7780aad491fc6d75dfda806571",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 37,
+            "width": 11,
+            "differences": 2,
+            "observation_sha256": "d905280102de9068f5806377cff2523c8ea085937744a596613e139ae5d56d4a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 37,
+            "width": 11,
+            "differences": 9,
+            "observation_sha256": "67905e0ab2f2e28deb6fdc631b4403bbcf6a4eb7655cdc70ab4895c743854136",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 74,
+            "width": 11,
+            "differences": 0,
+            "observation_sha256": "7b7e2ebf97dadf13bcad93d486a357b1ae6f8621efe09c55ea58bc3b9b1acb0b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 74,
+            "width": 11,
+            "differences": 38,
+            "observation_sha256": "82a265e38434e5404c829f67ba7a818b24c37b8fcfe8a7de17be2982d95f8deb",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 74,
+            "width": 11,
+            "differences": 17,
+            "observation_sha256": "81a376e92183e3457952fb4a5ac607a309b8fc852a095fe71ba9d237724cc137",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 74,
+            "width": 11,
+            "differences": 35,
+            "observation_sha256": "60310f247feaa3e63fdd57adcb244bdffe23f9059450b8de49bfa2a2fb4768ac",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 116,
+            "width": 11,
+            "differences": 0,
+            "observation_sha256": "b5db1f1ad87cdc0ca9917238f78025455ed9967c527a9473aafb3aea02236f68",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 116,
+            "width": 11,
+            "differences": 63,
+            "observation_sha256": "21199b7a4cb440ac23d5f8530f4758254e876f08714cf4e9dcde11c37216215a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 116,
+            "width": 11,
+            "differences": 33,
+            "observation_sha256": "c6855568c507de51e6384b9ae9c4bb4df2a6fef966b8c23713da4c49aaac683d",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 116,
+            "width": 11,
+            "differences": 60,
+            "observation_sha256": "6a98132b4a96fc7d137999808961117f3e69acbdf139f73c602fe235b1c64366",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "cbd96e7192f8e69b": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 40,
+            "width": 6,
+            "differences": 0,
+            "observation_sha256": "7b3e66d5c928307cfdab40152722842510d96f7c7356595a86ea5e6893deabdc",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 40,
+            "width": 6,
+            "differences": 22,
+            "observation_sha256": "8a3453b9397723de8be107b4183b235243827f01b7e5f4994138165629ee998c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 40,
+            "width": 6,
+            "differences": 16,
+            "observation_sha256": "8a9fc4cca0a50abd822ab47679736402b8f55c4b690a33fabb630ad49730f43b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 40,
+            "width": 6,
+            "differences": 17,
+            "observation_sha256": "4684a6e76407d8623c50c1273ae1c9340ac32e60b5f38f5af1efcd88ef2618e2",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 76,
+            "width": 6,
+            "differences": 0,
+            "observation_sha256": "09a92ff022c64a1c2d1be3402b7fd14aa03ebe9d45e642999dc5ff70bde8cf7f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 76,
+            "width": 6,
+            "differences": 48,
+            "observation_sha256": "c04de1d6738e1efc68b45cb0a17a29b3c506e06f37e73ad6289a6fb4a4489091",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 76,
+            "width": 6,
+            "differences": 17,
+            "observation_sha256": "8f42e37eb143026f2f6512fb6e1f7267fda28035d64f4deceb44de8d50ab7542",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 76,
+            "width": 6,
+            "differences": 34,
+            "observation_sha256": "822023d184dad12f6486696f0bcff2016f498bde92b206b0c13e9a7dca8c168f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 118,
+            "width": 6,
+            "differences": 0,
+            "observation_sha256": "68c68eccceab25457dd66e77263cb4de174bf8798b28d8ade34ff51591fe263b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 118,
+            "width": 6,
+            "differences": 47,
+            "observation_sha256": "8aa48ae136101530621767140a3ed63e93bc296954b90280b5eb04c6e5f76de9",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 118,
+            "width": 6,
+            "differences": 13,
+            "observation_sha256": "44caa76e57d4e3aa3a1ad9f0502197c260891680a4dfc240773c09083bd2bb90",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 118,
+            "width": 6,
+            "differences": 38,
+            "observation_sha256": "a7ee8efef5b50a890311b843b261485fd34f3ba3764aed91396d72c4cc22fb2d",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "f55c1e14f6e5fb56": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 40,
+            "width": 6,
+            "differences": 0,
+            "observation_sha256": "7b3e66d5c928307cfdab40152722842510d96f7c7356595a86ea5e6893deabdc",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 40,
+            "width": 6,
+            "differences": 22,
+            "observation_sha256": "8a3453b9397723de8be107b4183b235243827f01b7e5f4994138165629ee998c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 40,
+            "width": 6,
+            "differences": 16,
+            "observation_sha256": "8a9fc4cca0a50abd822ab47679736402b8f55c4b690a33fabb630ad49730f43b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 40,
+            "width": 6,
+            "differences": 17,
+            "observation_sha256": "4684a6e76407d8623c50c1273ae1c9340ac32e60b5f38f5af1efcd88ef2618e2",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 76,
+            "width": 6,
+            "differences": 0,
+            "observation_sha256": "09a92ff022c64a1c2d1be3402b7fd14aa03ebe9d45e642999dc5ff70bde8cf7f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 76,
+            "width": 6,
+            "differences": 48,
+            "observation_sha256": "c04de1d6738e1efc68b45cb0a17a29b3c506e06f37e73ad6289a6fb4a4489091",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 76,
+            "width": 6,
+            "differences": 17,
+            "observation_sha256": "8f42e37eb143026f2f6512fb6e1f7267fda28035d64f4deceb44de8d50ab7542",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 76,
+            "width": 6,
+            "differences": 34,
+            "observation_sha256": "822023d184dad12f6486696f0bcff2016f498bde92b206b0c13e9a7dca8c168f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 118,
+            "width": 6,
+            "differences": 0,
+            "observation_sha256": "68c68eccceab25457dd66e77263cb4de174bf8798b28d8ade34ff51591fe263b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 118,
+            "width": 6,
+            "differences": 47,
+            "observation_sha256": "8aa48ae136101530621767140a3ed63e93bc296954b90280b5eb04c6e5f76de9",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 118,
+            "width": 6,
+            "differences": 13,
+            "observation_sha256": "44caa76e57d4e3aa3a1ad9f0502197c260891680a4dfc240773c09083bd2bb90",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 118,
+            "width": 6,
+            "differences": 38,
+            "observation_sha256": "a7ee8efef5b50a890311b843b261485fd34f3ba3764aed91396d72c4cc22fb2d",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "6c6ee942614b2082": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 37,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "1ed9ce670b204323daf5493396d242e236f0ebd2ac4fba22332fa46d6e50346d",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 37,
+            "width": 9,
+            "differences": 16,
+            "observation_sha256": "1fc45efb53d9e64b30ba9321ba7e92835578a58f7ec318538a124dcfae1b10e6",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 37,
+            "width": 9,
+            "differences": 7,
+            "observation_sha256": "bd3f1f6ccb9efef928805c56f3d5039c7cf769a5f49515f53106ddd5be037f33",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 37,
+            "width": 9,
+            "differences": 9,
+            "observation_sha256": "954dbbb5ad7a8764d72fcf03698c013b10cb7312c7a9606d60d9674a189f8f00",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 74,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "bc1b13f8c8e6c1bb915dc5718d41332335b5561a752e658730db57c42ddb8926",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 74,
+            "width": 9,
+            "differences": 28,
+            "observation_sha256": "10d919e4e8735cbc5f5ae60b90a30db1c24566cbff43ef26314f65d43e9b3ac7",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 74,
+            "width": 9,
+            "differences": 5,
+            "observation_sha256": "624a3a4b8c033fc0c429eee6a87e714be232c17eead99d922a7134bffbd8d8f2",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 74,
+            "width": 9,
+            "differences": 23,
+            "observation_sha256": "a16004b99c4d295cf1dce48cbc5d181b915227ad573ee07c0cac5afd9a1c158f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 116,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "682bfa20b85e41c5c7356328477bd354f2dd77c4b3947ea7852b8d00af87095e",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 116,
+            "width": 9,
+            "differences": 52,
+            "observation_sha256": "e8d17e4e179b572844d287838e2023b9b9d20ca6e9716ce5fe5fc5e45290b829",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 116,
+            "width": 9,
+            "differences": 4,
+            "observation_sha256": "d7dabf08ab9dc7cc17290b4f2e48d5379ca23ced1c07149ff09cd003774e5a57",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 116,
+            "width": 9,
+            "differences": 48,
+            "observation_sha256": "9f8837cfa445a541a911c6945647d4187d074baecbf6553d2a0c3b30c6f4b9bb",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "7eb127512729c18f": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 37,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "1ed9ce670b204323daf5493396d242e236f0ebd2ac4fba22332fa46d6e50346d",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 37,
+            "width": 9,
+            "differences": 16,
+            "observation_sha256": "1fc45efb53d9e64b30ba9321ba7e92835578a58f7ec318538a124dcfae1b10e6",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 37,
+            "width": 9,
+            "differences": 7,
+            "observation_sha256": "bd3f1f6ccb9efef928805c56f3d5039c7cf769a5f49515f53106ddd5be037f33",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 37,
+            "width": 9,
+            "differences": 9,
+            "observation_sha256": "954dbbb5ad7a8764d72fcf03698c013b10cb7312c7a9606d60d9674a189f8f00",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 74,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "bc1b13f8c8e6c1bb915dc5718d41332335b5561a752e658730db57c42ddb8926",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 74,
+            "width": 9,
+            "differences": 28,
+            "observation_sha256": "10d919e4e8735cbc5f5ae60b90a30db1c24566cbff43ef26314f65d43e9b3ac7",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 74,
+            "width": 9,
+            "differences": 5,
+            "observation_sha256": "624a3a4b8c033fc0c429eee6a87e714be232c17eead99d922a7134bffbd8d8f2",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 74,
+            "width": 9,
+            "differences": 23,
+            "observation_sha256": "a16004b99c4d295cf1dce48cbc5d181b915227ad573ee07c0cac5afd9a1c158f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 116,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "682bfa20b85e41c5c7356328477bd354f2dd77c4b3947ea7852b8d00af87095e",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 116,
+            "width": 9,
+            "differences": 52,
+            "observation_sha256": "e8d17e4e179b572844d287838e2023b9b9d20ca6e9716ce5fe5fc5e45290b829",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 116,
+            "width": 9,
+            "differences": 4,
+            "observation_sha256": "d7dabf08ab9dc7cc17290b4f2e48d5379ca23ced1c07149ff09cd003774e5a57",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 116,
+            "width": 9,
+            "differences": 48,
+            "observation_sha256": "9f8837cfa445a541a911c6945647d4187d074baecbf6553d2a0c3b30c6f4b9bb",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "c271efa0fa703dc8": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 45,
+            "width": 4,
+            "differences": 0,
+            "observation_sha256": "f84481bc988a6fef761bafd92dc5140e9c52429eae84858eb3c6adc724bca1f3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 45,
+            "width": 4,
+            "differences": 8,
+            "observation_sha256": "c3bc0efffef147703fb8b4d10a406f714f2b83973df7d00cb28f48a772277878",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 45,
+            "width": 4,
+            "differences": 5,
+            "observation_sha256": "6720c95a01a16c3ddcadc38ed7d9a5f818d483c718e9adc5ff8390b44fec8810",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 45,
+            "width": 4,
+            "differences": 5,
+            "observation_sha256": "7549a2fb165d903e56b8be5519089f6cb377e1ac8ce615616eba2f8af54b2aa4",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 83,
+            "width": 4,
+            "differences": 0,
+            "observation_sha256": "8d5fb0f1f79549c7091eb09c0e27520cff3eb5f0a126f1394cc5d28037e04838",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 83,
+            "width": 4,
+            "differences": 40,
+            "observation_sha256": "2420d28eed2cebe819fd6dee393f48fb4b5318b65beac376e4b710f378a4aac8",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 83,
+            "width": 4,
+            "differences": 6,
+            "observation_sha256": "7beff1027d5fe30c65ab54c84ea91fffbf2a32c5aaefc9694935ce9ecc815dbd",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 83,
+            "width": 4,
+            "differences": 36,
+            "observation_sha256": "749f6c317f6925dddcc52b0d442f7055b56e7f8f1a6e7efdc7904889dc3d5d85",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 128,
+            "width": 4,
+            "differences": 0,
+            "observation_sha256": "17b69492d3ec205089d7dd42f635cd0246434e3ed1a5cfebc9260bcd59f67279",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 128,
+            "width": 4,
+            "differences": 75,
+            "observation_sha256": "c4f7241e6a0d6413b6359604e69e5f94a08890d470343a007429edda170a0f4b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 128,
+            "width": 4,
+            "differences": 25,
+            "observation_sha256": "b8a1952f3e12ea3d84d672807493a3949ac915facd2ebb9e4921ebfd792b179c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 128,
+            "width": 4,
+            "differences": 61,
+            "observation_sha256": "0fb5684206cf2d40178a7469176fc4244bbbeb93d19a15d24687481225ed3a2c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "3e8b9d308aa9a044": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 45,
+            "width": 4,
+            "differences": 0,
+            "observation_sha256": "f84481bc988a6fef761bafd92dc5140e9c52429eae84858eb3c6adc724bca1f3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 45,
+            "width": 4,
+            "differences": 8,
+            "observation_sha256": "c3bc0efffef147703fb8b4d10a406f714f2b83973df7d00cb28f48a772277878",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 45,
+            "width": 4,
+            "differences": 5,
+            "observation_sha256": "6720c95a01a16c3ddcadc38ed7d9a5f818d483c718e9adc5ff8390b44fec8810",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 45,
+            "width": 4,
+            "differences": 5,
+            "observation_sha256": "7549a2fb165d903e56b8be5519089f6cb377e1ac8ce615616eba2f8af54b2aa4",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 83,
+            "width": 4,
+            "differences": 0,
+            "observation_sha256": "8d5fb0f1f79549c7091eb09c0e27520cff3eb5f0a126f1394cc5d28037e04838",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 83,
+            "width": 4,
+            "differences": 40,
+            "observation_sha256": "2420d28eed2cebe819fd6dee393f48fb4b5318b65beac376e4b710f378a4aac8",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 83,
+            "width": 4,
+            "differences": 6,
+            "observation_sha256": "7beff1027d5fe30c65ab54c84ea91fffbf2a32c5aaefc9694935ce9ecc815dbd",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 83,
+            "width": 4,
+            "differences": 36,
+            "observation_sha256": "749f6c317f6925dddcc52b0d442f7055b56e7f8f1a6e7efdc7904889dc3d5d85",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 128,
+            "width": 4,
+            "differences": 0,
+            "observation_sha256": "17b69492d3ec205089d7dd42f635cd0246434e3ed1a5cfebc9260bcd59f67279",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 128,
+            "width": 4,
+            "differences": 75,
+            "observation_sha256": "c4f7241e6a0d6413b6359604e69e5f94a08890d470343a007429edda170a0f4b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 128,
+            "width": 4,
+            "differences": 25,
+            "observation_sha256": "b8a1952f3e12ea3d84d672807493a3949ac915facd2ebb9e4921ebfd792b179c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 128,
+            "width": 4,
+            "differences": 61,
+            "observation_sha256": "0fb5684206cf2d40178a7469176fc4244bbbeb93d19a15d24687481225ed3a2c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "8c93eaae7a5a4b2f": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 50,
+            "width": 2,
+            "differences": 0,
+            "observation_sha256": "cd193be7bdfaa5e778e77a261e4693f29d26c2ca05c0e2c7e0afeabfc37220f3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 50,
+            "width": 2,
+            "differences": 21,
+            "observation_sha256": "af182fa29adef025da2b5b2675c4d01d186211fe0474ff5f2846e94a299b18d3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 50,
+            "width": 2,
+            "differences": 14,
+            "observation_sha256": "4175be431f3de5eb370e360d431d0a79c17221a9e2c0d69da509bab5b6087de4",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 50,
+            "width": 2,
+            "differences": 13,
+            "observation_sha256": "cb9766321fafdc3749627b123c00a0411de4ae88b14b28a16f65424e9d2356b2",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 84,
+            "width": 2,
+            "differences": 0,
+            "observation_sha256": "3574767af0f5522bbe3feba0c979b8b387fadf6397ce40a4e4fb99803fa54583",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 84,
+            "width": 2,
+            "differences": 43,
+            "observation_sha256": "2620b41cc9cdadbd4879399c35a44901e84fdbe0efd16e503cd4167749d83734",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 84,
+            "width": 2,
+            "differences": 29,
+            "observation_sha256": "156b873bfc906b15d30a676586a5c2b62f545e2d8122e20102f05cf97a489d6a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 84,
+            "width": 2,
+            "differences": 20,
+            "observation_sha256": "dcb6b1737c5159508ad15a7a4faaa60bfddfa655354b3af3d3a0ad7f1207005b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 127,
+            "width": 2,
+            "differences": 0,
+            "observation_sha256": "f52dc6124a3f1171799fd97a7336df14ae0adcb5145814afc24762b72b3cca49",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 127,
+            "width": 2,
+            "differences": 63,
+            "observation_sha256": "b0db53c4016608ad273943d4b5effa08613563c84b0e748a1c68e5e0c4ad029b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 127,
+            "width": 2,
+            "differences": 57,
+            "observation_sha256": "5bc951f795d794025f44e9bfa9a5c7529a7f2cea8de0c31c9296f220ec4abb3a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 127,
+            "width": 2,
+            "differences": 37,
+            "observation_sha256": "9d1761232fa89b5807012295098df91ba431ac7ecb8d725c298cca0c729c0c31",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "3fb3e826926da8c1": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 50,
+            "width": 2,
+            "differences": 0,
+            "observation_sha256": "cd193be7bdfaa5e778e77a261e4693f29d26c2ca05c0e2c7e0afeabfc37220f3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 50,
+            "width": 2,
+            "differences": 21,
+            "observation_sha256": "af182fa29adef025da2b5b2675c4d01d186211fe0474ff5f2846e94a299b18d3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 50,
+            "width": 2,
+            "differences": 14,
+            "observation_sha256": "4175be431f3de5eb370e360d431d0a79c17221a9e2c0d69da509bab5b6087de4",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 50,
+            "width": 2,
+            "differences": 13,
+            "observation_sha256": "cb9766321fafdc3749627b123c00a0411de4ae88b14b28a16f65424e9d2356b2",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 84,
+            "width": 2,
+            "differences": 0,
+            "observation_sha256": "3574767af0f5522bbe3feba0c979b8b387fadf6397ce40a4e4fb99803fa54583",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 84,
+            "width": 2,
+            "differences": 43,
+            "observation_sha256": "2620b41cc9cdadbd4879399c35a44901e84fdbe0efd16e503cd4167749d83734",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 84,
+            "width": 2,
+            "differences": 29,
+            "observation_sha256": "156b873bfc906b15d30a676586a5c2b62f545e2d8122e20102f05cf97a489d6a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 84,
+            "width": 2,
+            "differences": 20,
+            "observation_sha256": "dcb6b1737c5159508ad15a7a4faaa60bfddfa655354b3af3d3a0ad7f1207005b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 127,
+            "width": 2,
+            "differences": 0,
+            "observation_sha256": "f52dc6124a3f1171799fd97a7336df14ae0adcb5145814afc24762b72b3cca49",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 127,
+            "width": 2,
+            "differences": 63,
+            "observation_sha256": "b0db53c4016608ad273943d4b5effa08613563c84b0e748a1c68e5e0c4ad029b",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 127,
+            "width": 2,
+            "differences": 57,
+            "observation_sha256": "5bc951f795d794025f44e9bfa9a5c7529a7f2cea8de0c31c9296f220ec4abb3a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 127,
+            "width": 2,
+            "differences": 37,
+            "observation_sha256": "9d1761232fa89b5807012295098df91ba431ac7ecb8d725c298cca0c729c0c31",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "184feb2e23241b2a": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 37,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "0f741567d66e318118d76c60b6ed73261435d8190e83398907b66f736d1f44a3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 37,
+            "width": 10,
+            "differences": 24,
+            "observation_sha256": "294f3b19e8c5dfb5fd141c9b2921d6f1bb52da46c419b1220e1794d1c5bbe8f7",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 37,
+            "width": 10,
+            "differences": 1,
+            "observation_sha256": "44551c02298e39dfb85a3d9c0db2b364e4a7e492eecb6b33dadc59355f2efe59",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 37,
+            "width": 10,
+            "differences": 23,
+            "observation_sha256": "df0599b948a9f776b6f714a776054b0e43d1671be3469a178abf004c8eca49f7",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 74,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "8e3c546d3d19f818207182d96191b8bf89f97e17b58d5111741093df5b8a303a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 74,
+            "width": 10,
+            "differences": 28,
+            "observation_sha256": "806c0d9c24eeb235b4c2041885263ac208bb34fe1bb4b253d240f7ed7883c889",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 74,
+            "width": 10,
+            "differences": 13,
+            "observation_sha256": "b690c43d3d9f78a019321ff4c34b2ccebd9653b6d9d718469159f264aec5a03e",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 74,
+            "width": 10,
+            "differences": 16,
+            "observation_sha256": "5300fa81c6a10700e0ff5a6c5ff582b2b91dc9a986e018fc7626293ca609f894",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 116,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "d8dc0787251eae137e493381903553fc5079145da35b59037d2a165898c0918c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 116,
+            "width": 10,
+            "differences": 57,
+            "observation_sha256": "c3016bbedaa1d02e95871e19a1a2e44bd724f445f24fa8d1dc69d3dfd9896184",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 116,
+            "width": 10,
+            "differences": 1,
+            "observation_sha256": "3556066d31944703037b7a5ce940dc5b238b03586ef7fc989ffe5776c1391b5f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 116,
+            "width": 10,
+            "differences": 57,
+            "observation_sha256": "f28e381b1dd2e3784a8ef9506789e30781a9b0e660a948ef15297fd540b7cb29",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "c539c6827c040de2": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 37,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "0f741567d66e318118d76c60b6ed73261435d8190e83398907b66f736d1f44a3",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 37,
+            "width": 10,
+            "differences": 24,
+            "observation_sha256": "294f3b19e8c5dfb5fd141c9b2921d6f1bb52da46c419b1220e1794d1c5bbe8f7",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 37,
+            "width": 10,
+            "differences": 1,
+            "observation_sha256": "44551c02298e39dfb85a3d9c0db2b364e4a7e492eecb6b33dadc59355f2efe59",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 37,
+            "width": 10,
+            "differences": 23,
+            "observation_sha256": "df0599b948a9f776b6f714a776054b0e43d1671be3469a178abf004c8eca49f7",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 74,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "8e3c546d3d19f818207182d96191b8bf89f97e17b58d5111741093df5b8a303a",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 74,
+            "width": 10,
+            "differences": 28,
+            "observation_sha256": "806c0d9c24eeb235b4c2041885263ac208bb34fe1bb4b253d240f7ed7883c889",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 74,
+            "width": 10,
+            "differences": 13,
+            "observation_sha256": "b690c43d3d9f78a019321ff4c34b2ccebd9653b6d9d718469159f264aec5a03e",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 74,
+            "width": 10,
+            "differences": 16,
+            "observation_sha256": "5300fa81c6a10700e0ff5a6c5ff582b2b91dc9a986e018fc7626293ca609f894",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 116,
+            "width": 10,
+            "differences": 0,
+            "observation_sha256": "d8dc0787251eae137e493381903553fc5079145da35b59037d2a165898c0918c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 116,
+            "width": 10,
+            "differences": 57,
+            "observation_sha256": "c3016bbedaa1d02e95871e19a1a2e44bd724f445f24fa8d1dc69d3dfd9896184",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 116,
+            "width": 10,
+            "differences": 1,
+            "observation_sha256": "3556066d31944703037b7a5ce940dc5b238b03586ef7fc989ffe5776c1391b5f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 116,
+            "width": 10,
+            "differences": 57,
+            "observation_sha256": "f28e381b1dd2e3784a8ef9506789e30781a9b0e660a948ef15297fd540b7cb29",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "6516adc5705be926": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 38,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "30e9f12977427e7333e7e3fc911966d162d374f351e0c4a1540a46c0bd83345f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 38,
+            "width": 9,
+            "differences": 33,
+            "observation_sha256": "cc445da73ea36f20feb062c63282e1536fadaedf974a0d73edc9ca92202da576",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 38,
+            "width": 9,
+            "differences": 15,
+            "observation_sha256": "7c18865c484ead1405db8a38e93c3eac6a1931b31e1474d6920a3cdeef4d725f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 38,
+            "width": 9,
+            "differences": 33,
+            "observation_sha256": "e3bc7663e0ceb4dd15ba3a0dc40fc9224aa22f0be898e2485e7491fb46dc04b8",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 75,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "af3f7e6cca8b3ce5c4baddbb675daec3eb09c58754e24082fc465b39a03aaefb",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 75,
+            "width": 9,
+            "differences": 62,
+            "observation_sha256": "6c5d836166e01eb926edf222877d8f02c1855085618138b38bdd7c8c072496ec",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 75,
+            "width": 9,
+            "differences": 30,
+            "observation_sha256": "e4c4e2ab2ca620418511635a48324305e516b78c76e6ef3d214ec1b1020a29ba",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 75,
+            "width": 9,
+            "differences": 62,
+            "observation_sha256": "a9daf16c2bec2b44a081015570677cdd38149d89399e2fbabe25ac73ec10e74c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 118,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "38c320f695f31616ca00dc6b3ac18dca5527cc51dfc6ea7705a14850de4b3743",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 118,
+            "width": 9,
+            "differences": 93,
+            "observation_sha256": "12dc770522edcf724b7bb6605b49e15d7e1736e3bacc79cd63c4e14ef5d32e26",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 118,
+            "width": 9,
+            "differences": 37,
+            "observation_sha256": "01f64d10ca1d8326c0e1146e53edd39a5a816bca109bd0b2e416254f6758cf63",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 118,
+            "width": 9,
+            "differences": 93,
+            "observation_sha256": "9ebe0d9ca34577325915197fb2e9d60adb7f3efc2cae6dacc97c0f09d7a6db24",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    },
+    "c51461a13c19f625": {
+      "splits": {
+        "public": {
+          "correct": {
+            "points": 38,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "30e9f12977427e7333e7e3fc911966d162d374f351e0c4a1540a46c0bd83345f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 38,
+            "width": 9,
+            "differences": 33,
+            "observation_sha256": "cc445da73ea36f20feb062c63282e1536fadaedf974a0d73edc9ca92202da576",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 38,
+            "width": 9,
+            "differences": 15,
+            "observation_sha256": "7c18865c484ead1405db8a38e93c3eac6a1931b31e1474d6920a3cdeef4d725f",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 38,
+            "width": 9,
+            "differences": 33,
+            "observation_sha256": "e3bc7663e0ceb4dd15ba3a0dc40fc9224aa22f0be898e2485e7491fb46dc04b8",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "private": {
+          "correct": {
+            "points": 75,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "af3f7e6cca8b3ce5c4baddbb675daec3eb09c58754e24082fc465b39a03aaefb",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 75,
+            "width": 9,
+            "differences": 62,
+            "observation_sha256": "6c5d836166e01eb926edf222877d8f02c1855085618138b38bdd7c8c072496ec",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 75,
+            "width": 9,
+            "differences": 30,
+            "observation_sha256": "e4c4e2ab2ca620418511635a48324305e516b78c76e6ef3d214ec1b1020a29ba",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 75,
+            "width": 9,
+            "differences": 62,
+            "observation_sha256": "a9daf16c2bec2b44a081015570677cdd38149d89399e2fbabe25ac73ec10e74c",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        },
+        "stress": {
+          "correct": {
+            "points": 118,
+            "width": 9,
+            "differences": 0,
+            "observation_sha256": "38c320f695f31616ca00dc6b3ac18dca5527cc51dfc6ea7705a14850de4b3743",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "buggy": {
+            "points": 118,
+            "width": 9,
+            "differences": 93,
+            "observation_sha256": "12dc770522edcf724b7bb6605b49e15d7e1736e3bacc79cd63c4e14ef5d32e26",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_1": {
+            "points": 118,
+            "width": 9,
+            "differences": 37,
+            "observation_sha256": "01f64d10ca1d8326c0e1146e53edd39a5a816bca109bd0b2e416254f6758cf63",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "single_2": {
+            "points": 118,
+            "width": 9,
+            "differences": 93,
+            "observation_sha256": "9ebe0d9ca34577325915197fb2e9d60adb7f3efc2cae6dacc97c0f09d7a6db24",
+            "logs": [
+              {
+                "command": [
+                  "iverilog",
+                  "-g2012",
+                  "-s",
+                  "tb",
+                  "-o",
+                  "compiled",
+                  "design.sv",
+                  "bench.sv"
+                ],
+                "status": 0,
+                "stderr": ""
+              },
+              {
+                "command": [
+                  "vvp",
+                  "compiled"
+                ],
+                "status": 0,
+                "stderr": ""
+              }
+            ]
+          },
+          "passed": true
+        }
+      }
+    }
+  },
+  "pair_equivalence": {
+    "blind-transfer-01/rtl": true,
+    "blind-transfer-02/rtl": true,
+    "blind-transfer-03/rtl": true,
+    "blind-transfer-04/rtl": true,
+    "blind-transfer-05/rtl": true,
+    "blind-transfer-06/rtl": true,
+    "blind-transfer-07/rtl": true,
+    "blind-transfer-08/rtl": true,
+    "blind-transfer-09/rtl": true
+  }
+}
