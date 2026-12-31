@@ -23,9 +23,19 @@ CAPS = (24, 192)
 FIXTURES = ('private','stress')
 
 
+REPLICATION = ('ra','rb')
+
+
+def version(key):
+    if key in REPLICATION:
+        return 'solver-r2.json','replication-protocol.json',WORKER.replace('v112.worker','v112.replica')
+    return 'solver.json','protocol.json',WORKER
+
+
 def pins(key):
-    return dict(solver=digest(DOC/'solver.json'), protocol=digest(DOC/'protocol.json'),
-                launcher=sha256(WORKER.encode()).hexdigest(),
+    manifest,protocol,worker = version(key)
+    return dict(solver=digest(DOC/manifest), protocol=digest(DOC/protocol),
+                launcher=sha256(worker.encode()).hexdigest(),
                 preflight=digest(DOC/(key+'-preflight.json')))
 
 
@@ -33,14 +43,15 @@ def select(root, out, key, ticket, jobs):
     out.mkdir(mode=0o700)
     with TemporaryDirectory() as tmp:
         code = Path(tmp)
-        install(code)
+        manifest,_,worker = version(key)
+        install(code,source=manifest)
         def process(uid):
             mode = ticket['checks'][uid]['profile']
             if mode == 'blocked':
                 result = dict(error='PREFLIGHT_BLOCKED')
             else:
                 try:
-                    result = isolated(root/uid/'public', code, mode, WORKER)
+                    result = isolated(root/uid/'public', code, mode, worker)
                 except (RuntimeError, ValueError, OSError, subprocess.SubprocessError) as exc:
                     print(uid, type(exc).__name__, str(exc)[-600:], flush=True)
                     result = dict(error=type(exc).__name__)
@@ -119,7 +130,7 @@ def verify(root, out, key, ticket, jobs):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=['preflight','select','verify'])
-    parser.add_argument('key', choices=['a','b','challenge','development','topology'])
+    parser.add_argument('key', choices=['a','b','challenge','development','topology',*REPLICATION])
     parser.add_argument('root', type=Path)
     parser.add_argument('out', type=Path)
     parser.add_argument('--jobs', type=int, default=3)
@@ -130,8 +141,12 @@ def main():
         return preflight(root, receipt)
     ticket = read(receipt)
     require(ticket['files'] == hashes(root), 'packet changes')
-    if key in ('a','b','challenge'):
-        audit = read(DOC/('challenge-audit.json' if key == 'challenge' else 'audit.json'))
+    if key == 'topology':
+        report = read(DOC/'topology-audit.json')
+        require(ticket['files'] == report['files'] and all(c['status']=='PASS' for c in report['checks'].values()), 'topology drift')
+    if key in ('a','b','challenge',*REPLICATION):
+        report = 'replication-audit.json' if key in REPLICATION else 'challenge-audit.json' if key == 'challenge' else 'audit.json'
+        audit = read(DOC/report)
         require(ticket['files'] == audit['files'][key] and audit['ownership']['status'] == 'PASS'
                 and all(c['status'] == 'PASS' for c in audit['checks'].values()), 'lineage check')
     (select if args.action == 'select' else verify)(root, args.out, key, ticket, args.jobs)

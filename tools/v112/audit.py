@@ -40,7 +40,7 @@ def screen(prior, groups):
                 require(item['kind'] == 'natural' and item['parent'] != item['fix']
                         and SHA.fullmatch(item['parent']) and SHA.fullmatch(item['fix']),
                         'missing historical identity')
-                require(repo[0] in ('0123456789abcdefghijklm' if group == 'a' else 'nopqrstuvwxyz'),
+                require(repo[0] in ('0123456789abcdefghijklm' if group in ('a','ra') else 'nopqrstuvwxyz'),
                         'wrong owner stratum')
             else:
                 require(item['kind'] in ('injected','synthetic'), 'invalid challenge')

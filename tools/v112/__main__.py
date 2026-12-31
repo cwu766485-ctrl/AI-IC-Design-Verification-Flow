@@ -6,7 +6,7 @@ from tools.v14r2.isolation import save
 from tools.v14r2.spectrum import require
 from tools.v110.compat import profile, PROFILES
 from tools.v110.replica.observer import record
-from tools.v112.search import run
+from tools.v112 import replica, search
 
 
 def main(argv=None):
@@ -15,7 +15,9 @@ def main(argv=None):
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--profile',choices=PROFILES,default='strict')
     p.add_argument('--cap',type=int,choices=(24,192),default=24)
+    p.add_argument('--replication',action='store_true',help='use the separate structural study')
     args=p.parse_args(argv)
+    run = replica.run if args.replication else search.run
     require(not args.out.resolve().is_relative_to(args.packet.resolve()),'output inside input')
     args.out.mkdir(mode=0o700,parents=True)
     with profile(args.profile):

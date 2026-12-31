@@ -35,4 +35,8 @@ def install(target, doc=DOC, *, source="solver.json"):
 
 
 if __name__ == '__main__':
-    save(DOC/'solver.json', manifest())
+    if '--replication' in sys.argv:
+        from tools.v112 import replica  # noqa: F401
+        save(DOC/'solver-r2.json', manifest())
+    else:
+        save(DOC/'solver.json', manifest())
