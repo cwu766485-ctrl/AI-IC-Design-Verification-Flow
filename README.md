@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.9 · 参数化与语句块修复 · 2026-12-31
+
+[中文研究报告](docs/v1.9/REPORT_CN.md) · [逐题结果](docs/v1.9/offline/cases.csv) · [使用与复核](docs/v1.9/REPRODUCE.md)
+
+可选离线入口 `python -B -m tools.v19 --help`。七个首次评价的开源历史缺陷中，V1.8 通过 0 个，V1.9 通过 1 个，唯一增益来自参数边界修复。未达到预登记跨项目门槛。旧开发集由 0/3 升到 3/3，原名与匿名成对合成回归维持 7/12。未运行真实模型对照，默认流程不变。
+
 ## AICFlow V1.8 · 结构化修复候选与独立验证 · 2026-12-31
 
 [中文研究报告](docs/v1.8/REPORT_CN.md) · [逐项结果](docs/v1.8/offline/cases.csv) · [使用与复核](docs/v1.8/REPRODUCE.md)

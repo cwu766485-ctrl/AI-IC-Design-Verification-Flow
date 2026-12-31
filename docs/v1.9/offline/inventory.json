@@ -1,0 +1,812 @@
+{
+  "new_patch_simulations": 0,
+  "original_observations": 7,
+  "rows": {
+    "1964c2fb19294a6e": {
+      "arms": {
+        "blocks": {
+          "eligible": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        },
+        "symbolic": {
+          "eligible": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        }
+      },
+      "channels": {
+        "blocks": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "bounds": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "geometry": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "parameters": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "qualifiers": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        }
+      }
+    },
+    "3910d59f5b1ed695": {
+      "arms": {
+        "blocks": {
+          "eligible": {
+            "complete": true,
+            "count": 3,
+            "most_together": 1,
+            "touched_union": 1,
+            "touching": 2
+          },
+          "filtered": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": true,
+            "count": 3,
+            "most_together": 1,
+            "touched_union": 1,
+            "touching": 2
+          },
+          "tried": {
+            "complete": true,
+            "count": 3,
+            "most_together": 1,
+            "touched_union": 1,
+            "touching": 2
+          },
+          "untried": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        },
+        "symbolic": {
+          "eligible": {
+            "complete": true,
+            "count": 2,
+            "most_together": 1,
+            "touched_union": 1,
+            "touching": 2
+          },
+          "filtered": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": true,
+            "count": 2,
+            "most_together": 1,
+            "touched_union": 1,
+            "touching": 2
+          },
+          "tried": {
+            "complete": true,
+            "count": 2,
+            "most_together": 1,
+            "touched_union": 1,
+            "touching": 2
+          },
+          "untried": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        }
+      },
+      "channels": {
+        "blocks": {
+          "complete": false,
+          "count": 1,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "bounds": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "geometry": {
+          "complete": true,
+          "count": 2,
+          "most_together": 1,
+          "touched_union": 1,
+          "touching": 2
+        },
+        "parameters": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "qualifiers": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        }
+      }
+    },
+    "7ae2e3533cdcf989": {
+      "arms": {
+        "blocks": {
+          "eligible": {
+            "complete": false,
+            "count": 1,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": false,
+            "count": 1,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": false,
+            "count": 1,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        },
+        "symbolic": {
+          "eligible": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        }
+      },
+      "channels": {
+        "blocks": {
+          "complete": false,
+          "count": 1,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "bounds": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "geometry": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "parameters": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "qualifiers": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        }
+      }
+    },
+    "aa3fdbcf95350e71": {
+      "arms": {
+        "blocks": {
+          "eligible": {
+            "complete": null,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": null,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": null,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        },
+        "symbolic": {
+          "eligible": {
+            "complete": null,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": null,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": null,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        }
+      },
+      "channels": {
+        "blocks": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "bounds": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "geometry": {
+          "complete": null,
+          "count": 8,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "parameters": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "qualifiers": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        }
+      }
+    },
+    "b7d777ccf868a7b3": {
+      "arms": {
+        "blocks": {
+          "eligible": {
+            "complete": false,
+            "count": 20,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": false,
+            "count": 20,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": false,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": false,
+            "count": 12,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        },
+        "symbolic": {
+          "eligible": {
+            "complete": false,
+            "count": 18,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": false,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": false,
+            "count": 18,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": false,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": false,
+            "count": 10,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        }
+      },
+      "channels": {
+        "blocks": {
+          "complete": false,
+          "count": 2,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "bounds": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "geometry": {
+          "complete": false,
+          "count": 18,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "parameters": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "qualifiers": {
+          "complete": false,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        }
+      }
+    },
+    "ce3e3301213ae655": {
+      "arms": {
+        "blocks": {
+          "eligible": {
+            "complete": null,
+            "count": 3,
+            "most_together": 1,
+            "touched_union": 2,
+            "touching": 2
+          },
+          "filtered": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": null,
+            "count": 3,
+            "most_together": 1,
+            "touched_union": 2,
+            "touching": 2
+          },
+          "tried": {
+            "complete": null,
+            "count": 3,
+            "most_together": 1,
+            "touched_union": 2,
+            "touching": 2
+          },
+          "untried": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        },
+        "symbolic": {
+          "eligible": {
+            "complete": null,
+            "count": 1,
+            "most_together": 1,
+            "touched_union": 1,
+            "touching": 1
+          },
+          "filtered": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": null,
+            "count": 1,
+            "most_together": 1,
+            "touched_union": 1,
+            "touching": 1
+          },
+          "tried": {
+            "complete": null,
+            "count": 1,
+            "most_together": 1,
+            "touched_union": 1,
+            "touching": 1
+          },
+          "untried": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        }
+      },
+      "channels": {
+        "blocks": {
+          "complete": null,
+          "count": 2,
+          "most_together": 1,
+          "touched_union": 1,
+          "touching": 1
+        },
+        "bounds": {
+          "complete": null,
+          "count": 1,
+          "most_together": 1,
+          "touched_union": 1,
+          "touching": 1
+        },
+        "geometry": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "parameters": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "qualifiers": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        }
+      }
+    },
+    "dffe274355a27564": {
+      "arms": {
+        "blocks": {
+          "eligible": {
+            "complete": null,
+            "count": 133,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": null,
+            "count": 133,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": null,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": null,
+            "count": 125,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        },
+        "symbolic": {
+          "eligible": {
+            "complete": null,
+            "count": 126,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "filtered": {
+            "complete": null,
+            "count": 0,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "generated": {
+            "complete": null,
+            "count": 126,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "tried": {
+            "complete": null,
+            "count": 8,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          },
+          "untried": {
+            "complete": null,
+            "count": 118,
+            "most_together": 0,
+            "touched_union": 0,
+            "touching": 0
+          }
+        }
+      },
+      "channels": {
+        "blocks": {
+          "complete": null,
+          "count": 7,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "bounds": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "geometry": {
+          "complete": null,
+          "count": 126,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "parameters": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        },
+        "qualifiers": {
+          "complete": null,
+          "count": 0,
+          "most_together": 0,
+          "touched_union": 0,
+          "touching": 0
+        }
+      }
+    }
+  },
+  "seal": "52d1745d79c3f496efc9f53bc46a9e5623972f71298d947503941e7f6dc0f51b"
+}

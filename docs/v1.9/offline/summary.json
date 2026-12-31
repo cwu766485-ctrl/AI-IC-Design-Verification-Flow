@@ -1,0 +1,467 @@
+{
+  "development": {
+    "arms": {
+      "blocks": {
+        "n": 3,
+        "passed": 3,
+        "rate": 1.0,
+        "representations": {
+          "attempts": 72,
+          "invalid": 2,
+          "rejected_on_extra": 0,
+          "verified": 3
+        },
+        "status": {
+          "UNIQUE": 3
+        }
+      },
+      "symbolic": {
+        "n": 3,
+        "passed": 2,
+        "rate": 0.6666666666666666,
+        "representations": {
+          "attempts": 72,
+          "invalid": 2,
+          "rejected_on_extra": 0,
+          "verified": 2
+        },
+        "status": {
+          "UNIQUE": 2,
+          "UNKNOWN": 1
+        }
+      },
+      "v18": {
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "representations": {
+          "attempts": 72,
+          "invalid": 3,
+          "rejected_on_extra": 1,
+          "verified": 0
+        },
+        "status": {
+          "UNIQUE": 1,
+          "UNKNOWN": 2
+        }
+      }
+    },
+    "comparisons": {
+      "blocks_vs_symbolic": {
+        "family_gain_counts": {
+          "AngeloJacobo/RISC-V": 1,
+          "bespoke-silicon-group/basejump_stl": 0,
+          "pConst/basic_verilog": 0
+        },
+        "family_macro_gain_pp": 33.333333333333336,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 2,
+          "wins": 1
+        },
+        "gain_pp": 33.333333333333336,
+        "leave_one_family_out_pp": {
+          "AngeloJacobo/RISC-V": 0.0,
+          "bespoke-silicon-group/basejump_stl": 50.0,
+          "pConst/basic_verilog": 50.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 2,
+        "wins": 1
+      },
+      "blocks_vs_v18": {
+        "family_gain_counts": {
+          "AngeloJacobo/RISC-V": 1,
+          "bespoke-silicon-group/basejump_stl": 1,
+          "pConst/basic_verilog": 1
+        },
+        "family_macro_gain_pp": 100.0,
+        "family_sign": {
+          "exact_two_sided_p": 0.25,
+          "losses": 0,
+          "ties": 0,
+          "wins": 3
+        },
+        "gain_pp": 100.0,
+        "leave_one_family_out_pp": {
+          "AngeloJacobo/RISC-V": 100.0,
+          "bespoke-silicon-group/basejump_stl": 100.0,
+          "pConst/basic_verilog": 100.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 100.0,
+        "ties": 0,
+        "wins": 3
+      },
+      "symbolic_vs_v18": {
+        "family_gain_counts": {
+          "AngeloJacobo/RISC-V": 0,
+          "bespoke-silicon-group/basejump_stl": 1,
+          "pConst/basic_verilog": 1
+        },
+        "family_macro_gain_pp": 66.66666666666667,
+        "family_sign": {
+          "exact_two_sided_p": 0.5,
+          "losses": 0,
+          "ties": 1,
+          "wins": 2
+        },
+        "gain_pp": 66.66666666666667,
+        "leave_one_family_out_pp": {
+          "AngeloJacobo/RISC-V": 100.0,
+          "bespoke-silicon-group/basejump_stl": 50.0,
+          "pConst/basic_verilog": 50.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 50.0,
+        "ties": 1,
+        "wins": 2
+      }
+    },
+    "unique_public_runs": 90
+  },
+  "diagnostics": {
+    "configurations": {
+      "fits": {
+        "checkpoints": 12850,
+        "configurations": 56,
+        "passes": {
+          "historical": 56,
+          "parent": 0,
+          "selected": 56
+        },
+        "same_selected_historical": 56
+      },
+      "too_narrow": {
+        "checkpoints": 2742,
+        "configurations": 12,
+        "passes": {
+          "historical": 0,
+          "parent": 0,
+          "selected": 0
+        },
+        "same_selected_historical": 12
+      }
+    },
+    "inventory": {
+      "filtered": 0,
+      "generated": 168,
+      "missed_by_all_attempts": 3,
+      "missed_by_new_generators": 5,
+      "tried": 31,
+      "untried": 137,
+      "untried_touching": 0
+    },
+    "post_hoc": true
+  },
+  "fresh": {
+    "arms": {
+      "blocks": {
+        "n": 7,
+        "passed": 1,
+        "rate": 0.14285714285714285,
+        "representations": {
+          "attempts": 167,
+          "invalid": 10,
+          "rejected_on_extra": 0,
+          "verified": 1
+        },
+        "status": {
+          "UNIQUE": 1,
+          "UNKNOWN": 6
+        }
+      },
+      "symbolic": {
+        "n": 7,
+        "passed": 1,
+        "rate": 0.14285714285714285,
+        "representations": {
+          "attempts": 167,
+          "invalid": 10,
+          "rejected_on_extra": 0,
+          "verified": 1
+        },
+        "status": {
+          "UNIQUE": 1,
+          "UNKNOWN": 6
+        }
+      },
+      "v18": {
+        "n": 7,
+        "passed": 0,
+        "rate": 0.0,
+        "representations": {
+          "attempts": 168,
+          "invalid": 10,
+          "rejected_on_extra": 0,
+          "verified": 0
+        },
+        "status": {
+          "UNKNOWN": 7
+        }
+      }
+    },
+    "comparisons": {
+      "blocks_vs_symbolic": {
+        "family_gain_counts": {
+          "Arlet/verilog-6502": 0,
+          "analogdevicesinc/hdl": 0,
+          "efabless/EF_TMR32": 0,
+          "pavel-demin/red-pitaya-notes": 0,
+          "ridecore/ridecore": 0,
+          "seldridge/verilog": 0,
+          "suoglu/Verilog-Utilty-Modules": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 7,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "Arlet/verilog-6502": 0.0,
+          "analogdevicesinc/hdl": 0.0,
+          "efabless/EF_TMR32": 0.0,
+          "pavel-demin/red-pitaya-notes": 0.0,
+          "ridecore/ridecore": 0.0,
+          "seldridge/verilog": 0.0,
+          "suoglu/Verilog-Utilty-Modules": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 7,
+        "wins": 0
+      },
+      "blocks_vs_v18": {
+        "family_gain_counts": {
+          "Arlet/verilog-6502": 0,
+          "analogdevicesinc/hdl": 0,
+          "efabless/EF_TMR32": 0,
+          "pavel-demin/red-pitaya-notes": 0,
+          "ridecore/ridecore": 0,
+          "seldridge/verilog": 0,
+          "suoglu/Verilog-Utilty-Modules": 1
+        },
+        "family_macro_gain_pp": 14.285714285714286,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 6,
+          "wins": 1
+        },
+        "gain_pp": 14.285714285714286,
+        "leave_one_family_out_pp": {
+          "Arlet/verilog-6502": 16.666666666666668,
+          "analogdevicesinc/hdl": 16.666666666666668,
+          "efabless/EF_TMR32": 16.666666666666668,
+          "pavel-demin/red-pitaya-notes": 16.666666666666668,
+          "ridecore/ridecore": 16.666666666666668,
+          "seldridge/verilog": 16.666666666666668,
+          "suoglu/Verilog-Utilty-Modules": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 6,
+        "wins": 1
+      },
+      "symbolic_vs_v18": {
+        "family_gain_counts": {
+          "Arlet/verilog-6502": 0,
+          "analogdevicesinc/hdl": 0,
+          "efabless/EF_TMR32": 0,
+          "pavel-demin/red-pitaya-notes": 0,
+          "ridecore/ridecore": 0,
+          "seldridge/verilog": 0,
+          "suoglu/Verilog-Utilty-Modules": 1
+        },
+        "family_macro_gain_pp": 14.285714285714286,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 6,
+          "wins": 1
+        },
+        "gain_pp": 14.285714285714286,
+        "leave_one_family_out_pp": {
+          "Arlet/verilog-6502": 16.666666666666668,
+          "analogdevicesinc/hdl": 16.666666666666668,
+          "efabless/EF_TMR32": 16.666666666666668,
+          "pavel-demin/red-pitaya-notes": 16.666666666666668,
+          "ridecore/ridecore": 16.666666666666668,
+          "seldridge/verilog": 16.666666666666668,
+          "suoglu/Verilog-Utilty-Modules": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 6,
+        "wins": 1
+      }
+    },
+    "unique_public_runs": 216
+  },
+  "ledger_sha256": {
+    "a": "6be297d1479dc1e8529d270edf25fe3ae527a5fc05799d90b669fe3586ad5801",
+    "b": "bb6102350b6ab5016ffc3560f866797cf025ff47152a6c75f1e76902a406f689",
+    "dev": "006af7e2fa1953239e1219baa45801670f38013bac5f1c92d64373a4a35b57f0",
+    "syn": "9eee8f198d50184ea1f6fab4f1c156f456508e6dcede52a9a488f88d7985f4cb"
+  },
+  "primary": {
+    "broad_improvement": false,
+    "positive_transfer": false
+  },
+  "regression": {
+    "arms": {
+      "blocks": {
+        "n": 12,
+        "passed": 7,
+        "rate": 0.5833333333333334,
+        "representations": {
+          "anonymous": 7,
+          "attempts": 576,
+          "discordant": 0,
+          "invalid": 16,
+          "named": 7,
+          "rejected_on_extra": 0,
+          "verified": 14
+        },
+        "status": {
+          "UNIQUE": 14,
+          "UNKNOWN": 10
+        }
+      },
+      "symbolic": {
+        "n": 12,
+        "passed": 7,
+        "rate": 0.5833333333333334,
+        "representations": {
+          "anonymous": 7,
+          "attempts": 576,
+          "discordant": 0,
+          "invalid": 16,
+          "named": 7,
+          "rejected_on_extra": 0,
+          "verified": 14
+        },
+        "status": {
+          "UNIQUE": 14,
+          "UNKNOWN": 10
+        }
+      },
+      "v18": {
+        "n": 12,
+        "passed": 7,
+        "rate": 0.5833333333333334,
+        "representations": {
+          "anonymous": 7,
+          "attempts": 576,
+          "discordant": 0,
+          "invalid": 16,
+          "named": 7,
+          "rejected_on_extra": 0,
+          "verified": 14
+        },
+        "status": {
+          "UNIQUE": 14,
+          "UNKNOWN": 10
+        }
+      }
+    },
+    "comparisons": {
+      "blocks_vs_symbolic": {
+        "family_gain_counts": {
+          "burst": 0,
+          "butterfly": 0,
+          "decimal": 0,
+          "pending": 0,
+          "priority": 0,
+          "stuffing": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 6,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "burst": 0.0,
+          "butterfly": 0.0,
+          "decimal": 0.0,
+          "pending": 0.0,
+          "priority": 0.0,
+          "stuffing": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 12,
+        "wins": 0
+      },
+      "blocks_vs_v18": {
+        "family_gain_counts": {
+          "burst": 0,
+          "butterfly": 0,
+          "decimal": 0,
+          "pending": 0,
+          "priority": 0,
+          "stuffing": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 6,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "burst": 0.0,
+          "butterfly": 0.0,
+          "decimal": 0.0,
+          "pending": 0.0,
+          "priority": 0.0,
+          "stuffing": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 12,
+        "wins": 0
+      },
+      "symbolic_vs_v18": {
+        "family_gain_counts": {
+          "burst": 0,
+          "butterfly": 0,
+          "decimal": 0,
+          "pending": 0,
+          "priority": 0,
+          "stuffing": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 6,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "burst": 0.0,
+          "butterfly": 0.0,
+          "decimal": 0.0,
+          "pending": 0.0,
+          "priority": 0.0,
+          "stuffing": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 12,
+        "wins": 0
+      }
+    },
+    "unique_public_runs": 614
+  }
+}

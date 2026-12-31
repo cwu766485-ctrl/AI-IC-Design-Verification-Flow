@@ -1,0 +1,45 @@
+{
+  "before": {
+    "tests": 1496,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "time_seconds": 55.713,
+    "xml_sha256": "e89d2347fde82450ed4eb7c38a123f7cd67cbad32bdca2219fae162a33f43850",
+    "log_sha256": "c12ae8f6a65e03db249accc075b2e1e831055a6755ce58f7d2facba7e7ad80bb"
+  },
+  "after": {
+    "tests": 1614,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "time_seconds": 64.501,
+    "xml_sha256": "c28cfc6ea79a72b13dceb7f12ac5676d837b293710663e3f56f7116edf0e7495",
+    "log_sha256": "4b11edfcdbb0aeda9fc6f80bd2741947a6f64cdfb9a5a3618d111d5bf294bb6a"
+  },
+  "new_tests": 118,
+  "added_by_suite": {
+    "tests.test_v19_audit": 18,
+    "tests.test_v19_history_a": 20,
+    "tests.test_v19_history_b": 21,
+    "tests.test_v19_inventory": 6,
+    "tests.test_v19_params": 27,
+    "tests.test_v19_reach": 7,
+    "tests.test_v19_repair": 14,
+    "tests.test_v19_robustness": 5
+  },
+  "method": "python -B -m pytest -q tests",
+  "python": "3.12.13",
+  "pyslang": "12.2.0",
+  "iverilog": "12.0",
+  "pytest": "9.2.0",
+  "baseline": "ca88dfdc3ba66081dc1b817de058d4168b499df7",
+  "protocol": "38361bc",
+  "frozen": "f1faa5ab3e1b45c721764aad86b031477c8c95d3",
+  "choices": "e2c18d1",
+  "original_test_ids_retained": true,
+  "original_attempts_replayed": 27,
+  "raw_receipts_replayed": 34,
+  "live_model_sessions": 0,
+  "private_archive_manifest_sha256": "ccacc2b28d25ca6d3414d43c97911c295b5f173585923e8856f9813c8b4af0aa"
+}
