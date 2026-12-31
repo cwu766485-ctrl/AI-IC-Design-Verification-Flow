@@ -1,0 +1,320 @@
+{
+  "05904e0a7f759e5d": {
+    "checks": {
+      "private": {
+        "fixed": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        },
+        "original": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        }
+      },
+      "public": {
+        "fixed": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        },
+        "original": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        }
+      },
+      "stress": {
+        "fixed": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        },
+        "original": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        }
+      }
+    },
+    "controls": {
+      "private": {
+        "fixed": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        },
+        "original": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        }
+      },
+      "public": {
+        "fixed": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        },
+        "original": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        }
+      },
+      "stress": {
+        "fixed": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        },
+        "original": {
+          "error": "Isolated compiler process failed. Host command removed from public copy.",
+          "stderr": "/input/uart-tx.v:25: error: 'tx' has already been declared in this scope.\n/input/uart-tx.v:5:      : It was declared here as a net.\nTraceback (most recent call last):\n  File \"<string>\", line 6, in <module>\n  File \"/usr/lib64/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['iverilog', '-g2012', '-I/input', '-s', 'tb', '-o', 'sim', '/input/uart-tx.v', '/input/bench.sv']' returned non-zero exit status 1.\n"
+        }
+      }
+    }
+  },
+  "c2493cab7d9e89ea": {
+    "checks": {
+      "private": {
+        "fixed": {
+          "bench": "a7f890af92e9b4a2f3c27608b5b99bd486c9e8554ee1e3fe715ca7cda3357059",
+          "checked": 702,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "9b3d7195f46df07dbc1cd3a71053098830d72ad5bce6830c37324a242c7f9b5f",
+          "tree": "fd42027d92a4d7e9f3e4713e0b70d1b32741478a2bc799870ee952b2908c5bb5",
+          "width": 3
+        },
+        "original": {
+          "bench": "a7f890af92e9b4a2f3c27608b5b99bd486c9e8554ee1e3fe715ca7cda3357059",
+          "checked": 702,
+          "failures": 44,
+          "first_failure": 34,
+          "outcomes": "45379befc3a880df4286b8645245502db12396a2088585c3d8c6ac46527ca2ca",
+          "tree": "78c80a2bf12eb6c0beaf5f48fda6d30e18204fc7a637e69c4f9a1a60fd988110",
+          "width": 3
+        }
+      },
+      "public": {
+        "fixed": {
+          "bench": "aeb6f310a9fe8e8875ab09c5bf73fa4f013e99fa0c6a2efc1d1c42ce01bccc83",
+          "checked": 465,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "9577bf0f702f99cf459189e4602db764be06d6e563c1f919a48324c21c738f7e",
+          "tree": "fd42027d92a4d7e9f3e4713e0b70d1b32741478a2bc799870ee952b2908c5bb5",
+          "width": 3
+        },
+        "original": {
+          "bench": "aeb6f310a9fe8e8875ab09c5bf73fa4f013e99fa0c6a2efc1d1c42ce01bccc83",
+          "checked": 465,
+          "failures": 27,
+          "first_failure": 3,
+          "outcomes": "739e283e189350fb5ebe4fc52d2ea052a1c5a6d1ccee23c983af8fad93f026ac",
+          "tree": "78c80a2bf12eb6c0beaf5f48fda6d30e18204fc7a637e69c4f9a1a60fd988110",
+          "width": 3
+        }
+      },
+      "stress": {
+        "fixed": {
+          "bench": "1ee685032c27614aefb60bfb922259582f60f18798e90100f946f1e1f1a00bf8",
+          "checked": 909,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "804405119109a90ccfaa1a8e11b07a871a525e7abd64e3e6f0b61ccd8303456e",
+          "tree": "fd42027d92a4d7e9f3e4713e0b70d1b32741478a2bc799870ee952b2908c5bb5",
+          "width": 3
+        },
+        "original": {
+          "bench": "1ee685032c27614aefb60bfb922259582f60f18798e90100f946f1e1f1a00bf8",
+          "checked": 909,
+          "failures": 64,
+          "first_failure": 26,
+          "outcomes": "2a615e8c75c9299ebce7f27a2c3fe36a30010a1d85334c54e126de3bbe81b289",
+          "tree": "78c80a2bf12eb6c0beaf5f48fda6d30e18204fc7a637e69c4f9a1a60fd988110",
+          "width": 3
+        }
+      }
+    },
+    "controls": {
+      "private": {
+        "fixed": {
+          "bench": "016482f7531c8f2cd814411a344101c312021179fbf4d1c1ef44b1f02ffc369f",
+          "checked": 702,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "345c34f325e5a9e2cca9a22219f1e9b5e65734440b43114b940daca0020f3c31",
+          "tree": "fd42027d92a4d7e9f3e4713e0b70d1b32741478a2bc799870ee952b2908c5bb5",
+          "width": 3
+        },
+        "original": {
+          "bench": "016482f7531c8f2cd814411a344101c312021179fbf4d1c1ef44b1f02ffc369f",
+          "checked": 702,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "345c34f325e5a9e2cca9a22219f1e9b5e65734440b43114b940daca0020f3c31",
+          "tree": "78c80a2bf12eb6c0beaf5f48fda6d30e18204fc7a637e69c4f9a1a60fd988110",
+          "width": 3
+        }
+      },
+      "public": {
+        "fixed": {
+          "bench": "b47039731a880cf3dba2ed9a1f992484847f8273b7d9e9dfc58c8f3bf0143542",
+          "checked": 465,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "699af842bb9388e0f9205c7b6e7dbe78556cf6811735c2c7312e765dc522c92c",
+          "tree": "fd42027d92a4d7e9f3e4713e0b70d1b32741478a2bc799870ee952b2908c5bb5",
+          "width": 3
+        },
+        "original": {
+          "bench": "b47039731a880cf3dba2ed9a1f992484847f8273b7d9e9dfc58c8f3bf0143542",
+          "checked": 465,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "699af842bb9388e0f9205c7b6e7dbe78556cf6811735c2c7312e765dc522c92c",
+          "tree": "78c80a2bf12eb6c0beaf5f48fda6d30e18204fc7a637e69c4f9a1a60fd988110",
+          "width": 3
+        }
+      },
+      "stress": {
+        "fixed": {
+          "bench": "ef8e2d506574ea303e2ab997168bcd8f8f0592cc3ef481e7f3224b0c9398944b",
+          "checked": 909,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "5813863b3646d0fd4b18af07db5f988d4c828c3c2466c76e6694ae69f0f91f33",
+          "tree": "fd42027d92a4d7e9f3e4713e0b70d1b32741478a2bc799870ee952b2908c5bb5",
+          "width": 3
+        },
+        "original": {
+          "bench": "ef8e2d506574ea303e2ab997168bcd8f8f0592cc3ef481e7f3224b0c9398944b",
+          "checked": 909,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "5813863b3646d0fd4b18af07db5f988d4c828c3c2466c76e6694ae69f0f91f33",
+          "tree": "78c80a2bf12eb6c0beaf5f48fda6d30e18204fc7a637e69c4f9a1a60fd988110",
+          "width": 3
+        }
+      }
+    }
+  },
+  "ea7dccbb075cde43": {
+    "checks": {
+      "private": {
+        "fixed": {
+          "bench": "a24ead193932e5362085b06673052413baf20d788737e63b6cdf50f42acfb0a7",
+          "checked": 502,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "66666763593253957aea0b3bcc780f82cd1058e05e3e436588b8f89106505227",
+          "tree": "0f0db1a353e4355928285b8f309ebf86ed7ef2309f392cd428fb594fb5e68dcc",
+          "width": 4
+        },
+        "original": {
+          "bench": "a24ead193932e5362085b06673052413baf20d788737e63b6cdf50f42acfb0a7",
+          "checked": 502,
+          "failures": 170,
+          "first_failure": 5,
+          "outcomes": "f5a0a26ac7050ecae7d0af1cbc58db6c07edbbf540096356dc328824608c0f0d",
+          "tree": "af3b236df3bb70e6986e8067ec76fc9b9dfea134a7dc4ac08cdb4c5b6565413b",
+          "width": 4
+        }
+      },
+      "public": {
+        "fixed": {
+          "bench": "be7fbfe3282ed33411284486f986c73ab70443b8815c350b8cf88af4236bbf29",
+          "checked": 204,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "650608d9e1dc0116c451aef3d514d95d3304b30dddbde2dd698fb108224dbbaf",
+          "tree": "0f0db1a353e4355928285b8f309ebf86ed7ef2309f392cd428fb594fb5e68dcc",
+          "width": 4
+        },
+        "original": {
+          "bench": "be7fbfe3282ed33411284486f986c73ab70443b8815c350b8cf88af4236bbf29",
+          "checked": 204,
+          "failures": 48,
+          "first_failure": 5,
+          "outcomes": "b3f3ccaf45fa5e15374f1f78b26f9f3de767b5edec384f110d2d35c1c400c3dc",
+          "tree": "af3b236df3bb70e6986e8067ec76fc9b9dfea134a7dc4ac08cdb4c5b6565413b",
+          "width": 4
+        }
+      },
+      "stress": {
+        "fixed": {
+          "bench": "27d17c5fbc69aba8b1550ff903eaf068558219fa311ff0dbca57375d05f6176a",
+          "checked": 892,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "511891e5f623b6a49bddf2aa430560b49d7db765ca8495b9f8e8058258d6c617",
+          "tree": "0f0db1a353e4355928285b8f309ebf86ed7ef2309f392cd428fb594fb5e68dcc",
+          "width": 4
+        },
+        "original": {
+          "bench": "27d17c5fbc69aba8b1550ff903eaf068558219fa311ff0dbca57375d05f6176a",
+          "checked": 892,
+          "failures": 308,
+          "first_failure": 5,
+          "outcomes": "cd28fb88350dbbaff4bbdb01bd2d6a93a2bd444e5f5642edfdb7a3985f1eedfb",
+          "tree": "af3b236df3bb70e6986e8067ec76fc9b9dfea134a7dc4ac08cdb4c5b6565413b",
+          "width": 4
+        }
+      }
+    },
+    "controls": {
+      "private": {
+        "fixed": {
+          "bench": "4b84d27b70715c7bec10bc2f84cbaf14e747e1c040d9f7adc88520c05202741d",
+          "checked": 502,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "f5a0a26ac7050ecae7d0af1cbc58db6c07edbbf540096356dc328824608c0f0d",
+          "tree": "0f0db1a353e4355928285b8f309ebf86ed7ef2309f392cd428fb594fb5e68dcc",
+          "width": 4
+        },
+        "original": {
+          "bench": "4b84d27b70715c7bec10bc2f84cbaf14e747e1c040d9f7adc88520c05202741d",
+          "checked": 502,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "f5a0a26ac7050ecae7d0af1cbc58db6c07edbbf540096356dc328824608c0f0d",
+          "tree": "af3b236df3bb70e6986e8067ec76fc9b9dfea134a7dc4ac08cdb4c5b6565413b",
+          "width": 4
+        }
+      },
+      "public": {
+        "fixed": {
+          "bench": "824910b05e66f36cc2ff4d442623032f8f9a7b7b0b0064ae06b21439305c207f",
+          "checked": 204,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "b3f3ccaf45fa5e15374f1f78b26f9f3de767b5edec384f110d2d35c1c400c3dc",
+          "tree": "0f0db1a353e4355928285b8f309ebf86ed7ef2309f392cd428fb594fb5e68dcc",
+          "width": 4
+        },
+        "original": {
+          "bench": "824910b05e66f36cc2ff4d442623032f8f9a7b7b0b0064ae06b21439305c207f",
+          "checked": 204,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "b3f3ccaf45fa5e15374f1f78b26f9f3de767b5edec384f110d2d35c1c400c3dc",
+          "tree": "af3b236df3bb70e6986e8067ec76fc9b9dfea134a7dc4ac08cdb4c5b6565413b",
+          "width": 4
+        }
+      },
+      "stress": {
+        "fixed": {
+          "bench": "f0e238f18182b5e84c970a6519414f4501bedd0cf19ae15568c82ef659078e08",
+          "checked": 892,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "cd28fb88350dbbaff4bbdb01bd2d6a93a2bd444e5f5642edfdb7a3985f1eedfb",
+          "tree": "0f0db1a353e4355928285b8f309ebf86ed7ef2309f392cd428fb594fb5e68dcc",
+          "width": 4
+        },
+        "original": {
+          "bench": "f0e238f18182b5e84c970a6519414f4501bedd0cf19ae15568c82ef659078e08",
+          "checked": 892,
+          "failures": 0,
+          "first_failure": null,
+          "outcomes": "cd28fb88350dbbaff4bbdb01bd2d6a93a2bd444e5f5642edfdb7a3985f1eedfb",
+          "tree": "af3b236df3bb70e6986e8067ec76fc9b9dfea134a7dc4ac08cdb4c5b6565413b",
+          "width": 4
+        }
+      }
+    }
+  }
+}

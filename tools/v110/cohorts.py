@@ -104,7 +104,7 @@ def ownership(projects, hwe, published):
                 published_repositories=published, findings=findings)
 
 
-def screen(stress, v17, v18, v19, a, b, selection):
+def previous(stress, v17, v18, v19):
     prev = read(DOC / 'v1.7/cohorts.json')
     old = read(DOC / 'v1.9/cohorts.json')
     v19_projects = old['projects']
@@ -117,6 +117,11 @@ def screen(stress, v17, v18, v19, a, b, selection):
         former = read(v19 / group / 'export/projects.json')
         require(all(v19_projects[uid] == info for uid, info in former.items()), 'V1.9 input drift')
         historical.extend(repos(v19 / group, {i:p['repo'] for i,p in former.items()}, 'v19-'+group+'-'))
+    return historical,old,v19_projects
+
+
+def screen(stress, v17, v18, v19, a, b, selection):
+    historical,old,v19_projects=previous(stress,v17,v18,v19)
     projects = {}
     nominees = []
     for group, root in [('a', a), ('b', b)]:

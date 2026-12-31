@@ -20,12 +20,12 @@ def is_hash(value):
     return isinstance(value, str) and HEX.fullmatch(value) is not None
 
 
-def validate_arm(arm, cache, selections, reference):
+def validate_arm(arm, cache, selections, reference, cap=24):
     if 'error' in arm:
         check(arm == {'error': arm['error'], 'passed': False} and text(arm['error']), 'arm error')
         return
     trials = arm['trials']
-    check(number(arm['attempts']) and len(trials) == arm['attempts'] <= 24
+    check(number(arm['attempts']) and len(trials) == arm['attempts'] <= cap
           and len({t['hash'] for t in trials}) == len(trials), 'attempt scope')
     check(number(arm['blocked']) and number(arm['proxy_pairs']) and arm['proxy_pairs'] <= 64,
           'arm budget')
@@ -70,18 +70,19 @@ def validate_arm(arm, cache, selections, reference):
     check(arm['passed'] == all(x['passed'] for x in extra.values()), 'verified verdict')
 
 
-def validate_row(row):
+def validate_row(row, limits=None):
+    limits=limits or dict.fromkeys(ARMS,24)
     if 'error' in row:
         check(set(row) == {'error'} and text(row['error']), 'worker error')
         return
-    check(set(row['arms']) == set(ARMS) and is_hash(row['reference_tree'])
+    check(set(row['arms']) == set(limits) and is_hash(row['reference_tree'])
           and number(row['reference_files_changed']) and row['reference_files_changed'] > 0, 'arm scope')
     check(all(number(v) and v <= 160 for v in row['generation'].values())
           and number(row['proxy']['single']) and row['proxy']['single'] <= 192
           and number(row['proxy']['fit']) and row['proxy']['fit'] <= 10, 'proposal budget')
     cache, selections = {}, {}
-    for key in ARMS:
-        validate_arm(row['arms'][key], cache, selections, row['reference_tree'])
+    for key in limits:
+        validate_arm(row['arms'][key], cache, selections, row['reference_tree'],limits[key])
     check(row['public_runs'] == 1 + sum(t['simulations'] for t in cache.values())
           and row['unique_selected'] == len(selections), 'cache accounting')
 

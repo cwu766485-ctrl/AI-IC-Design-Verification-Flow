@@ -1,0 +1,7 @@
+V1.10 history C. Three independent public RTL modules using one source clock.
+Selection uses upstream default-branch first-parent history, behavioral relevance and feasible whole-module readout.
+Excluded all earlier published projects and owners. No solver access or simulation outcomes informed this lock.
+All pinned candidates and failures remain in the data and evaluation denominator.
+c2493cab7d9e89ea jotego/jt5205 70052a3f6b2d5c1086866afe963329343180d52c 13f39f656663a6e2d33bd9bb1953d71980f69a3e hdl/jt5205_timing.v
+ea7dccbb075cde43 gdevic/A-Z80 07de80b7cbd101a6504cdc690193e374ff1c54c1 c6839bc93ed56be8abcf6341b766f309b75a2da5 cpu/control/memory_ifc.v
+05904e0a7f759e5d beaglewire/BeagleWire c533b5a8ff49b6881e6407b30672d3f364659ebf c28e8ad88043b367bc51cf21d3c927028232a936 components/uart-tx.v

@@ -58,7 +58,7 @@ sys.stdout.buffer.write(encoded(result))
 """
 
 
-def isolated(src, code, mode):
+def isolated(src, code, mode, worker=WORKER):
     before = packet(src)
     exe = Path(shutil.which('iverilog')).resolve()
     prefix = exe.parent.parent
@@ -67,7 +67,7 @@ def isolated(src, code, mode):
         for name in ('bin/iverilog','bin/vvp','lib/ivl'):
             mounts[str(prefix/name)] = prefix/name
     cmd = sandbox(mounts) + ['--symlink','usr/bin','/bin','--chdir','/source',
-          '--setenv','PATH',str(exe.parent)+':/usr/bin','--',sys.executable,'-B','-c',WORKER,mode]
+          '--setenv','PATH',str(exe.parent)+':/usr/bin','--',sys.executable,'-B','-c',worker,mode]
     proc = subprocess.run(cmd,stdin=subprocess.DEVNULL, capture_output=True, timeout=600,
                           env={'LANG':'C.UTF-8','PATH':'/usr/bin'})
     if proc.returncode:
@@ -77,9 +77,9 @@ def isolated(src, code, mode):
     return result
 
 
-def code_tree(out):
+def code_tree(out, version=FROZEN):
     out.mkdir()
-    data = subprocess.check_output(['git','archive',FROZEN,'tools','runtime','configs',
+    data = subprocess.check_output(['git','archive',version,'tools','runtime','configs',
                                     'skills/rtl-ppa-optimization/scripts','docs/v1.6/policy.json',
                                     ':(exclude)tools/v17/holdout.py',':(exclude)tools/v17/upstream.py',
                                     ':(exclude)tools/v17/evaluate.py',
@@ -90,25 +90,31 @@ def code_tree(out):
                                     ':(exclude)tools/v19/inventory.py',':(exclude)tools/v19/reach.py',
                                     ':(exclude)tools/v19/replay.py'],cwd=ROOT)
     subprocess.run(['tar','-xf','-','-C',str(out)],input=data,check=True)
+    # Later snapshots contain an earlier batch's evaluator code.
+    if version!=FROZEN:
+        for path in (out/'tools/v110').glob('*.py'):
+            if path.name not in {'__init__.py','__main__.py','assist.py','state.py','capture.py',
+                                 'events.py','search.py','compat.py','align.py'}:
+                path.unlink()
     return sha256(data).hexdigest()
 
 
-def select(public, out, jobs):
+def select(public, out, jobs, *, version=FROZEN, worker=WORKER, profiles=modes):
     ids = read(public/'ids.json')
     require(ids and len(set(ids))==len(ids) and all(
         Path(i).name==i and i not in ('.','..') for i in ids),'invalid ids')
-    adapters = modes(public, ids)
+    adapters = profiles(public, ids)
     out.mkdir(mode=0o700)
     with TemporaryDirectory() as tmp:
         code = Path(tmp)/'frozen'
-        source = code_tree(code)
+        source = code_tree(code, version)
         def process(key):
             folder = public/key/'public'
             try:
                 if adapters[key]=='blocked':
                     result = dict(inputs=packet(folder),error='PREFLIGHT_BLOCKED')
                 else:
-                    result = isolated(folder,code,adapters[key])
+                    result = isolated(folder,code,adapters[key],worker)
             except (RuntimeError, ValueError, OSError, subprocess.SubprocessError) as exc:
                 print(key, type(exc).__name__, str(exc)[-600:],flush=True)
                 result = dict(inputs=packet(folder),error=type(exc).__name__)
@@ -116,7 +122,7 @@ def select(public, out, jobs):
             print(key, 'recorded', flush=True)
         with ThreadPoolExecutor(max_workers=jobs) as executor:
             list(executor.map(process,ids))
-    save(out/'seal.json',dict(code=source,source=FROZEN,worker=sha256(WORKER.encode()).hexdigest(),
+    save(out/'seal.json',dict(code=source,source=version,worker=sha256(worker.encode()).hexdigest(),
          decisions={i:digest(out/(i+'.json')) for i in ids}))
     print('decisions',digest(out/'seal.json'),flush=True)
 
@@ -126,7 +132,10 @@ def reference(path,case):
     return {f:digest(path/'private/rtl'/f) for f in sources(case)}
 
 
-def verify_one(path,record,fixtures):
+LIMITS=dict.fromkeys(ARMS,24)
+
+
+def verify_one(path,record,fixtures,limits=LIMITS):
     require(packet(path/'public')==record['inputs'],'public drift')
     if 'error' in record:
         return dict(error=record['error'])
@@ -141,7 +150,7 @@ def verify_one(path,record,fixtures):
     require(changed>0,'empty reference')
     cache=record['results']
     decisions=record['decisions']
-    require(set(decisions)==set(ARMS) and set(cache)==set().union(
+    require(set(decisions)==set(limits) and set(cache)==set().union(
         *(set(x.get('attempts',[])) for x in decisions.values())),'trial scope')
     for h,c in cache.items():
         edits=c['edits']
@@ -157,7 +166,7 @@ def verify_one(path,record,fixtures):
             summary[arm]=dict(error=choice['error'],passed=False)
             continue
         tried=choice['attempts']
-        require(len(tried)==len(set(tried))<=24 and set(choice['kinds'])==set(tried) and
+        require(len(tried)==len(set(tried))<=limits[arm] and set(choice['kinds'])==set(tried) and
                 choice['proxy_pairs']<=64 and all(choice[k]==v for k,v in choose(tried,cache).items())
                 and len({identity(cache[h]['edits']) for h in tried})==len(tried),'verdict drift')
         h=choice['selected']
@@ -181,25 +190,26 @@ def verify_one(path,record,fixtures):
                 proxy=record['proxy'],prior=record['prior'],generation=record['generation'])
 
 
-def verify(data, selected, pin, jobs, fixtures):
+def verify(data, selected, pin, jobs, fixtures, *, version=FROZEN, worker=WORKER,
+           profiles=modes, limits=LIMITS):
     require(digest(selected/'seal.json')==pin, 'unsealed choices')
     seal = read(selected/'seal.json')
-    require(seal['worker']==sha256(WORKER.encode()).hexdigest(), 'worker drift')
+    require(seal['worker']==sha256(worker.encode()).hexdigest(), 'worker drift')
     with TemporaryDirectory() as tmp:
-        require(seal['code']==code_tree(Path(tmp)/'source'), 'code drift')
+        require(seal['code']==code_tree(Path(tmp)/'source', version), 'code drift')
     ids = read(data/'ids.json')
     require(len(set(ids))==len(ids) and set(ids)==set(seal['decisions']) and
-            seal['source']==FROZEN and all(i==Path(i).name and i not in ('.','..') for i in ids), 'scope')
-    adapters=modes(data, ids)
+            seal['source']==version and all(i==Path(i).name and i not in ('.','..') for i in ids), 'scope')
+    adapters=profiles(data, ids)
     def check(i):
         file = selected/(i+'.json')
         require(digest(file)==seal['decisions'][i], 'selection drift')
         row=read(file)
         if 'error' in row:
-            return verify_one(data/i,row,fixtures)
+            return verify_one(data/i,row,fixtures,limits)
         require(row['profile']==adapters[i],'profile drift')
         with profile(adapters[i]):
-            return verify_one(data/i,row,fixtures)
+            return verify_one(data/i,row,fixtures,limits)
     with ThreadPoolExecutor(max_workers=jobs) as executor:
         rows = dict(zip(ids,executor.map(check,ids),strict=True))
     return dict(pin=pin,fixtures=fixtures,rows=rows)

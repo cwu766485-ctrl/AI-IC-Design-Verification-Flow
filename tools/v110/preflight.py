@@ -34,12 +34,13 @@ def classify(public):
     return 'strict',0
 
 
-def qualify(root):
+def qualify(root, *, observer=record, strict_replay=True):
     mode, errors = classify(root/'public')
-    require((mode=='strict')==(root/'precheck.json').is_file(), 'strict status drift')
+    if strict_replay:
+        require((mode=='strict')==(root/'precheck.json').is_file(), 'strict status drift')
     checks = {}
     with profile(mode):
-        trace = record(root/'public')
+        trace = observer(root/'public')
         for split in ('public','private','stress'):
             with TemporaryDirectory() as tmp:
                 folder = Path(tmp)/'packet'
