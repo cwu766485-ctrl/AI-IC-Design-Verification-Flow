@@ -1,0 +1,3131 @@
+{
+  "counts": {
+    "A192": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "A24": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "B192": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "B24": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "C192": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "C24": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "D192": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "D24": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    }
+  },
+  "format": 1,
+  "pairs": {
+    "blind-transfer-01/rtl": {
+      "arms": {
+        "A192": {
+          "attempted_sha256": [
+            "bcfb3c17c0e20e37eabe87e61969d21f5db3dfdbe53fe7d5748c868b8326480d",
+            "ca180eb436b9c4e3076f52d949e3c857f95e951b19a378bceb7cbac873ff8a8d"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "ca180eb436b9c4e3076f52d949e3c857f95e951b19a378bceb7cbac873ff8a8d",
+            "ca180eb436b9c4e3076f52d949e3c857f95e951b19a378bceb7cbac873ff8a8d"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "d3d5b79c23a250e19e4bb2bcf39914a19b226ccf960ccb9eba7f83f4f52291c3",
+            "d3d5b79c23a250e19e4bb2bcf39914a19b226ccf960ccb9eba7f83f4f52291c3"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "A24": {
+          "attempted_sha256": [
+            "49c35ea3d4ee5c9b4fda4d52560528031d2d89f69eeebb50101ded51703abf46",
+            "505c544f95460b5f85cd4b3bb1f03b81cd67b2284ba8108e6c6fa4264c6f53fc"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "505c544f95460b5f85cd4b3bb1f03b81cd67b2284ba8108e6c6fa4264c6f53fc",
+            "505c544f95460b5f85cd4b3bb1f03b81cd67b2284ba8108e6c6fa4264c6f53fc"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "210b4fef391dc7e29eefccbb1993cd9eafbeae0ded650962c4d684ee4054b48f",
+            "210b4fef391dc7e29eefccbb1993cd9eafbeae0ded650962c4d684ee4054b48f"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B192": {
+          "attempted_sha256": [
+            "bcfb3c17c0e20e37eabe87e61969d21f5db3dfdbe53fe7d5748c868b8326480d",
+            "ca180eb436b9c4e3076f52d949e3c857f95e951b19a378bceb7cbac873ff8a8d"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "ca180eb436b9c4e3076f52d949e3c857f95e951b19a378bceb7cbac873ff8a8d",
+            "ca180eb436b9c4e3076f52d949e3c857f95e951b19a378bceb7cbac873ff8a8d"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "d3d5b79c23a250e19e4bb2bcf39914a19b226ccf960ccb9eba7f83f4f52291c3",
+            "d3d5b79c23a250e19e4bb2bcf39914a19b226ccf960ccb9eba7f83f4f52291c3"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B24": {
+          "attempted_sha256": [
+            "49c35ea3d4ee5c9b4fda4d52560528031d2d89f69eeebb50101ded51703abf46",
+            "505c544f95460b5f85cd4b3bb1f03b81cd67b2284ba8108e6c6fa4264c6f53fc"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "505c544f95460b5f85cd4b3bb1f03b81cd67b2284ba8108e6c6fa4264c6f53fc",
+            "505c544f95460b5f85cd4b3bb1f03b81cd67b2284ba8108e6c6fa4264c6f53fc"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "210b4fef391dc7e29eefccbb1993cd9eafbeae0ded650962c4d684ee4054b48f",
+            "210b4fef391dc7e29eefccbb1993cd9eafbeae0ded650962c4d684ee4054b48f"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C192": {
+          "attempted_sha256": [
+            "6003795945e32c2aa2a3c8d97fef6b07b7b013d9fdc2687b3ada74010bb3fc8e",
+            "6220f6d80845632ff16e02c049bf1a49791a4b4bb7e7e1eb1e41a7bc954cbdcb"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "6220f6d80845632ff16e02c049bf1a49791a4b4bb7e7e1eb1e41a7bc954cbdcb",
+            "6220f6d80845632ff16e02c049bf1a49791a4b4bb7e7e1eb1e41a7bc954cbdcb"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "31ccc0ccd98e3cbcc281755276f7f584c5065c3b68ea3b03298f7cd5bc9a0471",
+            "31ccc0ccd98e3cbcc281755276f7f584c5065c3b68ea3b03298f7cd5bc9a0471"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C24": {
+          "attempted_sha256": [
+            "a3cddb4b41f6eaec69a20071369784bba91e45dc3df625f7d702c0bf166c7d15",
+            "4186432d12abef1c613c981668a615531fee5d8b72251d4485d02594de73604d"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "4186432d12abef1c613c981668a615531fee5d8b72251d4485d02594de73604d",
+            "4186432d12abef1c613c981668a615531fee5d8b72251d4485d02594de73604d"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "80185c82872efa8f81b2a4085450d7ad8b3339f7d29bb3a84fa2ca9355799f69",
+            "80185c82872efa8f81b2a4085450d7ad8b3339f7d29bb3a84fa2ca9355799f69"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D192": {
+          "attempted_sha256": [
+            "6003795945e32c2aa2a3c8d97fef6b07b7b013d9fdc2687b3ada74010bb3fc8e",
+            "6220f6d80845632ff16e02c049bf1a49791a4b4bb7e7e1eb1e41a7bc954cbdcb"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "6220f6d80845632ff16e02c049bf1a49791a4b4bb7e7e1eb1e41a7bc954cbdcb",
+            "6220f6d80845632ff16e02c049bf1a49791a4b4bb7e7e1eb1e41a7bc954cbdcb"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "31ccc0ccd98e3cbcc281755276f7f584c5065c3b68ea3b03298f7cd5bc9a0471",
+            "31ccc0ccd98e3cbcc281755276f7f584c5065c3b68ea3b03298f7cd5bc9a0471"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D24": {
+          "attempted_sha256": [
+            "a3cddb4b41f6eaec69a20071369784bba91e45dc3df625f7d702c0bf166c7d15",
+            "4186432d12abef1c613c981668a615531fee5d8b72251d4485d02594de73604d"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "4186432d12abef1c613c981668a615531fee5d8b72251d4485d02594de73604d",
+            "4186432d12abef1c613c981668a615531fee5d8b72251d4485d02594de73604d"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "80185c82872efa8f81b2a4085450d7ad8b3339f7d29bb3a84fa2ca9355799f69",
+            "80185c82872efa8f81b2a4085450d7ad8b3339f7d29bb3a84fa2ca9355799f69"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "decision_sha256": [
+        "6acf0847dee332149102c08bc4991af9f73d5722a4e6c2939837daccd0383b53",
+        "a505e6c1f4921b609c6bb0a6158435e0c4436b8bdd8f639f52dbf8d990ba7df4"
+      ],
+      "ids": [
+        "683e53267a3f5bde",
+        "d66dcb34b3c4f60b"
+      ],
+      "public_rtl_sha256": [
+        "85fb9b1e3f3284bcd6eac2c41c6f739a74760d924c872eaac41232d383072e3d",
+        "957f684d1ff3519ebf6376d01be1324c2e3b142e8fc953323ceba18d31a014b8"
+      ],
+      "rename_sha256": "28585e3b72d80e9b796ac1bb19746abc8c74f5ff4e78055997e48ed5c037c8b2",
+      "renamed_identifiers": 11,
+      "stimuli": {
+        "private": {
+          "expected_sha256": "e559c46e22e0bdea076bff5a50c8448a3a53eaa71ab5a2cfd320f9ffe8aded86",
+          "input_bits": 12,
+          "points": 75,
+          "stimulus_sha256": "3629a70e247b2fcb6f249c56ee153751dae5f3756de755333784dc6d7c6cceea"
+        },
+        "public": {
+          "expected_sha256": "1d595e1fec42fc91de6ef49aee3b8153b6407ac41377b503448341ac04a920ca",
+          "input_bits": 12,
+          "points": 38,
+          "stimulus_sha256": "3a91a7c81be7356df98c533bc062d3b711a3ef0f75c58eabfe9e70c6508e582a"
+        },
+        "stress": {
+          "expected_sha256": "37e2637e999b860ac2cd58321a15e14ee04cde006a972b4ddcfe76e867895948",
+          "input_bits": 12,
+          "points": 118,
+          "stimulus_sha256": "c6965775b290603e53f754b67498166f6a47e0776825bb03d0338dfc59d098a0"
+        }
+      }
+    },
+    "blind-transfer-02/rtl": {
+      "arms": {
+        "A192": {
+          "attempted_sha256": [
+            "4c05eec3dc9b113cb95285a01c03dbaac10f670d23e70cfa0627a45e27d3fe29",
+            "da9e2889c962e9e2d36382f205101f6502df299b3d923a89afba7c1ab7928b3e"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "da9e2889c962e9e2d36382f205101f6502df299b3d923a89afba7c1ab7928b3e",
+            "da9e2889c962e9e2d36382f205101f6502df299b3d923a89afba7c1ab7928b3e"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "ec1fe625888e86e6fd0784ea3b9491b68496fe01e67b9eb17ebc640c8b9371df",
+            "ec1fe625888e86e6fd0784ea3b9491b68496fe01e67b9eb17ebc640c8b9371df"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "A24": {
+          "attempted_sha256": [
+            "80b0838aad2a88d9ec05c3b460f6b1af3a2200737bf87681e8eb465df37a6d69",
+            "2e6b9d7a899bad5858b357fcdd74458983bc085d0899faa7dfe8e980b9867940"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "2e6b9d7a899bad5858b357fcdd74458983bc085d0899faa7dfe8e980b9867940",
+            "2e6b9d7a899bad5858b357fcdd74458983bc085d0899faa7dfe8e980b9867940"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "945472d12f98f2b70139507d9b29d4c753298559dfdf776f5a8b46e5071c221c",
+            "945472d12f98f2b70139507d9b29d4c753298559dfdf776f5a8b46e5071c221c"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B192": {
+          "attempted_sha256": [
+            "4c05eec3dc9b113cb95285a01c03dbaac10f670d23e70cfa0627a45e27d3fe29",
+            "da9e2889c962e9e2d36382f205101f6502df299b3d923a89afba7c1ab7928b3e"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "da9e2889c962e9e2d36382f205101f6502df299b3d923a89afba7c1ab7928b3e",
+            "da9e2889c962e9e2d36382f205101f6502df299b3d923a89afba7c1ab7928b3e"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "ec1fe625888e86e6fd0784ea3b9491b68496fe01e67b9eb17ebc640c8b9371df",
+            "ec1fe625888e86e6fd0784ea3b9491b68496fe01e67b9eb17ebc640c8b9371df"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B24": {
+          "attempted_sha256": [
+            "80b0838aad2a88d9ec05c3b460f6b1af3a2200737bf87681e8eb465df37a6d69",
+            "2e6b9d7a899bad5858b357fcdd74458983bc085d0899faa7dfe8e980b9867940"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "2e6b9d7a899bad5858b357fcdd74458983bc085d0899faa7dfe8e980b9867940",
+            "2e6b9d7a899bad5858b357fcdd74458983bc085d0899faa7dfe8e980b9867940"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "945472d12f98f2b70139507d9b29d4c753298559dfdf776f5a8b46e5071c221c",
+            "945472d12f98f2b70139507d9b29d4c753298559dfdf776f5a8b46e5071c221c"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C192": {
+          "attempted_sha256": [
+            "40554346815896206d5d43e89b454be637ca5e4c8527f4099e9c25a5178ee266",
+            "5ab0ef6947246fe8baf41584f6404ebbc245b10725df5167c255a841252ee44e"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "5ab0ef6947246fe8baf41584f6404ebbc245b10725df5167c255a841252ee44e",
+            "5ab0ef6947246fe8baf41584f6404ebbc245b10725df5167c255a841252ee44e"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "6a3f95f62605b97859eb8e4bdc819575ec3888b918b3527d6ffeb45236a22996",
+            "6a3f95f62605b97859eb8e4bdc819575ec3888b918b3527d6ffeb45236a22996"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C24": {
+          "attempted_sha256": [
+            "cf8a34d4785c18ab2ec4663af2a89713399d31814956434ae654977a639c0f1d",
+            "1648645007313415be527109bd1c93ca07669be2489635a54ea64110c57c32fb"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "1648645007313415be527109bd1c93ca07669be2489635a54ea64110c57c32fb",
+            "1648645007313415be527109bd1c93ca07669be2489635a54ea64110c57c32fb"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "64fd822b73fe77832f3910a50a66325c1ec2b88287d8ac31989401cfbd23dc4b",
+            "64fd822b73fe77832f3910a50a66325c1ec2b88287d8ac31989401cfbd23dc4b"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D192": {
+          "attempted_sha256": [
+            "40554346815896206d5d43e89b454be637ca5e4c8527f4099e9c25a5178ee266",
+            "5ab0ef6947246fe8baf41584f6404ebbc245b10725df5167c255a841252ee44e"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "5ab0ef6947246fe8baf41584f6404ebbc245b10725df5167c255a841252ee44e",
+            "5ab0ef6947246fe8baf41584f6404ebbc245b10725df5167c255a841252ee44e"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "6a3f95f62605b97859eb8e4bdc819575ec3888b918b3527d6ffeb45236a22996",
+            "6a3f95f62605b97859eb8e4bdc819575ec3888b918b3527d6ffeb45236a22996"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D24": {
+          "attempted_sha256": [
+            "cf8a34d4785c18ab2ec4663af2a89713399d31814956434ae654977a639c0f1d",
+            "1648645007313415be527109bd1c93ca07669be2489635a54ea64110c57c32fb"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "1648645007313415be527109bd1c93ca07669be2489635a54ea64110c57c32fb",
+            "1648645007313415be527109bd1c93ca07669be2489635a54ea64110c57c32fb"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "64fd822b73fe77832f3910a50a66325c1ec2b88287d8ac31989401cfbd23dc4b",
+            "64fd822b73fe77832f3910a50a66325c1ec2b88287d8ac31989401cfbd23dc4b"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "decision_sha256": [
+        "558f6b900a0ba62bf9c8dcc1b7316abb086bf9970314f0ed6475002e5ae019e6",
+        "05e70d7587211fd1071368b8d02e6e5c51e42b450fc73365e922db166979abb8"
+      ],
+      "ids": [
+        "0d9c1ff229aeb384",
+        "d6e0e7c129db253a"
+      ],
+      "public_rtl_sha256": [
+        "68025f7c2269f8fca3b7319376cb4949c696f42d220879c53d91dc81da49a4f9",
+        "5d1334e7f49b172e969e662fca0a6ffe2fa578fa12a79899ef3d18f4c803834b"
+      ],
+      "rename_sha256": "691fcbe4d609b473b7fe0487f5aa2eba3afd21529e3451e84167f53b7672e65e",
+      "renamed_identifiers": 11,
+      "stimuli": {
+        "private": {
+          "expected_sha256": "7884ad0c45196f5307976c923ee1f323803db5cca58066ee38c0ab196c2d6380",
+          "input_bits": 20,
+          "points": 74,
+          "stimulus_sha256": "3fe05e010ad8a2f53a330f728137187902e8c6db6dbf459fc65d76461934e5c1"
+        },
+        "public": {
+          "expected_sha256": "bc285cb603b3921f99fd6470005e6a5970de598295bdc7cfeb326747acc8ad84",
+          "input_bits": 20,
+          "points": 37,
+          "stimulus_sha256": "6dcfdbbe3b943c31a96bcffc51687e6f97221f0fe57dc705efada6997cb2ce85"
+        },
+        "stress": {
+          "expected_sha256": "ac9a11718d7b9610cb7ec5992f83e81977e2a34d0c0832fad94129bccdb291db",
+          "input_bits": 20,
+          "points": 116,
+          "stimulus_sha256": "ba48297b29a26246c589064bf611e5b3f457c626140b98f85b73a492991ff300"
+        }
+      }
+    },
+    "blind-transfer-03/rtl": {
+      "arms": {
+        "A192": {
+          "attempted_sha256": [
+            "634656dc0ad777d32d3498a9c985b2559a311e73109e8b7ddf3cbbc46ca23f72",
+            "1a8b94842f29e3baa681ebc1849927791cda7896cb64086ac7f0b3ac01b6a267"
+          ],
+          "attempts": [
+            174,
+            174
+          ],
+          "canonical_edits_sha256": [
+            "1a8b94842f29e3baa681ebc1849927791cda7896cb64086ac7f0b3ac01b6a267",
+            "1a8b94842f29e3baa681ebc1849927791cda7896cb64086ac7f0b3ac01b6a267"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "d7749d5650e61764a5797b6ddcae64bda70731acffea3b777090f5f774388b7d",
+            "d7749d5650e61764a5797b6ddcae64bda70731acffea3b777090f5f774388b7d"
+          ],
+          "common_edits": 174,
+          "common_equal_status": 174,
+          "common_equal_trial": 174,
+          "common_equal_wrong_bits": 174,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 174,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "A24": {
+          "attempted_sha256": [
+            "3bbb98dd5b9b1f7c6e0873cfddef41041421f32961c2515f26e8a0a5182e2e9a",
+            "94b2d4dc5936fe20b6a592c883ff931d68cfc0d9205538597111f4868b666b17"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "94b2d4dc5936fe20b6a592c883ff931d68cfc0d9205538597111f4868b666b17",
+            "94b2d4dc5936fe20b6a592c883ff931d68cfc0d9205538597111f4868b666b17"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "d93b7d98a5a0fb47d9ad6f31ac226fdcd84a6e71d94b34e54c6613ce3dc844c4",
+            "d93b7d98a5a0fb47d9ad6f31ac226fdcd84a6e71d94b34e54c6613ce3dc844c4"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B192": {
+          "attempted_sha256": [
+            "634656dc0ad777d32d3498a9c985b2559a311e73109e8b7ddf3cbbc46ca23f72",
+            "1a8b94842f29e3baa681ebc1849927791cda7896cb64086ac7f0b3ac01b6a267"
+          ],
+          "attempts": [
+            174,
+            174
+          ],
+          "canonical_edits_sha256": [
+            "1a8b94842f29e3baa681ebc1849927791cda7896cb64086ac7f0b3ac01b6a267",
+            "1a8b94842f29e3baa681ebc1849927791cda7896cb64086ac7f0b3ac01b6a267"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "d7749d5650e61764a5797b6ddcae64bda70731acffea3b777090f5f774388b7d",
+            "d7749d5650e61764a5797b6ddcae64bda70731acffea3b777090f5f774388b7d"
+          ],
+          "common_edits": 174,
+          "common_equal_status": 174,
+          "common_equal_trial": 174,
+          "common_equal_wrong_bits": 174,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 174,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B24": {
+          "attempted_sha256": [
+            "3bbb98dd5b9b1f7c6e0873cfddef41041421f32961c2515f26e8a0a5182e2e9a",
+            "94b2d4dc5936fe20b6a592c883ff931d68cfc0d9205538597111f4868b666b17"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "94b2d4dc5936fe20b6a592c883ff931d68cfc0d9205538597111f4868b666b17",
+            "94b2d4dc5936fe20b6a592c883ff931d68cfc0d9205538597111f4868b666b17"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "d93b7d98a5a0fb47d9ad6f31ac226fdcd84a6e71d94b34e54c6613ce3dc844c4",
+            "d93b7d98a5a0fb47d9ad6f31ac226fdcd84a6e71d94b34e54c6613ce3dc844c4"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C192": {
+          "attempted_sha256": [
+            "dad86894637014544859cad4f315fc99481a484c399f206b40dcfac0d632eb8a",
+            "f83cd54e0c6c43058fe14c0ba4270e511ceb4c3e377d0848579db323352eacf6"
+          ],
+          "attempts": [
+            177,
+            177
+          ],
+          "canonical_edits_sha256": [
+            "f83cd54e0c6c43058fe14c0ba4270e511ceb4c3e377d0848579db323352eacf6",
+            "f83cd54e0c6c43058fe14c0ba4270e511ceb4c3e377d0848579db323352eacf6"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "dbb68a305f13b164a6aa618805b8b6d4357f440508680b4706f44518e844f6bc",
+            "dbb68a305f13b164a6aa618805b8b6d4357f440508680b4706f44518e844f6bc"
+          ],
+          "common_edits": 177,
+          "common_equal_status": 177,
+          "common_equal_trial": 177,
+          "common_equal_wrong_bits": 177,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 177,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C24": {
+          "attempted_sha256": [
+            "e14f6a7f45706110bb42564aa7db43902bcc232efee77d405076d1b0f799c4a4",
+            "21a0165332533f5e67e87408a1f49a123d6094b2f5df96b68bf9db144e9fc2e8"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "21a0165332533f5e67e87408a1f49a123d6094b2f5df96b68bf9db144e9fc2e8",
+            "21a0165332533f5e67e87408a1f49a123d6094b2f5df96b68bf9db144e9fc2e8"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f56f30d9fb9ace279b06cb14855c138be681c28f69ec825b40fcc220e310fc09",
+            "f56f30d9fb9ace279b06cb14855c138be681c28f69ec825b40fcc220e310fc09"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D192": {
+          "attempted_sha256": [
+            "dad86894637014544859cad4f315fc99481a484c399f206b40dcfac0d632eb8a",
+            "f83cd54e0c6c43058fe14c0ba4270e511ceb4c3e377d0848579db323352eacf6"
+          ],
+          "attempts": [
+            177,
+            177
+          ],
+          "canonical_edits_sha256": [
+            "f83cd54e0c6c43058fe14c0ba4270e511ceb4c3e377d0848579db323352eacf6",
+            "f83cd54e0c6c43058fe14c0ba4270e511ceb4c3e377d0848579db323352eacf6"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "dbb68a305f13b164a6aa618805b8b6d4357f440508680b4706f44518e844f6bc",
+            "dbb68a305f13b164a6aa618805b8b6d4357f440508680b4706f44518e844f6bc"
+          ],
+          "common_edits": 177,
+          "common_equal_status": 177,
+          "common_equal_trial": 177,
+          "common_equal_wrong_bits": 177,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 177,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D24": {
+          "attempted_sha256": [
+            "e14f6a7f45706110bb42564aa7db43902bcc232efee77d405076d1b0f799c4a4",
+            "21a0165332533f5e67e87408a1f49a123d6094b2f5df96b68bf9db144e9fc2e8"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "21a0165332533f5e67e87408a1f49a123d6094b2f5df96b68bf9db144e9fc2e8",
+            "21a0165332533f5e67e87408a1f49a123d6094b2f5df96b68bf9db144e9fc2e8"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f56f30d9fb9ace279b06cb14855c138be681c28f69ec825b40fcc220e310fc09",
+            "f56f30d9fb9ace279b06cb14855c138be681c28f69ec825b40fcc220e310fc09"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "decision_sha256": [
+        "4310d32e52dc3ecdfc34306f89a054edfc4ee5c52520e8b7c08dc19d2d090c3c",
+        "6d579ba86efba1cca0d379b27d242fff509516d85e82c8f8778cbd246b3866cc"
+      ],
+      "ids": [
+        "ab0260bf5a2776e0",
+        "e936cc9bb70d0f2c"
+      ],
+      "public_rtl_sha256": [
+        "bfafb1497c7b0853a8a451a3644d9274df03f363239a1eb76902c878c8fc6ed5",
+        "907378198890af99fc3b22837e0d605a120e824c94ffe1a85b2b8a787c26da0d"
+      ],
+      "rename_sha256": "a261c87c4606630e8cf6b333c29261668fd18f4b26563398ce33998a23902cf1",
+      "renamed_identifiers": 13,
+      "stimuli": {
+        "private": {
+          "expected_sha256": "88faceea444d3fde07a1c1993035f0b35265e5dde0fbff04a617c29e761424ed",
+          "input_bits": 12,
+          "points": 74,
+          "stimulus_sha256": "7fafb27a62a78bdb329cdb5c2a6c53b473fa6c32198188bf27bf4d761729d8fb"
+        },
+        "public": {
+          "expected_sha256": "a76090fd391ec305345de673000dabfefb3f766f729b3ad5b17542d8e3cb621a",
+          "input_bits": 12,
+          "points": 37,
+          "stimulus_sha256": "a472fd1c82f20d594ace963ae1580991f22fa0f47479f9496666d7d1100e0730"
+        },
+        "stress": {
+          "expected_sha256": "cad4ceb74800ae2483994930d6df47a79e68cb756c5b4f57b125351981013b40",
+          "input_bits": 12,
+          "points": 116,
+          "stimulus_sha256": "1daa4fa53ae915b8e86c6bcd97cbd0739cdf65c21774a4db7c177bec7cef0617"
+        }
+      }
+    },
+    "blind-transfer-04/rtl": {
+      "arms": {
+        "A192": {
+          "attempted_sha256": [
+            "66d5d2ab8422c0dc4e439e3341d2bd00d84f31e27acda3b10b260e238221fd62",
+            "469b3b4d31b83c8544dd5c4646bb131178d57e5422a1f5b79222fb3a91d317c5"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "469b3b4d31b83c8544dd5c4646bb131178d57e5422a1f5b79222fb3a91d317c5",
+            "469b3b4d31b83c8544dd5c4646bb131178d57e5422a1f5b79222fb3a91d317c5"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "1bcd3ccdb60efbe5e13b27e1fbb8f7f8dc8b9c779a079ab86d7d4272a689332b",
+            "1bcd3ccdb60efbe5e13b27e1fbb8f7f8dc8b9c779a079ab86d7d4272a689332b"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "A24": {
+          "attempted_sha256": [
+            "74f631ec62a93f7b7f9f86fe577c1721f81bb8b359dcab80ffa450ba7df84229",
+            "81ca5bbebc51db044aca42324808aa4938303fa03859916459954c6e83ca97cf"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "81ca5bbebc51db044aca42324808aa4938303fa03859916459954c6e83ca97cf",
+            "81ca5bbebc51db044aca42324808aa4938303fa03859916459954c6e83ca97cf"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "b1672b18bea364a7aedf50ba504ab2c6641fafa7253481a6f53d672c14218cba",
+            "b1672b18bea364a7aedf50ba504ab2c6641fafa7253481a6f53d672c14218cba"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B192": {
+          "attempted_sha256": [
+            "66d5d2ab8422c0dc4e439e3341d2bd00d84f31e27acda3b10b260e238221fd62",
+            "469b3b4d31b83c8544dd5c4646bb131178d57e5422a1f5b79222fb3a91d317c5"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "469b3b4d31b83c8544dd5c4646bb131178d57e5422a1f5b79222fb3a91d317c5",
+            "469b3b4d31b83c8544dd5c4646bb131178d57e5422a1f5b79222fb3a91d317c5"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "1bcd3ccdb60efbe5e13b27e1fbb8f7f8dc8b9c779a079ab86d7d4272a689332b",
+            "1bcd3ccdb60efbe5e13b27e1fbb8f7f8dc8b9c779a079ab86d7d4272a689332b"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B24": {
+          "attempted_sha256": [
+            "74f631ec62a93f7b7f9f86fe577c1721f81bb8b359dcab80ffa450ba7df84229",
+            "81ca5bbebc51db044aca42324808aa4938303fa03859916459954c6e83ca97cf"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "81ca5bbebc51db044aca42324808aa4938303fa03859916459954c6e83ca97cf",
+            "81ca5bbebc51db044aca42324808aa4938303fa03859916459954c6e83ca97cf"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "b1672b18bea364a7aedf50ba504ab2c6641fafa7253481a6f53d672c14218cba",
+            "b1672b18bea364a7aedf50ba504ab2c6641fafa7253481a6f53d672c14218cba"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C192": {
+          "attempted_sha256": [
+            "db2f7c5d3d290ce554e524ed4ed003243dac4ae66f798b1383eb2259ddb207a8",
+            "425e3279ecfe5309a932685ad384643d3b827c23b6d3e78392b25fbf85ac570f"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "425e3279ecfe5309a932685ad384643d3b827c23b6d3e78392b25fbf85ac570f",
+            "425e3279ecfe5309a932685ad384643d3b827c23b6d3e78392b25fbf85ac570f"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "cdd9e57e540396e1b223f96087ff21eead12e88090949a2a0755a176ef14991b",
+            "cdd9e57e540396e1b223f96087ff21eead12e88090949a2a0755a176ef14991b"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C24": {
+          "attempted_sha256": [
+            "172892bd92f3866d8b955fd0c9625946c4643065c4ed7500db32ca2d1bd0e989",
+            "32c24b5ad8a66f1819dd786fb6be472a01e6495aad38b0b3d2958f928d427894"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "32c24b5ad8a66f1819dd786fb6be472a01e6495aad38b0b3d2958f928d427894",
+            "32c24b5ad8a66f1819dd786fb6be472a01e6495aad38b0b3d2958f928d427894"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "7729340867540c064ec476476abc67f47f88af83a6a4af681f4df3db83c9eedc",
+            "7729340867540c064ec476476abc67f47f88af83a6a4af681f4df3db83c9eedc"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D192": {
+          "attempted_sha256": [
+            "db2f7c5d3d290ce554e524ed4ed003243dac4ae66f798b1383eb2259ddb207a8",
+            "425e3279ecfe5309a932685ad384643d3b827c23b6d3e78392b25fbf85ac570f"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "425e3279ecfe5309a932685ad384643d3b827c23b6d3e78392b25fbf85ac570f",
+            "425e3279ecfe5309a932685ad384643d3b827c23b6d3e78392b25fbf85ac570f"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "cdd9e57e540396e1b223f96087ff21eead12e88090949a2a0755a176ef14991b",
+            "cdd9e57e540396e1b223f96087ff21eead12e88090949a2a0755a176ef14991b"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D24": {
+          "attempted_sha256": [
+            "172892bd92f3866d8b955fd0c9625946c4643065c4ed7500db32ca2d1bd0e989",
+            "32c24b5ad8a66f1819dd786fb6be472a01e6495aad38b0b3d2958f928d427894"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "32c24b5ad8a66f1819dd786fb6be472a01e6495aad38b0b3d2958f928d427894",
+            "32c24b5ad8a66f1819dd786fb6be472a01e6495aad38b0b3d2958f928d427894"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "7729340867540c064ec476476abc67f47f88af83a6a4af681f4df3db83c9eedc",
+            "7729340867540c064ec476476abc67f47f88af83a6a4af681f4df3db83c9eedc"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "decision_sha256": [
+        "211fea467f9426e8a27dc91cb365b388a9c3241e3534c98ab9d5c9c1e98761e0",
+        "3fd78344a8219b7dbfa35c8fa8fc0432bb0918f397f0604447346b47925cb6ea"
+      ],
+      "ids": [
+        "cbd96e7192f8e69b",
+        "f55c1e14f6e5fb56"
+      ],
+      "public_rtl_sha256": [
+        "d7591bc2e90cc712dacc86ea8496f5b03d2b7a3858bc63c75097a2b3fdc0eefc",
+        "405c8c57ef849ce5a145d2355e268e3e64da1398cc480a8fe25427271134db55"
+      ],
+      "rename_sha256": "01c7d018b3c74b85f25049cdf32a8d2dabbffe2e2f86142798a8aab68c3a59da",
+      "renamed_identifiers": 12,
+      "stimuli": {
+        "private": {
+          "expected_sha256": "0fac9031ccf29872be13baf6a9e17265be0e3d48c00f63fc89a2082816aab5d3",
+          "input_bits": 6,
+          "points": 76,
+          "stimulus_sha256": "d0727a4ee63ccd65458114b14228ce6a969c4a49f8f332380139e203433df467"
+        },
+        "public": {
+          "expected_sha256": "00c085df529d0c69be7edb2e743ce3c21b99216d1050c4554c51c14ddb468e5b",
+          "input_bits": 6,
+          "points": 40,
+          "stimulus_sha256": "8929e7977c8adb102704278d69520de7e6f485575b2221012dad0fe737545395"
+        },
+        "stress": {
+          "expected_sha256": "b48a3266c35b4d28782bda2857019a93e34592327219bde0af0fbe704f79d3cc",
+          "input_bits": 6,
+          "points": 118,
+          "stimulus_sha256": "1eb29e08a5857c04c7f1b85a9d8ca947fbbca57f425f50657957e759399bf241"
+        }
+      }
+    },
+    "blind-transfer-05/rtl": {
+      "arms": {
+        "A192": {
+          "attempted_sha256": [
+            "3d2f01f5faa357eb1590756265e3d5a5be8698e234c3590b09ef8a3b98594835",
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc",
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f0e60297a6c86ddd449283e0921f288c664ae2476090b865cfc5bf2ca0c795f7",
+            "f0e60297a6c86ddd449283e0921f288c664ae2476090b865cfc5bf2ca0c795f7"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "A24": {
+          "attempted_sha256": [
+            "9be2145858a8b2aae0614249361eed39d350b1f762e1f683de3fc85018e469ca",
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7",
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "20fec71511a0097b62604175d862f80ec696887ea107cf7a1d8c43bfe824499b",
+            "20fec71511a0097b62604175d862f80ec696887ea107cf7a1d8c43bfe824499b"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B192": {
+          "attempted_sha256": [
+            "3d2f01f5faa357eb1590756265e3d5a5be8698e234c3590b09ef8a3b98594835",
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc",
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f0e60297a6c86ddd449283e0921f288c664ae2476090b865cfc5bf2ca0c795f7",
+            "f0e60297a6c86ddd449283e0921f288c664ae2476090b865cfc5bf2ca0c795f7"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B24": {
+          "attempted_sha256": [
+            "9be2145858a8b2aae0614249361eed39d350b1f762e1f683de3fc85018e469ca",
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7",
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "20fec71511a0097b62604175d862f80ec696887ea107cf7a1d8c43bfe824499b",
+            "20fec71511a0097b62604175d862f80ec696887ea107cf7a1d8c43bfe824499b"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C192": {
+          "attempted_sha256": [
+            "3d2f01f5faa357eb1590756265e3d5a5be8698e234c3590b09ef8a3b98594835",
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc",
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f0e60297a6c86ddd449283e0921f288c664ae2476090b865cfc5bf2ca0c795f7",
+            "f0e60297a6c86ddd449283e0921f288c664ae2476090b865cfc5bf2ca0c795f7"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C24": {
+          "attempted_sha256": [
+            "9be2145858a8b2aae0614249361eed39d350b1f762e1f683de3fc85018e469ca",
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7",
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "20fec71511a0097b62604175d862f80ec696887ea107cf7a1d8c43bfe824499b",
+            "20fec71511a0097b62604175d862f80ec696887ea107cf7a1d8c43bfe824499b"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D192": {
+          "attempted_sha256": [
+            "3d2f01f5faa357eb1590756265e3d5a5be8698e234c3590b09ef8a3b98594835",
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc",
+            "bd3ea88a225fade6077762b5388ba8e05bde3f4eb25f9337b1a2b5c36f2956bc"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f0e60297a6c86ddd449283e0921f288c664ae2476090b865cfc5bf2ca0c795f7",
+            "f0e60297a6c86ddd449283e0921f288c664ae2476090b865cfc5bf2ca0c795f7"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D24": {
+          "attempted_sha256": [
+            "9be2145858a8b2aae0614249361eed39d350b1f762e1f683de3fc85018e469ca",
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7",
+            "0fcc9955fe09fc8014553acdde8c09a044d05ad782bfb5fbb4c3325fd159d1b7"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "20fec71511a0097b62604175d862f80ec696887ea107cf7a1d8c43bfe824499b",
+            "20fec71511a0097b62604175d862f80ec696887ea107cf7a1d8c43bfe824499b"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "decision_sha256": [
+        "7a772d6916c9fa1b400dab9f8ef4bcb7ab98390f1243b950e5229cdad8675c5f",
+        "061db17227b1adf3c3328989edf49559ce54e42f20278c22040427c8b3277ec3"
+      ],
+      "ids": [
+        "6c6ee942614b2082",
+        "7eb127512729c18f"
+      ],
+      "public_rtl_sha256": [
+        "076a08046967abca7e4d0cd9a14bd576cb48d49f5ecaebb462b1dc228f10cc13",
+        "e96d8a7deb75963ff104e6d600fd895586e35e94c1d5f66e956ac92b9e9b778b"
+      ],
+      "rename_sha256": "02d4c5bd2140502027fc9bc76d4448f6acab8e746c0daa8c3631ed47274dec68",
+      "renamed_identifiers": 13,
+      "stimuli": {
+        "private": {
+          "expected_sha256": "6bab0e171f9c70f518109d31a45d6358ff9e49323af1feb5471053b3eb9c6e89",
+          "input_bits": 17,
+          "points": 74,
+          "stimulus_sha256": "d9f802a72b762570b2ee707cb2cb299e68f0f2c9d1c3e46165f141ad6fab81d7"
+        },
+        "public": {
+          "expected_sha256": "9d8532aa524cdc7b4e4ee7dca4efc4cc1539558dcea0da50c5b9e3f67c808b7a",
+          "input_bits": 17,
+          "points": 37,
+          "stimulus_sha256": "8426d58ca51fdf1f4c130c4f5999cc4b8e7e0b232a32459d69c7ea0f8d0c8e4d"
+        },
+        "stress": {
+          "expected_sha256": "32108820550fbe5efc35031ef630f3c461cfdf21b6ea5eb938544c527796d0c8",
+          "input_bits": 17,
+          "points": 116,
+          "stimulus_sha256": "637dade61caeeccd4c0bfd7b544744b7bfef60f689f0030ce535ff8222306ad4"
+        }
+      }
+    },
+    "blind-transfer-06/rtl": {
+      "arms": {
+        "A192": {
+          "attempted_sha256": [
+            "6f1eedc9c933536386df2602a172b45dc46498dfc31e4db458d4fc46d19c3342",
+            "72510a1cd922c23c9cd55c19a7726871e0bdefb2e6f76d1733bf971213aa2e18"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "72510a1cd922c23c9cd55c19a7726871e0bdefb2e6f76d1733bf971213aa2e18",
+            "72510a1cd922c23c9cd55c19a7726871e0bdefb2e6f76d1733bf971213aa2e18"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "4d0564b0a6e97c582adb6889c5e733bf67724715dcfde958d4c1176129f17d69",
+            "4d0564b0a6e97c582adb6889c5e733bf67724715dcfde958d4c1176129f17d69"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "A24": {
+          "attempted_sha256": [
+            "004cbab6d625b1f90637e0dccea1b6f1c2eaea1188e75053cc8426ba32b8c5c7",
+            "54c0682facd6a4719178d438567795f893da27ddb2958750b8b6aeab257dba7c"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "54c0682facd6a4719178d438567795f893da27ddb2958750b8b6aeab257dba7c",
+            "54c0682facd6a4719178d438567795f893da27ddb2958750b8b6aeab257dba7c"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "ccff7cc4c507c28f45f520d8a9729f7a59cb62415c9d0f6e3b4a9b643d98ed5c",
+            "ccff7cc4c507c28f45f520d8a9729f7a59cb62415c9d0f6e3b4a9b643d98ed5c"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B192": {
+          "attempted_sha256": [
+            "6f1eedc9c933536386df2602a172b45dc46498dfc31e4db458d4fc46d19c3342",
+            "72510a1cd922c23c9cd55c19a7726871e0bdefb2e6f76d1733bf971213aa2e18"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "72510a1cd922c23c9cd55c19a7726871e0bdefb2e6f76d1733bf971213aa2e18",
+            "72510a1cd922c23c9cd55c19a7726871e0bdefb2e6f76d1733bf971213aa2e18"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "4d0564b0a6e97c582adb6889c5e733bf67724715dcfde958d4c1176129f17d69",
+            "4d0564b0a6e97c582adb6889c5e733bf67724715dcfde958d4c1176129f17d69"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "B24": {
+          "attempted_sha256": [
+            "004cbab6d625b1f90637e0dccea1b6f1c2eaea1188e75053cc8426ba32b8c5c7",
+            "54c0682facd6a4719178d438567795f893da27ddb2958750b8b6aeab257dba7c"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "54c0682facd6a4719178d438567795f893da27ddb2958750b8b6aeab257dba7c",
+            "54c0682facd6a4719178d438567795f893da27ddb2958750b8b6aeab257dba7c"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "ccff7cc4c507c28f45f520d8a9729f7a59cb62415c9d0f6e3b4a9b643d98ed5c",
+            "ccff7cc4c507c28f45f520d8a9729f7a59cb62415c9d0f6e3b4a9b643d98ed5c"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C192": {
+          "attempted_sha256": [
+            "8e44e26fc172e9ef78643341249ea55134803e7543697d06d2e7a27c371d68ec",
+            "52ffa838cb3d4c08595bdb41510692bce2d5c0c27ca8055791c2f2c69602c42b"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "52ffa838cb3d4c08595bdb41510692bce2d5c0c27ca8055791c2f2c69602c42b",
+            "52ffa838cb3d4c08595bdb41510692bce2d5c0c27ca8055791c2f2c69602c42b"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "48a9ef5d5771e8f1099f88d99d835e8b1f957579ae7c1bcc49a4a054cdc0fe1a",
+            "48a9ef5d5771e8f1099f88d99d835e8b1f957579ae7c1bcc49a4a054cdc0fe1a"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "C24": {
+          "attempted_sha256": [
+            "3d3fed412a494b00cb030719ea49cf0faf5e000f5a5008f1e54bc4cc67460db4",
+            "467d960e03e5eac23bf20d527d2446c80fdc666ffe5ba28a96cda6dad470a4d1"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "467d960e03e5eac23bf20d527d2446c80fdc666ffe5ba28a96cda6dad470a4d1",
+            "467d960e03e5eac23bf20d527d2446c80fdc666ffe5ba28a96cda6dad470a4d1"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "7bb89d62253fbe4a8c226d9ad417743f8c864896999ca1562e3103b80bf12748",
+            "7bb89d62253fbe4a8c226d9ad417743f8c864896999ca1562e3103b80bf12748"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D192": {
+          "attempted_sha256": [
+            "8e44e26fc172e9ef78643341249ea55134803e7543697d06d2e7a27c371d68ec",
+            "52ffa838cb3d4c08595bdb41510692bce2d5c0c27ca8055791c2f2c69602c42b"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "52ffa838cb3d4c08595bdb41510692bce2d5c0c27ca8055791c2f2c69602c42b",
+            "52ffa838cb3d4c08595bdb41510692bce2d5c0c27ca8055791c2f2c69602c42b"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "48a9ef5d5771e8f1099f88d99d835e8b1f957579ae7c1bcc49a4a054cdc0fe1a",
+            "48a9ef5d5771e8f1099f88d99d835e8b1f957579ae7c1bcc49a4a054cdc0fe1a"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "D24": {
+          "attempted_sha256": [
+            "3d3fed412a494b00cb030719ea49cf0faf5e000f5a5008f1e54bc4cc67460db4",
+            "467d960e03e5eac23bf20d527d2446c80fdc666ffe5ba28a96cda6dad470a4d1"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "467d960e03e5eac23bf20d527d2446c80fdc666ffe5ba28a96cda6dad470a4d1",
+            "467d960e03e5eac23bf20d527d2446c80fdc666ffe5ba28a96cda6dad470a4d1"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "7bb89d62253fbe4a8c226d9ad417743f8c864896999ca1562e3103b80bf12748",
+            "7bb89d62253fbe4a8c226d9ad417743f8c864896999ca1562e3103b80bf12748"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "decision_sha256": [
+        "d8d965e9eacf05f89ecf7b622073be1c97cff0deca2b5411a1188fb308d4c351",
+        "3d5ffbc9e91ca9fdd45a0c2fff8af8536ea7f1e61abd7cd7431299c54e9a6ed6"
+      ],
+      "ids": [
+        "c271efa0fa703dc8",
+        "3e8b9d308aa9a044"
+      ],
+      "public_rtl_sha256": [
+        "860db2d432efce289c44b990e25cf7239d0d06beafa42b6b03b64706df1d871c",
+        "4471ad39cf33721afb1e0824b437258f274d80d69cabd17c8133f12770b6f154"
+      ],
+      "rename_sha256": "0ccd369a903e46154ed92cd87cdfbdf8bf28edb01d0a1caa579de509aef51b0a",
+      "renamed_identifiers": 9,
+      "stimuli": {
+        "private": {
+          "expected_sha256": "1552c2c180ec8e8fb8a63c2c4b839d5a05baabe7c2097ccf64f6e18ea440b9d0",
+          "input_bits": 5,
+          "points": 83,
+          "stimulus_sha256": "63d87e3868699dc1f79d8bc91f7796f96f3e8ec9ddc08c036783b9fe47cc2b63"
+        },
+        "public": {
+          "expected_sha256": "5f6133f9e92641bdb08874c968be4ee27168dcc9647ead91d37c3fe283809314",
+          "input_bits": 5,
+          "points": 45,
+          "stimulus_sha256": "856e330690921efcf222259066ee9265d09e598d8ead572a84e5b14ba12b8d1e"
+        },
+        "stress": {
+          "expected_sha256": "a67858efcdbf692715f708e605a069519f57df662284995e80d7383e80adc552",
+          "input_bits": 5,
+          "points": 128,
+          "stimulus_sha256": "367acc7a384c816184f778ce392eb3cbce56232615a37ecce35215611304c151"
+        }
+      }
+    },
+    "blind-transfer-07/rtl": {
+      "arms": {
+        "A192": {
+          "attempted_sha256": [
+            "036b5aaf108989df7bf5d6c588b9a0c2b9d95648317d1adff28a387cccf570cb",
+            "5f67e0a3dc2cf82c2d3d4a4eac5a723d2a75ca00b43309a9410e0f061a91378d"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "5f67e0a3dc2cf82c2d3d4a4eac5a723d2a75ca00b43309a9410e0f061a91378d",
+            "5f67e0a3dc2cf82c2d3d4a4eac5a723d2a75ca00b43309a9410e0f061a91378d"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "182736e4f9ffd7776f2fa5fda8b8569064fe20c1436e9f16046377d71b164e94",
+            "182736e4f9ffd7776f2fa5fda8b8569064fe20c1436e9f16046377d71b164e94"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "A24": {
+          "attempted_sha256": [
+            "9cee248ae20aa045f4e41b39a5fa18467446b9f2b5d63c0add522118277b28c6",
+            "54f3a1048e811555104221a2188dfdc0e39c372173be866d6430cc0ed6afd1c0"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "54f3a1048e811555104221a2188dfdc0e39c372173be866d6430cc0ed6afd1c0",
+            "54f3a1048e811555104221a2188dfdc0e39c372173be866d6430cc0ed6afd1c0"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "1b019cfe40a8e89bd72b037b6de26c772717f847f3e687371122c18160cfce74",
+            "1b019cfe40a8e89bd72b037b6de26c772717f847f3e687371122c18160cfce74"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B192": {
+          "attempted_sha256": [
+            "036b5aaf108989df7bf5d6c588b9a0c2b9d95648317d1adff28a387cccf570cb",
+            "5f67e0a3dc2cf82c2d3d4a4eac5a723d2a75ca00b43309a9410e0f061a91378d"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "5f67e0a3dc2cf82c2d3d4a4eac5a723d2a75ca00b43309a9410e0f061a91378d",
+            "5f67e0a3dc2cf82c2d3d4a4eac5a723d2a75ca00b43309a9410e0f061a91378d"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "182736e4f9ffd7776f2fa5fda8b8569064fe20c1436e9f16046377d71b164e94",
+            "182736e4f9ffd7776f2fa5fda8b8569064fe20c1436e9f16046377d71b164e94"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "B24": {
+          "attempted_sha256": [
+            "9cee248ae20aa045f4e41b39a5fa18467446b9f2b5d63c0add522118277b28c6",
+            "54f3a1048e811555104221a2188dfdc0e39c372173be866d6430cc0ed6afd1c0"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "54f3a1048e811555104221a2188dfdc0e39c372173be866d6430cc0ed6afd1c0",
+            "54f3a1048e811555104221a2188dfdc0e39c372173be866d6430cc0ed6afd1c0"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "1b019cfe40a8e89bd72b037b6de26c772717f847f3e687371122c18160cfce74",
+            "1b019cfe40a8e89bd72b037b6de26c772717f847f3e687371122c18160cfce74"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C192": {
+          "attempted_sha256": [
+            "3aa11762bf5ed4bf5765e388d3f7b5cc49373b58b185dd4951fad1be2a5b68b1",
+            "2c7eda68025cbe10c1a96abd71d4f4ac6f0fa19b8e98af8159a1b1af6d6f30b7"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "2c7eda68025cbe10c1a96abd71d4f4ac6f0fa19b8e98af8159a1b1af6d6f30b7",
+            "2c7eda68025cbe10c1a96abd71d4f4ac6f0fa19b8e98af8159a1b1af6d6f30b7"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "0cd94a76a1263ccc3e4b6542ded665ed205b26f1d427324496205f926280c756",
+            "0cd94a76a1263ccc3e4b6542ded665ed205b26f1d427324496205f926280c756"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "C24": {
+          "attempted_sha256": [
+            "49b4bdbd5a624995227ebcbc3fd542b35d68636d1310bafbd6baa9019f7da973",
+            "089a81274958a468918921e1e695ba97952b369279c127c37a6ed605c233011c"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "089a81274958a468918921e1e695ba97952b369279c127c37a6ed605c233011c",
+            "089a81274958a468918921e1e695ba97952b369279c127c37a6ed605c233011c"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "2ebdd466a590245430948d63ceab216e4177088faa951a22120fa61b36ee2a9e",
+            "2ebdd466a590245430948d63ceab216e4177088faa951a22120fa61b36ee2a9e"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D192": {
+          "attempted_sha256": [
+            "3aa11762bf5ed4bf5765e388d3f7b5cc49373b58b185dd4951fad1be2a5b68b1",
+            "2c7eda68025cbe10c1a96abd71d4f4ac6f0fa19b8e98af8159a1b1af6d6f30b7"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "2c7eda68025cbe10c1a96abd71d4f4ac6f0fa19b8e98af8159a1b1af6d6f30b7",
+            "2c7eda68025cbe10c1a96abd71d4f4ac6f0fa19b8e98af8159a1b1af6d6f30b7"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "0cd94a76a1263ccc3e4b6542ded665ed205b26f1d427324496205f926280c756",
+            "0cd94a76a1263ccc3e4b6542ded665ed205b26f1d427324496205f926280c756"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "D24": {
+          "attempted_sha256": [
+            "49b4bdbd5a624995227ebcbc3fd542b35d68636d1310bafbd6baa9019f7da973",
+            "089a81274958a468918921e1e695ba97952b369279c127c37a6ed605c233011c"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "089a81274958a468918921e1e695ba97952b369279c127c37a6ed605c233011c",
+            "089a81274958a468918921e1e695ba97952b369279c127c37a6ed605c233011c"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "2ebdd466a590245430948d63ceab216e4177088faa951a22120fa61b36ee2a9e",
+            "2ebdd466a590245430948d63ceab216e4177088faa951a22120fa61b36ee2a9e"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "decision_sha256": [
+        "69f8a0f6116963521cb2ccd2a8c05c4e50225416b2d746e632978cf7f9f38e08",
+        "5baec3f2654022e5add58865a64e8f7b0368de0e70ed87959ed786ae361e9979"
+      ],
+      "ids": [
+        "8c93eaae7a5a4b2f",
+        "3fb3e826926da8c1"
+      ],
+      "public_rtl_sha256": [
+        "ad6eea8453a193278ae6e80951924885e8b476503c6e5923c1ffe7c51fc9a881",
+        "9f63a86c84a6802a6f151974806e4502baa9840ebc79f28ef3bf129be82766c2"
+      ],
+      "rename_sha256": "0a6ffac35c5d0bc84b5a763e1af96aae6a1983c4e7bbcabfee8cd8a3002298ad",
+      "renamed_identifiers": 8,
+      "stimuli": {
+        "private": {
+          "expected_sha256": "51c544843ce0601f135e651bf7b4ba546f28ad0b7e0847c9ac515d2689808bd8",
+          "input_bits": 3,
+          "points": 84,
+          "stimulus_sha256": "790e01950e9572c0c10b2989a9585a1b37cdb42a2edd47478228862adbe614a3"
+        },
+        "public": {
+          "expected_sha256": "345267cffa5a3002f0550bbd6f36f00b743d3a2f08255c7a0eb3d08dd1a0f854",
+          "input_bits": 3,
+          "points": 50,
+          "stimulus_sha256": "0da9b4e8e28f8fd883b1bf21c3f1f0c2acf94836e3e82d7410127d5985e93d1d"
+        },
+        "stress": {
+          "expected_sha256": "3da072ad655d5beac5167ec1b4e8e71ff60f6bf8f95d7c2f8f2b8661918192ce",
+          "input_bits": 3,
+          "points": 127,
+          "stimulus_sha256": "cf635d9ce2a2677ffb2de2953c36d9917dc56c62baa1cfe09af09211455c29a1"
+        }
+      }
+    },
+    "blind-transfer-08/rtl": {
+      "arms": {
+        "A192": {
+          "attempted_sha256": [
+            "869b9358cf065ccdda6414065cc430435688e4864a9a74b3dbb8049e1c306291",
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811",
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f3f7eddf7d1e7e7711592d94a4d9ba395b9e76d66e223aa20773c1258494eae4",
+            "f3f7eddf7d1e7e7711592d94a4d9ba395b9e76d66e223aa20773c1258494eae4"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "A24": {
+          "attempted_sha256": [
+            "fa3baed277caec432a3e54ac6e33a62a798bda8beb0dc21090c6466dc8361eba",
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048",
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "5c7bebb31708969a98cb6eb0eada9f729221f270c7f0f220658c1abc7ba59737",
+            "5c7bebb31708969a98cb6eb0eada9f729221f270c7f0f220658c1abc7ba59737"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B192": {
+          "attempted_sha256": [
+            "869b9358cf065ccdda6414065cc430435688e4864a9a74b3dbb8049e1c306291",
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811",
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f3f7eddf7d1e7e7711592d94a4d9ba395b9e76d66e223aa20773c1258494eae4",
+            "f3f7eddf7d1e7e7711592d94a4d9ba395b9e76d66e223aa20773c1258494eae4"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B24": {
+          "attempted_sha256": [
+            "fa3baed277caec432a3e54ac6e33a62a798bda8beb0dc21090c6466dc8361eba",
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048",
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "5c7bebb31708969a98cb6eb0eada9f729221f270c7f0f220658c1abc7ba59737",
+            "5c7bebb31708969a98cb6eb0eada9f729221f270c7f0f220658c1abc7ba59737"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C192": {
+          "attempted_sha256": [
+            "869b9358cf065ccdda6414065cc430435688e4864a9a74b3dbb8049e1c306291",
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811",
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f3f7eddf7d1e7e7711592d94a4d9ba395b9e76d66e223aa20773c1258494eae4",
+            "f3f7eddf7d1e7e7711592d94a4d9ba395b9e76d66e223aa20773c1258494eae4"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C24": {
+          "attempted_sha256": [
+            "fa3baed277caec432a3e54ac6e33a62a798bda8beb0dc21090c6466dc8361eba",
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048",
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "5c7bebb31708969a98cb6eb0eada9f729221f270c7f0f220658c1abc7ba59737",
+            "5c7bebb31708969a98cb6eb0eada9f729221f270c7f0f220658c1abc7ba59737"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D192": {
+          "attempted_sha256": [
+            "869b9358cf065ccdda6414065cc430435688e4864a9a74b3dbb8049e1c306291",
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811",
+            "cab485a406e077c47ed09b2c2b4beca158cbc3f9677d07476c5586bf14ef7811"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "f3f7eddf7d1e7e7711592d94a4d9ba395b9e76d66e223aa20773c1258494eae4",
+            "f3f7eddf7d1e7e7711592d94a4d9ba395b9e76d66e223aa20773c1258494eae4"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D24": {
+          "attempted_sha256": [
+            "fa3baed277caec432a3e54ac6e33a62a798bda8beb0dc21090c6466dc8361eba",
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048",
+            "02fbb78762318165f4fc66aeb8af03892011ed71205102733fbb4f54d3ac9048"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "5c7bebb31708969a98cb6eb0eada9f729221f270c7f0f220658c1abc7ba59737",
+            "5c7bebb31708969a98cb6eb0eada9f729221f270c7f0f220658c1abc7ba59737"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "decision_sha256": [
+        "4aabdef4e14adb4a4ce4f5ce64f36caaf58fab90f317a3d13034ea7c4f9af92f",
+        "05b2d8fbeccc9e8315e2c4fe946f5564073d0c4544496b8b3766534cfff04af2"
+      ],
+      "ids": [
+        "184feb2e23241b2a",
+        "c539c6827c040de2"
+      ],
+      "public_rtl_sha256": [
+        "0d6c930c9ebb09e69ff079936b37cbb8022d3161ae982551f092c09d37eeca8a",
+        "4aaee4706b5d84acf8fe2f82b347d9e4792c3f1d267d47e2df4eb12e0c9755c2"
+      ],
+      "rename_sha256": "d30c026ade6f55c5cf6d30a9d34066dc381fb2ffdc4fca52fb917a2110dc84c7",
+      "renamed_identifiers": 16,
+      "stimuli": {
+        "private": {
+          "expected_sha256": "5c4eb659ecc35b58d0be9c9880a8f1e5f43307c377c57ef337543e99537d4beb",
+          "input_bits": 19,
+          "points": 74,
+          "stimulus_sha256": "b2e6299719264c9da4a275a2abacee2f28f9ea15b9776810c6b20200f7d22dbd"
+        },
+        "public": {
+          "expected_sha256": "4750c031eb8183f3af3762f8dd204d36b43e3ed25b91c4cd9b8699b1b7a90e9c",
+          "input_bits": 19,
+          "points": 37,
+          "stimulus_sha256": "8c9a003e10a67086517c0d84d2ed910aeb25547c9b722581a1aee5eb587e600e"
+        },
+        "stress": {
+          "expected_sha256": "44eaf3446956b642e0e97ecc69c8b00c02d7719c141a8c98b33ec035f6e79ed5",
+          "input_bits": 19,
+          "points": 116,
+          "stimulus_sha256": "04b8cf89a312be7b032a92385595bf789e0f78d183e6f93b2e187e34a429ea0c"
+        }
+      }
+    },
+    "blind-transfer-09/rtl": {
+      "arms": {
+        "A192": {
+          "attempted_sha256": [
+            "a3f1b9206cb2ce11d66a8208192f33c49a22957b41dd3fee2e7ac1d86dc4edcf",
+            "d4fb6a0b147d79d6e595d1146d599503eff967d648530d52fd8c9841d3a1b38a"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "d4fb6a0b147d79d6e595d1146d599503eff967d648530d52fd8c9841d3a1b38a",
+            "d4fb6a0b147d79d6e595d1146d599503eff967d648530d52fd8c9841d3a1b38a"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "8556290ab11ad47227f781cf25caabd2c52cf3a1283cb4f9521fa2493983129c",
+            "8556290ab11ad47227f781cf25caabd2c52cf3a1283cb4f9521fa2493983129c"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "A24": {
+          "attempted_sha256": [
+            "a3b61054a7a1266cea65c1444e54c3504768d3885f4acabbe428feaa744cdb23",
+            "1a59ced804b388ec08d1c4c7fa235268ebeb31a0f0abcb3be78b4d724f859b66"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "1a59ced804b388ec08d1c4c7fa235268ebeb31a0f0abcb3be78b4d724f859b66",
+            "1a59ced804b388ec08d1c4c7fa235268ebeb31a0f0abcb3be78b4d724f859b66"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "94e3d80dc6a459d1067610220b57f8242e60df34a53210651ade2147d40e944b",
+            "94e3d80dc6a459d1067610220b57f8242e60df34a53210651ade2147d40e944b"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "B192": {
+          "attempted_sha256": [
+            "a3f1b9206cb2ce11d66a8208192f33c49a22957b41dd3fee2e7ac1d86dc4edcf",
+            "d4fb6a0b147d79d6e595d1146d599503eff967d648530d52fd8c9841d3a1b38a"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "d4fb6a0b147d79d6e595d1146d599503eff967d648530d52fd8c9841d3a1b38a",
+            "d4fb6a0b147d79d6e595d1146d599503eff967d648530d52fd8c9841d3a1b38a"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "8556290ab11ad47227f781cf25caabd2c52cf3a1283cb4f9521fa2493983129c",
+            "8556290ab11ad47227f781cf25caabd2c52cf3a1283cb4f9521fa2493983129c"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "B24": {
+          "attempted_sha256": [
+            "a3b61054a7a1266cea65c1444e54c3504768d3885f4acabbe428feaa744cdb23",
+            "1a59ced804b388ec08d1c4c7fa235268ebeb31a0f0abcb3be78b4d724f859b66"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "1a59ced804b388ec08d1c4c7fa235268ebeb31a0f0abcb3be78b4d724f859b66",
+            "1a59ced804b388ec08d1c4c7fa235268ebeb31a0f0abcb3be78b4d724f859b66"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "94e3d80dc6a459d1067610220b57f8242e60df34a53210651ade2147d40e944b",
+            "94e3d80dc6a459d1067610220b57f8242e60df34a53210651ade2147d40e944b"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "C192": {
+          "attempted_sha256": [
+            "dc0b2ed05541c79881e27f7e42f43ba2b52b12735f85c19d91b824f9f2b366ad",
+            "68fdfdb5a563e752e1ee6b2a4821ec23740fa742f7c42c8bae808f265e8912f0"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "68fdfdb5a563e752e1ee6b2a4821ec23740fa742f7c42c8bae808f265e8912f0",
+            "68fdfdb5a563e752e1ee6b2a4821ec23740fa742f7c42c8bae808f265e8912f0"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "a8e79b60f93c26624d8dc931f3d30876ea8f21ca70d9caa55dd9efd853e6f22b",
+            "a8e79b60f93c26624d8dc931f3d30876ea8f21ca70d9caa55dd9efd853e6f22b"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "C24": {
+          "attempted_sha256": [
+            "e99b14949dfce5b18fa06206387143724c63434a711d89e730d920fc934ca9ea",
+            "646ec1980983dc732123b1ca124a5b0f12f16ac1ac0cc75411039f7198b5809a"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "646ec1980983dc732123b1ca124a5b0f12f16ac1ac0cc75411039f7198b5809a",
+            "646ec1980983dc732123b1ca124a5b0f12f16ac1ac0cc75411039f7198b5809a"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "bf02d36f8f2b0b2593cfc8008888fbd3255ce460ba60cec0a8562e64e9ac7877",
+            "bf02d36f8f2b0b2593cfc8008888fbd3255ce460ba60cec0a8562e64e9ac7877"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        },
+        "D192": {
+          "attempted_sha256": [
+            "dc0b2ed05541c79881e27f7e42f43ba2b52b12735f85c19d91b824f9f2b366ad",
+            "68fdfdb5a563e752e1ee6b2a4821ec23740fa742f7c42c8bae808f265e8912f0"
+          ],
+          "attempts": [
+            192,
+            192
+          ],
+          "canonical_edits_sha256": [
+            "68fdfdb5a563e752e1ee6b2a4821ec23740fa742f7c42c8bae808f265e8912f0",
+            "68fdfdb5a563e752e1ee6b2a4821ec23740fa742f7c42c8bae808f265e8912f0"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "a8e79b60f93c26624d8dc931f3d30876ea8f21ca70d9caa55dd9efd853e6f22b",
+            "a8e79b60f93c26624d8dc931f3d30876ea8f21ca70d9caa55dd9efd853e6f22b"
+          ],
+          "common_edits": 192,
+          "common_equal_status": 192,
+          "common_equal_trial": 192,
+          "common_equal_wrong_bits": 192,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 192,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "AMBIGUOUS",
+            "AMBIGUOUS"
+          ]
+        },
+        "D24": {
+          "attempted_sha256": [
+            "e99b14949dfce5b18fa06206387143724c63434a711d89e730d920fc934ca9ea",
+            "646ec1980983dc732123b1ca124a5b0f12f16ac1ac0cc75411039f7198b5809a"
+          ],
+          "attempts": [
+            24,
+            24
+          ],
+          "canonical_edits_sha256": [
+            "646ec1980983dc732123b1ca124a5b0f12f16ac1ac0cc75411039f7198b5809a",
+            "646ec1980983dc732123b1ca124a5b0f12f16ac1ac0cc75411039f7198b5809a"
+          ],
+          "canonical_selected": [
+            null,
+            null
+          ],
+          "canonical_trials_sha256": [
+            "bf02d36f8f2b0b2593cfc8008888fbd3255ce460ba60cec0a8562e64e9ac7877",
+            "bf02d36f8f2b0b2593cfc8008888fbd3255ce460ba60cec0a8562e64e9ac7877"
+          ],
+          "common_edits": 24,
+          "common_equal_status": 24,
+          "common_equal_trial": 24,
+          "common_equal_wrong_bits": 24,
+          "comparable": true,
+          "first_difference": null,
+          "positional_edit_matches": 24,
+          "same_order": true,
+          "selected": [
+            null,
+            null
+          ],
+          "status": [
+            "UNKNOWN",
+            "UNKNOWN"
+          ]
+        }
+      },
+      "decision_sha256": [
+        "b2d4b567318aea2721fd810e1517c2eca29e4f52e19e2386f5516caf61aca340",
+        "8a16115469102ede9584ca8bc0c7561e3e1bc589e4b3a7b53091738fdd7f2833"
+      ],
+      "ids": [
+        "6516adc5705be926",
+        "c51461a13c19f625"
+      ],
+      "public_rtl_sha256": [
+        "f4a0d21f71c53e5f3c247eac7273bc206413b818f8484836b2a3a6bc9271a98a",
+        "0d11f0cf2f0abaa913d35894a455bddb44dab52c426b07a796d30e63ff507d0c"
+      ],
+      "rename_sha256": "5f7c1f744e6ddcdce68b9d93470721a8cce1987dd3a8134ee693594174cb9225",
+      "renamed_identifiers": 11,
+      "stimuli": {
+        "private": {
+          "expected_sha256": "1918058142034fd5a5dd31fe23d52b4c089968e47e843d9fcd54a4ae6083e6b9",
+          "input_bits": 11,
+          "points": 75,
+          "stimulus_sha256": "794904dfb915c006f428e1e2fcbab8642cc16ac84a8baec609e7dba00e6e0fc3"
+        },
+        "public": {
+          "expected_sha256": "bd850c920060d9f39416dc6f6278228c82ea760182e914d1be3b2dd820fd7951",
+          "input_bits": 11,
+          "points": 38,
+          "stimulus_sha256": "4e3169bfd86f765d9ff5c3e4c37c41cb9ac023a0f847741a6743a453f5e14988"
+        },
+        "stress": {
+          "expected_sha256": "2e9fa4fc8a90709c6aa8d31fde28949ec87924d3510d5d0b18cb8ae337ca06ac",
+          "input_bits": 11,
+          "points": 118,
+          "stimulus_sha256": "b1fd7bd1730d90178538f939f005337d7ff30bc70d47fd536319cbd2c8778cc7"
+        }
+      }
+    }
+  },
+  "seal_sha256": "6dd38a701bec585d9630dddfe9816259fcaa5fd7cce185a84ae14ea4d6c98e59",
+  "topology_freeze_sha256": "7d23038bbd5a847d695a0c8cb530e896c9604a5dd47dc09a03f880208fa6395a",
+  "variant_order": [
+    "named",
+    "anonymous"
+  ]
+}

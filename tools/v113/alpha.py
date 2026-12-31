@@ -22,12 +22,24 @@ def tokens(text):
     """Token offsets are byte offsets. Do not rewrite the tail of a based number."""
     manager, alloc, diagnostics = SourceManager(), BumpAllocator(), Diagnostics()
     lexer = Lexer(manager.assignText(text), alloc, diagnostics, manager)
+    # Some preprocessing arguments lex as ordinary identifiers (time
+    # units, nettype, synthesis pragmas). They are not RTL signal names.
+    raw = text.encode()
+    protected_until = 0
     last_base, suffix = False, None
     while True:
         t = lexer.lex()
         if t.kind == K.EndOfFile:
             break
         pos, name = t.location.offset, t.rawText
+        if t.kind == K.Directive and name[1:] in {
+                'timescale', 'default_nettype', 'pragma', 'line', 'begin_keywords', 'end_keywords',
+                'unconnected_drive', 'nounconnected_drive', 'include'}:
+            stop = raw.find(b'\n', pos)
+            protected_until = len(raw) if stop < 0 else stop
+        if pos < protected_until:
+            last_base = False
+            continue
         if (last_base or pos == suffix) and t.kind in (K.Identifier, K.IntegerLiteral):
             suffix = pos + len(name.encode())
         elif t.kind == K.Identifier and re.fullmatch(r'[A-Za-z_]\w*', name):

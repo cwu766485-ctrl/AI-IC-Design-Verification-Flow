@@ -1,0 +1,110 @@
+{
+  "baseline_control": {
+    "blocked": 3,
+    "matches": 26
+  },
+  "code": {
+    "baseline": 141,
+    "scored": 146
+  },
+  "historical_rename": {
+    "ERROR": 2,
+    "MEASURED": 6,
+    "PREFLIGHT_BLOCKED": 3,
+    "both_empty": 1,
+    "nonempty": 5,
+    "same_decision": 5,
+    "same_order": 5,
+    "same_outcomes": 5
+  },
+  "lineage": {
+    "cross_checks": 397,
+    "history": 225,
+    "natural": 11,
+    "paired": 9
+  },
+  "natural_eligible": {
+    "n": 8,
+    "verified": {
+      "A192": 0,
+      "A24": 0,
+      "B192": 0,
+      "B24": 0,
+      "C192": 0,
+      "C24": 0,
+      "D192": 0,
+      "D24": 0
+    }
+  },
+  "no_worker_or_arm_errors": true,
+  "primary_pass": false,
+  "receipts": {
+    "a-control.json": "b53ce17e8b3620e2e0d14c5ef68f1b602755e506e6fad7a66d9e6106a3192bc1",
+    "a-ledger.json": "9703634d78d0283b8af01aa89bfe26e5c354769a798548a7f8c6eebc4634b8ef",
+    "a-parity.json": "8cebb8524b5b1ac77654bc2599c687ccd43e40d40d1ec6bd079e7145f7355150",
+    "a-preflight.json": "3c877749a9763a2eb2e213c9a8114d20cddcb3858f603ce1b762fd01a3be72f1",
+    "a-seal.json": "7dccdd5943bf83a1f53ae44323b36283c391ae088b58df9cba7e6d9bf5536e5b",
+    "alpha-protocol.json": "a059222b7d341a2cdd84dc6e5e279ad9a44145962fdd0572c266a39ea94e846e",
+    "alpha.json": "8305e5c61a9b1293b90f6cb123a730544d2dd3dea83f5afeee1ba3a4781cc4b4",
+    "audit.json": "a6965f31bfb06d5c428627c621727b940eaddcffac11c1ff85abf494e00a559c",
+    "b-control.json": "f76677800cc3912dba001443976e35fe9a334c9dfd006ce424837bcf6f88ff7b",
+    "b-ledger.json": "17b5ac5da785096c1527ec95c6837083906a755acf54d1fd851955ba360c6f65",
+    "b-parity.json": "8c480c650b2d1a93b6f6dea7d638a0a747fa98580cf30afb5f5cb323dd56c488",
+    "b-preflight.json": "4abecf82160a81a7257ceb90615bb0e61cab2349ca995af3cad2bc77135c4087",
+    "b-seal.json": "be288d2593b2d3796c2c6383daf10d471c7ba3c79286460024b10e5094fbf510",
+    "baseline.json": "4b0289935bc2606a4ae69dc79e75f89238f22b2471051fffc319cdf44919a65d",
+    "delivery.json": "66363a9346c96e84191b80536d4a9d084f9358649eb69b33f461c41709593c27",
+    "protocol.json": "00ab63f3380cde88b2ffb14bb4b03de3a527ec16cdb30c294190830dc331963c",
+    "rename.json": "9a6f69c5edd81bdbda18d64e13499c81a97b97506e90c0288a440028730b29ac",
+    "solver.json": "f6fcb21675cd6ec23a710ab28323920016f481d4352004631b3513d229068a83",
+    "summary.json": "8d1be8861109891c4cb9d115e12c534832f4c1ed30f982facad44dbb19f8f5d6",
+    "topology-control.json": "c3579288c51483064fd01bebc7bd967957d15dabcd1252d95f262820c3c16a0c",
+    "topology-ledger.json": "3b73d14679ee545aaad8dcd5f14ee2339c95e0654203429231e1fcb0b401d065",
+    "topology-parity.json": "09a4aa8cd7944a007948cd8c79b1718e2dee61af18319def161a4ff316122314",
+    "topology-preflight.json": "506867306bbcf9d1509d38de70d3f84b87ae691c0a91a3677ffe90028301869d",
+    "topology-seal.json": "6dd38a701bec585d9630dddfe9816259fcaa5fd7cce185a84ae14ea4d6c98e59"
+  },
+  "strong_pass": false,
+  "synthetic_rename": {
+    "A192": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "A24": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "B192": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "B24": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "C192": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "C24": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "D192": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    },
+    "D24": {
+      "comparable": 9,
+      "same_measurements": 9,
+      "same_order": 9
+    }
+  }
+}
