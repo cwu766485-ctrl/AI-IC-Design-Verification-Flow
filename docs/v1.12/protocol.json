@@ -1,0 +1,17 @@
+{
+  "version": "1.12",
+  "parent": "181619c09dcb6d29cb4aabb9095ca9045f869a67",
+  "scope": "Offline repair engine only. No live agents, sealed cases, private DUTs, training or release changes.",
+  "primary_cohort": "Two independent curators (owner initial 0-M and N-Z) select public first-parent temporal functional changes, one per new owner. Aim at four or more per stratum. Lock before simulation. Retain all nominations, including blocked as zero. No replacement for any reason.",
+  "independence": "Screen owners, previous publications, HWE and identifier-normalized RTL overlap against previous corpora and within the new cohort. No credit for unverified independence. Compare immutable original and fixed Git blobs. No solver access for curators.",
+  "development": "All prior data including the four V1.11 transfer designs and their anonymous pairs. Never pool with new data.",
+  "secondary": "Independently authored new design or open-source mutation challenges reported separately by provenance. Require both names to pass when paired, count once per topology. Never substitute secondary success for natural changes.",
+  "arms": {"A":"V1.11 final with conservative semantic certification","B":"A plus register banks","C":"A plus resource and handshake updates","D":"A plus both channels"},
+  "bounds": {"primary":192,"secondary_prefix":24,"max_anchors":8,"channel":160,"proxy_single":192,"proxy_pairs":64,"original_trace":1},
+  "order": "Only use public DUT and public failure observations. Deduplicate and interleave bounded additions with the previous temporal queue. Per arm independent residuals. Share only identical edits in the same packet or identical trajectories.",
+  "freeze": "Commit the inference source manifest before opening nominations. Freeze preflight and decision digests before applying selected patches to private and stress. No changes from independent results.",
+  "scoring": "Minimum source anchors among public passes, abstain on unresolved ties. Original must fail and upstream pass all three distinct benches. Require selected patch passing both additional suites at unchanged widths. No fallback or retries after scoring.",
+  "primary_test": "D192 vs A192. Require at least two different natural projects gained, no losses, and a strictly positive minimum paired gain after deleting any one project. Additionally require exact two-sided paired sign p < 0.05 for strong evidence. Report all outcomes and limitations even if gates fail.",
+  "ablation": ["B-A","C-A","D-B","D-C"],
+  "do_not_claim": "No universal superiority, full behavioral equivalence, live Codex effect, or statistical population guarantee from these convenience samples."
+}
