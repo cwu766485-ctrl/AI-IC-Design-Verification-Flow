@@ -33,7 +33,7 @@ def extension(extra,names):
     return list(proposals.values())
 
 
-def run(folder,trace,*,compare=False,cap=192):
+def run(folder,trace,*,compare=False,cap=192,phase_hook=None,trial_fn=None):
     require(cap in (24,192) and (not compare or cap==192),'unsupported trial budget')
     seal=packet(folder)
     require(trace['inputs']==seal,'input drift')
@@ -97,7 +97,7 @@ def run(folder,trace,*,compare=False,cap=192):
             h=sha256(encoded(edits)).hexdigest()
             if h not in results:
                 row=[dict(edit=e,kind=kind) for e in edits]
-                report,err=trial(folder,row,expected,width)
+                report,err=(trial_fn or trial)(folder,row,expected,width)
                 results[h]=dict(report,edits=edits)
                 residuals[h]=err
             tried.append(h)
@@ -122,6 +122,8 @@ def run(folder,trace,*,compare=False,cap=192):
         old_keys={identity([r['edit']]) for r in old}
         novel=[r for r in novel if identity(r['edits']) not in old_keys]
         phase=extension(extra,names) if arm=='rebuild' else []
+        if phase_hook is not None:
+            phase=phase_hook(phase,names)
         selected,primary,temporal,tail=partition(old,novel,phase)
         errors=[attempt([r['edit']],r['kind']) for r in selected]
         for r in primary+temporal:

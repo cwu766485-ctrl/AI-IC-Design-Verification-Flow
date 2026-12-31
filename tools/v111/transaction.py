@@ -1,0 +1,340 @@
+"""Elaborated, single-clock transaction paths and bounded trace witnesses."""
+from collections import defaultdict
+from dataclasses import dataclass
+import operator
+
+from pyslang import ast
+
+from tools.v110.capture import (
+    VALUED, _assignment, _body, _condition, _const, _effectful, _local,
+    _names, _net, _predicate, _processes,
+)
+from tools.v18.generate import unwrap
+from tools.v19.gates import observed_outputs
+
+MAX_SITES = 512
+MAX_SAMPLES = 128
+
+
+@dataclass(frozen=True)
+class Test:
+    expr: ast.Expression
+    positive: bool = True
+    labels: tuple = ()
+    owner: object = None
+    label_node: ast.Expression | None = None
+
+    def key(self, src):
+        if self.labels:
+            return ('case', _net(self.expr), self.labels, self.positive)
+        return ('if', src.text(self.expr), self.positive)
+
+
+@dataclass(frozen=True)
+class Write:
+    target: ast.Symbol
+    expr: ast.Expression
+    process: object
+    sequential: bool
+    path: tuple
+
+
+def paths(src, dut, clocked, combinational):
+    """Record exclusive paths and explicitly reject unmodeled writes later."""
+    found = []
+    steps = 0
+
+    def walk(stmt, proc, is_clocked, path):
+        nonlocal steps
+        if stmt is None:
+            return
+        steps += 1
+        if steps > MAX_SITES or len(path) > 12:
+            return
+        stmt = _body(stmt)
+        if isinstance(stmt, ast.StatementList):
+            for child in stmt.list:
+                walk(child, proc, is_clocked, path)
+        elif isinstance(stmt, ast.ConditionalStatement):
+            cond = _condition(stmt)
+            if cond is None or not _predicate(src, dut.body, cond):
+                return
+            walk(stmt.ifTrue, proc, is_clocked, (*path, Test(cond, owner=stmt)))
+            walk(stmt.ifFalse, proc, is_clocked, (*path, Test(cond, False, owner=stmt)))
+        elif isinstance(stmt, ast.CaseStatement) and stmt.condition.name == 'Normal':
+            if not _predicate(src, dut.body, stmt.expr):
+                return
+            labels = [tuple(_const(x) for x in item.expressions) for item in stmt.items]
+            flat = tuple(x for group in labels for x in group)
+            if None in flat or len(set(flat)) != len(flat):
+                return
+            for item, group in zip(stmt.items, labels, strict=True):
+                walk(item.stmt, proc, is_clocked, (*path, Test(stmt.expr, labels=group, label_node=item.expressions[0])))
+            walk(stmt.defaultCase, proc, is_clocked, (*path, Test(stmt.expr, False, flat)))
+        else:
+            write = _assignment(stmt)
+            target = _net(write.left) if write is not None else None
+            if (isinstance(target, VALUED) and _local(dut.body, target)
+                    and target.type.isIntegral and write.isNonBlocking == is_clocked
+                    and not _effectful(write.right)):
+                found.append(Write(target, write.right, proc, is_clocked, path))
+
+    for proc in (*clocked, *combinational):
+        if proc.parentScope != ast.Scope(dut.body):
+            continue
+        stmt = proc.body.stmt if isinstance(proc.body, ast.TimedStatement) else proc.body
+        walk(stmt, proc, proc in clocked, ())
+    for member in dut.body:
+        if isinstance(member, ast.ContinuousAssignSymbol):
+            expr = member.assignment
+            target = _net(expr.left)
+            if (isinstance(target, VALUED) and _local(dut.body, target)
+                    and target.type.isIntegral and expr.timingControl is None
+                    and not _effectful(expr.right)):
+                found.append(Write(target, expr.right, member, False, ()))
+        elif isinstance(member, ast.NetSymbol) and member.initializer is not None:
+            if member.type.isIntegral and _local(dut.body, member) and not _effectful(member.initializer):
+                found.append(Write(member, member.initializer, member, False, ()))
+    return found if steps <= MAX_SITES and len(found) <= MAX_SITES else []
+
+
+def assignment_counts(body):
+    """Count potential overlapping drivers, including writes through selects."""
+    counts = defaultdict(int)
+
+    def visit(node):
+        if isinstance(node, ast.InstanceSymbol) or (
+            isinstance(node, ast.GenerateBlockSymbol) and node.isUninstantiated
+        ):
+            return ast.VisitAction.Skip
+        if isinstance(node, ast.AssignmentExpression):
+            for ref in _names(node.left):
+                if isinstance(ref.symbol, VALUED):
+                    counts[ref.symbol] += 1
+        if isinstance(node, (ast.VariableSymbol, ast.NetSymbol)) and node.initializer is not None:
+            counts[node] += 1
+
+    body.visit(visit)
+    return counts
+
+
+def arm(test):
+    """Return a single positive state membership test in a path."""
+    if test.labels:
+        state = _net(test.expr)
+        if test.positive and state is not None and len(test.labels) == 1:
+            return state, test.labels[0]
+        return
+    expr = unwrap(test.expr)
+    if not isinstance(expr, ast.BinaryExpression):
+        return
+    modes = {('Equality', True), ('CaseEquality', True),
+             ('Inequality', False), ('CaseInequality', False)}
+    if (expr.op.name, test.positive) in modes:
+        for left, right in ((expr.left, expr.right), (expr.right, expr.left)):
+            state, value = _net(left), _const(right)
+            if isinstance(state, VALUED) and value is not None:
+                return state, value
+
+
+def test_text(src, test):
+    if test.labels:
+        selector = src.text(test.expr)
+        label = src.text(test.label_node) if test.label_node is not None else ''
+        if test.positive and len(test.labels) == 1 and selector and label:
+            return f'({selector} == {label})'
+        return
+    expr = src.text(test.expr)
+    if expr:
+        return expr if test.positive else f'!({expr})'
+
+
+def bit_gate(expr, inputs):
+    """A bounded directional gate assembled only from bound existing signal leaves."""
+    expr = unwrap(expr)
+    symbol = _net(expr)
+    if symbol in inputs and symbol.type.bitWidth == 1:
+        return frozenset({(symbol, True)})
+    if isinstance(expr, ast.UnaryExpression) and expr.op.name in ('LogicalNot', 'BitwiseNot'):
+        symbol = _net(expr.operand)
+        if symbol in inputs and symbol.type.bitWidth == 1:
+            return frozenset({(symbol, False)})
+    if isinstance(expr, ast.BinaryExpression) and expr.op.name == 'LogicalAnd':
+        left, right = bit_gate(expr.left, inputs), bit_gate(expr.right, inputs)
+        if left and right and all((s, not p) not in right for s, p in left):
+            value = left | right
+            if len(value) <= 2:
+                return value
+
+
+def mask(symbol):
+    return (1 << symbol.type.bitWidth) - 1
+
+
+_BIN = dict(
+    Add=operator.add, Subtract=operator.sub, Multiply=operator.mul,
+    BinaryAnd=operator.and_, BinaryOr=operator.or_, BinaryXor=operator.xor,
+    Equality=lambda a, b: int(a == b), Inequality=lambda a, b: int(a != b),
+    CaseEquality=lambda a, b: int(a == b), CaseInequality=lambda a, b: int(a != b),
+    LogicalAnd=lambda a, b: int(bool(a) and bool(b)),
+    LogicalOr=lambda a, b: int(bool(a) or bool(b)),
+)
+_UNARY = dict(LogicalNot=lambda a: int(not a), BitwiseNot=operator.invert)
+
+
+def value(expr, read, replacements=None, depth=0):
+    """Evaluate the supported unsigned expression subset over known 2-state samples."""
+    if depth > 16 or not expr.type.isIntegral or not 0 < expr.type.bitWidth <= 256:
+        return
+    fixed = _const(expr)
+    if fixed is not None:
+        return fixed & mask(expr)
+    if expr.type.isSigned:
+        return
+    if isinstance(expr, ast.ConversionExpression):
+        result = value(expr.operand, read, replacements, depth + 1)
+    elif isinstance(expr, ast.NamedValueExpression):
+        sym = expr.symbol
+        result = read(replacements.get(sym, sym) if replacements else sym)
+    elif isinstance(expr, ast.BinaryExpression) and expr.op.name in _BIN:
+        lhs = value(expr.left, read, replacements, depth + 1)
+        rhs = value(expr.right, read, replacements, depth + 1)
+        result = _BIN[expr.op.name](lhs, rhs) if lhs is not None and rhs is not None else None
+    elif isinstance(expr, ast.UnaryExpression) and expr.op.name in _UNARY:
+        arg = value(expr.operand, read, replacements, depth + 1)
+        result = _UNARY[expr.op.name](arg) if arg is not None else None
+    elif isinstance(expr, ast.ConcatenationExpression):
+        result = 0
+        for operand in expr.operands:
+            field = value(operand, read, replacements, depth + 1)
+            if field is None:
+                return
+            result = (result << operand.type.bitWidth) | field
+    else:
+        return
+    if result is not None:
+        return result & mask(expr)
+
+
+class Transaction:
+    def __init__(self, src, dut, case, trace):
+        self.src, self.dut, self.trace = src, dut, trace
+        self.writes = defaultdict(list)
+        self.inputs = {
+            p.internalSymbol for p in dut.body.portList if isinstance(p, ast.PortSymbol)
+            and p.direction.name == 'In' and isinstance(p.internalSymbol, VALUED)
+            and p.type.isIntegral and 0 < p.type.bitWidth <= 256
+            and _local(dut.body, p.internalSymbol)
+        }
+        self.domain = _processes(dut, self.inputs)
+        self.fields = {}
+        if not self.domain:
+            return
+        self.clock, (self.reset, self.async_reset), self.clocked, comb = self.domain
+        self.flags = self.inputs - {self.clock[0]} - ({self.reset[0]} if self.reset else set())
+        for row in paths(src, dut, self.clocked, comb):
+            self.writes[row.target].append(row)
+        counts = assignment_counts(dut.body)
+        self.writes = {
+            target: rows for target, rows in self.writes.items()
+            if len(rows) == counts[target] and len({w.process for w in rows}) == 1
+        }
+        if trace.get('probes') and all(isinstance(p, ast.PortSymbol) for p in dut.body.portList):
+            output = observed_outputs(dut, case, trace)
+            for p in dut.body.portList:
+                if p.name not in output or p.direction.name != 'Out':
+                    continue
+                signal = p.internalSymbol
+                seen = set()
+                while signal in self.writes and signal not in seen:
+                    seen.add(signal)
+                    rows = self.writes[signal]
+                    if len(rows) != 1 or rows[0].sequential or rows[0].path:
+                        break
+                    source = _net(rows[0].expr)
+                    if source == signal or not isinstance(source, VALUED) or source in self.fields:
+                        break
+                    if source.type.bitWidth != signal.type.bitWidth or source in self.inputs:
+                        break
+                    signal = source
+                if signal and signal in self.writes and self.writes[signal][0].sequential:
+                    self.fields[signal] = output[p.name]
+
+    def read(self, row, symbol, *, expected=False):
+        if row < 0:
+            return
+        if symbol in self.fields:
+            return self.fields[symbol][2 if expected else 1][row]
+        key = 'pins' if symbol in self.inputs else 'probes'
+        samples = self.trace.get(key, ())
+        return samples[row].get(symbol.name) if row < len(samples) else None
+
+    def eval(self, target, row, phase, *, expected=False, gates=None, swaps=None, held=None, bank=None):
+        def read(symbol):
+            if bank and row > 0 and symbol in bank:
+                return bank[symbol][row - 1]
+            return self.read(row - phase if symbol in self.inputs else row - 1, symbol,
+                             expected=expected)
+
+        result = read(target)
+        for write in self.writes[target]:
+            active = True
+            for test in write.path:
+                event = gates.get(test.owner) if gates else None
+                if event:
+                    terms = [(read(s), p) for s, p in event]
+                    cond = None if any(v is None for v, _ in terms) else all(bool(v) == p for v, p in terms)
+                else:
+                    cond = value(test.expr, read)
+                    if cond is not None and test.labels:
+                        cond = cond in test.labels
+                if cond is None:
+                    return
+                if bool(cond) != test.positive:
+                    active = False
+                    break
+            if active:
+                change = swaps.get(write) if swaps else None
+                shadow = held.get(write, {}) if held else {}
+                result = value(write.expr, lambda s: shadow[s][row - 1] if s in shadow else read(s), change)
+                if result is None:
+                    return
+                result &= mask(target)
+        return result
+
+    def stage_values(self, symbols, phase, stop):
+        """Reconstruct only named adjacent banks missing from the observation cone."""
+        known = {}
+        for symbol in symbols:
+            if symbol not in self.writes or not self.writes[symbol][0].sequential:
+                continue
+            history = []
+            known[symbol] = history
+            for i in range(stop):
+                sample = self.read(i, symbol)
+                if sample is None:
+                    sample = self.eval(symbol, i, phase, bank={symbol: history})
+                history.append(sample)
+        return known
+
+    def fit(self, targets, *, gates=None, swaps=None, stage=()):
+        """Demand a validated sampling phase and exact independent field recurrences."""
+        if not targets or any(target not in self.fields for target in targets):
+            return False
+        stop = min(len(self.trace['values']), MAX_SAMPLES)
+        if stop < 8:
+            return False
+        for phase in (0, 1):
+            bank = self.stage_values(stage, phase, stop)
+            if all(self._fit_target(target, phase, stop, gates, swaps, bank) for target in targets):
+                return True
+        return False
+
+    def _fit_target(self, target, phase, stop, gates, swaps, bank):
+        _, actual, expected = self.fields[target]
+        baseline = [self.eval(target, i, phase) for i in range(1, stop)]
+        if baseline != actual[1:stop] or sum(x != y for x, y in zip(actual[1:stop], expected[1:stop])) < 2:
+            return False
+        revised = [self.eval(target, i, phase, expected=True, gates=gates, swaps=swaps, bank=bank)
+                   for i in range(1, stop)]
+        return revised == expected[1:stop]
