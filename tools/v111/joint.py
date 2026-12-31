@@ -8,7 +8,7 @@ from tools.v110.capture import _assignment, _const, _local, _names, _net, _seque
 from tools.v14r5.brief import bind
 from tools.v18.routing import _same
 from tools.v19.source import LIMIT, Source
-from tools.v111.transaction import MAX_SAMPLES, Transaction, arm, bit_gate, test_text, value
+from tools.v111.transaction import MAX_SAMPLES, Transaction, arm, bit_gate, conjuncts, test_text, value
 
 MAX_GROUPS = 64
 MAX_FIELDS = 6
@@ -19,7 +19,7 @@ def _signature(tx, write):
 
 
 def _state_paths(tx, write):
-    for item in write.path:
+    for item in (leaf for test in write.path for leaf in conjuncts(test)):
         state = arm(item)
         if state and state[0] in tx.writes and tx.writes[state[0]][0].sequential:
             yield state
@@ -214,7 +214,10 @@ def _qualifier(tx, write, state, origin):
     tail = write.path[-1]
     if tail.labels or not tail.positive or tail.owner.ifFalse is not None:
         return
-    terms = bit_gate(tail.expr, tx.flags)
+    leaves = [bit_gate(t.expr, tx.flags) for t in conjuncts(tail) if arm(t) != (state, origin)]
+    if not leaves or not all(leaves):
+        return
+    terms = frozenset().union(*leaves)
     if terms and tx.src.text(tail.expr):
         return tail, terms
 
@@ -260,10 +263,12 @@ def _controls(tx, moves, emit):
         if {write.right for write in real} != registered:
             continue
         targets = tuple(dict.fromkeys(w.target for w, _ in changed))
-        substitutions = {owner: combined for owner in touched}
+        substitutions = {owner: combined - gates[owner] for owner in touched}
         if len(targets) >= 2 and tx.fit(targets, gates=substitutions):
             edit_tests = dict.fromkeys(test for _, test in changed)
-            emit('joint-state-transfer-enable', [(test.expr, f'({_gate_text(combined)})') for test in edit_tests], [
+            edits = [(test.expr, f'({tx.src.text(test.expr)}) && ({_gate_text(substitutions[test.owner])})')
+                     for test in edit_tests]
+            emit('joint-state-transfer-enable', edits, [
                 'The transition and payload writes depart from the same source state.',
                 'A shared event formed by their RTL predicates explains the state and payload traces.',
             ])
@@ -295,11 +300,11 @@ def _pipeline(tx, emit):
                     continue
                 for write in tx.writes[target]:
                     used = {n.symbol for n in _names(write.expr)}
-                    if used & mapping.keys() and not used & set(downstream):
+                    if used & mapping.keys() and not any(a in used and b in used for a,b in pairs):
                         consumers[_signature(tx, write)].append(write)
             for sites in list(consumers.values())[:MAX_GROUPS]:
                 refs = [(w, n) for w in sites for n in _names(w.expr) if n.symbol in mapping]
-                if len({n.symbol for _, n in refs}) != len(bank):
+                if len({n.symbol for _, n in refs}) < 2:
                     continue
                 if not all(tx.src.text(n) == n.symbol.name and mapping[n.symbol].isDeclaredBefore(w.process)
                            for w, n in refs):
@@ -308,8 +313,8 @@ def _pipeline(tx, emit):
                 swaps = {w: mapping for w in sites}
                 if tx.fit(targets, swaps=swaps, stage=downstream):
                     emit('joint-pipeline-stage', [(n, mapping[n.symbol].name) for _, n in refs], [
-                        'All lanes pass through the same register stage and share its transfer path.',
-                        'Moving the full consumer bank to the adjacent stage fits the observed fields.',
+                        'Affected lanes share a register stage and a transfer path.',
+                        'Reconnecting the affected consumer lanes fits their observed fields.',
                     ])
 
 

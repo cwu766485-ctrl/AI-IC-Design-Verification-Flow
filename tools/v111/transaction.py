@@ -3,7 +3,7 @@ from collections import defaultdict
 from dataclasses import dataclass
 import operator
 
-from pyslang import ast
+from pyslang import ConstantValue, SVInt, ast
 
 from tools.v110.capture import (
     VALUED, _assignment, _body, _condition, _const, _effectful, _local,
@@ -118,6 +118,17 @@ def assignment_counts(body):
     return counts
 
 
+def conjuncts(test):
+    """Flatten positive conjunctions only, never split a negated group or a case."""
+    expr = unwrap(test.expr)
+    if (test.positive and not test.labels and isinstance(expr, ast.BinaryExpression)
+            and expr.op.name == 'LogicalAnd'):
+        yield from conjuncts(Test(expr.left, owner=test.owner))
+        yield from conjuncts(Test(expr.right, owner=test.owner))
+    else:
+        yield test
+
+
 def arm(test):
     """Return a single positive state membership test in a path."""
     if test.labels:
@@ -126,6 +137,13 @@ def arm(test):
             return state, test.labels[0]
         return
     expr = unwrap(test.expr)
+    flag = expr
+    level = test.positive
+    if isinstance(flag, ast.UnaryExpression) and flag.op.name in ('LogicalNot', 'BitwiseNot'):
+        flag = unwrap(flag.operand)
+        level = not level
+    if isinstance(flag, ast.NamedValueExpression) and isinstance(flag.symbol, VALUED) and flag.type.bitWidth == 1:
+        return flag.symbol, int(level)
     if not isinstance(expr, ast.BinaryExpression):
         return
     modes = {('Equality', True), ('CaseEquality', True),
@@ -182,6 +200,29 @@ _BIN = dict(
 _UNARY = dict(LogicalNot=lambda a: int(not a), BitwiseNot=operator.invert)
 
 
+def _typed_value(expr, read, replacements):
+    """Use the elaborated widths and range direction for packed selects and muxes."""
+    if _effectful(expr):
+        return
+    names = list(dict.fromkeys(n.symbol for n in _names(expr) if isinstance(n.symbol, VALUED)))
+    if not names or len(names) > 16:
+        return
+    ctx = ast.EvalContext(names[0])
+    ctx.pushEmptyFrame()
+    for sym in names:
+        if not sym.type.isSimpleBitVector or not 0 < sym.type.bitWidth <= 256:
+            return
+        sample = read(replacements.get(sym, sym) if replacements else sym)
+        if sample is None:
+            return
+        bits = SVInt(f"{sym.type.bitWidth}'b{sample:b}")
+        bits.setSigned(sym.type.isSigned)
+        ctx.createLocal(sym, ConstantValue(bits))
+    result = expr.eval(ctx).value
+    if isinstance(result, SVInt) and not result.hasUnknown:
+        return int(result) & mask(expr)
+
+
 def value(expr, read, replacements=None, depth=0):
     """Evaluate the supported unsigned expression subset over known 2-state samples."""
     if depth > 16 or not expr.type.isIntegral or not 0 < expr.type.bitWidth <= 256:
@@ -203,6 +244,9 @@ def value(expr, read, replacements=None, depth=0):
     elif isinstance(expr, ast.UnaryExpression) and expr.op.name in _UNARY:
         arg = value(expr.operand, read, replacements, depth + 1)
         result = _UNARY[expr.op.name](arg) if arg is not None else None
+    elif isinstance(expr, (ast.RangeSelectExpression, ast.ElementSelectExpression,
+                           ast.ConditionalExpression)):
+        return _typed_value(expr, read, replacements)
     elif isinstance(expr, ast.ConcatenationExpression):
         result = 0
         for operand in expr.operands:
@@ -318,13 +362,12 @@ class Transaction:
             active = True
             for test in write.path:
                 event = gates.get(test.owner) if gates else None
-                if event:
+                cond = value(test.expr, read)
+                if cond is not None and test.labels:
+                    cond = cond in test.labels
+                if event and cond:
                     terms = [(read(s), p) for s, p in event]
                     cond = None if any(v is None for v, _ in terms) else all(bool(v) == p for v, p in terms)
-                else:
-                    cond = value(test.expr, read)
-                    if cond is not None and test.labels:
-                        cond = cond in test.labels
                 if cond is None:
                     return
                 if bool(cond) != test.positive:
@@ -369,7 +412,7 @@ class Transaction:
 
     def _fit_target(self, target, phase, stop, gates, swaps, bank):
         _, actual, expected = self.fields[target]
-        baseline = [self.eval(target, i, phase) for i in range(1, stop)]
+        baseline = [self.eval(target, i, phase, bank=bank) for i in range(1, stop)]
         if baseline != actual[1:stop] or sum(y is not None and x != y for x, y in zip(actual[1:stop], expected[1:stop])) < 2:
             return False
         revised = [self.eval(target, i, phase, expected=True, gates=gates, swaps=swaps, bank=bank)

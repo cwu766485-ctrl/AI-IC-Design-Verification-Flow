@@ -259,3 +259,26 @@ assign hi = active ? z : 0;''').replace('lo <=', 'x <=').replace('hi <=', 'z <='
     assert {k.name:v[2] for k,v in tx.fields.items()} == {'x':[None,6]*4,'z':[None,7]*4}
     case['expected'][1] = 0x76
     assert not Transaction(source, dut, case, trace).fields
+
+
+def test_shared_guard_with_explicit_state_condition(tmp_path):
+    rtl = ENABLE.replace('if (ack) lo <= p;', '').replace('        endcase', '''        endcase
+        if (ack && (st == S0)) lo <= p;''')
+    public, case = fixture(tmp_path/'public', 'enable', rtl=rtl)
+    extra, _ = fixture(tmp_path/'extra', 'enable', rtl=rtl, seed=2)
+    result = proposals(public, case, record(public))
+    assert result and result[0]['kind'] == 'joint-state-transfer-enable'
+    assert check_answer(public, dict(root_cause='shared predicate', edits=result[0]['edits']),
+                        extra)['status'] == 'VERIFIED'
+
+
+def test_preserve_correct_lane_and_packed_range(tmp_path):
+    rtl = PIPELINE.replace('reg [3:0] r0, r1;', 'reg [3:0] r0, r1; reg saved;').replace(
+        'r0 <= 0;', 'r0 <= 0; saved <= 0;').replace('r0 <= p;', 'r0 <= p; saved <= ack;').replace(
+        'lo <= p;', "lo <= {p[3:2],p[1:0]};").replace('hi <= q;', "hi <= saved ? q : q;")
+    public, case = fixture(tmp_path/'public', 'pipeline', rtl=rtl)
+    extra, _ = fixture(tmp_path/'extra', 'pipeline', rtl=rtl, seed=2)
+    rows = proposals(public, case, record(public))
+    assert rows and rows[0]['kind'] == 'joint-pipeline-stage'
+    assert check_answer(public, dict(root_cause='lane alignment', edits=rows[0]['edits']),
+                        extra)['status'] == 'VERIFIED'

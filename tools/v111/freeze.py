@@ -36,4 +36,6 @@ def install(target, doc=DOC, *, source="solver.json"):
 
 if __name__ == '__main__':
     target = 'solver-r2.json' if '--replication' in sys.argv else 'solver.json'
+    if '--transfer' in sys.argv:
+        target = 'solver-r3.json'
     save(DOC/target, manifest())

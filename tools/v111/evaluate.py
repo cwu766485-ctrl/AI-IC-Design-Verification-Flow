@@ -24,11 +24,11 @@ FIXTURES = ('private','stress')
 
 
 def source(key):
-    return 'solver-r2.json' if key == 'replication' else 'solver.json'
+    return {'replication':'solver-r2.json', 'transfer':'solver-r3.json'}.get(key, 'solver.json')
 
 
 def pins(key):
-    protocol = 'replication-protocol.json' if key == 'replication' else 'protocol.json'
+    protocol = key+'-protocol.json' if key in ('replication','transfer') else 'protocol.json'
     return dict(solver=digest(DOC/source(key)), protocol=digest(DOC/protocol),
                 launcher=sha256(WORKER.encode()).hexdigest(),
                 preflight=digest(DOC/(key+'-preflight.json')))
@@ -130,7 +130,7 @@ def verify(root, out, key, ticket, jobs):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=['preflight','select','verify'])
-    parser.add_argument('key', choices=['a','b','control','replication'])
+    parser.add_argument('key', choices=['a','b','control','replication','transfer'])
     parser.add_argument('root', type=Path)
     parser.add_argument('out', type=Path)
     parser.add_argument('--jobs', type=int, default=3)
