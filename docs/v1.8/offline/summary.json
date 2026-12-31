@@ -1,0 +1,838 @@
+{
+  "dev": {
+    "additional_runs": 80,
+    "arms": {
+      "expanded": {
+        "exact_attempted": 1,
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "packer": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.125,
+        "invalid_attempts": 36,
+        "n": 16,
+        "naming": {
+          "anonymous": 2,
+          "discordant": 0,
+          "named": 2
+        },
+        "passed": 2,
+        "rate": 0.125,
+        "raw": {
+          "attempts": 768,
+          "attempts_paired": 256,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 4,
+          "verified_representations": 4,
+          "verified_two_site": 4
+        },
+        "stage_by_representation": {
+          "outside_exact_vocabulary": 6,
+          "pair_cutoff": 2,
+          "single_cutoff": 20,
+          "verified": 4
+        },
+        "statuses": {
+          "UNIQUE": 4,
+          "UNKNOWN": 28
+        },
+        "verified_with_new_edit": 1
+      },
+      "guided": {
+        "exact_attempted": 8,
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 2,
+            "rate": 1.0
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "packer": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 2,
+            "rate": 1.0
+          }
+        },
+        "family_macro_rate": 0.5,
+        "invalid_attempts": 28,
+        "n": 16,
+        "naming": {
+          "anonymous": 8,
+          "discordant": 0,
+          "named": 8
+        },
+        "passed": 8,
+        "rate": 0.5,
+        "raw": {
+          "attempts": 768,
+          "attempts_paired": 256,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 16,
+          "verified_representations": 16,
+          "verified_two_site": 16
+        },
+        "stage_by_representation": {
+          "outside_exact_vocabulary": 6,
+          "single_cutoff": 10,
+          "verified": 16
+        },
+        "statuses": {
+          "UNIQUE": 16,
+          "UNKNOWN": 16
+        },
+        "verified_with_new_edit": 6
+      },
+      "v17": {
+        "exact_attempted": 0,
+        "families": {
+          "contrast": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "credits": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "elastic": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "integrator": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "packer": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "roundrobin": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "scratchpad": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "watchdog": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0625,
+        "invalid_attempts": 24,
+        "n": 16,
+        "naming": {
+          "anonymous": 1,
+          "discordant": 0,
+          "named": 1
+        },
+        "passed": 1,
+        "rate": 0.0625,
+        "raw": {
+          "attempts": 768,
+          "attempts_paired": 256,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 2,
+          "verified_representations": 2,
+          "verified_two_site": 2
+        },
+        "stage_by_representation": {
+          "outside_exact_vocabulary": 20,
+          "pair_cutoff": 2,
+          "single_cutoff": 8,
+          "verified": 2
+        },
+        "statuses": {
+          "UNIQUE": 2,
+          "UNKNOWN": 30
+        },
+        "verified_with_new_edit": 0
+      }
+    },
+    "by_sites": {
+      "2": {
+        "expanded": 2,
+        "guided": 8,
+        "n": 16,
+        "v17": 1
+      }
+    },
+    "clusters": 8,
+    "entrants": 32,
+    "errors": 0,
+    "exact_complete": {
+      "union": 13,
+      "v17": 5,
+      "without_guard": 12,
+      "without_route": 10,
+      "without_state": 9
+    },
+    "guided_vs": {
+      "expanded": {
+        "family_gain_counts": {
+          "contrast": 0,
+          "credits": 0,
+          "elastic": 1,
+          "integrator": 1,
+          "packer": 1,
+          "roundrobin": 1,
+          "scratchpad": 0,
+          "watchdog": 2
+        },
+        "family_macro_gain_pp": 37.5,
+        "family_sign": {
+          "exact_two_sided_p": 0.0625,
+          "losses": 0,
+          "ties": 3,
+          "wins": 5
+        },
+        "gain_pp": 37.5,
+        "leave_one_family_out_pp": {
+          "contrast": 42.857142857142854,
+          "credits": 42.857142857142854,
+          "elastic": 35.714285714285715,
+          "integrator": 35.714285714285715,
+          "packer": 35.714285714285715,
+          "roundrobin": 35.714285714285715,
+          "scratchpad": 42.857142857142854,
+          "watchdog": 28.571428571428573
+        },
+        "losses": 1,
+        "min_leave_one_family_out_pp": 28.571428571428573,
+        "ties": 8,
+        "wins": 7
+      },
+      "v17": {
+        "family_gain_counts": {
+          "contrast": 0,
+          "credits": 0,
+          "elastic": 2,
+          "integrator": 1,
+          "packer": 1,
+          "roundrobin": 1,
+          "scratchpad": 0,
+          "watchdog": 2
+        },
+        "family_macro_gain_pp": 43.75,
+        "family_sign": {
+          "exact_two_sided_p": 0.0625,
+          "losses": 0,
+          "ties": 3,
+          "wins": 5
+        },
+        "gain_pp": 43.75,
+        "leave_one_family_out_pp": {
+          "contrast": 50.0,
+          "credits": 50.0,
+          "elastic": 35.714285714285715,
+          "integrator": 42.857142857142854,
+          "packer": 42.857142857142854,
+          "roundrobin": 42.857142857142854,
+          "scratchpad": 50.0,
+          "watchdog": 35.714285714285715
+        },
+        "losses": 1,
+        "min_leave_one_family_out_pp": 35.714285714285715,
+        "ties": 7,
+        "wins": 8
+      }
+    },
+    "local_evaluations": {
+      "baseline_checks": 40,
+      "invalid": 34,
+      "pairs": 1770,
+      "single": 4458
+    },
+    "n": 16,
+    "proxy_status": {
+      "MATCHED": 28,
+      "UNSUPPORTED": 4
+    },
+    "shared_public_runs": 1768,
+    "vocabulary_rows": {
+      "union": 5500,
+      "v17": 1152,
+      "without_guard": 3820,
+      "without_route": 4944,
+      "without_state": 3400
+    }
+  },
+  "syn": {
+    "additional_runs": 64,
+    "arms": {
+      "expanded": {
+        "exact_attempted": 3,
+        "families": {
+          "burst": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "butterfly": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "decimal": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "pending": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "priority": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "stuffing": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.25,
+        "invalid_attempts": 30,
+        "n": 12,
+        "naming": {
+          "anonymous": 3,
+          "discordant": 0,
+          "named": 3
+        },
+        "passed": 3,
+        "rate": 0.25,
+        "raw": {
+          "attempts": 576,
+          "attempts_paired": 192,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 6,
+          "verified_two_site": 0
+        },
+        "stage_by_representation": {
+          "outside_exact_vocabulary": 10,
+          "single_cutoff": 8,
+          "verified": 6
+        },
+        "statuses": {
+          "UNIQUE": 6,
+          "UNKNOWN": 18
+        },
+        "verified_with_new_edit": 0
+      },
+      "guided": {
+        "exact_attempted": 5,
+        "families": {
+          "burst": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "butterfly": {
+            "n": 2,
+            "passed": 2,
+            "rate": 1.0
+          },
+          "decimal": {
+            "n": 2,
+            "passed": 2,
+            "rate": 1.0
+          },
+          "pending": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "priority": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "stuffing": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          }
+        },
+        "family_macro_rate": 0.5833333333333334,
+        "invalid_attempts": 16,
+        "n": 12,
+        "naming": {
+          "anonymous": 7,
+          "discordant": 0,
+          "named": 7
+        },
+        "passed": 7,
+        "rate": 0.5833333333333334,
+        "raw": {
+          "attempts": 576,
+          "attempts_paired": 192,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 6,
+          "verified_representations": 14,
+          "verified_two_site": 6
+        },
+        "stage_by_representation": {
+          "outside_exact_vocabulary": 8,
+          "single_cutoff": 2,
+          "verified": 14
+        },
+        "statuses": {
+          "UNIQUE": 14,
+          "UNKNOWN": 10
+        },
+        "verified_with_new_edit": 1
+      },
+      "v17": {
+        "exact_attempted": 5,
+        "families": {
+          "burst": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "butterfly": {
+            "n": 2,
+            "passed": 2,
+            "rate": 1.0
+          },
+          "decimal": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          },
+          "pending": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "priority": {
+            "n": 2,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "stuffing": {
+            "n": 2,
+            "passed": 1,
+            "rate": 0.5
+          }
+        },
+        "family_macro_rate": 0.4166666666666667,
+        "invalid_attempts": 16,
+        "n": 12,
+        "naming": {
+          "anonymous": 5,
+          "discordant": 0,
+          "named": 5
+        },
+        "passed": 5,
+        "rate": 0.4166666666666667,
+        "raw": {
+          "attempts": 576,
+          "attempts_paired": 192,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 2,
+          "verified_representations": 10,
+          "verified_two_site": 2
+        },
+        "stage_by_representation": {
+          "outside_exact_vocabulary": 10,
+          "single_cutoff": 4,
+          "verified": 10
+        },
+        "statuses": {
+          "UNIQUE": 10,
+          "UNKNOWN": 14
+        },
+        "verified_with_new_edit": 0
+      }
+    },
+    "by_sites": {
+      "1": {
+        "expanded": 3,
+        "guided": 4,
+        "n": 6,
+        "v17": 4
+      },
+      "2": {
+        "expanded": 0,
+        "guided": 3,
+        "n": 6,
+        "v17": 1
+      }
+    },
+    "clusters": 6,
+    "entrants": 24,
+    "errors": 0,
+    "exact_complete": {
+      "union": 7,
+      "v17": 7,
+      "without_guard": 7,
+      "without_route": 7,
+      "without_state": 7
+    },
+    "guided_vs": {
+      "expanded": {
+        "family_gain_counts": {
+          "burst": 0,
+          "butterfly": 1,
+          "decimal": 1,
+          "pending": 0,
+          "priority": 1,
+          "stuffing": 1
+        },
+        "family_macro_gain_pp": 33.333333333333336,
+        "family_sign": {
+          "exact_two_sided_p": 0.125,
+          "losses": 0,
+          "ties": 2,
+          "wins": 4
+        },
+        "gain_pp": 33.333333333333336,
+        "leave_one_family_out_pp": {
+          "burst": 40.0,
+          "butterfly": 30.0,
+          "decimal": 30.0,
+          "pending": 40.0,
+          "priority": 30.0,
+          "stuffing": 30.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 30.0,
+        "ties": 8,
+        "wins": 4
+      },
+      "v17": {
+        "family_gain_counts": {
+          "burst": 0,
+          "butterfly": 0,
+          "decimal": 1,
+          "pending": 0,
+          "priority": 1,
+          "stuffing": 0
+        },
+        "family_macro_gain_pp": 16.666666666666668,
+        "family_sign": {
+          "exact_two_sided_p": 0.5,
+          "losses": 0,
+          "ties": 4,
+          "wins": 2
+        },
+        "gain_pp": 16.666666666666668,
+        "leave_one_family_out_pp": {
+          "burst": 20.0,
+          "butterfly": 20.0,
+          "decimal": 10.0,
+          "pending": 20.0,
+          "priority": 10.0,
+          "stuffing": 20.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 10.0,
+        "ties": 10,
+        "wins": 2
+      }
+    },
+    "local_evaluations": {
+      "baseline_checks": 24,
+      "invalid": 82,
+      "pairs": 1534,
+      "single": 3402
+    },
+    "n": 12,
+    "proxy_status": {
+      "MATCHED": 24
+    },
+    "shared_public_runs": 1390,
+    "vocabulary_rows": {
+      "union": 3484,
+      "v17": 968,
+      "without_guard": 2600,
+      "without_route": 2880,
+      "without_state": 2460
+    }
+  },
+  "upstream": {
+    "additional_runs": 4,
+    "arms": {
+      "expanded": {
+        "exact_attempted": 0,
+        "families": {
+          "AngeloJacobo/RISC-V": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "bespoke-silicon-group/basejump_stl": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pConst/basic_verilog": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "invalid_attempts": 3,
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "rejected_on_extra": 1,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "stage_by_representation": {
+          "outside_line_budget": 3
+        },
+        "statuses": {
+          "UNIQUE": 1,
+          "UNKNOWN": 2
+        },
+        "verified_with_new_edit": 0
+      },
+      "guided": {
+        "exact_attempted": 0,
+        "families": {
+          "AngeloJacobo/RISC-V": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "bespoke-silicon-group/basejump_stl": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pConst/basic_verilog": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "invalid_attempts": 3,
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 72,
+          "attempts_paired": 24,
+          "rejected_on_extra": 1,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "stage_by_representation": {
+          "outside_line_budget": 3
+        },
+        "statuses": {
+          "UNIQUE": 1,
+          "UNKNOWN": 2
+        },
+        "verified_with_new_edit": 0
+      },
+      "v17": {
+        "exact_attempted": 0,
+        "families": {
+          "AngeloJacobo/RISC-V": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "bespoke-silicon-group/basejump_stl": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          },
+          "pConst/basic_verilog": {
+            "n": 1,
+            "passed": 0,
+            "rate": 0.0
+          }
+        },
+        "family_macro_rate": 0.0,
+        "invalid_attempts": 1,
+        "n": 3,
+        "passed": 0,
+        "rate": 0.0,
+        "raw": {
+          "attempts": 54,
+          "attempts_paired": 22,
+          "rejected_on_extra": 0,
+          "verified_cross_file": 0,
+          "verified_representations": 0,
+          "verified_two_site": 0
+        },
+        "stage_by_representation": {
+          "outside_line_budget": 3
+        },
+        "statuses": {
+          "UNKNOWN": 3
+        },
+        "verified_with_new_edit": 0
+      }
+    },
+    "clusters": 3,
+    "entrants": 3,
+    "errors": 0,
+    "exact_complete": {
+      "union": 0,
+      "v17": 0,
+      "without_guard": 0,
+      "without_route": 0,
+      "without_state": 0
+    },
+    "guided_vs": {
+      "expanded": {
+        "family_gain_counts": {
+          "AngeloJacobo/RISC-V": 0,
+          "bespoke-silicon-group/basejump_stl": 0,
+          "pConst/basic_verilog": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "AngeloJacobo/RISC-V": 0.0,
+          "bespoke-silicon-group/basejump_stl": 0.0,
+          "pConst/basic_verilog": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 0
+      },
+      "v17": {
+        "family_gain_counts": {
+          "AngeloJacobo/RISC-V": 0,
+          "bespoke-silicon-group/basejump_stl": 0,
+          "pConst/basic_verilog": 0
+        },
+        "family_macro_gain_pp": 0.0,
+        "family_sign": {
+          "exact_two_sided_p": 1.0,
+          "losses": 0,
+          "ties": 3,
+          "wins": 0
+        },
+        "gain_pp": 0.0,
+        "leave_one_family_out_pp": {
+          "AngeloJacobo/RISC-V": 0.0,
+          "bespoke-silicon-group/basejump_stl": 0.0,
+          "pConst/basic_verilog": 0.0
+        },
+        "losses": 0,
+        "min_leave_one_family_out_pp": 0.0,
+        "ties": 3,
+        "wins": 0
+      }
+    },
+    "local_evaluations": {
+      "baseline_checks": 0,
+      "invalid": 0,
+      "pairs": 0,
+      "single": 0
+    },
+    "n": 3,
+    "proxy_status": {
+      "UNSUPPORTED": 3
+    },
+    "shared_public_runs": 99,
+    "vocabulary_rows": {
+      "union": 401,
+      "v17": 86,
+      "without_guard": 333,
+      "without_route": 367,
+      "without_state": 192
+    }
+  }
+}

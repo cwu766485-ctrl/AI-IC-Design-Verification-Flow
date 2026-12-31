@@ -1,0 +1,296 @@
+{
+  "fixtures": [
+    "private",
+    "stress"
+  ],
+  "pin": "5418c46ef40716e61c3f78a3134e10170ca764a384e0d2b7c8c4b8d999eba629",
+  "rows": {
+    "8daf8c629d7b9f99": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_pair": false,
+            "first": "outside_line_budget"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_pair": false,
+            "first": "outside_line_budget"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_pair": false,
+            "first": "outside_line_budget"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": false,
+          "lines": null,
+          "size": 311
+        },
+        "v17": {
+          "complete": false,
+          "lines": null,
+          "size": 70
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": null,
+          "size": 285
+        },
+        "without_route": {
+          "complete": false,
+          "lines": null,
+          "size": 290
+        },
+        "without_state": {
+          "complete": false,
+          "lines": null,
+          "size": 121
+        }
+      },
+      "proxy": {
+        "baseline_checks": 0,
+        "checkpoints": 40,
+        "invalid": 0,
+        "pairs": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 38,
+      "sites": null,
+      "unique_selected": 0
+    },
+    "97f0ae77a9445717": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_pair": false,
+            "first": "outside_line_budget"
+          },
+          "invalid": 3,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_pair": false,
+            "first": "outside_line_budget"
+          },
+          "invalid": 3,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 11,
+          "attempts_paired": 6,
+          "diagnostic": {
+            "exact_pair": false,
+            "first": "outside_line_budget"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": false,
+          "lines": null,
+          "size": 46
+        },
+        "v17": {
+          "complete": false,
+          "lines": null,
+          "size": 5
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": null,
+          "size": 26
+        },
+        "without_route": {
+          "complete": false,
+          "lines": null,
+          "size": 39
+        },
+        "without_state": {
+          "complete": false,
+          "lines": null,
+          "size": 32
+        }
+      },
+      "proxy": {
+        "baseline_checks": 0,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 30,
+      "sites": null,
+      "unique_selected": 0
+    },
+    "d22c7249046e987d": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_pair": false,
+            "first": "outside_line_budget"
+          },
+          "exact_selected": false,
+          "extra": {
+            "private": {
+              "checked": 91,
+              "mismatches": 35,
+              "original_failed": 35,
+              "outcomes": "638ba686f9534cf0c28f65b0b2227a3f9ac3a99c8658ce73cd52ab8106a79e99",
+              "passed": false,
+              "width": 1
+            },
+            "stress": {
+              "checked": 213,
+              "mismatches": 99,
+              "original_failed": 52,
+              "outcomes": "7d4813e99a56862464fe555df09d2756ca85024e88d65f720df5ff796e656326",
+              "passed": false,
+              "width": 1
+            }
+          },
+          "files": 1,
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 1,
+          "selected": "4e07bcaaafd9149c105ae9ebdc8a33fb7e74e7b34b05abaeab719583266c1147",
+          "sites": 1,
+          "status": "UNIQUE",
+          "tree": "4cd40d0ec26c128913f00b9a582543527b346875a4aefeeaf8e8dba047144690"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_pair": false,
+            "first": "outside_line_budget"
+          },
+          "exact_selected": false,
+          "extra": {
+            "private": {
+              "checked": 91,
+              "mismatches": 35,
+              "original_failed": 35,
+              "outcomes": "638ba686f9534cf0c28f65b0b2227a3f9ac3a99c8658ce73cd52ab8106a79e99",
+              "passed": false,
+              "width": 1
+            },
+            "stress": {
+              "checked": 213,
+              "mismatches": 99,
+              "original_failed": 52,
+              "outcomes": "7d4813e99a56862464fe555df09d2756ca85024e88d65f720df5ff796e656326",
+              "passed": false,
+              "width": 1
+            }
+          },
+          "files": 1,
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 1,
+          "selected": "4e07bcaaafd9149c105ae9ebdc8a33fb7e74e7b34b05abaeab719583266c1147",
+          "sites": 1,
+          "status": "UNIQUE",
+          "tree": "4cd40d0ec26c128913f00b9a582543527b346875a4aefeeaf8e8dba047144690"
+        },
+        "v17": {
+          "attempts": 19,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_pair": false,
+            "first": "outside_line_budget"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": false,
+          "lines": 0,
+          "size": 44
+        },
+        "v17": {
+          "complete": false,
+          "lines": 0,
+          "size": 11
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": 0,
+          "size": 22
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 0,
+          "size": 38
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 0,
+          "size": 39
+        }
+      },
+      "proxy": {
+        "baseline_checks": 0,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 31,
+      "sites": 5,
+      "unique_selected": 1
+    }
+  }
+}

@@ -2,6 +2,12 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## AICFlow V1.8 · 结构化修复候选与独立验证 · 2026-12-31
+
+[中文研究报告](docs/v1.8/REPORT_CN.md) · [逐项结果](docs/v1.8/offline/cases.csv) · [使用与复核](docs/v1.8/REPRODUCE.md)
+
+新增可选命令 `python -B aicflow structured-repair --help`。固定每份输入最多 24 次外部补丁尝试，另计本地估算。V1.7 旧开发题的完整参考修改覆盖从 5/16 增至 13/16。新合成跨文件双处故障通过数从 1/6 增至 3/6，单处仍为 4/6。三个新开源历史缺陷全部未通过，保留参数变化导致的失败。未启动真实会话，默认流程不变。
+
 ## AICFlow V1.7 · 跨文件联合修复与项目隔离 · 2026-12-31
 
 [中文研究报告](docs/v1.7/REPORT_CN.md) · [三组对照](docs/v1.7/trial/REPORT_CN.md) · [九次会话](docs/v1.7/trial/sessions.csv) · [使用与复核](docs/v1.7/REPRODUCE.md)

@@ -1,0 +1,3277 @@
+{
+  "fixtures": [
+    "private",
+    "stress"
+  ],
+  "pin": "00de4f6ca940ae8f33c69453af5d74df35e30edd5435fa7aba0d2b07fbe64320",
+  "rows": {
+    "025acc5b6230e3eb": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 0,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 3,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": false,
+          "lines": 1,
+          "size": 92
+        },
+        "v17": {
+          "complete": false,
+          "lines": 0,
+          "size": 32
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": 1,
+          "size": 62
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 0,
+          "size": 82
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 72
+        }
+      },
+      "proxy": {
+        "baseline_checks": 0,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 41,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "03cc7127e015fc5b": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 166,
+              "outcomes": "807910efe91577ae96b14afab3e30c886b36bf62052cd3c6d5bbbba04f98c1bd",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 248,
+              "outcomes": "964758cf894d2f9de0880d0d0dc246bb4aa8c76db09cd5e3ab352dbc8bd12b10",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "f764001fbc2006869ff906df4f76b4c770701ef39f124edbf5ad6316497758ee",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "6571118a29698a01faec676befa306de7c5e2550bd0860308bd01fbd38ed125a"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 173
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 27
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 119
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 146
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 109
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 64,
+        "single": 173,
+        "status": "MATCHED"
+      },
+      "public_runs": 59,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "05c71460c273a4bd": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 189,
+              "outcomes": "63b0959ea086ed71d1151015912a813ba2ecb37da82d0b27a64998eaa3f7e960",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 273,
+              "outcomes": "29a8298049b4251f0c5395b7dcbd986457435faac8fcec4a1786c62ef939c5fb",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 1,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "21d453711f0f970c8f9c1920ad052734c7aec542ef60c488215a9542ae5edcb9",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "6533ed2874abd9a3784f1df6023f40881abd88877f9d3a0f9e243d81a741764e"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 312
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 67
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 192
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 302
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 197
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 57,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "1456e1188fbcc2dd": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 135
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 37
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 108
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 113
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 86
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 2,
+        "pairs": 64,
+        "single": 135,
+        "status": "MATCHED"
+      },
+      "public_runs": 59,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "17b5b035969bc8d7": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 181,
+              "outcomes": "63b0959ea086ed71d1151015912a813ba2ecb37da82d0b27a64998eaa3f7e960",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 227,
+              "outcomes": "29a8298049b4251f0c5395b7dcbd986457435faac8fcec4a1786c62ef939c5fb",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "1f526956c31ed9718be54e9bba7caf76f66559208154739325737f4d60faa7b0",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "d94e7c721a2820b55de47dc4546aca94b20b59d0c01b6782546c3fde8cc0c614"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 312
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 67
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 191
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 302
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 198
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 58,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "18f4cec1d912f9a8": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": false,
+          "lines": 1,
+          "size": 132
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 35
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": 1,
+          "size": 104
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 110
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 85
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 132,
+        "status": "MATCHED"
+      },
+      "public_runs": 58,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "1fba4a04fd9da57a": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 89
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 24
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 65
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 66
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 71
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 4,
+        "pairs": 64,
+        "single": 89,
+        "status": "MATCHED"
+      },
+      "public_runs": 53,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "2cdc403794086d4e": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": false,
+          "lines": 1,
+          "size": 216
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 36
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": 1,
+          "size": 137
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 196
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 135
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 59,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "3d2894f84782bff8": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 134,
+              "outcomes": "2bc649c2c7d958bac11b8bce7e9e0c12ad8a2dab8e198ca98caab2e858b7404f",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 182,
+              "outcomes": "ad6bbbcc5adc0a01bbe53047c707aaa451aa3e4258e675c84ad19cf599dbb275",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 1,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "ced5fd4f15380be2968578f0a7ff61f0bbd87888fbf603205b2d90456a661999",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "544fb28688429933cdeebf2a24d01cf094b400c073a0034ac610ba05d86624c1"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 216
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 26
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 158
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 200
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 102
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 60,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "3e4ade625ab64637": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 3,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 91
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 33
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 63
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 81
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 71
+        }
+      },
+      "proxy": {
+        "baseline_checks": 0,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 41,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "3e51615b59a166c5": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "verified"
+          },
+          "exact_selected": false,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 190,
+              "outcomes": "ef26400d2a36389ce8e914fcefd37484bf439b63a601dce7299818f118ff6435",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 303,
+              "outcomes": "7646b1b629065aea55800bc510a8137b1d62365cfb64f39ca734f9b12d4b962f",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 1,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "9a2b192e718b861738882c3f0484cacb2c9cb03d1db523c382a3a0bdbfcd63df",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "8167d3a546216c283141b56b3d8050aa4c54855b9a009c809a2a91a6725644c9"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 3,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "verified"
+          },
+          "exact_selected": false,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 190,
+              "outcomes": "ef26400d2a36389ce8e914fcefd37484bf439b63a601dce7299818f118ff6435",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 303,
+              "outcomes": "7646b1b629065aea55800bc510a8137b1d62365cfb64f39ca734f9b12d4b962f",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "9a2b192e718b861738882c3f0484cacb2c9cb03d1db523c382a3a0bdbfcd63df",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "8167d3a546216c283141b56b3d8050aa4c54855b9a009c809a2a91a6725644c9"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 143
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 43
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": 1,
+          "size": 115
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 132
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 82
+        }
+      },
+      "proxy": {
+        "baseline_checks": 4,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 53,
+        "single": 143,
+        "status": "MATCHED"
+      },
+      "public_runs": 54,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "45c4353892c38389": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 144,
+              "outcomes": "eb379f95293d50f858a4e34508ab8d4a63f6b823fa241ccd9983c5df56c2ac59",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 227,
+              "outcomes": "9bc60315654059d5f033cfb4657e6a006cccccb4428e8b03ba6dbe1c89302d1e",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "3e36381a9099ee8a0b6517ff20d5a68acf3e41f264f18e681b48c9e48c907a16",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "69982401913d7c076d260640dc33db451f5b131307822c3b7c5ebef03d945868"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 88
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 23
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 64
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 65
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 70
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 4,
+        "pairs": 64,
+        "single": 88,
+        "status": "MATCHED"
+      },
+      "public_runs": 54,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "4c6648f9fefb8672": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 189,
+              "outcomes": "63b0959ea086ed71d1151015912a813ba2ecb37da82d0b27a64998eaa3f7e960",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 273,
+              "outcomes": "29a8298049b4251f0c5395b7dcbd986457435faac8fcec4a1786c62ef939c5fb",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 1,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "7dade30894cff8d48584ca97cb452cf524cdaddb3ae4b4eefeb8b659ccfa7bb2",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "d94e7c721a2820b55de47dc4546aca94b20b59d0c01b6782546c3fde8cc0c614"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 312
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 67
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 192
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 302
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 197
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 57,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "53c3a0714ce9ac5a": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 129,
+              "outcomes": "807910efe91577ae96b14afab3e30c886b36bf62052cd3c6d5bbbba04f98c1bd",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 218,
+              "outcomes": "964758cf894d2f9de0880d0d0dc246bb4aa8c76db09cd5e3ab352dbc8bd12b10",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 1,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "990f740acc1b3460a8440ee2022023f4a647f9c3b908e13e113a0d51a7f117aa",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "7d31d3363366be951f646e332e7eaf3511a4d86805d0ba8e9fadfba9e489b66d"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 129,
+              "outcomes": "807910efe91577ae96b14afab3e30c886b36bf62052cd3c6d5bbbba04f98c1bd",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 218,
+              "outcomes": "964758cf894d2f9de0880d0d0dc246bb4aa8c76db09cd5e3ab352dbc8bd12b10",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "fdd282150fb8e9ab46b93fa788f42bb5c9616acf1683982055e8eb621c66584c",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "7d31d3363366be951f646e332e7eaf3511a4d86805d0ba8e9fadfba9e489b66d"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 174
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 26
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 118
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 147
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 110
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 64,
+        "single": 174,
+        "status": "MATCHED"
+      },
+      "public_runs": 58,
+      "sites": 2,
+      "unique_selected": 2
+    },
+    "56b7575249815160": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 166,
+              "outcomes": "807910efe91577ae96b14afab3e30c886b36bf62052cd3c6d5bbbba04f98c1bd",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 248,
+              "outcomes": "964758cf894d2f9de0880d0d0dc246bb4aa8c76db09cd5e3ab352dbc8bd12b10",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "f803dc7a6a8143c18ed1950f7e3e1eb80885a92e637d14370ed22058fde1fa4e",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "7d31d3363366be951f646e332e7eaf3511a4d86805d0ba8e9fadfba9e489b66d"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 173
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 27
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 119
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 146
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 109
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 64,
+        "single": 173,
+        "status": "MATCHED"
+      },
+      "public_runs": 59,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "5dd892b52d07720f": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 190,
+              "outcomes": "b9e3f2432a075ab045ba873d7d1030f9e5a257a34ed89ad63c2a87d0c60f73f7",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 235,
+              "outcomes": "987f70a4e3c64795858e6b8edd43f0919be6fc1b1b13d0621810ea2295b72912",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "0df6211f0e1450a1b036d13c2937820a99b7984f6b8874859d0c71b040bfdcf2",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "1088bbe24798abf4da7917b150f0588db5e5c59b7d11557013489046cf125923"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 0,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 220
+        },
+        "v17": {
+          "complete": false,
+          "lines": 0,
+          "size": 36
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 138
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 200
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 138
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 58,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "5f3c2a3ae9db6c9e": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 3,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 91
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 33
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 63
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 81
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 71
+        }
+      },
+      "proxy": {
+        "baseline_checks": 0,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 41,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "64f671870575c2db": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 144,
+              "outcomes": "eb379f95293d50f858a4e34508ab8d4a63f6b823fa241ccd9983c5df56c2ac59",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 227,
+              "outcomes": "9bc60315654059d5f033cfb4657e6a006cccccb4428e8b03ba6dbe1c89302d1e",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "cdd7dbe5753ddd7f13ee25d7aad6636166e7a29969f0c4a3b67aaa4a0c65a21a",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "e03684de8398e57f77a8a15413b9650cb855db4b4f91e007c9bcb289b293d024"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 88
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 23
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 64
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 65
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 70
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 4,
+        "pairs": 64,
+        "single": 88,
+        "status": "MATCHED"
+      },
+      "public_runs": 54,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "6d908a7026fae995": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 135
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 37
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 108
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 113
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 86
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 2,
+        "pairs": 64,
+        "single": 135,
+        "status": "MATCHED"
+      },
+      "public_runs": 59,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "6ebb25255c021324": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 190,
+              "outcomes": "b9e3f2432a075ab045ba873d7d1030f9e5a257a34ed89ad63c2a87d0c60f73f7",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 235,
+              "outcomes": "987f70a4e3c64795858e6b8edd43f0919be6fc1b1b13d0621810ea2295b72912",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "64bff27e039bfbc9ec1e097dce260b5501951d6724920efb0db897111c4b7f8c",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "acde0967e06363cc27022440b32f59a9b9429dae991e6f50889b2373cd3cd240"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 0,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 220
+        },
+        "v17": {
+          "complete": false,
+          "lines": 0,
+          "size": 36
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 138
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 200
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 138
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 58,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "709dfd38ed891ef5": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 0,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 3,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": false,
+          "lines": 1,
+          "size": 92
+        },
+        "v17": {
+          "complete": false,
+          "lines": 0,
+          "size": 32
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": 1,
+          "size": 62
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 0,
+          "size": 82
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 72
+        }
+      },
+      "proxy": {
+        "baseline_checks": 0,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 41,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "9f003504949f0a1c": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": false,
+          "lines": 1,
+          "size": 216
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 36
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": 1,
+          "size": 137
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 196
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 135
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 59,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "b54bf4fedf8eb353": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "verified"
+          },
+          "exact_selected": false,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 190,
+              "outcomes": "ef26400d2a36389ce8e914fcefd37484bf439b63a601dce7299818f118ff6435",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 303,
+              "outcomes": "7646b1b629065aea55800bc510a8137b1d62365cfb64f39ca734f9b12d4b962f",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 1,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "98607e26f1d0ebfe8d2edeb4ba8c9ae56464f12e0931244a86bece02bc3d3a62",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "b9629c6a981143f7a5992634a40e9c9d4abede3c79338b4a88eabf2fab371017"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 3,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "verified"
+          },
+          "exact_selected": false,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 190,
+              "outcomes": "ef26400d2a36389ce8e914fcefd37484bf439b63a601dce7299818f118ff6435",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 303,
+              "outcomes": "7646b1b629065aea55800bc510a8137b1d62365cfb64f39ca734f9b12d4b962f",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "98607e26f1d0ebfe8d2edeb4ba8c9ae56464f12e0931244a86bece02bc3d3a62",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "b9629c6a981143f7a5992634a40e9c9d4abede3c79338b4a88eabf2fab371017"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 143
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 43
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": 1,
+          "size": 115
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 132
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 82
+        }
+      },
+      "proxy": {
+        "baseline_checks": 4,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 53,
+        "single": 143,
+        "status": "MATCHED"
+      },
+      "public_runs": 54,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "b9f4f0966c89d75b": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 190,
+              "outcomes": "ef26400d2a36389ce8e914fcefd37484bf439b63a601dce7299818f118ff6435",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 239,
+              "outcomes": "7646b1b629065aea55800bc510a8137b1d62365cfb64f39ca734f9b12d4b962f",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 3,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "3a6c2b3df9b69eb568322dc7a5eb196baa6df55296b6d94095259ad2ca53500b",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "39616d55201243b7884ce267c5ca24ac318854d901d2e7c73f14c9fedf0a278c"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 143
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 42
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 117
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 132
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 79
+        }
+      },
+      "proxy": {
+        "baseline_checks": 4,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 143,
+        "status": "MATCHED"
+      },
+      "public_runs": 59,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "c0497ef3c9db0d59": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 134,
+              "outcomes": "2bc649c2c7d958bac11b8bce7e9e0c12ad8a2dab8e198ca98caab2e858b7404f",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 182,
+              "outcomes": "ad6bbbcc5adc0a01bbe53047c707aaa451aa3e4258e675c84ad19cf599dbb275",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 1,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "26daae227399a282f8a1d6c500845b488f7a1b3e86b3cc07d848d68184c457ca",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "31596ab2f5c1cc46c8601ec4f9eb12676e669c4dfce6dd37cd846e5245bfbd64"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 216
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 26
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 158
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 200
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 102
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 60,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "c9a287ea431c344b": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 129,
+              "outcomes": "807910efe91577ae96b14afab3e30c886b36bf62052cd3c6d5bbbba04f98c1bd",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 218,
+              "outcomes": "964758cf894d2f9de0880d0d0dc246bb4aa8c76db09cd5e3ab352dbc8bd12b10",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 1,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "bd9b5b25b24f2d23a6d7b93f7844cf229c26aa8aaeed6f344647a80b5985f082",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "6571118a29698a01faec676befa306de7c5e2550bd0860308bd01fbd38ed125a"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 129,
+              "outcomes": "807910efe91577ae96b14afab3e30c886b36bf62052cd3c6d5bbbba04f98c1bd",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 218,
+              "outcomes": "964758cf894d2f9de0880d0d0dc246bb4aa8c76db09cd5e3ab352dbc8bd12b10",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "fd510ddf4f8ed223d69605637082407e549d9e420cf574f140cbb5bd4706f732",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "6571118a29698a01faec676befa306de7c5e2550bd0860308bd01fbd38ed125a"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 174
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 26
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 118
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 147
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 110
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 0,
+        "pairs": 64,
+        "single": 174,
+        "status": "MATCHED"
+      },
+      "public_runs": 58,
+      "sites": 2,
+      "unique_selected": 2
+    },
+    "d24092626e4bc21a": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 2,
+            "first": "pair_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 2,
+            "first": "pair_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 214
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 22
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 159
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 198
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 95
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 56,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "d331fdf8a77639eb": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 190,
+              "outcomes": "ef26400d2a36389ce8e914fcefd37484bf439b63a601dce7299818f118ff6435",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 239,
+              "outcomes": "7646b1b629065aea55800bc510a8137b1d62365cfb64f39ca734f9b12d4b962f",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 3,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "a0ccdff8be07243576df0f7161cb4fed070290e566582e5e108254a878cddf2a",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "02f1ba4597ecb351879dd83df70aec8ca4ea619a421f64dd165c6f91fae95613"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 143
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 42
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 117
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 132
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 79
+        }
+      },
+      "proxy": {
+        "baseline_checks": 4,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 143,
+        "status": "MATCHED"
+      },
+      "public_runs": 59,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "e1dba883f46de341": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 0,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": false,
+          "lines": 1,
+          "size": 132
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 35
+        },
+        "without_guard": {
+          "complete": false,
+          "lines": 1,
+          "size": 104
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 110
+        },
+        "without_state": {
+          "complete": false,
+          "lines": 1,
+          "size": 85
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 132,
+        "status": "MATCHED"
+      },
+      "public_runs": 58,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "ec138be30d6ca96a": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 2,
+            "first": "pair_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 2,
+            "first": "pair_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 214
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 22
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 159
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 198
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 95
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 56,
+      "sites": 2,
+      "unique_selected": 0
+    },
+    "f8ea0b216d43696d": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": true,
+            "exact_singles": 2,
+            "first": "verified"
+          },
+          "exact_selected": true,
+          "extra": {
+            "private": {
+              "checked": 192,
+              "mismatches": 0,
+              "original_failed": 181,
+              "outcomes": "63b0959ea086ed71d1151015912a813ba2ecb37da82d0b27a64998eaa3f7e960",
+              "passed": true,
+              "width": 16
+            },
+            "stress": {
+              "checked": 320,
+              "mismatches": 0,
+              "original_failed": 227,
+              "outcomes": "29a8298049b4251f0c5395b7dcbd986457435faac8fcec4a1786c62ef939c5fb",
+              "passed": true,
+              "width": 16
+            }
+          },
+          "files": 2,
+          "invalid": 0,
+          "passed": true,
+          "public_passes": 1,
+          "selected": "362aca66ef46b790fdf8aac2e067b9c7f779c3717219f45d9dbacb64c1270d2d",
+          "sites": 2,
+          "status": "UNIQUE",
+          "tree": "6533ed2874abd9a3784f1df6023f40881abd88877f9d3a0f9e243d81a741764e"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 312
+        },
+        "v17": {
+          "complete": true,
+          "lines": 2,
+          "size": 67
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 191
+        },
+        "without_route": {
+          "complete": true,
+          "lines": 2,
+          "size": 302
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 198
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 1,
+        "pairs": 64,
+        "single": 192,
+        "status": "MATCHED"
+      },
+      "public_runs": 58,
+      "sites": 2,
+      "unique_selected": 1
+    },
+    "fdab0a49b45e7951": {
+      "arms": {
+        "expanded": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 2,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "guided": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 2,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "single_cutoff"
+          },
+          "invalid": 0,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        },
+        "v17": {
+          "attempts": 24,
+          "attempts_paired": 8,
+          "diagnostic": {
+            "exact_available": 1,
+            "exact_pair": false,
+            "exact_singles": 1,
+            "first": "outside_exact_vocabulary"
+          },
+          "invalid": 1,
+          "passed": false,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN"
+        }
+      },
+      "coverage": {
+        "union": {
+          "complete": true,
+          "lines": 2,
+          "size": 89
+        },
+        "v17": {
+          "complete": false,
+          "lines": 1,
+          "size": 24
+        },
+        "without_guard": {
+          "complete": true,
+          "lines": 2,
+          "size": 65
+        },
+        "without_route": {
+          "complete": false,
+          "lines": 1,
+          "size": 66
+        },
+        "without_state": {
+          "complete": true,
+          "lines": 2,
+          "size": 71
+        }
+      },
+      "proxy": {
+        "baseline_checks": 1,
+        "checkpoints": 48,
+        "invalid": 4,
+        "pairs": 64,
+        "single": 89,
+        "status": "MATCHED"
+      },
+      "public_runs": 53,
+      "sites": 2,
+      "unique_selected": 0
+    }
+  }
+}

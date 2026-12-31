@@ -1,0 +1,51 @@
+{
+  "base": "917276719122488de45ede51dd0205c28dddcdb9",
+  "bubblewrap": "0.4.0",
+  "development_replayed": 32,
+  "historical_prechecks": 9,
+  "iverilog": "12.0",
+  "live_sessions": 0,
+  "masked_pair": "544e3153c57f",
+  "new_historical_projects": 3,
+  "new_synthetic_inputs": 24,
+  "private_manifest": "8be3587191e04aa71d413af5c34ecb1db76dac4582b864d7281d467529841ac1",
+  "protocol": "1d99281",
+  "public_attempt_budget": 24,
+  "pyslang": "12.2.0",
+  "pytest": "9.2.0",
+  "python": "3.12.13",
+  "sealed_choices": "1c88ea4",
+  "solver": "d16aa93a12697b9d511656c3cfbd33a789828392",
+  "synthetic_control_runs": 216,
+  "tests": {
+    "base": {
+      "errors": 0,
+      "failures": 0,
+      "junit_sha256": "ae61303a9624653edafa25ed903bfa98dcd59925b76908ecfff52e7336dfeef5",
+      "skipped": 0,
+      "tests": 1427,
+      "v18": 0
+    },
+    "confirm": {
+      "errors": 0,
+      "failures": 0,
+      "junit_sha256": "b8eaabba9cc50ec834c6f860ec4e1f27c3262f84d9bafae98afa046dc5faa191",
+      "skipped": 0,
+      "tests": 1496,
+      "v18": 69
+    },
+    "final": {
+      "errors": 0,
+      "failures": 0,
+      "junit_sha256": "fa3fa730ef593b1d0097932b72fdc1a9d0716d7a6ab7e11865c9eaa445759c7f",
+      "skipped": 0,
+      "tests": 1496,
+      "v18": 69
+    }
+  },
+  "trials": {
+    "dev": "00de4f6ca940ae8f33c69453af5d74df35e30edd5435fa7aba0d2b07fbe64320",
+    "syn": "95742fdecfc8f62d29564305b41d584f9cd36e2db67d1288a374cc5dbbbaf643",
+    "upstream": "5418c46ef40716e61c3f78a3134e10170ca764a384e0d2b7c8c4b8d999eba629"
+  }
+}
