@@ -1,0 +1,3147 @@
+{
+  "fixtures": [
+    "private",
+    "stress"
+  ],
+  "pin": "243ca5f75c0b5327c3d54ca3b85bc66420c72fd05cc19c8f9fcc002693c6f0d7",
+  "rows": {
+    "1bd2f3dd5c4e2da7": {
+      "arms": {
+        "state": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN",
+          "trials": [
+            {
+              "errors": 318,
+              "files": 1,
+              "hash": "7908ab904c0f87ecd598898a67e407d3bc2f9d14a37fc2d18c05c2bedbfa509e",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "74f4f2be17bebc426078d87b7101d1e14db92d72bcb47b5b20a86d90c9bbb560"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "976c597c494743dc3b7656f3b1c64c4ca1b9d75a9c4ac38a17553a7738a56796",
+              "kind": "guard-rebind",
+              "lines": 1,
+              "simulations": 1,
+              "status": "ValueError",
+              "tree": "bd43452aea1c110a8bc8937c9c77856064db7cb37e210ff253fe757435cd4125"
+            },
+            {
+              "errors": 345,
+              "files": 1,
+              "hash": "70bcff7fb4d703d69d15a173ad34f1cebdf7d482f07efd9331724ced6fecbff4",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "445340e53753cb9de152dff46c84cf7a5ae737e35af7111285c66560131ea221"
+            },
+            {
+              "errors": 119,
+              "files": 1,
+              "hash": "0c59db7fcaa9deb71248fa4c2ba02de7bf34d6e621efdb3ab6ff24084f0a7ae4",
+              "kind": "state-alu",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "ecbf71e2227e18a81c2c64bdeae95ff83332a662b9a0cb607ac3353727f8e468"
+            },
+            {
+              "errors": 347,
+              "files": 1,
+              "hash": "e33e416ec31cc766193f809d2cf2b838e694cf672bc34cbebfc4f89545293793",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d0414f3db1270acf9d245abe4b0a451b709a0fe45f589eed6f607c64a4fab424"
+            },
+            {
+              "errors": 539,
+              "files": 1,
+              "hash": "5de58a0c3605b9c13d6b1a9397666ace1e51901d370434987da71eea5c2a4895",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b833756a923afe032f30ef220bf69e23778834751f307a5064c1bc35a3bf5525"
+            },
+            {
+              "errors": 837,
+              "files": 1,
+              "hash": "e8e26f65853ea07c652da5cfc5b6daf9e9bad0913e671af343a418b35f761610",
+              "kind": "boolean-write",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "8d7fbc5dbde4637019e133b184f214ea6f70be79f52959fbcbf1d7e1bf3c4472"
+            },
+            {
+              "errors": 809,
+              "files": 1,
+              "hash": "88dd3d90cf2dcf70e451c267864c1fa659308e468a41ab4aedf8b5f48abb2097",
+              "kind": "guard-rebind",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "577770d7ef15ed294c01557d34fbbfa2b2f7bea458da1799ea24d4dbed1edbb7"
+            },
+            {
+              "errors": 25,
+              "files": 1,
+              "hash": "86d58acb44b01491a67aed9e0fccf5d26eb41862e4b763f38d56d19507f230e3",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a658af9d475c9e704abf340972decf9d19af05bf152136748cfa2658399c3682"
+            },
+            {
+              "errors": 700,
+              "files": 1,
+              "hash": "0ba63e26e2ee004c4723e8547593f1fe678cb05b611f8fda3753f220870041af",
+              "kind": "state-index",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "dea1dc2dfdbd462815eb8095b37d71108c7b2110fbdc61410035a5d2c8b1cd38"
+            },
+            {
+              "errors": 809,
+              "files": 1,
+              "hash": "57c12c06000bc374c4705c98433e435dbf6208a081c6953f0893761d246ded67",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d86c0c9f10cbaf281c8ee6221e388d503e325aa1f5d5f423198e4254c783a00c"
+            },
+            {
+              "errors": 25,
+              "files": 1,
+              "hash": "b939e79951f6d28b9ea07ed0b66b52cac57d30ab50719561c9f5c697469715f4",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "916a2940feeb74473fa3fba00b05a9de97d115530ad40e80225da35d4004c8b6"
+            },
+            {
+              "errors": 393,
+              "files": 1,
+              "hash": "24c1dde465cbe2b11d6fdced5658efffffe96460cac68cdff32eb0b3cc22bebd",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "22bd5805a01b67fc419cbb9bafd9ecc39f776fa91265e94d2596c86dcc84b5ee"
+            },
+            {
+              "errors": 283,
+              "files": 1,
+              "hash": "6b6a0a712543b0d4a730d59721185f4bfdec5a3e1c665543d0a1775f45f4848d",
+              "kind": "guard-rebind",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "cc68cec663d5e1c4f8900c0a6b4e2ff3b9f47aa58a8bff020aee83db49bc0e7a"
+            },
+            {
+              "errors": 778,
+              "files": 1,
+              "hash": "c941c5acfe1797291a074d7cc7b91c8b5818cb60e7369d5f0e6d564cec4d9e90",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "53f8c2cf61b97cbbc889888db800367c60ae832f7e69e96e96cca644ee6d8f37"
+            },
+            {
+              "errors": 351,
+              "files": 1,
+              "hash": "b89360be84d7adec1a36753dd6060810df9985feddeceba329a12523d32dc460",
+              "kind": "state-alu",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "4ce28d2ae88be14ded0fef19be4b857f2d801c7a56539e9091f95efdded4602c"
+            },
+            {
+              "errors": 393,
+              "files": 1,
+              "hash": "cd74c1ddd3bad328fa1b16d489bb18319d2413f9398add97fd60764c5fc97966",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "600fc3302ded7f47be57d58b08ebfab63c8d70c0ffa9de3edabf6aba2e084a6d"
+            },
+            {
+              "errors": 287,
+              "files": 1,
+              "hash": "f14d3fd7445ea8f6bee7ad4b990d6d77235c3460f0b3b1642fb6edff00c6d6a8",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "2244b940ea716902ec6b30be3305a7ae168c09d8f9acca9675c4c126ccaa5616"
+            },
+            {
+              "errors": 337,
+              "files": 1,
+              "hash": "90f2fe06388f7b2a680db9d5740b7c5e3efb51cbf12e332b82b48cba42af5888",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "43ad470b58a8e38516e0b051f3421da98d31a604243d35f66ef0582b10e234f4"
+            },
+            {
+              "errors": 439,
+              "files": 1,
+              "hash": "497cd12c0ff21740cf2c3b5c9260de131e8f1854f8318e3cf0ecbec88734f7d4",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "3940e3aac1faeeb78b8cbd7b8fdc3bc4cc8bf73f5e6d97eeccd6651ae315522f"
+            },
+            {
+              "errors": 428,
+              "files": 1,
+              "hash": "16d0c22f29de50e18304eefe13280914a78c845e818a83b746a1fb092657a7e8",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "898e4087098d3033c4821ffe2b29d583454269c7c4e54ed64cd0a556c00c49a1"
+            },
+            {
+              "errors": 662,
+              "files": 1,
+              "hash": "93023af2dce87980164ad39d66842e3ab00703b988753181b485ae054f457e91",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b98f822d48618522f47fa13747f945c39e8bb62f47c2775e9238cb2f95345b14"
+            },
+            {
+              "errors": 581,
+              "files": 1,
+              "hash": "d002b1710817e4cfa1dc5d9a8f93dc1be7c2a8f47456df704e7859f2400e6490",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a19f111b9acf03d2be13e17981918e636df5629970b7ebebdf95ecb6df3e1696"
+            },
+            {
+              "errors": 581,
+              "files": 1,
+              "hash": "d7d8d1cd66d53fb4dc677f69c293c82d0280c0da8fc2d2f518055829fdb2a11b",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d51ffbf389c0a82e2d370f53f0829e8f954328fb887efa50c7594daf3df6c0d9"
+            }
+          ]
+        },
+        "temporal": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN",
+          "trials": [
+            {
+              "errors": 318,
+              "files": 1,
+              "hash": "7908ab904c0f87ecd598898a67e407d3bc2f9d14a37fc2d18c05c2bedbfa509e",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "74f4f2be17bebc426078d87b7101d1e14db92d72bcb47b5b20a86d90c9bbb560"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "976c597c494743dc3b7656f3b1c64c4ca1b9d75a9c4ac38a17553a7738a56796",
+              "kind": "guard-rebind",
+              "lines": 1,
+              "simulations": 1,
+              "status": "ValueError",
+              "tree": "bd43452aea1c110a8bc8937c9c77856064db7cb37e210ff253fe757435cd4125"
+            },
+            {
+              "errors": 345,
+              "files": 1,
+              "hash": "70bcff7fb4d703d69d15a173ad34f1cebdf7d482f07efd9331724ced6fecbff4",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "445340e53753cb9de152dff46c84cf7a5ae737e35af7111285c66560131ea221"
+            },
+            {
+              "errors": 119,
+              "files": 1,
+              "hash": "0c59db7fcaa9deb71248fa4c2ba02de7bf34d6e621efdb3ab6ff24084f0a7ae4",
+              "kind": "state-alu",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "ecbf71e2227e18a81c2c64bdeae95ff83332a662b9a0cb607ac3353727f8e468"
+            },
+            {
+              "errors": 347,
+              "files": 1,
+              "hash": "e33e416ec31cc766193f809d2cf2b838e694cf672bc34cbebfc4f89545293793",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d0414f3db1270acf9d245abe4b0a451b709a0fe45f589eed6f607c64a4fab424"
+            },
+            {
+              "errors": 539,
+              "files": 1,
+              "hash": "5de58a0c3605b9c13d6b1a9397666ace1e51901d370434987da71eea5c2a4895",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b833756a923afe032f30ef220bf69e23778834751f307a5064c1bc35a3bf5525"
+            },
+            {
+              "errors": 837,
+              "files": 1,
+              "hash": "e8e26f65853ea07c652da5cfc5b6daf9e9bad0913e671af343a418b35f761610",
+              "kind": "boolean-write",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "8d7fbc5dbde4637019e133b184f214ea6f70be79f52959fbcbf1d7e1bf3c4472"
+            },
+            {
+              "errors": 809,
+              "files": 1,
+              "hash": "88dd3d90cf2dcf70e451c267864c1fa659308e468a41ab4aedf8b5f48abb2097",
+              "kind": "guard-rebind",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "577770d7ef15ed294c01557d34fbbfa2b2f7bea458da1799ea24d4dbed1edbb7"
+            },
+            {
+              "errors": 25,
+              "files": 1,
+              "hash": "86d58acb44b01491a67aed9e0fccf5d26eb41862e4b763f38d56d19507f230e3",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a658af9d475c9e704abf340972decf9d19af05bf152136748cfa2658399c3682"
+            },
+            {
+              "errors": 700,
+              "files": 1,
+              "hash": "0ba63e26e2ee004c4723e8547593f1fe678cb05b611f8fda3753f220870041af",
+              "kind": "state-index",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "dea1dc2dfdbd462815eb8095b37d71108c7b2110fbdc61410035a5d2c8b1cd38"
+            },
+            {
+              "errors": 809,
+              "files": 1,
+              "hash": "57c12c06000bc374c4705c98433e435dbf6208a081c6953f0893761d246ded67",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d86c0c9f10cbaf281c8ee6221e388d503e325aa1f5d5f423198e4254c783a00c"
+            },
+            {
+              "errors": 25,
+              "files": 1,
+              "hash": "b939e79951f6d28b9ea07ed0b66b52cac57d30ab50719561c9f5c697469715f4",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "916a2940feeb74473fa3fba00b05a9de97d115530ad40e80225da35d4004c8b6"
+            },
+            {
+              "errors": 393,
+              "files": 1,
+              "hash": "24c1dde465cbe2b11d6fdced5658efffffe96460cac68cdff32eb0b3cc22bebd",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "22bd5805a01b67fc419cbb9bafd9ecc39f776fa91265e94d2596c86dcc84b5ee"
+            },
+            {
+              "errors": 283,
+              "files": 1,
+              "hash": "6b6a0a712543b0d4a730d59721185f4bfdec5a3e1c665543d0a1775f45f4848d",
+              "kind": "guard-rebind",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "cc68cec663d5e1c4f8900c0a6b4e2ff3b9f47aa58a8bff020aee83db49bc0e7a"
+            },
+            {
+              "errors": 778,
+              "files": 1,
+              "hash": "c941c5acfe1797291a074d7cc7b91c8b5818cb60e7369d5f0e6d564cec4d9e90",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "53f8c2cf61b97cbbc889888db800367c60ae832f7e69e96e96cca644ee6d8f37"
+            },
+            {
+              "errors": 351,
+              "files": 1,
+              "hash": "b89360be84d7adec1a36753dd6060810df9985feddeceba329a12523d32dc460",
+              "kind": "state-alu",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "4ce28d2ae88be14ded0fef19be4b857f2d801c7a56539e9091f95efdded4602c"
+            },
+            {
+              "errors": 393,
+              "files": 1,
+              "hash": "cd74c1ddd3bad328fa1b16d489bb18319d2413f9398add97fd60764c5fc97966",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "600fc3302ded7f47be57d58b08ebfab63c8d70c0ffa9de3edabf6aba2e084a6d"
+            },
+            {
+              "errors": 287,
+              "files": 1,
+              "hash": "f14d3fd7445ea8f6bee7ad4b990d6d77235c3460f0b3b1642fb6edff00c6d6a8",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "2244b940ea716902ec6b30be3305a7ae168c09d8f9acca9675c4c126ccaa5616"
+            },
+            {
+              "errors": 337,
+              "files": 1,
+              "hash": "90f2fe06388f7b2a680db9d5740b7c5e3efb51cbf12e332b82b48cba42af5888",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "43ad470b58a8e38516e0b051f3421da98d31a604243d35f66ef0582b10e234f4"
+            },
+            {
+              "errors": 439,
+              "files": 1,
+              "hash": "497cd12c0ff21740cf2c3b5c9260de131e8f1854f8318e3cf0ecbec88734f7d4",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "3940e3aac1faeeb78b8cbd7b8fdc3bc4cc8bf73f5e6d97eeccd6651ae315522f"
+            },
+            {
+              "errors": 428,
+              "files": 1,
+              "hash": "16d0c22f29de50e18304eefe13280914a78c845e818a83b746a1fb092657a7e8",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "898e4087098d3033c4821ffe2b29d583454269c7c4e54ed64cd0a556c00c49a1"
+            },
+            {
+              "errors": 662,
+              "files": 1,
+              "hash": "93023af2dce87980164ad39d66842e3ab00703b988753181b485ae054f457e91",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b98f822d48618522f47fa13747f945c39e8bb62f47c2775e9238cb2f95345b14"
+            },
+            {
+              "errors": 581,
+              "files": 1,
+              "hash": "d002b1710817e4cfa1dc5d9a8f93dc1be7c2a8f47456df704e7859f2400e6490",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a19f111b9acf03d2be13e17981918e636df5629970b7ebebdf95ecb6df3e1696"
+            },
+            {
+              "errors": 581,
+              "files": 1,
+              "hash": "d7d8d1cd66d53fb4dc677f69c293c82d0280c0da8fc2d2f518055829fdb2a11b",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d51ffbf389c0a82e2d370f53f0829e8f954328fb887efa50c7594daf3df6c0d9"
+            }
+          ]
+        },
+        "v19": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN",
+          "trials": [
+            {
+              "errors": 318,
+              "files": 1,
+              "hash": "7908ab904c0f87ecd598898a67e407d3bc2f9d14a37fc2d18c05c2bedbfa509e",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "74f4f2be17bebc426078d87b7101d1e14db92d72bcb47b5b20a86d90c9bbb560"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "976c597c494743dc3b7656f3b1c64c4ca1b9d75a9c4ac38a17553a7738a56796",
+              "kind": "guard-rebind",
+              "lines": 1,
+              "simulations": 1,
+              "status": "ValueError",
+              "tree": "bd43452aea1c110a8bc8937c9c77856064db7cb37e210ff253fe757435cd4125"
+            },
+            {
+              "errors": 345,
+              "files": 1,
+              "hash": "70bcff7fb4d703d69d15a173ad34f1cebdf7d482f07efd9331724ced6fecbff4",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "445340e53753cb9de152dff46c84cf7a5ae737e35af7111285c66560131ea221"
+            },
+            {
+              "errors": 119,
+              "files": 1,
+              "hash": "0c59db7fcaa9deb71248fa4c2ba02de7bf34d6e621efdb3ab6ff24084f0a7ae4",
+              "kind": "state-alu",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "ecbf71e2227e18a81c2c64bdeae95ff83332a662b9a0cb607ac3353727f8e468"
+            },
+            {
+              "errors": 347,
+              "files": 1,
+              "hash": "e33e416ec31cc766193f809d2cf2b838e694cf672bc34cbebfc4f89545293793",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d0414f3db1270acf9d245abe4b0a451b709a0fe45f589eed6f607c64a4fab424"
+            },
+            {
+              "errors": 539,
+              "files": 1,
+              "hash": "5de58a0c3605b9c13d6b1a9397666ace1e51901d370434987da71eea5c2a4895",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b833756a923afe032f30ef220bf69e23778834751f307a5064c1bc35a3bf5525"
+            },
+            {
+              "errors": 837,
+              "files": 1,
+              "hash": "e8e26f65853ea07c652da5cfc5b6daf9e9bad0913e671af343a418b35f761610",
+              "kind": "boolean-write",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "8d7fbc5dbde4637019e133b184f214ea6f70be79f52959fbcbf1d7e1bf3c4472"
+            },
+            {
+              "errors": 809,
+              "files": 1,
+              "hash": "88dd3d90cf2dcf70e451c267864c1fa659308e468a41ab4aedf8b5f48abb2097",
+              "kind": "guard-rebind",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "577770d7ef15ed294c01557d34fbbfa2b2f7bea458da1799ea24d4dbed1edbb7"
+            },
+            {
+              "errors": 25,
+              "files": 1,
+              "hash": "86d58acb44b01491a67aed9e0fccf5d26eb41862e4b763f38d56d19507f230e3",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a658af9d475c9e704abf340972decf9d19af05bf152136748cfa2658399c3682"
+            },
+            {
+              "errors": 700,
+              "files": 1,
+              "hash": "0ba63e26e2ee004c4723e8547593f1fe678cb05b611f8fda3753f220870041af",
+              "kind": "state-index",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "dea1dc2dfdbd462815eb8095b37d71108c7b2110fbdc61410035a5d2c8b1cd38"
+            },
+            {
+              "errors": 809,
+              "files": 1,
+              "hash": "57c12c06000bc374c4705c98433e435dbf6208a081c6953f0893761d246ded67",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d86c0c9f10cbaf281c8ee6221e388d503e325aa1f5d5f423198e4254c783a00c"
+            },
+            {
+              "errors": 25,
+              "files": 1,
+              "hash": "b939e79951f6d28b9ea07ed0b66b52cac57d30ab50719561c9f5c697469715f4",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "916a2940feeb74473fa3fba00b05a9de97d115530ad40e80225da35d4004c8b6"
+            },
+            {
+              "errors": 393,
+              "files": 1,
+              "hash": "24c1dde465cbe2b11d6fdced5658efffffe96460cac68cdff32eb0b3cc22bebd",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "22bd5805a01b67fc419cbb9bafd9ecc39f776fa91265e94d2596c86dcc84b5ee"
+            },
+            {
+              "errors": 283,
+              "files": 1,
+              "hash": "6b6a0a712543b0d4a730d59721185f4bfdec5a3e1c665543d0a1775f45f4848d",
+              "kind": "guard-rebind",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "cc68cec663d5e1c4f8900c0a6b4e2ff3b9f47aa58a8bff020aee83db49bc0e7a"
+            },
+            {
+              "errors": 778,
+              "files": 1,
+              "hash": "c941c5acfe1797291a074d7cc7b91c8b5818cb60e7369d5f0e6d564cec4d9e90",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "53f8c2cf61b97cbbc889888db800367c60ae832f7e69e96e96cca644ee6d8f37"
+            },
+            {
+              "errors": 351,
+              "files": 1,
+              "hash": "b89360be84d7adec1a36753dd6060810df9985feddeceba329a12523d32dc460",
+              "kind": "state-alu",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "4ce28d2ae88be14ded0fef19be4b857f2d801c7a56539e9091f95efdded4602c"
+            },
+            {
+              "errors": 393,
+              "files": 1,
+              "hash": "cd74c1ddd3bad328fa1b16d489bb18319d2413f9398add97fd60764c5fc97966",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "600fc3302ded7f47be57d58b08ebfab63c8d70c0ffa9de3edabf6aba2e084a6d"
+            },
+            {
+              "errors": 287,
+              "files": 1,
+              "hash": "f14d3fd7445ea8f6bee7ad4b990d6d77235c3460f0b3b1642fb6edff00c6d6a8",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "2244b940ea716902ec6b30be3305a7ae168c09d8f9acca9675c4c126ccaa5616"
+            },
+            {
+              "errors": 337,
+              "files": 1,
+              "hash": "90f2fe06388f7b2a680db9d5740b7c5e3efb51cbf12e332b82b48cba42af5888",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "43ad470b58a8e38516e0b051f3421da98d31a604243d35f66ef0582b10e234f4"
+            },
+            {
+              "errors": 439,
+              "files": 1,
+              "hash": "497cd12c0ff21740cf2c3b5c9260de131e8f1854f8318e3cf0ecbec88734f7d4",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "3940e3aac1faeeb78b8cbd7b8fdc3bc4cc8bf73f5e6d97eeccd6651ae315522f"
+            },
+            {
+              "errors": 428,
+              "files": 1,
+              "hash": "16d0c22f29de50e18304eefe13280914a78c845e818a83b746a1fb092657a7e8",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "898e4087098d3033c4821ffe2b29d583454269c7c4e54ed64cd0a556c00c49a1"
+            },
+            {
+              "errors": 662,
+              "files": 1,
+              "hash": "93023af2dce87980164ad39d66842e3ab00703b988753181b485ae054f457e91",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b98f822d48618522f47fa13747f945c39e8bb62f47c2775e9238cb2f95345b14"
+            },
+            {
+              "errors": 581,
+              "files": 1,
+              "hash": "d002b1710817e4cfa1dc5d9a8f93dc1be7c2a8f47456df704e7859f2400e6490",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a19f111b9acf03d2be13e17981918e636df5629970b7ebebdf95ecb6df3e1696"
+            },
+            {
+              "errors": 581,
+              "files": 1,
+              "hash": "d7d8d1cd66d53fb4dc677f69c293c82d0280c0da8fc2d2f518055829fdb2a11b",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d51ffbf389c0a82e2d370f53f0829e8f954328fb887efa50c7594daf3df6c0d9"
+            }
+          ]
+        }
+      },
+      "generation": {
+        "blocks": 0,
+        "bounds": 0,
+        "capture": 0,
+        "events": 0,
+        "geometry": 0,
+        "parameters": 0,
+        "qualifiers": 0,
+        "state": 0
+      },
+      "prior": 876,
+      "profile": "strict",
+      "proxy": {
+        "fit": 0,
+        "invalid": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 25,
+      "reference_files_changed": 1,
+      "reference_tree": "109b8c3f54a553a42bbd7984a3920ee2ca849e5426b6776a3a44d93a8f253f0d",
+      "unique_selected": 0
+    },
+    "618ab2100fbd35dd": {
+      "arms": {
+        "state": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 2,
+          "selected": null,
+          "status": "AMBIGUOUS",
+          "trials": [
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "7b0b995375651f5a6094044c2d8eb7f57bad780585dee229676d25b323a7c6b9",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "18a63a566f5cc52b28edca8464088e2303f76bdc930e60863e4b2e980aaea233"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "a1e3565ccc31da21692ff6b888e3b77af851a502b85933f785a57954ae95b756",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "8cd7217c46e225ddf3fda01bc58510b3fb53504522e154aeff5fddc73147fc5b"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "9db88a7717e76b1f167c001b82e7010139373f54b09c7e648211b663c9cadab0",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c11f0da246c184a089fe2e565a44028497cae5cff37ba95b87c7cde15e0233c7"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "1febe0d8350d933a8cf88a4f90a60f8020fac96b6ce93447f05e309ce822e8b4",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "5c83a6c1d9198bdc83e7e7db1808625641b99702e3ff58b3fb1743eaf59fb4b0"
+            },
+            {
+              "errors": 25,
+              "files": 1,
+              "hash": "0d16a4e5e142a4e9621219b10239c081a3bc98177636e5c9ecb35cb36369bd06",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "261a8d0cd0f194e95594a95ddae5cf27468d0f82a5d56569940689c5ca3736df"
+            },
+            {
+              "errors": 0,
+              "files": 1,
+              "hash": "11151332f5c9b2f354a797d55742f060b262b7f1c974f71ea0c7f7c3a0570644",
+              "kind": "route-lane",
+              "lines": 1,
+              "simulations": 1,
+              "status": "PASS",
+              "tree": "eed9751f6b348afca045e9b6eb2eee0d05395e9bb03b37b8b72bd9476c8be33f"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "ca0e2a5343069831955b1bcc7510b024754c45176b8aeae7a7117a1ddaff54d7",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "4bd37ea472f21fc21f09203cff6dd688439cf96adf60386231e1761e36ff2b83"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "b4925214c8efc647982bd3715542d369ec8c5a94f7e138462232c8cf9e0a5fa9",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d6bff0d72e55459faa6a8004a16cc2593500c802abb61c438ce92377b8cc5608"
+            },
+            {
+              "errors": 15,
+              "files": 1,
+              "hash": "777b2f3ec6e1e30369f78c817c94d69b08f90af9c7d2175121530d39ec25d315",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "9d386e42ae0ca0c85a199e7be383b3f0dccfa6ceb87648896a42cfd2f4b541d0"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "e4e5ad8dc4ccc2d565380e2ebd3800a70155257fa4d694cca1d33ee0e5f40f40",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "fdd8f3c11ac1fc1fa0d6f49a020d8bfa1b8e14589a18f76efa26f097d381980d"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "af3f7c4232877d075ef69c658448d3e3f1ec28a874e6f53471000fe9a0b4ab2f",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "edb6e4638f2c30c1f6ef071d1aa59664c1f6377d6e5f4db6f0a813fc4b30d0b6"
+            },
+            {
+              "errors": 50,
+              "files": 1,
+              "hash": "aeab5ccc1622bcca930ca59eddbdf9ccf45147c436a011dfebce62f9533487b2",
+              "kind": "route-lane",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a5c1b59e3f5490b19cf85134db943a1a01181672baf9041b9e0096da043e1752"
+            },
+            {
+              "errors": 15,
+              "files": 1,
+              "hash": "1d82abf89a332491e481239250f07d38b050d45cf0fd3519d10176a4a6f42ab7",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "73ba9e992ec66d300fb583328dc9a431958f3e3e02ed79dc78986259e920fb1c"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "26f8a12590923242774ec154e45fba6e7cbbf0fe3da3901fac6c28a6679d68eb",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "85115d12b20f559cc10e19ecb6175e1e27919037889b5a68e623cba594113c38"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "bfe7cada23a9dbeae77cae05d8f1a8a93b70f7ef1f4d559cd09c86b54aba9972",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "fa6bef9ac8e31f56f8f48619400ce037e8b785301ac14ae4ec9f4d68e320ec31"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "f2858a5b1f8fd9f251dbf6d8c437089dc85dddb6ac311dc78a0c18e9b6cad888",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "59d0f18d9f513868101c5d07730b1af805896c7e42219a25e8bc443690edad84"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "c17ecd8b9f4e9541891df75fc83038ac87a8c00f47a13bb713c22c6aa4d0d09b",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "ef34745242b52d6aaa5ad01ed5371c37758ffe49c276074ef6dad4cd73079860"
+            },
+            {
+              "errors": 0,
+              "files": 1,
+              "hash": "7f6bcb7b55703d40d40ac09758b2b6cfbbe1242634ca534271f12d5c9df93dcd",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "PASS",
+              "tree": "b6cddc9b5c7ba74d45fe673f40fef9075d15cb2abc6c76a4445ec98ca6c5026e"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "4a65b3441a95243fe03a604f8d646bfad1b903b62113d383ee2472e77fecd2d1",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "9435e9c70114f26c72bb2a3de7752bfd15755746daba38604d913e43f293c43b"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "e1c0895ad850829957f514748d06c2fa6db6ec4beb16aa3decd543edb1be9e25",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "2fc1b60962ca6a2a809e06a25596d0628b28aef77fcc15fc3d2113fdfc05bac8"
+            },
+            {
+              "errors": 45,
+              "files": 1,
+              "hash": "e1d0c900c78507de1b6a8101328b6d3caad18345f7dbd1d83afbdef749c781ba",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a0b8e96764dcdf629b83794c54c2fca631a72c1302ebf74ee2aa7fe7bd53958d"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "93693126195c8d5a0b0d7cb0cdfa14a7d00c9e6d4e3023605725ca520d0c8b20",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d1f1ceed2a29bb0761bc6e903de36fd7cc33b9a5a33e2da2893be4e3e24d945a"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "313addc2dd5e45b60c798f4b678ad309286a46d7f95e4d9c34a50a147b47b797",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "306920fd17fdb39e71b0142c4dca90eac04c838c2d93d8d00adeb124d2f98deb"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "6ba28a0d5b3ec008410eab8f58129ecc61eaa5f5c8b3988a27d19c53173b0c4d",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "0adf7a5a97a16290e7a78f52b6c62fe8e2f8ccf5485b8a0b06595b14edf9f8a1"
+            }
+          ]
+        },
+        "temporal": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 2,
+          "selected": null,
+          "status": "AMBIGUOUS",
+          "trials": [
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "7b0b995375651f5a6094044c2d8eb7f57bad780585dee229676d25b323a7c6b9",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "18a63a566f5cc52b28edca8464088e2303f76bdc930e60863e4b2e980aaea233"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "a1e3565ccc31da21692ff6b888e3b77af851a502b85933f785a57954ae95b756",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "8cd7217c46e225ddf3fda01bc58510b3fb53504522e154aeff5fddc73147fc5b"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "9db88a7717e76b1f167c001b82e7010139373f54b09c7e648211b663c9cadab0",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c11f0da246c184a089fe2e565a44028497cae5cff37ba95b87c7cde15e0233c7"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "1febe0d8350d933a8cf88a4f90a60f8020fac96b6ce93447f05e309ce822e8b4",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "5c83a6c1d9198bdc83e7e7db1808625641b99702e3ff58b3fb1743eaf59fb4b0"
+            },
+            {
+              "errors": 25,
+              "files": 1,
+              "hash": "0d16a4e5e142a4e9621219b10239c081a3bc98177636e5c9ecb35cb36369bd06",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "261a8d0cd0f194e95594a95ddae5cf27468d0f82a5d56569940689c5ca3736df"
+            },
+            {
+              "errors": 0,
+              "files": 1,
+              "hash": "11151332f5c9b2f354a797d55742f060b262b7f1c974f71ea0c7f7c3a0570644",
+              "kind": "route-lane",
+              "lines": 1,
+              "simulations": 1,
+              "status": "PASS",
+              "tree": "eed9751f6b348afca045e9b6eb2eee0d05395e9bb03b37b8b72bd9476c8be33f"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "ca0e2a5343069831955b1bcc7510b024754c45176b8aeae7a7117a1ddaff54d7",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "4bd37ea472f21fc21f09203cff6dd688439cf96adf60386231e1761e36ff2b83"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "b4925214c8efc647982bd3715542d369ec8c5a94f7e138462232c8cf9e0a5fa9",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d6bff0d72e55459faa6a8004a16cc2593500c802abb61c438ce92377b8cc5608"
+            },
+            {
+              "errors": 15,
+              "files": 1,
+              "hash": "777b2f3ec6e1e30369f78c817c94d69b08f90af9c7d2175121530d39ec25d315",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "9d386e42ae0ca0c85a199e7be383b3f0dccfa6ceb87648896a42cfd2f4b541d0"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "e4e5ad8dc4ccc2d565380e2ebd3800a70155257fa4d694cca1d33ee0e5f40f40",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "fdd8f3c11ac1fc1fa0d6f49a020d8bfa1b8e14589a18f76efa26f097d381980d"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "af3f7c4232877d075ef69c658448d3e3f1ec28a874e6f53471000fe9a0b4ab2f",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "edb6e4638f2c30c1f6ef071d1aa59664c1f6377d6e5f4db6f0a813fc4b30d0b6"
+            },
+            {
+              "errors": 50,
+              "files": 1,
+              "hash": "aeab5ccc1622bcca930ca59eddbdf9ccf45147c436a011dfebce62f9533487b2",
+              "kind": "route-lane",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a5c1b59e3f5490b19cf85134db943a1a01181672baf9041b9e0096da043e1752"
+            },
+            {
+              "errors": 15,
+              "files": 1,
+              "hash": "1d82abf89a332491e481239250f07d38b050d45cf0fd3519d10176a4a6f42ab7",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "73ba9e992ec66d300fb583328dc9a431958f3e3e02ed79dc78986259e920fb1c"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "26f8a12590923242774ec154e45fba6e7cbbf0fe3da3901fac6c28a6679d68eb",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "85115d12b20f559cc10e19ecb6175e1e27919037889b5a68e623cba594113c38"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "f2858a5b1f8fd9f251dbf6d8c437089dc85dddb6ac311dc78a0c18e9b6cad888",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "59d0f18d9f513868101c5d07730b1af805896c7e42219a25e8bc443690edad84"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "c17ecd8b9f4e9541891df75fc83038ac87a8c00f47a13bb713c22c6aa4d0d09b",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "ef34745242b52d6aaa5ad01ed5371c37758ffe49c276074ef6dad4cd73079860"
+            },
+            {
+              "errors": 45,
+              "files": 1,
+              "hash": "f6fb573975b142bc7072929b51e4fef67ad9180f0718d6af49229c7a10a4f71c",
+              "kind": "capture-held",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "7a2e1e2c7ae2897813fdddd399136a418d0acb4fe6b51c9577ca22a07ac05f40"
+            },
+            {
+              "errors": 0,
+              "files": 1,
+              "hash": "7f6bcb7b55703d40d40ac09758b2b6cfbbe1242634ca534271f12d5c9df93dcd",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "PASS",
+              "tree": "b6cddc9b5c7ba74d45fe673f40fef9075d15cb2abc6c76a4445ec98ca6c5026e"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "4a65b3441a95243fe03a604f8d646bfad1b903b62113d383ee2472e77fecd2d1",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "9435e9c70114f26c72bb2a3de7752bfd15755746daba38604d913e43f293c43b"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "e1c0895ad850829957f514748d06c2fa6db6ec4beb16aa3decd543edb1be9e25",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "2fc1b60962ca6a2a809e06a25596d0628b28aef77fcc15fc3d2113fdfc05bac8"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "7ecb0155362183c670c6715fc78d56eb0891983b615bd69f2b1f03b0fbd90d5c",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "727302cc8a8f6194afc7d9d598f343089a5ec3e53e111393c20ff6475cb04d54"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "632c74bfefc7673718e745db846ca46b3e7d29dc15b34b3c155eaf7d3ed1de16",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "71860e7dabd40a1a55a14d324930f3f120fc3f77d902d8155162e9ebf6b29326"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "1d4a8e0c0de44ed767970ad42749924a0f03986cade66ae17d05fb2d0fcd6f5b",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "6235b4170c8fe1d1eb2a6b63b1b61ba1eda59a35db7ef172d2c384676fe2e9c5"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "6cb861bd24e69a3224df41e7bd6d7079b879563ece5cb650ea9cb1ae61484aa4",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b0f9c2a6d3b183bd3788800bf65809c14ae2bebfe8045223633b6494ac71e7c6"
+            }
+          ]
+        },
+        "v19": {
+          "attempts": 24,
+          "blocked": 0,
+          "extra": {
+            "private": {
+              "checked": 9,
+              "mismatches": 1,
+              "original_failed": 5,
+              "outcomes": "d92ba08a2baf64c70507a491fc8a89ae07057737591b157639146675f0d1639e",
+              "passed": false,
+              "width": 21
+            },
+            "stress": {
+              "checked": 15,
+              "mismatches": 1,
+              "original_failed": 8,
+              "outcomes": "0b6c0de20483029f4fd74ab1c1a72f0a5659273d4f0cf5d820615e1e33ed036e",
+              "passed": false,
+              "width": 21
+            }
+          },
+          "identical_to_upstream": false,
+          "kind": "route-lane",
+          "lines": 1,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 1,
+          "selected": "11151332f5c9b2f354a797d55742f060b262b7f1c974f71ea0c7f7c3a0570644",
+          "status": "UNIQUE",
+          "tree": "eed9751f6b348afca045e9b6eb2eee0d05395e9bb03b37b8b72bd9476c8be33f",
+          "trials": [
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "7b0b995375651f5a6094044c2d8eb7f57bad780585dee229676d25b323a7c6b9",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "18a63a566f5cc52b28edca8464088e2303f76bdc930e60863e4b2e980aaea233"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "a1e3565ccc31da21692ff6b888e3b77af851a502b85933f785a57954ae95b756",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "8cd7217c46e225ddf3fda01bc58510b3fb53504522e154aeff5fddc73147fc5b"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "9db88a7717e76b1f167c001b82e7010139373f54b09c7e648211b663c9cadab0",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c11f0da246c184a089fe2e565a44028497cae5cff37ba95b87c7cde15e0233c7"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "1febe0d8350d933a8cf88a4f90a60f8020fac96b6ce93447f05e309ce822e8b4",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "5c83a6c1d9198bdc83e7e7db1808625641b99702e3ff58b3fb1743eaf59fb4b0"
+            },
+            {
+              "errors": 25,
+              "files": 1,
+              "hash": "0d16a4e5e142a4e9621219b10239c081a3bc98177636e5c9ecb35cb36369bd06",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "261a8d0cd0f194e95594a95ddae5cf27468d0f82a5d56569940689c5ca3736df"
+            },
+            {
+              "errors": 0,
+              "files": 1,
+              "hash": "11151332f5c9b2f354a797d55742f060b262b7f1c974f71ea0c7f7c3a0570644",
+              "kind": "route-lane",
+              "lines": 1,
+              "simulations": 1,
+              "status": "PASS",
+              "tree": "eed9751f6b348afca045e9b6eb2eee0d05395e9bb03b37b8b72bd9476c8be33f"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "ca0e2a5343069831955b1bcc7510b024754c45176b8aeae7a7117a1ddaff54d7",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "4bd37ea472f21fc21f09203cff6dd688439cf96adf60386231e1761e36ff2b83"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "b4925214c8efc647982bd3715542d369ec8c5a94f7e138462232c8cf9e0a5fa9",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d6bff0d72e55459faa6a8004a16cc2593500c802abb61c438ce92377b8cc5608"
+            },
+            {
+              "errors": 15,
+              "files": 1,
+              "hash": "777b2f3ec6e1e30369f78c817c94d69b08f90af9c7d2175121530d39ec25d315",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "9d386e42ae0ca0c85a199e7be383b3f0dccfa6ceb87648896a42cfd2f4b541d0"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "e4e5ad8dc4ccc2d565380e2ebd3800a70155257fa4d694cca1d33ee0e5f40f40",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "fdd8f3c11ac1fc1fa0d6f49a020d8bfa1b8e14589a18f76efa26f097d381980d"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "af3f7c4232877d075ef69c658448d3e3f1ec28a874e6f53471000fe9a0b4ab2f",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "edb6e4638f2c30c1f6ef071d1aa59664c1f6377d6e5f4db6f0a813fc4b30d0b6"
+            },
+            {
+              "errors": 50,
+              "files": 1,
+              "hash": "aeab5ccc1622bcca930ca59eddbdf9ccf45147c436a011dfebce62f9533487b2",
+              "kind": "route-lane",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a5c1b59e3f5490b19cf85134db943a1a01181672baf9041b9e0096da043e1752"
+            },
+            {
+              "errors": 15,
+              "files": 1,
+              "hash": "1d82abf89a332491e481239250f07d38b050d45cf0fd3519d10176a4a6f42ab7",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "73ba9e992ec66d300fb583328dc9a431958f3e3e02ed79dc78986259e920fb1c"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "26f8a12590923242774ec154e45fba6e7cbbf0fe3da3901fac6c28a6679d68eb",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "85115d12b20f559cc10e19ecb6175e1e27919037889b5a68e623cba594113c38"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "bfe7cada23a9dbeae77cae05d8f1a8a93b70f7ef1f4d559cd09c86b54aba9972",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "fa6bef9ac8e31f56f8f48619400ce037e8b785301ac14ae4ec9f4d68e320ec31"
+            },
+            {
+              "errors": 15,
+              "files": 1,
+              "hash": "25cb2440c8c889efe6b1f0c8c2952c900d8b709ed8a0105d70b8a33dbbd0e999",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "bf0b8ee3bebfb2cef70cc07eb7531e6f55af35421e71285ee2f77ca7d8997622"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "f2858a5b1f8fd9f251dbf6d8c437089dc85dddb6ac311dc78a0c18e9b6cad888",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "59d0f18d9f513868101c5d07730b1af805896c7e42219a25e8bc443690edad84"
+            },
+            {
+              "errors": 45,
+              "files": 1,
+              "hash": "e1d0c900c78507de1b6a8101328b6d3caad18345f7dbd1d83afbdef749c781ba",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a0b8e96764dcdf629b83794c54c2fca631a72c1302ebf74ee2aa7fe7bd53958d"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "93693126195c8d5a0b0d7cb0cdfa14a7d00c9e6d4e3023605725ca520d0c8b20",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d1f1ceed2a29bb0761bc6e903de36fd7cc33b9a5a33e2da2893be4e3e24d945a"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "313addc2dd5e45b60c798f4b678ad309286a46d7f95e4d9c34a50a147b47b797",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "306920fd17fdb39e71b0142c4dca90eac04c838c2d93d8d00adeb124d2f98deb"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "6ba28a0d5b3ec008410eab8f58129ecc61eaa5f5c8b3988a27d19c53173b0c4d",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "0adf7a5a97a16290e7a78f52b6c62fe8e2f8ccf5485b8a0b06595b14edf9f8a1"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "d760aca759a68aff759b1994767d314925de2e6800abf7add3562812d7d45d5c",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "fc2f3faa7a56b7ad64d4e5ff6005f8e38f5bf862de4997578e2f7beae736c7c6"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "25c5a466307a3d306c1309a577082992c14b51cf441251b92e837e9b04d6dbb6",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "659b2e1e6f3c1ecd88feb9791afa59b6fa1a09d1a2e1789e37d0c5329ce2624c"
+            },
+            {
+              "errors": 10,
+              "files": 1,
+              "hash": "20250420b56ceff2f67858eb02acf10a6bd96eda88faeb297dc933a68c15342e",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "14255891255f2448edaa7a6a2cf9b1372c77238f2e5af4e2ed0cba526027d8fe"
+            }
+          ]
+        }
+      },
+      "generation": {
+        "blocks": 1,
+        "bounds": 0,
+        "capture": 1,
+        "events": 4,
+        "geometry": 0,
+        "parameters": 0,
+        "qualifiers": 0,
+        "state": 0
+      },
+      "prior": 1147,
+      "profile": "strict",
+      "proxy": {
+        "fit": 0,
+        "invalid": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 34,
+      "reference_files_changed": 1,
+      "reference_tree": "02e52f633220b04cfb93e063fdfb267c20895f65b6b9e512fec9b1cbbb471807",
+      "unique_selected": 1
+    },
+    "8dcbd5be5c3c2321": {
+      "arms": {
+        "state": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN",
+          "trials": [
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "66be505b19b71dbda80740016ead3a4e593faff66a616e665a044a46e0a19cdc",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "4cff1816afe36c526b627a502688bfea574c4ecf9c498f28346ce93b4caa2337"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "96d0e7f81a89a876476d8fdd9c2275d519ec8c175369d605a1294750d7025ad9",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "3cfbca94a934cd025fa2b6f26a910047901b983daa9642d881ce361f262facd2"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "2f8e015eb1f75c3be063db9957206c5f673782b28c0a791a4bcd11208461ca41",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "1cbd247428f880a7dc29bc08dd9920cded299039396e45d559da0c240e9fd9ae"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "fe3b1e9373fa42ca39e764b8f06fa5706dc16f5888e6194f6ff0d726da194796",
+              "kind": "state-index",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "db5e29be7a9fb1381ad0e8d963f3390903fd64ec5c9686a7eb94eca457d05868"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "f3a30ead17d7a0f10775616c98a79db150ff85c3047785cd0cdbe5780a15c970",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "eb9c15e09d3ab14a4826a022b7938de00193ff71aa68ce6b3d927c5a4c0e49d0"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "2bc85433094fb8f63186a375517eac8769608e25e697b8096e1cbd4cbd7de501",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "f9d0319e852ba7219d170d1bc834f123814d48fd63c8864cef863e6ed441e48c"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "4301f36a5d04344cb3658192900002893ebd1ee26708ca73c09a9c8a82f34c38",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "62e141a909f09a5810f97af089b5b372035021c0ccff807ac5bce4695cefe5a3"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "711a55cbc4076b2752d22e20a2e7955fc833352a9deb327c2527733c8d3cb2b5",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "1e3522a53a155ccdd40cbdd98483502ab29208ac2f5a44467baf468e8ac63640"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "fa1c44bf856dd7eba84377fa569c4502ce41a28dc3f88e9be8ca268d5708d928",
+              "kind": "block-priority",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "5ff465c7258314c5162693140beb0d6c887d196a96c0ed1d624af0c888e1834a"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "d517a52842edbb48f0cf2eaa71da61969b0d2bebe8c650d9c7eb029f9a1b805c",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d9ed25e39e8a9346717e361d2ac2bd064f465ec1fd258a8d960e47f4726ea36d"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "44c400310a15c483df751f81c94db8eadde229dcba62ee9ebf282ad0e4279957",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "31dce99942b124e5fef4bb0ff45f0ea6ae3c1dab091e7274c2771007b2849f09"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "dcd7fd1b1eea25dd47be4b10e4d05ce45697a7c7ec8a425ffa9cc1c8f1c052f8",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "71a224bf9dc618ccfd900fbdc156c4aaaa6c389c941ebadb0a5177c0b0834cd9"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "72f8b7182548c2160061f9f8869bab2101f53537b4732c3c7f29bee309f9f220",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "f32aa74204587e55a2257c29075ef7ee73b9e90638f89c8352b50e1aad6c1de8"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "dae5f3e7490476a13c207b84899a1212b8edb94880c5a633fd376e4ac802629b",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "42e57b142deadca56b93f48786c5beb1835c32225cab08bd309b5662185725c6"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "f482108e06daf859acda7b4846243b32e09df5a76836c77441cd4f8dfff85c5d",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "7bb4fc1624e17102bb74a4e7df864a6713fdcfdd54f87171bfe5b43c8af4f116"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "3c63f8b1513c4eae9174d5640992826241ae258ef4b97512ac9101818a53416b",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "8c983e68fe702d70ab877fbf786d310e0c987bbb6039f01e9363e6e3e1a762bf"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "1bc2e1faf365604136652a174649f5ac8a041a81e213e8872150300d48a36854",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "b900611c380216b6836a2d34246349e1683237a3a14b3b145d44687c0358101b"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "500abe7d90c70b2d02487c31a21762aeef8e0bf068d242cf807b9d934af0a9a8",
+              "kind": "stage-forward",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "2aa40d99ee734d1d37567315ccba7b1f7289e40da69c21c4fe80ae56cab3b2a7"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "18ede34073436296c7f6b3f7572bc3df73a06de89ffc01432193ec7f9bccd0b7",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "3fcd777667888852eb2ba8ad859fd5c869a4262514f133e345f79711a9a14307"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "563a67cca7f5e6a9bf5c2b395e8767ca1e09600def7f400c3618289890188b6a",
+              "kind": "stage-forward",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "e5a2b2beb49970302d2c8444035c532707fe54189edcd1f8a786c4d19b45c811"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "338f4ff2cef3af110455df50ce7a1c7cac7a09d56e4b19404dd0c7d4a469fb8b",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "59a8c98e85a17d83af45b4860f9d7bf83bc18ba1be0e8252263958cb048c534c"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "0cbb48dd88e02563b26cd7ae270728da0df120c6e3e22eade9b2509b4d8cd944",
+              "kind": "stage-forward",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a3fe9d1d459e61b4be10dd411ffa12990f931c73ab323ad279f4aab351035bbd"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "6248a0b342dcee9ea7f538577bdf40e571c9729b8ac3f6973f57ee6703a6e3b4",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "aad556f5e95590808ba774ecb9d76bb3bdeb665bbbde9ef9ee45003173e12368"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "a77f146142ae15eca66a4d69b83d8dfebb4c5c986257b7d7fa2dc40d2583cee1",
+              "kind": "stage-forward",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "46a045658bad2edeb48e839a25a45158742257e5c33aa7e9c500d86c3353f4fa"
+            }
+          ]
+        },
+        "temporal": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN",
+          "trials": [
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "66be505b19b71dbda80740016ead3a4e593faff66a616e665a044a46e0a19cdc",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "4cff1816afe36c526b627a502688bfea574c4ecf9c498f28346ce93b4caa2337"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "96d0e7f81a89a876476d8fdd9c2275d519ec8c175369d605a1294750d7025ad9",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "3cfbca94a934cd025fa2b6f26a910047901b983daa9642d881ce361f262facd2"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "2f8e015eb1f75c3be063db9957206c5f673782b28c0a791a4bcd11208461ca41",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "1cbd247428f880a7dc29bc08dd9920cded299039396e45d559da0c240e9fd9ae"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "fe3b1e9373fa42ca39e764b8f06fa5706dc16f5888e6194f6ff0d726da194796",
+              "kind": "state-index",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "db5e29be7a9fb1381ad0e8d963f3390903fd64ec5c9686a7eb94eca457d05868"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "f3a30ead17d7a0f10775616c98a79db150ff85c3047785cd0cdbe5780a15c970",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "eb9c15e09d3ab14a4826a022b7938de00193ff71aa68ce6b3d927c5a4c0e49d0"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "2bc85433094fb8f63186a375517eac8769608e25e697b8096e1cbd4cbd7de501",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "f9d0319e852ba7219d170d1bc834f123814d48fd63c8864cef863e6ed441e48c"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "4301f36a5d04344cb3658192900002893ebd1ee26708ca73c09a9c8a82f34c38",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "62e141a909f09a5810f97af089b5b372035021c0ccff807ac5bce4695cefe5a3"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "711a55cbc4076b2752d22e20a2e7955fc833352a9deb327c2527733c8d3cb2b5",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "1e3522a53a155ccdd40cbdd98483502ab29208ac2f5a44467baf468e8ac63640"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "fa1c44bf856dd7eba84377fa569c4502ce41a28dc3f88e9be8ca268d5708d928",
+              "kind": "block-priority",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "5ff465c7258314c5162693140beb0d6c887d196a96c0ed1d624af0c888e1834a"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "d517a52842edbb48f0cf2eaa71da61969b0d2bebe8c650d9c7eb029f9a1b805c",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d9ed25e39e8a9346717e361d2ac2bd064f465ec1fd258a8d960e47f4726ea36d"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "44c400310a15c483df751f81c94db8eadde229dcba62ee9ebf282ad0e4279957",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "31dce99942b124e5fef4bb0ff45f0ea6ae3c1dab091e7274c2771007b2849f09"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "dcd7fd1b1eea25dd47be4b10e4d05ce45697a7c7ec8a425ffa9cc1c8f1c052f8",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "71a224bf9dc618ccfd900fbdc156c4aaaa6c389c941ebadb0a5177c0b0834cd9"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "72f8b7182548c2160061f9f8869bab2101f53537b4732c3c7f29bee309f9f220",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "f32aa74204587e55a2257c29075ef7ee73b9e90638f89c8352b50e1aad6c1de8"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "dae5f3e7490476a13c207b84899a1212b8edb94880c5a633fd376e4ac802629b",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "42e57b142deadca56b93f48786c5beb1835c32225cab08bd309b5662185725c6"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "f482108e06daf859acda7b4846243b32e09df5a76836c77441cd4f8dfff85c5d",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "7bb4fc1624e17102bb74a4e7df864a6713fdcfdd54f87171bfe5b43c8af4f116"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "3c63f8b1513c4eae9174d5640992826241ae258ef4b97512ac9101818a53416b",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "8c983e68fe702d70ab877fbf786d310e0c987bbb6039f01e9363e6e3e1a762bf"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "1bc2e1faf365604136652a174649f5ac8a041a81e213e8872150300d48a36854",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "b900611c380216b6836a2d34246349e1683237a3a14b3b145d44687c0358101b"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "500abe7d90c70b2d02487c31a21762aeef8e0bf068d242cf807b9d934af0a9a8",
+              "kind": "stage-forward",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "2aa40d99ee734d1d37567315ccba7b1f7289e40da69c21c4fe80ae56cab3b2a7"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "18ede34073436296c7f6b3f7572bc3df73a06de89ffc01432193ec7f9bccd0b7",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "3fcd777667888852eb2ba8ad859fd5c869a4262514f133e345f79711a9a14307"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "563a67cca7f5e6a9bf5c2b395e8767ca1e09600def7f400c3618289890188b6a",
+              "kind": "stage-forward",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "e5a2b2beb49970302d2c8444035c532707fe54189edcd1f8a786c4d19b45c811"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "338f4ff2cef3af110455df50ce7a1c7cac7a09d56e4b19404dd0c7d4a469fb8b",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "59a8c98e85a17d83af45b4860f9d7bf83bc18ba1be0e8252263958cb048c534c"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "0cbb48dd88e02563b26cd7ae270728da0df120c6e3e22eade9b2509b4d8cd944",
+              "kind": "stage-forward",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a3fe9d1d459e61b4be10dd411ffa12990f931c73ab323ad279f4aab351035bbd"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "6248a0b342dcee9ea7f538577bdf40e571c9729b8ac3f6973f57ee6703a6e3b4",
+              "kind": "event-advance",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "aad556f5e95590808ba774ecb9d76bb3bdeb665bbbde9ef9ee45003173e12368"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "a77f146142ae15eca66a4d69b83d8dfebb4c5c986257b7d7fa2dc40d2583cee1",
+              "kind": "stage-forward",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "46a045658bad2edeb48e839a25a45158742257e5c33aa7e9c500d86c3353f4fa"
+            }
+          ]
+        },
+        "v19": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN",
+          "trials": [
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "66be505b19b71dbda80740016ead3a4e593faff66a616e665a044a46e0a19cdc",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "4cff1816afe36c526b627a502688bfea574c4ecf9c498f28346ce93b4caa2337"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "96d0e7f81a89a876476d8fdd9c2275d519ec8c175369d605a1294750d7025ad9",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "3cfbca94a934cd025fa2b6f26a910047901b983daa9642d881ce361f262facd2"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "2f8e015eb1f75c3be063db9957206c5f673782b28c0a791a4bcd11208461ca41",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "1cbd247428f880a7dc29bc08dd9920cded299039396e45d559da0c240e9fd9ae"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "fe3b1e9373fa42ca39e764b8f06fa5706dc16f5888e6194f6ff0d726da194796",
+              "kind": "state-index",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "db5e29be7a9fb1381ad0e8d963f3390903fd64ec5c9686a7eb94eca457d05868"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "f3a30ead17d7a0f10775616c98a79db150ff85c3047785cd0cdbe5780a15c970",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "eb9c15e09d3ab14a4826a022b7938de00193ff71aa68ce6b3d927c5a4c0e49d0"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "2bc85433094fb8f63186a375517eac8769608e25e697b8096e1cbd4cbd7de501",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "f9d0319e852ba7219d170d1bc834f123814d48fd63c8864cef863e6ed441e48c"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "4301f36a5d04344cb3658192900002893ebd1ee26708ca73c09a9c8a82f34c38",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "62e141a909f09a5810f97af089b5b372035021c0ccff807ac5bce4695cefe5a3"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "711a55cbc4076b2752d22e20a2e7955fc833352a9deb327c2527733c8d3cb2b5",
+              "kind": "guard-compose",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "1e3522a53a155ccdd40cbdd98483502ab29208ac2f5a44467baf468e8ac63640"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "a453f72c668ca5272b35cd7f019061af20f10399e33e1a11349a96f7ec65bbe0",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "f818952f2e77f625af7d22af401b7fe939635e77125dd6688911b1896a25b152"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "3122a1030e4d55cfc26d851479f2bfc3e8089957b292ac1fd66af5831d51d3bd",
+              "kind": "state-index",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "dfa12d6097e638d4193128f83dce5dba22b1d94050bf2834d1c4a132b9929df8"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "49e84168dcdf142bf68daf78aa3a7e3a04c8ece7d83d48d51ac807228cf10d0e",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "2f82ae234f8095a6819289a9dd8ac8e9d7d522fcc94eb0c27956d1a52442e520"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "751dd95a16a93e038b34fa6657cc8e0dab556c17c082ca65e6227b69ded725aa",
+              "kind": "route-lane",
+              "lines": 1,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "b61e2c5fd34375931514379b845373de5c3201c5ef5ea310c1219ef81582efb2"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "fa1c44bf856dd7eba84377fa569c4502ce41a28dc3f88e9be8ca268d5708d928",
+              "kind": "block-priority",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "5ff465c7258314c5162693140beb0d6c887d196a96c0ed1d624af0c888e1834a"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "d517a52842edbb48f0cf2eaa71da61969b0d2bebe8c650d9c7eb029f9a1b805c",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d9ed25e39e8a9346717e361d2ac2bd064f465ec1fd258a8d960e47f4726ea36d"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "44c400310a15c483df751f81c94db8eadde229dcba62ee9ebf282ad0e4279957",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "31dce99942b124e5fef4bb0ff45f0ea6ae3c1dab091e7274c2771007b2849f09"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "dcd7fd1b1eea25dd47be4b10e4d05ce45697a7c7ec8a425ffa9cc1c8f1c052f8",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "71a224bf9dc618ccfd900fbdc156c4aaaa6c389c941ebadb0a5177c0b0834cd9"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "72f8b7182548c2160061f9f8869bab2101f53537b4732c3c7f29bee309f9f220",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "f32aa74204587e55a2257c29075ef7ee73b9e90638f89c8352b50e1aad6c1de8"
+            },
+            {
+              "errors": 13,
+              "files": 1,
+              "hash": "dae5f3e7490476a13c207b84899a1212b8edb94880c5a633fd376e4ac802629b",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "42e57b142deadca56b93f48786c5beb1835c32225cab08bd309b5662185725c6"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "f482108e06daf859acda7b4846243b32e09df5a76836c77441cd4f8dfff85c5d",
+              "kind": "block-reset",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "7bb4fc1624e17102bb74a4e7df864a6713fdcfdd54f87171bfe5b43c8af4f116"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "3c63f8b1513c4eae9174d5640992826241ae258ef4b97512ac9101818a53416b",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "CalledProcessError",
+              "tree": "8c983e68fe702d70ab877fbf786d310e0c987bbb6039f01e9363e6e3e1a762bf"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "45ce384d5fe8f0f084afaf9ac8ddd8c4be148be48355ad3b5cd4d3ad46054659",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c706a9f023397c19e0d4ea4ecc8f0190aff799ce3d3eaca1e88a0fb842812314"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "9f1535e1705592cce4e0195b61a7fe53cd82cbeef24893b22cd226496feee97a",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "93c153238aa687ed6a186243f2b73419a782efbfa0b6bc315e47b185e116e3d1"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "4fe865e5b87b68cee8c358fd901835b21aea4d4fcbd36054456eec7842948e1a",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "7e1a7165353234b09979005fbb724dd8e2517df0b0d211464fe1a1028916ee84"
+            },
+            {
+              "errors": 3,
+              "files": 1,
+              "hash": "9b0f18929b61cbae5cfe78eb31c2746b4b6923714839d151b92ed9aa4e55230e",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "dbec6d9fd7026d09d9f1fafadf02824207a8edeab3bc8a1855992bb40f30de5e"
+            }
+          ]
+        }
+      },
+      "generation": {
+        "blocks": 15,
+        "bounds": 0,
+        "capture": 0,
+        "events": 25,
+        "geometry": 94,
+        "parameters": 0,
+        "qualifiers": 0,
+        "state": 148
+      },
+      "prior": 1907,
+      "profile": "forward",
+      "proxy": {
+        "fit": 0,
+        "invalid": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 33,
+      "reference_files_changed": 1,
+      "reference_tree": "798340677cb44c094f222d7c25e9ea425cdbcb25cdf771c0f3f42c4088351b11",
+      "unique_selected": 0
+    },
+    "cc5c7363a24da013": {
+      "arms": {
+        "state": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN",
+          "trials": [
+            {
+              "errors": 350,
+              "files": 1,
+              "hash": "b48e3f1e315bac9712980a8c431a8697caa77728f0c77462ea96c60fc9e15954",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d4d7e748cc9d7616383e38e1495079cfae8d5e89a0c4dc90847138c95b1c1a87"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "04aa4030e73332651113f3c82df622ba59cfa521cfa560a5b45755e35a049e6e",
+              "kind": "guard-zero",
+              "lines": 1,
+              "simulations": 1,
+              "status": "ValueError",
+              "tree": "5466e9617859b6ae581e176ccc0b12996d59406d742c0862ea78a59118e779ab"
+            },
+            {
+              "errors": 474,
+              "files": 1,
+              "hash": "85880279f553c4e7970249dd4e498092e08b8bb009c5bc56406823be3b5b280b",
+              "kind": "boolean-write",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "45e198b1d7495bf4a18c929aa4648429b65d2fca1053f51201e52f6a8964e0b0"
+            },
+            {
+              "errors": 395,
+              "files": 1,
+              "hash": "bb3eb822ffca77c23c95b4c4d3333c6cef4d8efa46d8b6bd11d21277b92ee750",
+              "kind": "state-alu",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "24925da5025dd1d2b21827eae9b375baaf73011813788b111857e8376c2ef31b"
+            },
+            {
+              "errors": 4,
+              "files": 1,
+              "hash": "b592df199684179d1fd6fb6993c09148750b164e37f7a9b6b39a60ddbae2c5ae",
+              "kind": "boolean-write",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "ecc288a73b601364e4288270b8c00f903628599f07d1bacd76a2f3f584a7b8ec"
+            },
+            {
+              "errors": 322,
+              "files": 1,
+              "hash": "b6473594562af0b82e5cedeaa3daf073b072ce607bde32b6d107bc749f32a0f5",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a9af2c7bbff99bf6ae47c840449ec02061e0e44178bb739a1c38a29424dc5efb"
+            },
+            {
+              "errors": 239,
+              "files": 1,
+              "hash": "a0ac51b6322d0f7dee27aba28b210f2122ca497f9d821c3b2491a6a103c37397",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c069a3c64fe406ec83330ebca4f98f5a4e064a3f66c36d174c618fe28abde2c0"
+            },
+            {
+              "errors": 280,
+              "files": 1,
+              "hash": "d76fe0a2618c952c474284d19263a6c87896a1269eb265282d8f7b9690e5c8c8",
+              "kind": "guard-zero",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "70a92129f7d8dc20f2bee855f049b802cf2edfa4201ede1cc7eddc5b7800cab1"
+            },
+            {
+              "errors": 426,
+              "files": 1,
+              "hash": "a11c01efe8a1d506a2339ff50417600aa21a29b15cf3abc2bf45408bd76aabbe",
+              "kind": "polarity",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "207124e9078f8699d78f69b5df1c5c8f38071fb77ab2bdcc82f735320084ff9a"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "05aae9ade0268357db52df556bea67d29142985dcf2e2853e99e0be1c3cbf7f7",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "ValueError",
+              "tree": "241b596c480e7e1cd98871659066010c6b484450908bce32bf444ce3afb66ed3"
+            },
+            {
+              "errors": 235,
+              "files": 1,
+              "hash": "9ac5e4c7d921af7c0257a0d6cebefd3e722ed89f0bde9d0c2e569b47bc97656f",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "8931c79309f40fce1f9c1c5b51356cea33160eb007b2e9f199a26021adad7ccc"
+            },
+            {
+              "errors": 148,
+              "files": 1,
+              "hash": "dca43f14ab28ed7d3c3af308d21576c925e0ae52ca801d2721d3777819aba85e",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "578755c4c35de251e225ffc865067a2c9f57a2842f0b3a6a008c3ba1f2c7bbf8"
+            },
+            {
+              "errors": 235,
+              "files": 1,
+              "hash": "b792a165c9bbf94dc653766ab50dd9e0a37ee7c8b0d164fcdfab3d71ba09d4d6",
+              "kind": "block-sign",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "e1f96010a790228a334440be9835ddb54549eef4a962debfca9c64e3ef5545e0"
+            },
+            {
+              "errors": 332,
+              "files": 1,
+              "hash": "76126de17926018d796e53e4bf7ea3924fb448a7cc89357164bee1be51a4a75e",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "443359af371de538e5d9f8a98914e0b25c1d6c6782c45c65309ff6246c5a76fe"
+            },
+            {
+              "errors": 235,
+              "files": 1,
+              "hash": "c0d7d395e7064f48d40cd92a20a82abfa308c27f72b6a88e23263e46ebaa9cca",
+              "kind": "block-sign",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "130d1465c04b2977205c7432915076f871747dd609e0f51ac8291a228a82e41c"
+            },
+            {
+              "errors": 340,
+              "files": 1,
+              "hash": "4050b2bb30b44e3847f8bc7a32d412e6c9ffe29c6535b1e2f32b85149467253d",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a136e89a3d15fa18dbd63ce1c8ac91660e359245eacc32d8c7ff31d27c8ba366"
+            },
+            {
+              "errors": 244,
+              "files": 1,
+              "hash": "3f68585a7b8452fb4bbd46630c301b60cbd74279874e4c3bfc875b203aa5f40b",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c6add1ca90c527baac014c14b709694cfe1eb29f13c3ff2b67a4a89335ee4487"
+            },
+            {
+              "errors": 340,
+              "files": 1,
+              "hash": "6c6507d89f507f3eb94a4aa25321332f6a5fd19c76a4468fc8f97b2c07346081",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "45e912b7154214e18f312373a479683b4a00ffbd2ad623447618da4be8579b1a"
+            },
+            {
+              "errors": 334,
+              "files": 1,
+              "hash": "19eda1234e18bdcf55aaae3fac368eab67de372f4ca38ca0b3ecc9405120a79f",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "1d15ab54b03618504d01c197bf6594a0174fb5da3aa3323e6f911975578d8de0"
+            },
+            {
+              "errors": 289,
+              "files": 1,
+              "hash": "d2d49d81780eaa31084c839a3a4fc43b5d3f5469be6d71cfafd395f8287b0959",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "37b4a0a487ece16b2bb842bf264ded5c3bbce6620a4df3c8586d08a0dc5848ad"
+            },
+            {
+              "errors": 4,
+              "files": 1,
+              "hash": "e2f7c0061ba4eb6f602f81c1285a95f3ffc20b4e943f2816b3c44cf880422f5e",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b95de736a23dd639fcb7d31fdb41bdc0b038e156c6f9d2b5f5da5a2603617811"
+            },
+            {
+              "errors": 8,
+              "files": 1,
+              "hash": "00e3217540006adf5a8c80dd879d113292db767e74fd7a2a5c1ddea57db1a164",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "7cc54bfb19eb28705fa7c56957ebbd3b612dd3881faf70627821ea94dc296f43"
+            },
+            {
+              "errors": 49,
+              "files": 1,
+              "hash": "69bd48ae25426dc2deb757e152111f3433a97ba73cebad543065d4029d777909",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "13d1aaaefc39d174beeda7d24d685240321cd2f4195ce4d2c28a57662c80e9c5"
+            },
+            {
+              "errors": 156,
+              "files": 1,
+              "hash": "a769f702f003281be960431759ece159521386032c03decc9b8eb69b877da436",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "9e1eb024bc50563aebdcb261b2f4269d04d649f1b000fd4c49a65f6bb609bd3d"
+            }
+          ]
+        },
+        "temporal": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN",
+          "trials": [
+            {
+              "errors": 350,
+              "files": 1,
+              "hash": "b48e3f1e315bac9712980a8c431a8697caa77728f0c77462ea96c60fc9e15954",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d4d7e748cc9d7616383e38e1495079cfae8d5e89a0c4dc90847138c95b1c1a87"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "04aa4030e73332651113f3c82df622ba59cfa521cfa560a5b45755e35a049e6e",
+              "kind": "guard-zero",
+              "lines": 1,
+              "simulations": 1,
+              "status": "ValueError",
+              "tree": "5466e9617859b6ae581e176ccc0b12996d59406d742c0862ea78a59118e779ab"
+            },
+            {
+              "errors": 474,
+              "files": 1,
+              "hash": "85880279f553c4e7970249dd4e498092e08b8bb009c5bc56406823be3b5b280b",
+              "kind": "boolean-write",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "45e198b1d7495bf4a18c929aa4648429b65d2fca1053f51201e52f6a8964e0b0"
+            },
+            {
+              "errors": 395,
+              "files": 1,
+              "hash": "bb3eb822ffca77c23c95b4c4d3333c6cef4d8efa46d8b6bd11d21277b92ee750",
+              "kind": "state-alu",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "24925da5025dd1d2b21827eae9b375baaf73011813788b111857e8376c2ef31b"
+            },
+            {
+              "errors": 4,
+              "files": 1,
+              "hash": "b592df199684179d1fd6fb6993c09148750b164e37f7a9b6b39a60ddbae2c5ae",
+              "kind": "boolean-write",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "ecc288a73b601364e4288270b8c00f903628599f07d1bacd76a2f3f584a7b8ec"
+            },
+            {
+              "errors": 322,
+              "files": 1,
+              "hash": "b6473594562af0b82e5cedeaa3daf073b072ce607bde32b6d107bc749f32a0f5",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a9af2c7bbff99bf6ae47c840449ec02061e0e44178bb739a1c38a29424dc5efb"
+            },
+            {
+              "errors": 239,
+              "files": 1,
+              "hash": "a0ac51b6322d0f7dee27aba28b210f2122ca497f9d821c3b2491a6a103c37397",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c069a3c64fe406ec83330ebca4f98f5a4e064a3f66c36d174c618fe28abde2c0"
+            },
+            {
+              "errors": 280,
+              "files": 1,
+              "hash": "d76fe0a2618c952c474284d19263a6c87896a1269eb265282d8f7b9690e5c8c8",
+              "kind": "guard-zero",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "70a92129f7d8dc20f2bee855f049b802cf2edfa4201ede1cc7eddc5b7800cab1"
+            },
+            {
+              "errors": 426,
+              "files": 1,
+              "hash": "a11c01efe8a1d506a2339ff50417600aa21a29b15cf3abc2bf45408bd76aabbe",
+              "kind": "polarity",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "207124e9078f8699d78f69b5df1c5c8f38071fb77ab2bdcc82f735320084ff9a"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "05aae9ade0268357db52df556bea67d29142985dcf2e2853e99e0be1c3cbf7f7",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "ValueError",
+              "tree": "241b596c480e7e1cd98871659066010c6b484450908bce32bf444ce3afb66ed3"
+            },
+            {
+              "errors": 235,
+              "files": 1,
+              "hash": "9ac5e4c7d921af7c0257a0d6cebefd3e722ed89f0bde9d0c2e569b47bc97656f",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "8931c79309f40fce1f9c1c5b51356cea33160eb007b2e9f199a26021adad7ccc"
+            },
+            {
+              "errors": 148,
+              "files": 1,
+              "hash": "dca43f14ab28ed7d3c3af308d21576c925e0ae52ca801d2721d3777819aba85e",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "578755c4c35de251e225ffc865067a2c9f57a2842f0b3a6a008c3ba1f2c7bbf8"
+            },
+            {
+              "errors": 235,
+              "files": 1,
+              "hash": "b792a165c9bbf94dc653766ab50dd9e0a37ee7c8b0d164fcdfab3d71ba09d4d6",
+              "kind": "block-sign",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "e1f96010a790228a334440be9835ddb54549eef4a962debfca9c64e3ef5545e0"
+            },
+            {
+              "errors": 332,
+              "files": 1,
+              "hash": "76126de17926018d796e53e4bf7ea3924fb448a7cc89357164bee1be51a4a75e",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "443359af371de538e5d9f8a98914e0b25c1d6c6782c45c65309ff6246c5a76fe"
+            },
+            {
+              "errors": 235,
+              "files": 1,
+              "hash": "c0d7d395e7064f48d40cd92a20a82abfa308c27f72b6a88e23263e46ebaa9cca",
+              "kind": "block-sign",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "130d1465c04b2977205c7432915076f871747dd609e0f51ac8291a228a82e41c"
+            },
+            {
+              "errors": 340,
+              "files": 1,
+              "hash": "4050b2bb30b44e3847f8bc7a32d412e6c9ffe29c6535b1e2f32b85149467253d",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a136e89a3d15fa18dbd63ce1c8ac91660e359245eacc32d8c7ff31d27c8ba366"
+            },
+            {
+              "errors": 244,
+              "files": 1,
+              "hash": "3f68585a7b8452fb4bbd46630c301b60cbd74279874e4c3bfc875b203aa5f40b",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c6add1ca90c527baac014c14b709694cfe1eb29f13c3ff2b67a4a89335ee4487"
+            },
+            {
+              "errors": 340,
+              "files": 1,
+              "hash": "6c6507d89f507f3eb94a4aa25321332f6a5fd19c76a4468fc8f97b2c07346081",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "45e912b7154214e18f312373a479683b4a00ffbd2ad623447618da4be8579b1a"
+            },
+            {
+              "errors": 334,
+              "files": 1,
+              "hash": "19eda1234e18bdcf55aaae3fac368eab67de372f4ca38ca0b3ecc9405120a79f",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "1d15ab54b03618504d01c197bf6594a0174fb5da3aa3323e6f911975578d8de0"
+            },
+            {
+              "errors": 289,
+              "files": 1,
+              "hash": "d2d49d81780eaa31084c839a3a4fc43b5d3f5469be6d71cfafd395f8287b0959",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "37b4a0a487ece16b2bb842bf264ded5c3bbce6620a4df3c8586d08a0dc5848ad"
+            },
+            {
+              "errors": 4,
+              "files": 1,
+              "hash": "e2f7c0061ba4eb6f602f81c1285a95f3ffc20b4e943f2816b3c44cf880422f5e",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b95de736a23dd639fcb7d31fdb41bdc0b038e156c6f9d2b5f5da5a2603617811"
+            },
+            {
+              "errors": 8,
+              "files": 1,
+              "hash": "00e3217540006adf5a8c80dd879d113292db767e74fd7a2a5c1ddea57db1a164",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "7cc54bfb19eb28705fa7c56957ebbd3b612dd3881faf70627821ea94dc296f43"
+            },
+            {
+              "errors": 49,
+              "files": 1,
+              "hash": "69bd48ae25426dc2deb757e152111f3433a97ba73cebad543065d4029d777909",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "13d1aaaefc39d174beeda7d24d685240321cd2f4195ce4d2c28a57662c80e9c5"
+            },
+            {
+              "errors": 156,
+              "files": 1,
+              "hash": "a769f702f003281be960431759ece159521386032c03decc9b8eb69b877da436",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "9e1eb024bc50563aebdcb261b2f4269d04d649f1b000fd4c49a65f6bb609bd3d"
+            }
+          ]
+        },
+        "v19": {
+          "attempts": 24,
+          "blocked": 0,
+          "passed": false,
+          "proxy_pairs": 0,
+          "public_passes": 0,
+          "selected": null,
+          "status": "UNKNOWN",
+          "trials": [
+            {
+              "errors": 350,
+              "files": 1,
+              "hash": "b48e3f1e315bac9712980a8c431a8697caa77728f0c77462ea96c60fc9e15954",
+              "kind": "operator",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "d4d7e748cc9d7616383e38e1495079cfae8d5e89a0c4dc90847138c95b1c1a87"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "04aa4030e73332651113f3c82df622ba59cfa521cfa560a5b45755e35a049e6e",
+              "kind": "guard-zero",
+              "lines": 1,
+              "simulations": 1,
+              "status": "ValueError",
+              "tree": "5466e9617859b6ae581e176ccc0b12996d59406d742c0862ea78a59118e779ab"
+            },
+            {
+              "errors": 474,
+              "files": 1,
+              "hash": "85880279f553c4e7970249dd4e498092e08b8bb009c5bc56406823be3b5b280b",
+              "kind": "boolean-write",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "45e198b1d7495bf4a18c929aa4648429b65d2fca1053f51201e52f6a8964e0b0"
+            },
+            {
+              "errors": 395,
+              "files": 1,
+              "hash": "bb3eb822ffca77c23c95b4c4d3333c6cef4d8efa46d8b6bd11d21277b92ee750",
+              "kind": "state-alu",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "24925da5025dd1d2b21827eae9b375baaf73011813788b111857e8376c2ef31b"
+            },
+            {
+              "errors": 4,
+              "files": 1,
+              "hash": "b592df199684179d1fd6fb6993c09148750b164e37f7a9b6b39a60ddbae2c5ae",
+              "kind": "boolean-write",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "ecc288a73b601364e4288270b8c00f903628599f07d1bacd76a2f3f584a7b8ec"
+            },
+            {
+              "errors": 322,
+              "files": 1,
+              "hash": "b6473594562af0b82e5cedeaa3daf073b072ce607bde32b6d107bc749f32a0f5",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a9af2c7bbff99bf6ae47c840449ec02061e0e44178bb739a1c38a29424dc5efb"
+            },
+            {
+              "errors": 239,
+              "files": 1,
+              "hash": "a0ac51b6322d0f7dee27aba28b210f2122ca497f9d821c3b2491a6a103c37397",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c069a3c64fe406ec83330ebca4f98f5a4e064a3f66c36d174c618fe28abde2c0"
+            },
+            {
+              "errors": 280,
+              "files": 1,
+              "hash": "d76fe0a2618c952c474284d19263a6c87896a1269eb265282d8f7b9690e5c8c8",
+              "kind": "guard-zero",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "70a92129f7d8dc20f2bee855f049b802cf2edfa4201ede1cc7eddc5b7800cab1"
+            },
+            {
+              "errors": 426,
+              "files": 1,
+              "hash": "a11c01efe8a1d506a2339ff50417600aa21a29b15cf3abc2bf45408bd76aabbe",
+              "kind": "polarity",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "207124e9078f8699d78f69b5df1c5c8f38071fb77ab2bdcc82f735320084ff9a"
+            },
+            {
+              "errors": null,
+              "files": 1,
+              "hash": "05aae9ade0268357db52df556bea67d29142985dcf2e2853e99e0be1c3cbf7f7",
+              "kind": "state-branch",
+              "lines": 1,
+              "simulations": 1,
+              "status": "ValueError",
+              "tree": "241b596c480e7e1cd98871659066010c6b484450908bce32bf444ce3afb66ed3"
+            },
+            {
+              "errors": 235,
+              "files": 1,
+              "hash": "9ac5e4c7d921af7c0257a0d6cebefd3e722ed89f0bde9d0c2e569b47bc97656f",
+              "kind": "boundary",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "8931c79309f40fce1f9c1c5b51356cea33160eb007b2e9f199a26021adad7ccc"
+            },
+            {
+              "errors": 148,
+              "files": 1,
+              "hash": "dca43f14ab28ed7d3c3af308d21576c925e0ae52ca801d2721d3777819aba85e",
+              "kind": "route-source",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "578755c4c35de251e225ffc865067a2c9f57a2842f0b3a6a008c3ba1f2c7bbf8"
+            },
+            {
+              "errors": 235,
+              "files": 1,
+              "hash": "b792a165c9bbf94dc653766ab50dd9e0a37ee7c8b0d164fcdfab3d71ba09d4d6",
+              "kind": "block-sign",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "e1f96010a790228a334440be9835ddb54549eef4a962debfca9c64e3ef5545e0"
+            },
+            {
+              "errors": 332,
+              "files": 1,
+              "hash": "76126de17926018d796e53e4bf7ea3924fb448a7cc89357164bee1be51a4a75e",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "443359af371de538e5d9f8a98914e0b25c1d6c6782c45c65309ff6246c5a76fe"
+            },
+            {
+              "errors": 235,
+              "files": 1,
+              "hash": "c0d7d395e7064f48d40cd92a20a82abfa308c27f72b6a88e23263e46ebaa9cca",
+              "kind": "block-sign",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "130d1465c04b2977205c7432915076f871747dd609e0f51ac8291a228a82e41c"
+            },
+            {
+              "errors": 340,
+              "files": 1,
+              "hash": "4050b2bb30b44e3847f8bc7a32d412e6c9ffe29c6535b1e2f32b85149467253d",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "a136e89a3d15fa18dbd63ce1c8ac91660e359245eacc32d8c7ff31d27c8ba366"
+            },
+            {
+              "errors": 244,
+              "files": 1,
+              "hash": "3f68585a7b8452fb4bbd46630c301b60cbd74279874e4c3bfc875b203aa5f40b",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "c6add1ca90c527baac014c14b709694cfe1eb29f13c3ff2b67a4a89335ee4487"
+            },
+            {
+              "errors": 340,
+              "files": 1,
+              "hash": "6c6507d89f507f3eb94a4aa25321332f6a5fd19c76a4468fc8f97b2c07346081",
+              "kind": "symbol-limit-group",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "45e912b7154214e18f312373a479683b4a00ffbd2ad623447618da4be8579b1a"
+            },
+            {
+              "errors": 334,
+              "files": 1,
+              "hash": "19eda1234e18bdcf55aaae3fac368eab67de372f4ca38ca0b3ecc9405120a79f",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "1d15ab54b03618504d01c197bf6594a0174fb5da3aa3323e6f911975578d8de0"
+            },
+            {
+              "errors": 289,
+              "files": 1,
+              "hash": "d2d49d81780eaa31084c839a3a4fc43b5d3f5469be6d71cfafd395f8287b0959",
+              "kind": "symbol-limit",
+              "lines": 1,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "37b4a0a487ece16b2bb842bf264ded5c3bbce6620a4df3c8586d08a0dc5848ad"
+            },
+            {
+              "errors": 4,
+              "files": 1,
+              "hash": "e2f7c0061ba4eb6f602f81c1285a95f3ffc20b4e943f2816b3c44cf880422f5e",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "b95de736a23dd639fcb7d31fdb41bdc0b038e156c6f9d2b5f5da5a2603617811"
+            },
+            {
+              "errors": 8,
+              "files": 1,
+              "hash": "00e3217540006adf5a8c80dd879d113292db767e74fd7a2a5c1ddea57db1a164",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "7cc54bfb19eb28705fa7c56957ebbd3b612dd3881faf70627821ea94dc296f43"
+            },
+            {
+              "errors": 49,
+              "files": 1,
+              "hash": "69bd48ae25426dc2deb757e152111f3433a97ba73cebad543065d4029d777909",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "13d1aaaefc39d174beeda7d24d685240321cd2f4195ce4d2c28a57662c80e9c5"
+            },
+            {
+              "errors": 156,
+              "files": 1,
+              "hash": "a769f702f003281be960431759ece159521386032c03decc9b8eb69b877da436",
+              "kind": "pair",
+              "lines": 2,
+              "simulations": 1,
+              "status": "FAIL",
+              "tree": "9e1eb024bc50563aebdcb261b2f4269d04d649f1b000fd4c49a65f6bb609bd3d"
+            }
+          ]
+        }
+      },
+      "generation": {
+        "blocks": 2,
+        "bounds": 0,
+        "capture": 0,
+        "events": 0,
+        "geometry": 28,
+        "parameters": 0,
+        "qualifiers": 0,
+        "state": 0
+      },
+      "prior": 556,
+      "profile": "strict",
+      "proxy": {
+        "fit": 0,
+        "invalid": 0,
+        "single": 0,
+        "status": "UNSUPPORTED"
+      },
+      "public_runs": 25,
+      "reference_files_changed": 1,
+      "reference_tree": "fb466429968c630bb17f4fcd35d81e1a81da9b3248c78e0d231615a8424f97ab",
+      "unique_selected": 0
+    }
+  }
+}
