@@ -34,7 +34,9 @@ def screen(prior, groups):
         ids = read(root/'ids.json')
         require(len(ids) > 0 and len(ids) == len(roster) and set(ids) == set(roster), 'roster')
         for uid, item in roster.items():
-            require(uid not in projects and UID.fullmatch(uid), 'duplicate or invalid case')
+            # Preserve the replica B curator's original 15-hex handles unchanged.
+            handle = '0'+uid if group == 'rb' else uid
+            require(uid not in projects and UID.fullmatch(handle), 'duplicate or invalid case')
             repo = item['repo'].casefold()
             if group != 'challenge':
                 require(item['kind'] == 'natural' and item['parent'] != item['fix']
