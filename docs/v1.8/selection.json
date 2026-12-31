@@ -1,0 +1,8 @@
+{
+  "blind/preselection.json": "6e51a38067a12807badc4d59b5db478f520db119598fada71d4186deec6d128d",
+  "blind/data/lock.json": "725009e3de61a944d9c35dfce77ce98848181dbd7c46768cf4a6e98602c210a1",
+  "blind/data/manifest.json": "65e69ca0ae46d677757b391913996a84a6a16fd99ca19c54845c69b27e186a7b",
+  "upstream/selection.txt": "5af09645559bab1d0ecdb42f87e68e82e9ff6f6647521868765c9624871da1a4",
+  "upstream/freeze.json": "3519cabe037447ed3e3af27e5120ad024370e5b1fbc8455100d079a1c377cd4f",
+  "upstream/data/export/projects.json": "59989cd43b95a12812c22a4e0153e7f2c5149ea81adfe7908d952d37c231c6c0"
+}
