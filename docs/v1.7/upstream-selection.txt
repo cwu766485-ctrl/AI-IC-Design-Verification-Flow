@@ -1,0 +1,12 @@
+First evaluation freeze. The project cohort, order and source commits precede all simulation.
+Owner and repository cannot be V1.4 R3-6, V1.5, V1.6 HWE-Bench or AICFlow historical owners.
+Different owners and distinct hardware functions, no fork aliases. Each should have a real functional fix
+with a publicly checkable bus or datapath contract, pure HDL and no unavailable IP. Include at least one
+multi-file design, at least one multi-site protocol change. Read only relevant synthesizable source paths
+at the given patch and its first parent. Independently implement public, private and stress fixtures.
+No solver inspection, no benchmark redrawing based on success. Report unavailable rows and testbench corrections.
+Public tests first create a failure, then separately check the published fix; repeat on both withheld tests.
+All old signals including protocol failures must be faithfully represented; never silently suppress unknowns.
+7d125cb81944635f laforest/FPGADesignElements 9df356c70f21a682d2e8805f2beda6b8a2ed4227 dbaa474e4252979865b8c983f622d48ce06e285e Accumulator_Binary.v Adder_Subtractor_Binary.v Annuller.v Width_Adjuster.v CarryIn_Binary.v Register.v Register_Pipeline.v Multiplexer_Binary_Behavioural.v
+b44e0a3a4cc11c21 jeras/sockit_owm ed0095ba59e2ed36a49a47749472521a3b29c073 251115202b446f77e5ad61fe60d291cc60333a89 sockit_owm/sockit_owm.v
+c73e413e24253d6b WangXuan95/FPGA-UART d4937328dd9d12826dd760208ebdb39385efcc2f 1d934025fc183efe75b47bf00b36ccbe6de20926 RTL/axi_stream_to_uart_tx.sv
