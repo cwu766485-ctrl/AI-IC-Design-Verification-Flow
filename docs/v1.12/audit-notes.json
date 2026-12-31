@@ -1,0 +1,520 @@
+{
+  "audit_scope": "Pinned public Git objects and optional staged public fixtures. Fixed hashes come from Git objects. Private DUT, hidden benches, solver code and results are outside this audit.",
+  "cases": {
+    "10cfdae0d6e5a151": {
+      "changed_fixture_paths": [
+        "rtl/e203/perips/apb_uart/uart_interrupt.v"
+      ],
+      "commit_date": "2021-05-10T16:39:47+08:00",
+      "commit_subject": "rtl: fix a bug about interrupt generation in UART",
+      "default_ref": "refs/heads/master",
+      "fix": "0f9069302b63e968648ff60be6c8603420781bc8",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "b",
+      "history": "The explicit upstream UART interrupt bug fix corrects the IIR reset value and checks the cause bits when driving interrupt_o.",
+      "license_claim": "SHL-0.51 (RTL header); Apache-2.0 (repository)",
+      "license_note": "The selected RTL header states Solderpad Hardware License 0.51, which differs from the root Apache-2.0 text. The staged Solderpad supplement is checked separately by digest.",
+      "license_objects": {
+        "fix": {
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        "parent": {
+          "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      },
+      "license_path": "LICENSE",
+      "mechanism": "UART interrupt decode and idle IIR consistency",
+      "origin": "https://github.com/riscv-mcu/e203_hbirdv2.git",
+      "parent": "c50ede9b2aff413f48fe6781c9571190ecfbdfa4",
+      "parents": [
+        "c50ede9b2aff413f48fe6781c9571190ecfbdfa4"
+      ],
+      "paths": [
+        "rtl/e203/perips/apb_uart/uart_interrupt.v"
+      ],
+      "public_fixture": {
+        "bench_sha256": "01892a8978a180214c6fabf0d9e47b8dabe8c5eab798bec688d2e7c25e8e3893",
+        "case_json_sha256": "1712304fd8827dcb178fd12c030af60ad0f1766c14c8e318c7bf2329aa1ac8c3",
+        "hierarchical_dut_references": [],
+        "license_exports_match_git": true,
+        "public_observations": 41,
+        "public_rtl_matches_parent": true,
+        "solderpad_supplement": {
+          "sha256": "3a8703a66bc3ac9a0c001549499b2528b01bc0e5a12c6fd968f7551e5b320448",
+          "source": "https://raw.githubusercontent.com/spdx/license-list-data/v3.27.0/text/SHL-0.51.txt"
+        }
+      },
+      "repo": "riscv-mcu/e203_hbirdv2",
+      "support_modules": [],
+      "testbench": "Drives causes, clears, priority, and reset through ports and observes the IRQ and IIR outputs.",
+      "tip": "9f3e34f337f5d0a1236a285871ffa2032491617a",
+      "uid": "10cfdae0d6e5a151"
+    },
+    "142b0a02eb8c2b39": {
+      "changed_fixture_paths": [
+        "litesdcard/emulator/verilog/sd_link.v"
+      ],
+      "commit_date": "2026-11-11T21:00:56+01:00",
+      "commit_subject": "Merge pull request #69 from enjoy-digital/fix/emulator-cmd6-caps",
+      "default_ref": "refs/heads/master",
+      "fix": "7d5ff2bd08c106f1aa972656ed47ecc915f47584",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "a",
+      "history": "The default-branch merge and its first-parent diff identify the same explicitly reported precedence bug. Only sd_link changes in the measured source closure; the capabilities base must survive at either high-speed setting.",
+      "license_claim": "Apache-2.0 source headers; BSD-2-Clause root",
+      "license_note": "sd_link.v and sd_common.v expressly use Apache-2.0 and carry Google and Micah Elizabeth Scott notices. The two included headers have no separate license notice. The root LICENSE is BSD-2-Clause and the staged root copy does not contain the Apache-2.0 text. Carry both sets of notices and include the full Apache-2.0 license with redistributed sources.",
+      "license_objects": {
+        "fix": {
+          "blob": "49fad4c3981c019546b730e0432132f1d8deffb7",
+          "bytes": 1760,
+          "sha256": "2d0d7e50065443cfa5dae7bfd0eb7cefad95f8de24e5f52715079d9132fa9308"
+        },
+        "parent": {
+          "blob": "49fad4c3981c019546b730e0432132f1d8deffb7",
+          "bytes": 1760,
+          "sha256": "2d0d7e50065443cfa5dae7bfd0eb7cefad95f8de24e5f52715079d9132fa9308"
+        }
+      },
+      "license_path": "LICENSE",
+      "mechanism": "SD CMD6 capabilities lost to conditional-expression precedence",
+      "origin": "https://github.com/enjoy-digital/litesdcard.git",
+      "parent": "4fe169f3081d7b9eb8742ed7e5966b8391aabe92",
+      "parents": [
+        "4fe169f3081d7b9eb8742ed7e5966b8391aabe92",
+        "c6a89accdb0a31f49f27c0824989f27272f474c4"
+      ],
+      "paths": [
+        "litesdcard/emulator/verilog/sd_link.v",
+        "litesdcard/emulator/verilog/sd_common.v",
+        "litesdcard/emulator/verilog/sd_params.vh",
+        "litesdcard/emulator/verilog/sd_const.vh"
+      ],
+      "public_fixture": {
+        "bench_sha256": "81a3c14327dda1b8bf0df28ad4feb8ff8026f1b009948c811ed693b39385beb9",
+        "case_json_sha256": "081a401a9e14195ff02fdbed3c9a8d5ac7cb2121fa789793576d8cf0d4eb221e",
+        "hierarchical_dut_references": [],
+        "license_exports_match_git": true,
+        "public_observations": 4,
+        "public_rtl_matches_parent": true
+      },
+      "repo": "enjoy-digital/litesdcard",
+      "support_modules": [],
+      "testbench": "Drives SD link commands and checks a packed subset of payload and transfer control through ports.",
+      "tip": "376330c56ab83362b2c01b409649c4acd2dda48c",
+      "uid": "142b0a02eb8c2b39"
+    },
+    "396e8559b7cf425b": {
+      "changed_fixture_paths": [
+        "rtl/QuasiSoC/interrupt/timer_interrupt.v",
+        "rtl/board-specific/squeakyboard/quasi.vh"
+      ],
+      "commit_date": "2022-02-17T00:10:55+08:00",
+      "commit_subject": "Added more testing, kernel related, CPU added dummy U mode, timer fixes",
+      "default_ref": "refs/heads/master",
+      "fix": "504b1f3615e54fb2de4e12a0c6cd94abc172976a",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "b",
+      "history": "The mixed upstream timer-fix commit widens tic_reg from four to sixteen bits. The board header changes only by a commented macro, and the same commit also changes the unused IRQ interface.",
+      "license_claim": "GPL-3.0-or-later",
+      "license_objects": {
+        "fix": {
+          "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "bytes": 35149,
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        },
+        "parent": {
+          "blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+          "bytes": 35149,
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      },
+      "license_path": "LICENSE",
+      "mechanism": "Timer divider cannot reach a divider period beyond 16 cycles",
+      "origin": "https://github.com/regymm/quasiSoC.git",
+      "parent": "69d9a68130f4718de4ae3a7a104eb667d578c58e",
+      "parents": [
+        "69d9a68130f4718de4ae3a7a104eb667d578c58e"
+      ],
+      "paths": [
+        "rtl/QuasiSoC/interrupt/timer_interrupt.v",
+        "rtl/board-specific/squeakyboard/quasi.vh"
+      ],
+      "public_fixture": {
+        "bench_sha256": "b4b6643270ec64826984cbfc570cf496a42dc062876779b3aeecd49217db0d76",
+        "case_json_sha256": "13d193ffc24052a8986cdc8fb0903610a7d7ee5a4aab1bbfb48f4c02789998ee",
+        "hierarchical_dut_references": [],
+        "license_exports_match_git": true,
+        "public_observations": 130,
+        "public_rtl_matches_parent": true
+      },
+      "repo": "regymm/quasiSoC",
+      "support_modules": [],
+      "testbench": "Uses a period of 19 and observes the timer bus output. Named connections omit both spellings of the changed IRQ port so the same bench tests both revisions.",
+      "tip": "a5d2abefe7654a6f2d022b20807ca0b4862f732d",
+      "uid": "396e8559b7cf425b"
+    },
+    "6e2a49f4baf642c3": {
+      "changed_fixture_paths": [
+        "src/tt_um_rejunity_snn.v"
+      ],
+      "commit_date": "2023-11-02T21:50:41+01:00",
+      "commit_subject": "Fixed overlapping weights between layers",
+      "default_ref": "refs/heads/main",
+      "fix": "7830546812beec8d653630601ccff9edc0fade87",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "b",
+      "history": "The upstream commit explicitly fixes overlapping weights by using the cumulative third-layer offset. Its same-file delta also reverses upload byte order and changes reset thresholds. The fixture qualifies the coupled historical revisions and its result cannot be attributed solely to the overlap.",
+      "license_claim": "Apache-2.0",
+      "license_objects": {
+        "fix": {
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        "parent": {
+          "blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      },
+      "license_path": "LICENSE",
+      "mechanism": "Third-layer weights overlap second-layer weights",
+      "origin": "https://github.com/rejunity/tt05-spiking-neural-net.git",
+      "parent": "58a1b044d6083aefd18623e83f30840d6241fd77",
+      "parents": [
+        "58a1b044d6083aefd18623e83f30840d6241fd77"
+      ],
+      "paths": [
+        "src/tt_um_rejunity_snn.v",
+        "src/neuron_lif.v",
+        "src/membrane.v",
+        "src/signed_clamped_adder.v",
+        "src/adder_tree.v",
+        "src/multiplier_accumulator.v"
+      ],
+      "public_fixture": {
+        "bench_sha256": "833bacb20fc2f78733a736928be13f9a7f3dab6c7dfffba615567c1dbc9ab17c",
+        "case_json_sha256": "bc153279f3041658abe1f7abc7f93642b48fe0e2c52b6286f7f1a91d24b6d9d9",
+        "hierarchical_dut_references": [],
+        "license_exports_match_git": true,
+        "public_observations": 131,
+        "public_rtl_matches_parent": true
+      },
+      "repo": "rejunity/tt05-spiking-neural-net",
+      "support_modules": [],
+      "testbench": "Loads weights over the input ports and observes the final-layer spike output. The public bench uses eight input bits and tests the combined revision behavior.",
+      "tip": "1b496c03dff053b283efb6b25eae6cb3a6f1ddb7",
+      "uid": "6e2a49f4baf642c3"
+    },
+    "71983b2a6e8a35fd": {
+      "changed_fixture_paths": [
+        "py2hwsw/lib/hardware/memories/regfile/iob_regfile_at2p/hardware/src/iob_regfile_at2p.v"
+      ],
+      "commit_date": "2024-10-16T19:00:04+01:00",
+      "commit_subject": "fix regfile at2p",
+      "default_ref": "refs/heads/main",
+      "fix": "ad113d18ca234c882e006b3cd28dad3f5ea38249",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "a",
+      "history": "The upstream fix removes the additional synchronizer from the register-file read path and retains the output register. This verifies the historical digital timing change without claiming CDC safety.",
+      "license_claim": "MIT",
+      "license_objects": {
+        "fix": {
+          "blob": "7de785a4e34342ed2365e84dd43b59962b3f4107",
+          "bytes": 1070,
+          "sha256": "686f684bfb6986ca7999e75b83cfbee1604ae73f234704f8055e79d3f92fd57d"
+        },
+        "parent": {
+          "blob": "7de785a4e34342ed2365e84dd43b59962b3f4107",
+          "bytes": 1070,
+          "sha256": "686f684bfb6986ca7999e75b83cfbee1604ae73f234704f8055e79d3f92fd57d"
+        }
+      },
+      "license_path": "LICENSE",
+      "mechanism": "Extra read latency from synchronizing an entire register array",
+      "origin": "https://github.com/IObundle/py2hwsw.git",
+      "parent": "d5da478713b8dac476f36bd94943d99e76822451",
+      "parents": [
+        "d5da478713b8dac476f36bd94943d99e76822451"
+      ],
+      "paths": [
+        "py2hwsw/lib/hardware/memories/regfile/iob_regfile_at2p/hardware/src/iob_regfile_at2p.v"
+      ],
+      "public_fixture": {
+        "bench_sha256": "a8acc727e80c2359b467ba44945cad95cf472bd8826a26ce2503cf72ae253dfc",
+        "case_json_sha256": "d7679a04a7a3c0347f73c0be7d03207fa08f965e8a52e27227b283a4d92561fa",
+        "hierarchical_dut_references": [],
+        "license_exports_match_git": true,
+        "public_observations": 74,
+        "public_rtl_matches_parent": true
+      },
+      "repo": "IObundle/py2hwsw",
+      "support_modules": [
+        "iob_reg",
+        "iob_reg_e",
+        "iob_sync"
+      ],
+      "testbench": "Verifies enabled reads and separate reset behavior at the output port using three local behavioral models for generated dependency modules.",
+      "tip": "3fa0b626b14dbaac1897797e5e4e5be08d694eb9",
+      "uid": "71983b2a6e8a35fd"
+    },
+    "9707cec036f63582": {
+      "changed_fixture_paths": [
+        "hdl/lucy_tc/de3d_tc_addr_in.v"
+      ],
+      "commit_date": "2014-08-07T16:03:48-04:00",
+      "commit_subject": "Fixed blocking/ non-blocking problem which affected simulation.",
+      "default_ref": "refs/heads/master",
+      "fix": "e85bb0065a2d9e05d344cc3c1301ad7dd49d34be",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "a",
+      "history": "The upstream commit identifies a simulation bug. Four tag-address updates in the affected format use blocking assignments on a clock edge and become nonblocking in the fix. The separate compare-module patch is outside this fixture.",
+      "license_claim": "GPL-3.0-or-later",
+      "license_objects": {
+        "fix": {
+          "blob": "ef7e7efc09c9d471c391f05b9567966928085840",
+          "bytes": 35121,
+          "sha256": "e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704"
+        },
+        "parent": {
+          "blob": "ef7e7efc09c9d471c391f05b9567966928085840",
+          "bytes": 35121,
+          "sha256": "e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704"
+        }
+      },
+      "license_path": "LICENSE",
+      "mechanism": "Clocked texture tag-address assignment ordering",
+      "origin": "https://github.com/asicguy/gplgpu.git",
+      "parent": "4df26645eead0e7249fb71af921ebfe4e702a90c",
+      "parents": [
+        "4df26645eead0e7249fb71af921ebfe4e702a90c"
+      ],
+      "paths": [
+        "hdl/lucy_tc/de3d_tc_addr_in.v",
+        "hdl/lucy_tc/de3d_tc_clamp.v"
+      ],
+      "public_fixture": {
+        "bench_sha256": "65b506f224364d89d7f7b92da772bbe93e2920bdfd5f34c87734066020f47a54",
+        "case_json_sha256": "8c50bb1438353985801a0a0839483ebbd870d1a694c094917bde63b8e540af4d",
+        "hierarchical_dut_references": [],
+        "license_exports_match_git": true,
+        "public_observations": 70,
+        "public_rtl_matches_parent": true
+      },
+      "repo": "asicguy/gplgpu",
+      "support_modules": [],
+      "testbench": "The bench samples four output ports in the inactive region via #0 and again at the falling edge. This tests HDL event ordering; it does not establish a synthesized datapath difference.",
+      "tip": "35a79805f5eb4c9da4d5928c2941ed09ca29fa47",
+      "uid": "9707cec036f63582"
+    },
+    "d59ea99b929cdeef": {
+      "changed_fixture_paths": [
+        "FemtoRV/RTL/PROCESSOR/femtorv32_quark.v"
+      ],
+      "commit_date": "2021-05-02T19:40:19+02:00",
+      "commit_subject": "Fixed JALR (jumps to {(rs1+imm)[31:1],1'b0}, bit 0 supposed to be set to 0). Thank you Matthias for noticing !",
+      "default_ref": "refs/heads/master",
+      "fix": "ecfed6562666925a9e904f73ab50b625c7df8ca8",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "a",
+      "history": "The upstream commit states that JALR must clear target bit zero. The selected Quark hunk does exactly that. Analogous fixes to sibling cores are outside this fixture.",
+      "license_claim": "BSD-3-Clause",
+      "license_objects": {
+        "fix": {
+          "blob": "9338e3a2d8cc5152aacb1f90e07bcdd8e5b65a0d",
+          "bytes": 1464,
+          "sha256": "4caeba424dffe90d86ffa92e9c232a82143181f304f2b48281ea2ff544fea9f7"
+        },
+        "parent": {
+          "blob": "9338e3a2d8cc5152aacb1f90e07bcdd8e5b65a0d",
+          "bytes": 1464,
+          "sha256": "4caeba424dffe90d86ffa92e9c232a82143181f304f2b48281ea2ff544fea9f7"
+        }
+      },
+      "license_path": "FemtoRV/LICENSE.md",
+      "mechanism": "RV32 JALR target alignment",
+      "origin": "https://github.com/BrunoLevy/learn-fpga.git",
+      "parent": "afda9161fa211ddf12c68528c69be6344906d102",
+      "parents": [
+        "afda9161fa211ddf12c68528c69be6344906d102"
+      ],
+      "paths": [
+        "FemtoRV/RTL/PROCESSOR/femtorv32_quark.v"
+      ],
+      "public_fixture": {
+        "bench_sha256": "2025a59aa6c9fab4183bbcbe5a4745ebef63ff9b619bd82ca791bb3689b8d82f",
+        "case_json_sha256": "4b76ef804588ae1bf14b84734d7d096511350374c0c552a3de6289894a310428",
+        "hierarchical_dut_references": [
+          "aluShamt"
+        ],
+        "license_exports_match_git": true,
+        "public_observations": 36,
+        "public_rtl_matches_parent": true
+      },
+      "repo": "BrunoLevy/learn-fpga",
+      "support_modules": [],
+      "testbench": "Checks fetch addresses with even and odd indirect targets. One hierarchical write initializes dut.aluShamt to idle, so the setup is not strictly black-box.",
+      "tip": "f5ada24ae6cca67d99889daec2c4ee44a6e59417",
+      "uid": "d59ea99b929cdeef"
+    },
+    "de03229f5acaa414": {
+      "changed_fixture_paths": [
+        "FPGA/debayer_filter.v"
+      ],
+      "commit_date": "2020-08-21T13:25:08+02:00",
+      "commit_subject": "Update debayer_filter.v",
+      "default_ref": "refs/heads/master",
+      "fix": "a7a513150960b187d27331c5da0e363020a87693",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "a",
+      "history": "The historical diff adds a reset assignment to the pending data-valid register. The two other edits are comments correcting the documented color width.",
+      "license_claim": "CC-BY-3.0; source header",
+      "license_note": "The particular RTL file in both revisions explicitly states CC BY 3.0 Unported and credits Gaurav Singh. The repository README contains both 3.0 and 4.0 statements. Preserve the file attribution and the link to the 3.0 terms when distributing this RTL.",
+      "license_objects": {
+        "fix": {
+          "blob": "d70e145091fdc78a6a2bae57302c5894570e6b24",
+          "bytes": 2910,
+          "sha256": "a90734e74aef8ffb748b81edeee5f46440708fbc5fe733f85384b4d1cc5ac0d4"
+        },
+        "parent": {
+          "blob": "d70e145091fdc78a6a2bae57302c5894570e6b24",
+          "bytes": 2910,
+          "sha256": "a90734e74aef8ffb748b81edeee5f46440708fbc5fe733f85384b4d1cc5ac0d4"
+        }
+      },
+      "license_path": "README.md",
+      "mechanism": "Stale pending debayer valid flag after frame reset",
+      "origin": "https://github.com/circuitvalley/mipi_csi_receiver_FPGA.git",
+      "parent": "413bba9bda4424d61cbb2b329be895cb617b777c",
+      "parents": [
+        "413bba9bda4424d61cbb2b329be895cb617b777c"
+      ],
+      "paths": [
+        "FPGA/debayer_filter.v"
+      ],
+      "public_fixture": {
+        "bench_sha256": "3b79f7af7293b91373a671aca53dd54249773af7b8ba17a94cb140c4a2de8376",
+        "case_json_sha256": "936b66a9c3146bc233fc693330b88154a9177edf50018a424b0b8a9f3872851b",
+        "hierarchical_dut_references": [],
+        "license_exports_match_git": true,
+        "public_observations": 158,
+        "public_rtl_matches_parent": true
+      },
+      "repo": "circuitvalley/mipi_csi_receiver_FPGA",
+      "support_modules": [
+        "line_ram_dp"
+      ],
+      "testbench": "Checks the valid output port across frame boundaries, with a separate behavioral line RAM in the testbench. The vendor-generated RAM is outside the fixture.",
+      "tip": "dda15e9a03596b28d50d965b28df66a31de10ed7",
+      "uid": "de03229f5acaa414"
+    },
+    "e739a297bd4b56b4": {
+      "changed_fixture_paths": [
+        "components/FreqDivider/FreqDivider.v"
+      ],
+      "commit_date": "2019-02-05T18:35:41+01:00",
+      "commit_subject": "Fix FreqDivider x2 clock enable frequency issue and remove another domain from uart rx/tx",
+      "default_ref": "refs/heads/master",
+      "fix": "a00085d604a825f2327387b97d5975dcf0601c00",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "b",
+      "history": "The upstream commit explicitly reports the doubled enable frequency. The selected divider hunk gates the enable at only one clock phase. Companion UART changes are outside the selected closure.",
+      "license_claim": "MIT",
+      "license_objects": {
+        "fix": {
+          "blob": "b7087a45a98ced8f135f8aa8fea6e157c2afd0e0",
+          "bytes": 1085,
+          "sha256": "5987f9591fcaebebec9041eac93555b02dcb6c93b70b779c97062c0b567ebe7c"
+        },
+        "parent": {
+          "blob": "b7087a45a98ced8f135f8aa8fea6e157c2afd0e0",
+          "bytes": 1085,
+          "sha256": "5987f9591fcaebebec9041eac93555b02dcb6c93b70b779c97062c0b567ebe7c"
+        }
+      },
+      "license_path": "LICENSE",
+      "mechanism": "Divider enable pulses twice per full divided-clock period",
+      "origin": "https://github.com/styczynski/fpga-verilog.git",
+      "parent": "6791a4116bd115f793ea3fce888edce0f98c8d93",
+      "parents": [
+        "6791a4116bd115f793ea3fce888edce0f98c8d93"
+      ],
+      "paths": [
+        "components/FreqDivider/FreqDivider.v"
+      ],
+      "public_fixture": {
+        "bench_sha256": "963dfaa7ac745e15ad72e9eb1813cc5f2a0aa8996ee446084ff1340a5d46d044",
+        "case_json_sha256": "8021003b8fb70e96db4a2c0f0a7fac779a82687927fb658f47293c40cf5f21a7",
+        "hierarchical_dut_references": [],
+        "license_exports_match_git": true,
+        "public_observations": 137,
+        "public_rtl_matches_parent": true
+      },
+      "repo": "styczynski/fpga-verilog",
+      "support_modules": [],
+      "testbench": "Tests the square-wave and clock-enable ports with integer rates and reset/restart stimuli.",
+      "tip": "840758a1130dd35d09338ef1c206db3c6d0b10bc",
+      "uid": "e739a297bd4b56b4"
+    },
+    "f285a8c3f58b6b67": {
+      "changed_fixture_paths": [
+        "src/pwm.v"
+      ],
+      "commit_date": "2026-06-01T17:09:50-06:00",
+      "commit_subject": "Push up fixes",
+      "default_ref": "refs/heads/main",
+      "fix": "0e42aa3e8a967e7f5fd10e5e95afd44a8d3ee578",
+      "fix_on_pinned_first_parent_chain": true,
+      "group": "b",
+      "history": "The upstream top already extracts and documents a six-bit duty field. The historical commit corrects the PWM counter to six bits and default duty to zero, as part of a combined port-width and board-integration change. The commit subject is generic; the preexisting six-bit field and actual delta provide the technical evidence.",
+      "license_claim": "MIT",
+      "license_objects": {
+        "fix": {
+          "blob": "bd7c22059c987b3bb5ea78c641c405b392736c54",
+          "bytes": 1085,
+          "sha256": "5e524ab9bf868723eebb80228f611dec77b75958dbab474c0fc30d0f21a8d3b7"
+        },
+        "parent": {
+          "blob": "bd7c22059c987b3bb5ea78c641c405b392736c54",
+          "bytes": 1085,
+          "sha256": "5e524ab9bf868723eebb80228f611dec77b75958dbab474c0fc30d0f21a8d3b7"
+        }
+      },
+      "license_path": "LICENSE",
+      "mechanism": "PWM period and startup duty inconsistent with a six-bit duty field",
+      "origin": "https://github.com/Oak-Development-Technologies/ice40_spi_io_expander.git",
+      "parent": "6f5c7504636c301afe58110a9ae9f7eda5c225a3",
+      "parents": [
+        "6f5c7504636c301afe58110a9ae9f7eda5c225a3"
+      ],
+      "paths": [
+        "src/pwm.v"
+      ],
+      "public_fixture": {
+        "bench_sha256": "916c78b7d0c0978f8e66e0f9cf8559d2a0c58c6910d423b3065e51b33900139a",
+        "case_json_sha256": "128dc7325e7c0dcfc2f80d05e378ed06891146f9ee0e2abb3ff487ad9ba2fc71",
+        "hierarchical_dut_references": [],
+        "license_exports_match_git": true,
+        "public_observations": 239,
+        "public_rtl_matches_parent": true
+      },
+      "repo": "Oak-Development-Technologies/ice40_spi_io_expander",
+      "support_modules": [],
+      "testbench": "Checks the output waveform through the PWM port. Its six-bit duty signal is zero-extended when connected to the historical seven-bit input, so the qualification includes an interface-width transition.",
+      "tip": "5d0f9aa4f3c26e9bdc29f24e79b73c93cfd54c1c",
+      "uid": "f285a8c3f58b6b67"
+    }
+  },
+  "cross_case_identical_rtl_sha256": [],
+  "distinct_public_repositories": 10,
+  "fixture_validation": "Testbench review and byte checks are static. No third-party scripts or copied private fixed fixtures were run or inspected.",
+  "related_cases": "QuasiSoC and FreqDivider both use dividers, but their bugs concern counter reachability and enable phase respectively. QuasiSoC and Hbirdv2 both contain interrupt logic, but the selected timer fixture observes only bus timekeeping. No duplicate selected source blob or evident copied affected implementation was found among the ten.",
+  "selection_sha256": {
+    "a": "c412f2058bafc472dec8e063cf9e226796a0381178c522daeca444f573b55f9c",
+    "b": "d47a55f614ee1a92298d9b8b4ad2ba5a9f45d6d370cbb6933c2940f3ae893244"
+  }
+}

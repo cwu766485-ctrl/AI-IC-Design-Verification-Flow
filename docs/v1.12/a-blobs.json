@@ -1,0 +1,147 @@
+{
+  "142b0a02eb8c2b39": {
+    "fix": {
+      "litesdcard/emulator/verilog/sd_common.v": {
+        "blob": "696b5acd3951d4a22f7566043f26927f66c956e6",
+        "bytes": 2119,
+        "sha256": "c5b06efbc93c4d3c7aaef28d84ceaece4700a39258780317da9b3670a6e44709"
+      },
+      "litesdcard/emulator/verilog/sd_const.vh": {
+        "blob": "db7ace2533d76dad6f92b9b5dfd5dd82dfba0680",
+        "bytes": 3994,
+        "sha256": "30b167a96f9ab03f9de6b19e6656e7b291dc68be9579564888b8d0d20f3f081f"
+      },
+      "litesdcard/emulator/verilog/sd_link.v": {
+        "blob": "8ae54732fe06c9cb4ee736fa264e205c77a22392",
+        "bytes": 37638,
+        "sha256": "c8891e2fc7bb217e3e9379fd560fa2e386942c4f128981ba80e52d1634124bf0"
+      },
+      "litesdcard/emulator/verilog/sd_params.vh": {
+        "blob": "d3c0d34db45a126f8afe3baf92c123650cb5b4df",
+        "bytes": 4516,
+        "sha256": "924e27cd5b7b036396474dc33edfa5476bd0ecada4078bcba0d822597ea89a26"
+      }
+    },
+    "license": {
+      "blob": "49fad4c3981c019546b730e0432132f1d8deffb7",
+      "bytes": 1760,
+      "sha256": "2d0d7e50065443cfa5dae7bfd0eb7cefad95f8de24e5f52715079d9132fa9308"
+    },
+    "parent": {
+      "litesdcard/emulator/verilog/sd_common.v": {
+        "blob": "696b5acd3951d4a22f7566043f26927f66c956e6",
+        "bytes": 2119,
+        "sha256": "c5b06efbc93c4d3c7aaef28d84ceaece4700a39258780317da9b3670a6e44709"
+      },
+      "litesdcard/emulator/verilog/sd_const.vh": {
+        "blob": "db7ace2533d76dad6f92b9b5dfd5dd82dfba0680",
+        "bytes": 3994,
+        "sha256": "30b167a96f9ab03f9de6b19e6656e7b291dc68be9579564888b8d0d20f3f081f"
+      },
+      "litesdcard/emulator/verilog/sd_link.v": {
+        "blob": "21d5d1eac7b18f6fa25e21ae253f9620a9607dd1",
+        "bytes": 37636,
+        "sha256": "febea15a432b3c8b27b8fb2b1946a52790e4bba96aba7b13105b86e6d54b1091"
+      },
+      "litesdcard/emulator/verilog/sd_params.vh": {
+        "blob": "d3c0d34db45a126f8afe3baf92c123650cb5b4df",
+        "bytes": 4516,
+        "sha256": "924e27cd5b7b036396474dc33edfa5476bd0ecada4078bcba0d822597ea89a26"
+      }
+    }
+  },
+  "71983b2a6e8a35fd": {
+    "fix": {
+      "py2hwsw/lib/hardware/memories/regfile/iob_regfile_at2p/hardware/src/iob_regfile_at2p.v": {
+        "blob": "f7446ec1ba67b520fc5b33c3a4b4537253a9eb22",
+        "bytes": 1473,
+        "sha256": "c12b68ef6a0b65c47baa731724663f23b4738ea46be1690c01a95e8c85a9c520"
+      }
+    },
+    "license": {
+      "blob": "7de785a4e34342ed2365e84dd43b59962b3f4107",
+      "bytes": 1070,
+      "sha256": "686f684bfb6986ca7999e75b83cfbee1604ae73f234704f8055e79d3f92fd57d"
+    },
+    "parent": {
+      "py2hwsw/lib/hardware/memories/regfile/iob_regfile_at2p/hardware/src/iob_regfile_at2p.v": {
+        "blob": "ee51d760ae07857737eb1f6dffe3a105492ad561",
+        "bytes": 1795,
+        "sha256": "055c5bd6e5a44048b669edcf62ae1a4bbb84e3e1bf2454f5537488dea93ce8b5"
+      }
+    }
+  },
+  "9707cec036f63582": {
+    "fix": {
+      "hdl/lucy_tc/de3d_tc_addr_in.v": {
+        "blob": "309c5128ee1afea88459d7f5cd2645c8f17e669b",
+        "bytes": 10197,
+        "sha256": "2e6ffde4a56020d5191a24ae3050af3f7ef3c6b9b21adbcaf6f4336e78130a6f"
+      },
+      "hdl/lucy_tc/de3d_tc_clamp.v": {
+        "blob": "bc0ed0110bcdb857d9195ea387db4b1214d64d4c",
+        "bytes": 3449,
+        "sha256": "6f49b3d0ad7f0b4cff8d4ca41f40b602c8a7195b47b8b32aafcf7c5782498d7d"
+      }
+    },
+    "license": {
+      "blob": "ef7e7efc09c9d471c391f05b9567966928085840",
+      "bytes": 35121,
+      "sha256": "e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704"
+    },
+    "parent": {
+      "hdl/lucy_tc/de3d_tc_addr_in.v": {
+        "blob": "533eaa02a4f51983e46eae2aa0b42cba38b3d8de",
+        "bytes": 10193,
+        "sha256": "60c53baa26c0118efc9715652c83ea02d70058c83b446d6b636c12ef448c54ca"
+      },
+      "hdl/lucy_tc/de3d_tc_clamp.v": {
+        "blob": "bc0ed0110bcdb857d9195ea387db4b1214d64d4c",
+        "bytes": 3449,
+        "sha256": "6f49b3d0ad7f0b4cff8d4ca41f40b602c8a7195b47b8b32aafcf7c5782498d7d"
+      }
+    }
+  },
+  "d59ea99b929cdeef": {
+    "fix": {
+      "FemtoRV/RTL/PROCESSOR/femtorv32_quark.v": {
+        "blob": "220b8d4d6bd421149481ee1916e4471efe7889bc",
+        "bytes": 16205,
+        "sha256": "dd588fb81e3cd4055aa5fc1f3d0514b85e68ab57ec9ea6ab7608bc043e24c73b"
+      }
+    },
+    "license": {
+      "blob": "9338e3a2d8cc5152aacb1f90e07bcdd8e5b65a0d",
+      "bytes": 1464,
+      "sha256": "4caeba424dffe90d86ffa92e9c232a82143181f304f2b48281ea2ff544fea9f7"
+    },
+    "parent": {
+      "FemtoRV/RTL/PROCESSOR/femtorv32_quark.v": {
+        "blob": "1bee27a65ddc82705602213b0233e58f4bd96cfc",
+        "bytes": 16198,
+        "sha256": "5a271a017676c40f19b9dfc210eea6be97e2c082eec0799ac9c8f3b7a168712b"
+      }
+    }
+  },
+  "de03229f5acaa414": {
+    "fix": {
+      "FPGA/debayer_filter.v": {
+        "blob": "78024e5396ba85561b9542a4ccca72ff6589fc01",
+        "bytes": 12605,
+        "sha256": "b569f1c4de1d182bf4536e65ef4cc17fda54333edf4fe1e542cd60d874c990c3"
+      }
+    },
+    "license": {
+      "blob": "d70e145091fdc78a6a2bae57302c5894570e6b24",
+      "bytes": 2910,
+      "sha256": "a90734e74aef8ffb748b81edeee5f46440708fbc5fe733f85384b4d1cc5ac0d4"
+    },
+    "parent": {
+      "FPGA/debayer_filter.v": {
+        "blob": "022f80afd54bc21d0783c8e00f78c37f7ffad7f8",
+        "bytes": 12579,
+        "sha256": "8fdda8fc16aace0002b5d3cca14d98151ee70e017f1f5fda4048cc60de1e0f22"
+      }
+    }
+  }
+}
