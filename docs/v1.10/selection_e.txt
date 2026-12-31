@@ -1,0 +1,6 @@
+V1.10 cohort E. Three separate previously unseen public first-parent single-edit temporal faults.
+Eligible by source history and independent observability. Preserve all frozen targets and tool blockers.
+No solver access or simulation outcomes informed target selection.
+69237223a6c59760 icebreaker-fpga/icebreaker-examples 10ad9c45f06e47361d98b38ca256a2cd3fbd77f9 8b471601008a350492410b155a5db50110945962 gamepad/gamepad_mod.v
+73dddc7c5d3b34f5 CospanDesign/nysa-verilog defa12c9226dccc98dbc8f5194de7956c9a6d9c8 50f75a78ea1813a6ffdb5988510dbb5f4f44042e verilog/wishbone/slave/wb_sd_host/rtl/phy/sd_sd4_phy.v verilog/wishbone/slave/wb_sd_host/rtl/generic/sd_crc_16.v
+205d317e8a3cc9f6 blackmesalabs/sump3 86c54bc40c8e28d31f1d73c2b8668a20ad9ae045 e0e7e539f69dce1d24b3acda8128c0a93aa689d2 sump3_rle_pod.v

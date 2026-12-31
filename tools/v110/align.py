@@ -333,7 +333,8 @@ def _tap(src, body, route, known, inputs, reset, asynchronous, offset, buffer):
             yield 'align-tap-earlier', [(n, raw) for n in leaves]
         elif new_site:
             for stage in known.values():
-                if (stage.clocked and _net(stage.value) == symbol and stage.target != route.target
+                if (stage.clocked and (source := _net(stage.value)) is not None
+                        and source == symbol and stage.target != route.target
                         and _same(symbol.type, stage.target.type)
                         and (symbol not in selected or symbol.type.fixedRange == stage.target.type.fixedRange)
                         and stage.target.isDeclaredBefore(route.process) is True):

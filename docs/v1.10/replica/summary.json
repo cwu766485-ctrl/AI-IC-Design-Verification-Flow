@@ -1,0 +1,618 @@
+{
+  "post_hoc": {
+    "618ab2100fbd35dd": {
+      "legacy24": {
+        "mismatches": 10,
+        "passed": 0,
+        "points": 60
+      }
+    },
+    "8dcbd5be5c3c2321": {
+      "rebuild192": {
+        "mismatches": 0,
+        "passed": 4,
+        "points": 240
+      },
+      "rebuild24": {
+        "mismatches": 0,
+        "passed": 4,
+        "points": 240
+      }
+    },
+    "bbe0628c1ea0d69a": {
+      "rebuild24": {
+        "mismatches": 0,
+        "passed": 4,
+        "points": 2259
+      }
+    },
+    "cc5c7363a24da013": {
+      "legacy192": {
+        "mismatches": 1020,
+        "passed": 2,
+        "points": 2048
+      },
+      "rebuild24": {
+        "mismatches": 0,
+        "passed": 4,
+        "points": 2048
+      }
+    },
+    "f291a71e40c5841f": {
+      "rebuild192": {
+        "mismatches": 0,
+        "passed": 4,
+        "points": 1070
+      }
+    }
+  },
+  "sha256": {
+    "a": "beb4bacec5eb5b3848da5c8c18fda0c2ffd19033d2c286c8b094bc256128edcd",
+    "b": "83f2d5023f5c1b25b60d4b2ad8ec4f0fca136bfede764d55c149a1bfd8b09e2f",
+    "c": "b8cba3e69ba47cff37c96c295ddf2997fd75d8a4088ab32716703e7497270f6c",
+    "d": "38e0f08e46c04980ad3bf24bf9e5896488aa50be7014e3d68fe1029b3ad6e64e",
+    "e": "c737e90f41f0ff22ba019fad6a362f8f1c746f924e22612da8f094a67d3d324e",
+    "f": "4677ded25d2a543f31d7b189719bcd2486aa3608db52f75c3c5a70026e772c80",
+    "inject": "14ccddd2bcaf2f76b90f8e04c5bce6d1843d2ccdd5f6e09c128c014a9ff9cb69",
+    "phase": "00d0d6d3d7540c8f5254311b22cacc9c7e9bdb96487cf0f304231024b9a2c3ee"
+  },
+  "studies": {
+    "injected": {
+      "arms": {
+        "legacy192": {
+          "attempts": 460,
+          "passed": 0,
+          "rejected_on_extra": 0,
+          "selected": 0,
+          "status": {
+            "AMBIGUOUS": 1,
+            "UNKNOWN": 2
+          }
+        },
+        "legacy24": {
+          "attempts": 72,
+          "passed": 1,
+          "rejected_on_extra": 0,
+          "selected": 1,
+          "status": {
+            "UNIQUE": 1,
+            "UNKNOWN": 2
+          }
+        },
+        "rebuild192": {
+          "attempts": 474,
+          "passed": 1,
+          "rejected_on_extra": 0,
+          "selected": 1,
+          "status": {
+            "AMBIGUOUS": 1,
+            "UNIQUE": 1,
+            "UNKNOWN": 1
+          }
+        },
+        "rebuild24": {
+          "attempts": 72,
+          "passed": 1,
+          "rejected_on_extra": 0,
+          "selected": 1,
+          "status": {
+            "AMBIGUOUS": 1,
+            "UNIQUE": 1,
+            "UNKNOWN": 1
+          }
+        }
+      },
+      "comparison": {
+        "192": {
+          "distributed_gain": false,
+          "family_gain_counts": {
+            "TinyTapeout/tt08-factory-test": 0,
+            "nandland/memory": 0,
+            "tomas-fryza/verilog-examples": 1
+          },
+          "family_macro_gain_pp": 33.333333333333336,
+          "family_sign": {
+            "exact_two_sided_p": 1.0,
+            "losses": 0,
+            "ties": 2,
+            "wins": 1
+          },
+          "gain_pp": 33.333333333333336,
+          "leave_one_family_out_pp": {
+            "TinyTapeout/tt08-factory-test": 50.0,
+            "nandland/memory": 50.0,
+            "tomas-fryza/verilog-examples": 0.0
+          },
+          "losses": 0,
+          "min_leave_one_family_out_pp": 0.0,
+          "passes_sign_test": false,
+          "ties": 2,
+          "wins": 1
+        },
+        "24": {
+          "distributed_gain": false,
+          "family_gain_counts": {
+            "TinyTapeout/tt08-factory-test": -1,
+            "nandland/memory": 0,
+            "tomas-fryza/verilog-examples": 1
+          },
+          "family_macro_gain_pp": 0.0,
+          "family_sign": {
+            "exact_two_sided_p": 1.0,
+            "losses": 1,
+            "ties": 1,
+            "wins": 1
+          },
+          "gain_pp": 0.0,
+          "leave_one_family_out_pp": {
+            "TinyTapeout/tt08-factory-test": 50.0,
+            "nandland/memory": 0.0,
+            "tomas-fryza/verilog-examples": -50.0
+          },
+          "losses": 1,
+          "min_leave_one_family_out_pp": -50.0,
+          "passes_sign_test": false,
+          "ties": 1,
+          "wins": 1
+        }
+      },
+      "errors": 0,
+      "n": 3,
+      "unique_public_runs": 558
+    },
+    "local": {
+      "arms": {
+        "legacy192": {
+          "attempts": 960,
+          "passed": 1,
+          "rejected_on_extra": 0,
+          "selected": 1,
+          "status": {
+            "UNIQUE": 1,
+            "UNKNOWN": 4
+          }
+        },
+        "legacy24": {
+          "attempts": 120,
+          "passed": 0,
+          "rejected_on_extra": 0,
+          "selected": 0,
+          "status": {
+            "UNKNOWN": 5
+          }
+        },
+        "rebuild192": {
+          "attempts": 960,
+          "passed": 1,
+          "rejected_on_extra": 0,
+          "selected": 1,
+          "status": {
+            "AMBIGUOUS": 1,
+            "UNIQUE": 1,
+            "UNKNOWN": 3
+          }
+        },
+        "rebuild24": {
+          "attempts": 120,
+          "passed": 0,
+          "rejected_on_extra": 0,
+          "selected": 0,
+          "status": {
+            "UNKNOWN": 5
+          }
+        }
+      },
+      "comparison": {
+        "192": {
+          "distributed_gain": false,
+          "family_gain_counts": {
+            "CospanDesign/nysa-verilog": -1,
+            "RedPitaya/RedPitaya-FPGA": 0,
+            "blackmesalabs/sump3": 0,
+            "icebreaker-fpga/icebreaker-examples": 0,
+            "obijuan/open-fpga-verilog-tutorial": 1
+          },
+          "family_macro_gain_pp": 0.0,
+          "family_sign": {
+            "exact_two_sided_p": 1.0,
+            "losses": 1,
+            "ties": 3,
+            "wins": 1
+          },
+          "gain_pp": 0.0,
+          "leave_one_family_out_pp": {
+            "CospanDesign/nysa-verilog": 25.0,
+            "RedPitaya/RedPitaya-FPGA": 0.0,
+            "blackmesalabs/sump3": 0.0,
+            "icebreaker-fpga/icebreaker-examples": 0.0,
+            "obijuan/open-fpga-verilog-tutorial": -25.0
+          },
+          "losses": 1,
+          "min_leave_one_family_out_pp": -25.0,
+          "passes_sign_test": false,
+          "ties": 3,
+          "wins": 1
+        },
+        "24": {
+          "distributed_gain": false,
+          "family_gain_counts": {
+            "CospanDesign/nysa-verilog": 0,
+            "RedPitaya/RedPitaya-FPGA": 0,
+            "blackmesalabs/sump3": 0,
+            "icebreaker-fpga/icebreaker-examples": 0,
+            "obijuan/open-fpga-verilog-tutorial": 0
+          },
+          "family_macro_gain_pp": 0.0,
+          "family_sign": {
+            "exact_two_sided_p": 1.0,
+            "losses": 0,
+            "ties": 5,
+            "wins": 0
+          },
+          "gain_pp": 0.0,
+          "leave_one_family_out_pp": {
+            "CospanDesign/nysa-verilog": 0.0,
+            "RedPitaya/RedPitaya-FPGA": 0.0,
+            "blackmesalabs/sump3": 0.0,
+            "icebreaker-fpga/icebreaker-examples": 0.0,
+            "obijuan/open-fpga-verilog-tutorial": 0.0
+          },
+          "losses": 0,
+          "min_leave_one_family_out_pp": 0.0,
+          "passes_sign_test": false,
+          "ties": 5,
+          "wins": 0
+        }
+      },
+      "errors": 0,
+      "n": 5,
+      "unique_public_runs": 1436
+    },
+    "natural": {
+      "arms": {
+        "legacy192": {
+          "attempts": 768,
+          "passed": 0,
+          "rejected_on_extra": 0,
+          "selected": 0,
+          "status": {
+            "PREFLIGHT_BLOCKED": 2,
+            "UNKNOWN": 4
+          }
+        },
+        "legacy24": {
+          "attempts": 96,
+          "passed": 0,
+          "rejected_on_extra": 0,
+          "selected": 0,
+          "status": {
+            "PREFLIGHT_BLOCKED": 2,
+            "UNKNOWN": 4
+          }
+        },
+        "rebuild192": {
+          "attempts": 768,
+          "passed": 0,
+          "rejected_on_extra": 0,
+          "selected": 0,
+          "status": {
+            "PREFLIGHT_BLOCKED": 2,
+            "UNKNOWN": 4
+          }
+        },
+        "rebuild24": {
+          "attempts": 96,
+          "passed": 0,
+          "rejected_on_extra": 0,
+          "selected": 0,
+          "status": {
+            "PREFLIGHT_BLOCKED": 2,
+            "UNKNOWN": 4
+          }
+        }
+      },
+      "comparison": {
+        "192": {
+          "distributed_gain": false,
+          "family_gain_counts": {
+            "Wissance/QuickSPI": 0,
+            "beaglewire/BeagleWire": 0,
+            "gdevic/A-Z80": 0,
+            "jotego/jt5205": 0,
+            "nand2mario/snestang": 0,
+            "svofski/vector06cc": 0
+          },
+          "family_macro_gain_pp": 0.0,
+          "family_sign": {
+            "exact_two_sided_p": 1.0,
+            "losses": 0,
+            "ties": 6,
+            "wins": 0
+          },
+          "gain_pp": 0.0,
+          "leave_one_family_out_pp": {
+            "Wissance/QuickSPI": 0.0,
+            "beaglewire/BeagleWire": 0.0,
+            "gdevic/A-Z80": 0.0,
+            "jotego/jt5205": 0.0,
+            "nand2mario/snestang": 0.0,
+            "svofski/vector06cc": 0.0
+          },
+          "losses": 0,
+          "min_leave_one_family_out_pp": 0.0,
+          "passes_sign_test": false,
+          "ties": 6,
+          "wins": 0
+        },
+        "24": {
+          "distributed_gain": false,
+          "family_gain_counts": {
+            "Wissance/QuickSPI": 0,
+            "beaglewire/BeagleWire": 0,
+            "gdevic/A-Z80": 0,
+            "jotego/jt5205": 0,
+            "nand2mario/snestang": 0,
+            "svofski/vector06cc": 0
+          },
+          "family_macro_gain_pp": 0.0,
+          "family_sign": {
+            "exact_two_sided_p": 1.0,
+            "losses": 0,
+            "ties": 6,
+            "wins": 0
+          },
+          "gain_pp": 0.0,
+          "leave_one_family_out_pp": {
+            "Wissance/QuickSPI": 0.0,
+            "beaglewire/BeagleWire": 0.0,
+            "gdevic/A-Z80": 0.0,
+            "jotego/jt5205": 0.0,
+            "nand2mario/snestang": 0.0,
+            "svofski/vector06cc": 0.0
+          },
+          "losses": 0,
+          "min_leave_one_family_out_pp": 0.0,
+          "passes_sign_test": false,
+          "ties": 6,
+          "wins": 0
+        }
+      },
+      "errors": 2,
+      "n": 6,
+      "unique_public_runs": 1095
+    },
+    "phase": {
+      "arms": {
+        "legacy192": {
+          "attempts": 635,
+          "passed": 1,
+          "rejected_on_extra": 0,
+          "selected": 1,
+          "status": {
+            "AMBIGUOUS": 2,
+            "UNIQUE": 1,
+            "UNKNOWN": 1
+          }
+        },
+        "legacy24": {
+          "attempts": 96,
+          "passed": 2,
+          "rejected_on_extra": 0,
+          "selected": 2,
+          "status": {
+            "UNIQUE": 2,
+            "UNKNOWN": 2
+          }
+        },
+        "rebuild192": {
+          "attempts": 454,
+          "passed": 1,
+          "rejected_on_extra": 0,
+          "selected": 1,
+          "status": {
+            "AMBIGUOUS": 2,
+            "TypeError": 1,
+            "UNIQUE": 1
+          }
+        },
+        "rebuild24": {
+          "attempts": 72,
+          "passed": 3,
+          "rejected_on_extra": 0,
+          "selected": 3,
+          "status": {
+            "TypeError": 1,
+            "UNIQUE": 3
+          }
+        }
+      },
+      "comparison": {
+        "192": {
+          "distributed_gain": false,
+          "family_gain_counts": {
+            "INTI-CMNB/SPI_IP_Core": 0,
+            "RealDigitalOrg/VivadoIP": 0,
+            "rombarak/FIR-Filter": 0,
+            "s-bear/verilog-basics": 0
+          },
+          "family_macro_gain_pp": 0.0,
+          "family_sign": {
+            "exact_two_sided_p": 1.0,
+            "losses": 0,
+            "ties": 4,
+            "wins": 0
+          },
+          "gain_pp": 0.0,
+          "leave_one_family_out_pp": {
+            "INTI-CMNB/SPI_IP_Core": 0.0,
+            "RealDigitalOrg/VivadoIP": 0.0,
+            "rombarak/FIR-Filter": 0.0,
+            "s-bear/verilog-basics": 0.0
+          },
+          "losses": 0,
+          "min_leave_one_family_out_pp": 0.0,
+          "passes_sign_test": false,
+          "ties": 4,
+          "wins": 0
+        },
+        "24": {
+          "distributed_gain": false,
+          "family_gain_counts": {
+            "INTI-CMNB/SPI_IP_Core": 0,
+            "RealDigitalOrg/VivadoIP": 1,
+            "rombarak/FIR-Filter": 0,
+            "s-bear/verilog-basics": 0
+          },
+          "family_macro_gain_pp": 25.0,
+          "family_sign": {
+            "exact_two_sided_p": 1.0,
+            "losses": 0,
+            "ties": 3,
+            "wins": 1
+          },
+          "gain_pp": 25.0,
+          "leave_one_family_out_pp": {
+            "INTI-CMNB/SPI_IP_Core": 33.333333333333336,
+            "RealDigitalOrg/VivadoIP": 0.0,
+            "rombarak/FIR-Filter": 33.333333333333336,
+            "s-bear/verilog-basics": 33.333333333333336
+          },
+          "losses": 0,
+          "min_leave_one_family_out_pp": 0.0,
+          "passes_sign_test": false,
+          "ties": 3,
+          "wins": 1
+        }
+      },
+      "errors": 0,
+      "n": 4,
+      "unique_public_runs": 770
+    },
+    "revisited": {
+      "arms": {
+        "legacy192": {
+          "attempts": 1526,
+          "passed": 1,
+          "rejected_on_extra": 0,
+          "selected": 1,
+          "status": {
+            "AMBIGUOUS": 2,
+            "UNIQUE": 1,
+            "UNKNOWN": 5
+          }
+        },
+        "legacy24": {
+          "attempts": 192,
+          "passed": 0,
+          "rejected_on_extra": 1,
+          "selected": 1,
+          "status": {
+            "UNIQUE": 1,
+            "UNKNOWN": 7
+          }
+        },
+        "rebuild192": {
+          "attempts": 1336,
+          "passed": 2,
+          "rejected_on_extra": 0,
+          "selected": 2,
+          "status": {
+            "AMBIGUOUS": 3,
+            "TypeError": 1,
+            "UNIQUE": 2,
+            "UNKNOWN": 2
+          }
+        },
+        "rebuild24": {
+          "attempts": 168,
+          "passed": 3,
+          "rejected_on_extra": 0,
+          "selected": 3,
+          "status": {
+            "AMBIGUOUS": 1,
+            "TypeError": 1,
+            "UNIQUE": 3,
+            "UNKNOWN": 3
+          }
+        }
+      },
+      "comparison": {
+        "192": {
+          "distributed_gain": false,
+          "family_gain_counts": {
+            "EttusResearch/fpga": 1,
+            "MiSTer-devel/Template_MiSTer": 0,
+            "Sipeed/TangPrimer-20K-example": -1,
+            "TimRudy/uart-verilog": 0,
+            "aolofsson/oh": 0,
+            "emard/ulx3s-misc": 0,
+            "no2fpga/no2usb": 0,
+            "ryomuk/TangNanoDCJ11MEM": 1
+          },
+          "family_macro_gain_pp": 12.5,
+          "family_sign": {
+            "exact_two_sided_p": 1.0,
+            "losses": 1,
+            "ties": 5,
+            "wins": 2
+          },
+          "gain_pp": 12.5,
+          "leave_one_family_out_pp": {
+            "EttusResearch/fpga": 0.0,
+            "MiSTer-devel/Template_MiSTer": 14.285714285714286,
+            "Sipeed/TangPrimer-20K-example": 28.571428571428573,
+            "TimRudy/uart-verilog": 14.285714285714286,
+            "aolofsson/oh": 14.285714285714286,
+            "emard/ulx3s-misc": 14.285714285714286,
+            "no2fpga/no2usb": 14.285714285714286,
+            "ryomuk/TangNanoDCJ11MEM": 0.0
+          },
+          "losses": 1,
+          "min_leave_one_family_out_pp": 0.0,
+          "passes_sign_test": false,
+          "ties": 5,
+          "wins": 2
+        },
+        "24": {
+          "distributed_gain": true,
+          "family_gain_counts": {
+            "EttusResearch/fpga": 0,
+            "MiSTer-devel/Template_MiSTer": 0,
+            "Sipeed/TangPrimer-20K-example": 1,
+            "TimRudy/uart-verilog": 0,
+            "aolofsson/oh": 0,
+            "emard/ulx3s-misc": 1,
+            "no2fpga/no2usb": 0,
+            "ryomuk/TangNanoDCJ11MEM": 1
+          },
+          "family_macro_gain_pp": 37.5,
+          "family_sign": {
+            "exact_two_sided_p": 0.25,
+            "losses": 0,
+            "ties": 5,
+            "wins": 3
+          },
+          "gain_pp": 37.5,
+          "leave_one_family_out_pp": {
+            "EttusResearch/fpga": 42.857142857142854,
+            "MiSTer-devel/Template_MiSTer": 42.857142857142854,
+            "Sipeed/TangPrimer-20K-example": 28.571428571428573,
+            "TimRudy/uart-verilog": 42.857142857142854,
+            "aolofsson/oh": 42.857142857142854,
+            "emard/ulx3s-misc": 28.571428571428573,
+            "no2fpga/no2usb": 42.857142857142854,
+            "ryomuk/TangNanoDCJ11MEM": 28.571428571428573
+          },
+          "losses": 0,
+          "min_leave_one_family_out_pp": 28.571428571428573,
+          "passes_sign_test": false,
+          "ties": 5,
+          "wins": 3
+        }
+      },
+      "errors": 0,
+      "n": 8,
+      "unique_public_runs": 2145
+    }
+  }
+}

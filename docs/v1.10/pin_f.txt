@@ -1,0 +1,4 @@
+V1.10 单点时序迁移复现 F。两个维护者账号 N–Z 的公开项目，按可核实准入选择。
+每个目标仅一个功能性时钟更新点发生变化。锁定于第一次仿真前，保留所有提名及预检问题。
+f8f409f25c22af2c obijuan/open-fpga-verilog-tutorial 210380ed0445668f9f953d1ee70d44f0a556e8f2 fa018f45b55aff0c5d277e3b6a6e177e3992264f tutorial/T28-ram/uart_tx.v tutorial/T28-ram/baudgen.v tutorial/T28-ram/baudgen.vh
+ba084eb382a3f6de RedPitaya/RedPitaya-FPGA 0f79dacd3773cbd08c5d3fcdb11b83ca98b05793 337f4ed0d87263276dac8329fdd715c0c68311ad rtl/red_pitaya_scope.v rtl/red_pitaya_dfilt1.v rtl/axi_wr_fifo.v

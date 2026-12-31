@@ -7,7 +7,10 @@ import pytest
 
 from tools.v14r2.isolation import read
 
-from injection import DESIGNS, ROOT, SPLITS, generate, mutate, tree_hashes, upstream_blob, verify
+from tools.v110.injection import (DESIGNS, SPLITS, generate, mutate, tree_hashes,
+                                  upstream_blob, verify)
+
+ROOT = Path(os.environ.get('AICFLOW_INJECTION_ROOT', Path(__file__).parent))
 
 DATA = ROOT/'data'
 FREEZE = ROOT/'freeze.json'
@@ -16,7 +19,7 @@ FREEZE = ROOT/'freeze.json'
 def test_frozen_members_and_exact_upstream_objects():
     verify(DATA, FREEZE)
     frozen = read(FREEZE)
-    assert frozen['recipe'] == sha256((ROOT/'injection.py').read_bytes()).hexdigest()
+    assert frozen['recipe'] == sha256(Path(__file__).with_name('injection.py').read_bytes()).hexdigest()
     assert frozen['pins'] == sha256((ROOT/'upstream/pins.json').read_bytes()).hexdigest()
     ids = read(DATA/'ids.json')
     pins = read(ROOT/'upstream/pins.json')

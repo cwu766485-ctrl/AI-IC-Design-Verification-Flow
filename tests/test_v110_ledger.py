@@ -51,3 +51,64 @@ def test_local_transfer_aggregate_not_influenced_by_development():
     for winners,min_delta in [('A',0),('AB',50)]:
         alt={key:key in winners for key in base}
         assert compare(pairs,alt,base)['min_leave_one_family_out_pp']==min_delta
+
+
+def test_complete_recount():
+    from tools.v110.recount import DOC, recount
+    from tools.v110.replica.recount import recount as replicate
+
+    for folder, compute in ((DOC/'offline', recount), (ROOT, replicate)):
+        result, cases = compute()
+        assert read(folder/'summary.json') == result
+        assert (folder/'cases.csv').read_text() == cases
+
+
+def test_output_register_controls_are_bound_to_the_selected_projects():
+    from hashlib import sha256
+    from tools.v110 import phase_challenge
+
+    freeze = read(ROOT/'phase-freeze.json')
+    controls = read(ROOT/'phase-checks.json')
+    receipt = read(ROOT/'phase-preflight.json')
+    assert sha256(ROOT.parents[2].joinpath('tools/v110/phase_challenge.py').read_bytes()).hexdigest() == freeze['recipe']
+    assert freeze['files'] == receipt['files']
+    assert len(controls) == 4 and controls.keys() == receipt['projects'].keys()
+    for uid, raw in controls.items():
+        assert receipt['projects'][uid]['mutation'] == phase_challenge.CLASS
+        assert raw['v16'] == 'PASS'
+        for name in phase_challenge.SPLITS:
+            old = raw['splits'][name+'_mutant']
+            good = raw['splits'][name+'_upstream']
+            preflight = receipt['checks'][uid]['checks'][name]
+            assert good['discriminates'] and old['discriminates']
+            assert old['points'] == good['points'] == preflight['points']
+            assert old['errors'] == preflight['original_errors'] > 0
+            assert good['errors'] == preflight['fixed_errors'] == 0
+
+
+def test_new_tree_counts_require_valid_observation_and_extra_pass():
+    from tools.v110.replica.diagnose import contrast
+
+    def ok(tree):
+        return dict(tree=tree, status='PASS', errors=0)
+
+    old = dict(trials=[ok('same')])
+    new = dict(trials=[ok('same'), ok('extra'), ok('extra'),
+                       dict(status='REJECTED', tree=None)], tree='extra', passed=False,
+               status='UNIQUE')
+    report = contrast(old, new)
+    assert report['only_new'] == report['only_new_public_pass'] == 1
+    assert report['outcome'] == 'FAILED_EXTRA' and not report['verified_new_tree']
+    assert contrast(old, dict(new, passed=True))['verified_new_tree']
+    assert not contrast(old, dict(new, tree='same', passed=True))['verified_new_tree']
+    assert contrast({}, dict(error='PREFLIGHT_BLOCKED'))['outcome'] == 'PREFLIGHT_BLOCKED'
+    with pytest.raises(ValueError, match='inconsistent'):
+        contrast(dict(trials=[dict(tree='same', status='FAIL', errors=4)]), new)
+
+
+def test_diagnostic_recount():
+    from tools.v110.replica.diagnose import diagnose
+
+    counts, rows = diagnose()
+    assert counts == read(ROOT/'diagnostics.json')
+    assert rows == (ROOT/'diagnostics.csv').read_text()

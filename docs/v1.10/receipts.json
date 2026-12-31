@@ -1,0 +1,53 @@
+{
+  "bubblewrap": "bubblewrap 0.4.0",
+  "date": "2026-12-31",
+  "evidence_runs": {
+    "offline": {
+      "csv": "a3faffdfbae20c2ef7f5f53094dc8b47cad4fca471411ba177216ea3a380dee5",
+      "pins": "672e78ca6c7628dc553044ab9072a431e4fdb9be885feddfb704cfd5281943fe",
+      "summary": "55c3b22cb3908bf635bffd93432ea7839367098bfff3a41261902045a552ce1a"
+    },
+    "replica": {
+      "csv": "f98758074d566c7e681c6d39ec77ccf0198772ceabab010945ac61b0a4784cd3",
+      "pins": "e6a87e9a2555f189b2571e2cfca6c35c085b04d17759b21695539bd20a1e0caa",
+      "summary": "cbdbe00fb9a8f62cea791dbab051d1112b823df79485f25edd2271b9e93ae1c8"
+    }
+  },
+  "full_tests": {
+    "elapsed_seconds": 60.115,
+    "errors": 0,
+    "failures": 0,
+    "log_sha256": "7c0ca9133999ae935c0b3d390ced58db95632b795aa0e34e6bdff16e3423f08f",
+    "skipped": 0,
+    "tests": 1745,
+    "xml_sha256": "71e8667d0e46f2768ff42c9c137d3f7315bae9d6feeef110efa7115087f10979"
+  },
+  "injection_integrity": {
+    "elapsed_seconds": 0.21,
+    "errors": 0,
+    "failures": 0,
+    "log_sha256": "5c9258a0de83f38243aa16ddbdf4932629810a56e692fb8852a52f3a6f665024",
+    "skipped": 0,
+    "tests": 5,
+    "xml_sha256": "5020c34bcee6a73e0b8fd82bf2998b9c79396300287aa23a14764fe0962e8c03"
+  },
+  "iverilog": "Icarus Verilog version 12.0 (stable) ()",
+  "live_comparison_sessions": 0,
+  "pyslang": "12.2.0",
+  "pytest": "9.2.0",
+  "python": "3.12.13",
+  "recheck_sha256": "8889e6026f7f23c999f89b43bb0d2509f314b15af65367291386f4dba281641a",
+  "selection_commits": [
+    "56a4d9608c0a4569d20bde1aa955f0864e299763",
+    "396f628d3a544155c906f0c48adb48483c4e6737",
+    "a8a2070cc8c68ff8cd75a2a9edb7ec9da4c4f559"
+  ],
+  "vault_files": 1166,
+  "vault_manifest": "5dbc6e6eb90345feefdc9f19e01fd38350d702ff876f884c364415c305d25e9d",
+  "verified_github_refs": {
+    "refs/heads/aicflow-v1.6-active-diagnosis": "0349e72ac32512fc7e9bfcb7748e591c5bf97826",
+    "refs/heads/aicflow-v1.7-complex-repair": "917276719122488de45ede51dd0205c28dddcdb9",
+    "refs/heads/aicflow-v1.8-structured-repair": "ca88dfdc3ba66081dc1b817de058d4168b499df7",
+    "refs/heads/aicflow-v1.9-parametric-block-repair": "425d71e3d50c71ea31c5d0d26c10e6a09a55589c"
+  }
+}

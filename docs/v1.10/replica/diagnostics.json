@@ -1,0 +1,149 @@
+{
+  "injected": {
+    "192": {
+      "only_new": 84,
+      "only_new_public_pass": 1,
+      "only_old": 74,
+      "outcomes": {
+        "NO_PUBLIC_PASS": 1,
+        "TIED_MINIMUM": 1,
+        "VERIFIED": 1
+      },
+      "selected_new_tree": 1,
+      "valid_new": 440,
+      "valid_old": 430,
+      "verified_new_tree": 1
+    },
+    "24": {
+      "only_new": 21,
+      "only_new_public_pass": 2,
+      "only_old": 23,
+      "outcomes": {
+        "NO_PUBLIC_PASS": 1,
+        "TIED_MINIMUM": 1,
+        "VERIFIED": 1
+      },
+      "selected_new_tree": 1,
+      "valid_new": 59,
+      "valid_old": 61,
+      "verified_new_tree": 1
+    }
+  },
+  "local": {
+    "192": {
+      "only_new": 440,
+      "only_new_public_pass": 2,
+      "only_old": 451,
+      "outcomes": {
+        "NO_PUBLIC_PASS": 3,
+        "TIED_MINIMUM": 1,
+        "VERIFIED": 1
+      },
+      "selected_new_tree": 1,
+      "valid_new": 898,
+      "valid_old": 909,
+      "verified_new_tree": 1
+    },
+    "24": {
+      "only_new": 36,
+      "only_new_public_pass": 0,
+      "only_old": 34,
+      "outcomes": {
+        "NO_PUBLIC_PASS": 5
+      },
+      "selected_new_tree": 0,
+      "valid_new": 108,
+      "valid_old": 106,
+      "verified_new_tree": 0
+    }
+  },
+  "natural": {
+    "192": {
+      "only_new": 302,
+      "only_new_public_pass": 0,
+      "only_old": 299,
+      "outcomes": {
+        "NO_PUBLIC_PASS": 4,
+        "PREFLIGHT_BLOCKED": 2
+      },
+      "selected_new_tree": 0,
+      "valid_new": 731,
+      "valid_old": 728,
+      "verified_new_tree": 0
+    },
+    "24": {
+      "only_new": 37,
+      "only_new_public_pass": 0,
+      "only_old": 38,
+      "outcomes": {
+        "NO_PUBLIC_PASS": 4,
+        "PREFLIGHT_BLOCKED": 2
+      },
+      "selected_new_tree": 0,
+      "valid_new": 89,
+      "valid_old": 90,
+      "verified_new_tree": 0
+    }
+  },
+  "phase": {
+    "192": {
+      "only_new": 119,
+      "only_new_public_pass": 5,
+      "only_old": 305,
+      "outcomes": {
+        "TIED_MINIMUM": 2,
+        "TypeError": 1,
+        "VERIFIED": 1
+      },
+      "selected_new_tree": 0,
+      "valid_new": 449,
+      "valid_old": 635,
+      "verified_new_tree": 0
+    },
+    "24": {
+      "only_new": 23,
+      "only_new_public_pass": 2,
+      "only_old": 48,
+      "outcomes": {
+        "TypeError": 1,
+        "VERIFIED": 3
+      },
+      "selected_new_tree": 2,
+      "valid_new": 71,
+      "valid_old": 96,
+      "verified_new_tree": 2
+    }
+  },
+  "revisited": {
+    "192": {
+      "only_new": 562,
+      "only_new_public_pass": 12,
+      "only_old": 749,
+      "outcomes": {
+        "NO_PUBLIC_PASS": 2,
+        "TIED_MINIMUM": 3,
+        "TypeError": 1,
+        "VERIFIED": 2
+      },
+      "selected_new_tree": 2,
+      "valid_new": 1203,
+      "valid_old": 1390,
+      "verified_new_tree": 2
+    },
+    "24": {
+      "only_new": 52,
+      "only_new_public_pass": 4,
+      "only_old": 78,
+      "outcomes": {
+        "NO_PUBLIC_PASS": 3,
+        "TIED_MINIMUM": 1,
+        "TypeError": 1,
+        "VERIFIED": 3
+      },
+      "selected_new_tree": 3,
+      "valid_new": 146,
+      "valid_old": 172,
+      "verified_new_tree": 3
+    }
+  }
+}

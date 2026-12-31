@@ -154,3 +154,21 @@ def test_refuses_unproved_output_shifts(tmp_path, variant):
         rtl = rtl.replace('else observed <= payload', 'else observed[2:W+1] <= payload')
     case = _fixture(tmp_path, rtl, VALUES, expected, True)
     assert proposals(tmp_path, case, dict(values=actual, width=4)) == []
+
+
+def test_computed_register_cannot_mask_a_direct_delay_tap(tmp_path):
+    # A computed RHS has no single driving symbol. A later direct stage remains usable.
+    other = """
+reg signed [2:W+1] computed;
+always @(posedge clock) begin
+ if (reset) computed <= '0;
+ else computed <= payload + 1;
+end
+"""
+    expected = [0, 0, *VALUES[:-1]]
+    case = _fixture(tmp_path, other + LATE, VALUES, expected, False)
+    rows = proposals(tmp_path, case, dict(values=[3, *VALUES], width=4))
+    taps = [r for r in rows if r['kind'] == 'align-tap-later']
+    assert len(taps) == 1
+    assert 'intermediate' in taps[0]['edits'][0]['after']
+    assert 'computed' not in taps[0]['edits'][0]['after']
