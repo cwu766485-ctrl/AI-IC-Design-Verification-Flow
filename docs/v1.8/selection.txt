@@ -1,0 +1,10 @@
+V1.8 first freeze. Three real functional fixes, one per repository and owner.
+Check V1.7 commit 9172767 owner and repo lists including HWE-Bench, R3-R6 and V1.6.1.
+No owner matches, forks or known derivative aliases. Prefer independent public digital RTL slices,
+no proprietary IP or upstream program execution. Include a multi-file DUT and a multi-site change.
+Order, first parents, exact commits, source files and edit locations below predate any simulations.
+The evaluator builds independent oracles for public, private, stress, never using solver outputs.
+Preserve all failed samples and preflight corrections. No replacements or solver-specific adjustments.
+8daf8c629d7b9f99 AngeloJacobo/RISC-V cfb47181a22cd577943f35fb0d3b2a20121f0023 93d71ce46bd47c420b5d20f173617658b7361d4c rtl/rv32i_memoryaccess.v
+97f0ae77a9445717 bespoke-silicon-group/basejump_stl 4b245a625781248c7d25aa27fc404ac4c3fc59c0 30eb66483cb03d4f33398fcd06346564a6b748e3 bsg_misc/bsg_dff_reset_en_bypass.v bsg_misc/bsg_dff_reset_en.v bsg_misc/bsg_defines.v
+d22c7249046e987d pConst/basic_verilog 2713e374c1be18a06d24218ef060da704e77240f 0b8a79347864829e94dd4428816c7477a67c9a49 delay.sv

@@ -1,0 +1,15 @@
+{
+  "version":"AICFlow-v18-blind-1",
+  "scope":"6 original independent designs x 2 site-count scenarios x 2 naming styles",
+  "families":{
+    "stuffing":["serial bit-stuff plus NRZI line stage","insert after four rather than five ones","zero fails to break streak and wrong polarity for line toggle"],
+    "priority":["masked leading-one encoder and residual bitmap","select from low end","use a different bank bitslice for input and remove wrong one from residual"],
+    "butterfly":["three conditional bit-permutation stages","wrong control for pair exchange","different middle control and wrong half ordering"],
+    "decimal":["two decimal digits with propagated carry","ten threshold boundary","carry predicate too early in low digit and broken high digit correction"],
+    "burst":["split stream into 16-byte-page chunks and advance on acknowledgment","wrong progression when stalled","wrong boundary and wrong remaining update"],
+    "pending":["set-dominant W1C vector plus masked aggregate assertion","clear priority ahead of new event","wrong clear operand and inverted mask semantics"]
+  },
+  "invariants":"Separate pure Python cycle oracle. Original, reference and both single-component controls for each double fault. Preserve masking, record all results, do not replace cases. Fixtures are generated before any simulation.",
+  "sets":{"public":128,"private":192,"stress":320},
+  "seed":"new-design-18/"
+}
