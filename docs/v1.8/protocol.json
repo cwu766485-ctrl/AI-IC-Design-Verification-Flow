@@ -1,0 +1,11 @@
+{
+  "base": "917276719122488de45ede51dd0205c28dddcdb9",
+  "scope": "Offline only. V1.7 synthetic and all earlier projects are development only. No policy fitting, private DUT, sealed tasks, or live sessions. No changes to prior results.",
+  "freeze": "Lock solver and independent cohort selections before evaluating new cases. No replacing, retuning or dropping failures. New fixtures built by independent authors without solver access. Keep reference, masks, variant and test generator out of solver.",
+  "new": "At least six independently authored RTL families, single and coupled faults, paired original and renamed. Up to three new upstream projects. Identify actual historical vs injected defects separately. Screen owners, repository, lineage, normalized modules and clone overlap before scoring. Report contested cases separately.",
+  "generation": "Union frozen V1.7 candidates with bounded AST guard, state and route transformations. Report exact reference line reachability of the complete patch (one or two replacements) before and after, and removing each class. Code equality is a diagnostic, not acceptance. No project or identifier spelling as feature.",
+  "budgets": {"external_attempts":24,"old_single":16,"old_pairs":8,"max_new_per_class":500,"max_local_single_probes":192,"max_local_pair_probes":64,"max_sampled_steps":48},
+  "arms": {"v17":"unchanged V1.7 joint at 24", "expanded":"new syntax, diverse static ordering and V1.7 residual planning at 24", "guided":"primary, same expanded pool with bounded local two-state estimates only if original public trace matches, otherwise expanded. Report additional work separately. No extra Icarus calls for estimates."},
+  "accept": "At most 24 Icarus patch attempts per arm including invalid edits. One original observation. Shared exact simulation cache permitted. Unique public passing minimum-cardinality patch only. Lock choices before checking same patch on both withheld benches. Missing/ambiguous/error=0. No forced fixes.",
+  "decision": "Primary metric is extra-verified fixes on independent projects vs V1.7. Synthetic results require both naming variants, count each pair once, report by family, case, signed differences, naming discordance and leave-one-family-out. No population claim or default rollout on small or synthetic-only gains."
+}
