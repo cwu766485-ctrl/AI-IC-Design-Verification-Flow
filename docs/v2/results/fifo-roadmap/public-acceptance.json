@@ -1,0 +1,150 @@
+{
+  "reference-iverilog": {
+    "passed": true,
+    "cycles": 46,
+    "coverage": {
+      "covered": [
+        "cross/empty/00",
+        "cross/empty/01",
+        "cross/empty/10",
+        "cross/empty/11",
+        "cross/middle/00",
+        "cross/middle/01",
+        "cross/middle/10",
+        "cross/middle/11",
+        "cross/full/00",
+        "cross/full/01",
+        "cross/full/10",
+        "cross/full/11",
+        "empty-priority/bypass",
+        "full-priority/replace",
+        "payload-order",
+        "pointer-wrap",
+        "non-power-of-two-wrap",
+        "reset-with-pending-data"
+      ],
+      "missing": [],
+      "status": "passed"
+    },
+    "rtl_sha256": "b3ef45d06632834f5dad7e11b53abf71244f58a5a6568cbcaebff94887fa0e76",
+    "plan_sha256": "34dfed1084a64cb9899cb08551317b8461a97ec1b85d777d1a575df243ea4764",
+    "tool": "iverilog",
+    "stages": {
+      "elaboration": "passed",
+      "compile": "passed",
+      "simulation": "passed",
+      "coverage": "passed"
+    }
+  },
+  "reference-vcs": {
+    "passed": true,
+    "cycles": 46,
+    "coverage": {
+      "covered": [
+        "cross/empty/00",
+        "cross/empty/01",
+        "cross/empty/10",
+        "cross/empty/11",
+        "cross/middle/00",
+        "cross/middle/01",
+        "cross/middle/10",
+        "cross/middle/11",
+        "cross/full/00",
+        "cross/full/01",
+        "cross/full/10",
+        "cross/full/11",
+        "empty-priority/bypass",
+        "full-priority/replace",
+        "payload-order",
+        "pointer-wrap",
+        "non-power-of-two-wrap",
+        "reset-with-pending-data"
+      ],
+      "missing": [],
+      "status": "passed"
+    },
+    "rtl_sha256": "b3ef45d06632834f5dad7e11b53abf71244f58a5a6568cbcaebff94887fa0e76",
+    "plan_sha256": "34dfed1084a64cb9899cb08551317b8461a97ec1b85d777d1a575df243ea4764",
+    "tool": "vcs",
+    "stages": {
+      "elaboration": "passed",
+      "compile": "passed",
+      "simulation": "passed",
+      "coverage": "passed"
+    }
+  },
+  "candidate-iverilog": {
+    "passed": true,
+    "cycles": 46,
+    "coverage": {
+      "covered": [
+        "cross/empty/00",
+        "cross/empty/01",
+        "cross/empty/10",
+        "cross/empty/11",
+        "cross/middle/00",
+        "cross/middle/01",
+        "cross/middle/10",
+        "cross/middle/11",
+        "cross/full/00",
+        "cross/full/01",
+        "cross/full/10",
+        "cross/full/11",
+        "empty-priority/bypass",
+        "full-priority/replace",
+        "payload-order",
+        "pointer-wrap",
+        "non-power-of-two-wrap",
+        "reset-with-pending-data"
+      ],
+      "missing": [],
+      "status": "passed"
+    },
+    "rtl_sha256": "e9a83f946a3a3cf35a749741d070e7830aaa1cdc7a3a435d75d71278b0909720",
+    "plan_sha256": "8fcd24c1465f57ac3a712c1c684f1a2d8f589705632e161414b4aacd6a6ee8d5",
+    "tool": "iverilog",
+    "stages": {
+      "elaboration": "passed",
+      "compile": "passed",
+      "simulation": "passed",
+      "coverage": "passed"
+    }
+  },
+  "candidate-vcs": {
+    "passed": true,
+    "cycles": 46,
+    "coverage": {
+      "covered": [
+        "cross/empty/00",
+        "cross/empty/01",
+        "cross/empty/10",
+        "cross/empty/11",
+        "cross/middle/00",
+        "cross/middle/01",
+        "cross/middle/10",
+        "cross/middle/11",
+        "cross/full/00",
+        "cross/full/01",
+        "cross/full/10",
+        "cross/full/11",
+        "empty-priority/bypass",
+        "full-priority/replace",
+        "payload-order",
+        "pointer-wrap",
+        "non-power-of-two-wrap",
+        "reset-with-pending-data"
+      ],
+      "missing": [],
+      "status": "passed"
+    },
+    "rtl_sha256": "e9a83f946a3a3cf35a749741d070e7830aaa1cdc7a3a435d75d71278b0909720",
+    "plan_sha256": "8fcd24c1465f57ac3a712c1c684f1a2d8f589705632e161414b4aacd6a6ee8d5",
+    "tool": "vcs",
+    "stages": {
+      "elaboration": "passed",
+      "compile": "passed",
+      "simulation": "passed",
+      "coverage": "passed"
+    }
+  }
+}

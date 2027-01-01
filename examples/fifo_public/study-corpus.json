@@ -1,0 +1,119 @@
+{
+  "cohort": "synthetic-development-one-design",
+  "contract": {
+    "top": "roadmap_fifo",
+    "width": 8,
+    "depth": 3,
+    "clock_edge": "posedge",
+    "reset": "sync-high",
+    "data": "show-ahead",
+    "full_policy": "replace",
+    "empty_policy": "bypass",
+    "pointer_policy": "advance-on-accept",
+    "ports": {
+      "clock": "clk",
+      "reset": "rst",
+      "push": "push",
+      "pop": "pop",
+      "data_in": "din",
+      "data_out": "dout",
+      "full": "full",
+      "empty": "empty"
+    },
+    "storage": "storage",
+    "taps": {
+      "wr_ptr": "wp",
+      "rd_ptr": "rp",
+      "occupancy": "count"
+    }
+  },
+  "controlled_rtl": "module roadmap_fifo(\n    input logic clk, rst, push, pop, input logic [7:0] din,\n    output logic [7:0] dout, output logic full, empty\n);\n    localparam integer DEPTH = 3;\n    logic [7:0] storage[0:DEPTH-1];\n    logic [1:0] wp, rp, count;\n    wire take_push = push && (!full || pop);\n    wire take_pop = pop && (!empty || push);\n    assign empty = count == 0;\n    assign full = count == DEPTH;\n    assign dout = empty ? din : storage[rp];\n    always_ff @(posedge clk) begin\n        if (rst) begin\n            wp <= 0;\n            rp <= 0;\n            count <= 0;\n        end else begin\n            if (take_push) begin\n                storage[wp] <= din;\n                wp <= wp == DEPTH-1 ? 0 : wp + 1'b1;\n            end\n            if (take_pop) rp <= rp == DEPTH-1 ? 0 : rp + 1'b1;\n            case ({take_push,take_pop})\n                2'b10: count <= count + 1'b1;\n                2'b01: count <= count - 1'b1;\n                default: count <= count;\n            endcase\n        end\n    end\nendmodule\n",
+  "variants": [
+    {
+      "name": "correct",
+      "expected": "PASS",
+      "rtl_sha256": "05ce2246154ebf0c930ca9fecabd7c76ee4f5d2a080d59aced3b6f50d492fbb5"
+    },
+    {
+      "name": "full_flag",
+      "expected": "FAIL",
+      "rtl_sha256": "f16c0a454748afeaf9c004cd2a64c318f8ce3e3a9a25ec0d79bf4959f8cef703",
+      "replace": [
+        "full = count == DEPTH",
+        "full = count == DEPTH-1"
+      ]
+    },
+    {
+      "name": "empty_flag",
+      "expected": "FAIL",
+      "rtl_sha256": "ac6f981d5cb45b22033d30c4b764a29abefaf72168c7534ae7b4dbf6ac4c35e3",
+      "replace": [
+        "empty = count == 0",
+        "empty = count <= 1"
+      ]
+    },
+    {
+      "name": "replace_at_full",
+      "expected": "FAIL",
+      "rtl_sha256": "c3024c6918dcfb1ee5af3d8e9577227e05f4fba927f51a059dacb01ec8a3d84a",
+      "replace": [
+        "push && (!full || pop)",
+        "push && !full"
+      ]
+    },
+    {
+      "name": "bypass_at_empty",
+      "expected": "FAIL",
+      "rtl_sha256": "a8601beda49da90f1f358be4a05ab5bd095c2d746c5917c0dad86dec199f11fa",
+      "replace": [
+        "pop && (!empty || push)",
+        "pop && !empty"
+      ]
+    },
+    {
+      "name": "read_wrapped_index",
+      "expected": "FAIL",
+      "rtl_sha256": "2536d160c1c6767184b5f0cb24fe901f5d2bf4f6b4dda72d273f26a7917b23eb",
+      "replace": [
+        "rp == DEPTH-1 ? 0",
+        "rp == DEPTH-2 ? 0"
+      ]
+    },
+    {
+      "name": "write_wrapped_index",
+      "expected": "FAIL",
+      "rtl_sha256": "a5dce6ec8d5fa2143fca1138253320bcbe8236a9db67df22b415f6fc264a60cf",
+      "replace": [
+        "wp == DEPTH-1 ? 0",
+        "wp == DEPTH-2 ? 0"
+      ]
+    },
+    {
+      "name": "ordered_payload",
+      "expected": "FAIL",
+      "rtl_sha256": "74e5e87660f92702e8bad8dc1afe30f9f30a009650a6742abfa3cfd5a6b04bf6",
+      "replace": [
+        "storage[rp]",
+        "storage[wp]"
+      ]
+    },
+    {
+      "name": "reset_occupancy",
+      "expected": "FAIL",
+      "rtl_sha256": "59315ce7e16659e6098e5d41c14f8827cac3698345b6bde09995724c9f4ce164",
+      "replace": [
+        "count <= 0;",
+        "count <= 1;"
+      ]
+    },
+    {
+      "name": "simultaneous_accounting",
+      "expected": "FAIL",
+      "rtl_sha256": "d2671b08b877e457681f8bcde7cd264b16adb15208c8459c1bf8dadcd08f9d62",
+      "replace": [
+        "default: count <= count;",
+        "default: count <= take_push ? count + 1'b1 : count;"
+      ]
+    }
+  ]
+}

@@ -15,7 +15,7 @@ PLANNER = ("gpt-6.3-astra", "ultra", "read-only")
 EXECUTOR = ("gpt-6.2-sol", "medium", "workspace-write")
 
 
-def public_stage(cli, settings, prompt):
+def public_stage(cli, settings, prompt, *, timeout=600):
     """Submit explicit public input in a fresh, tool-free Codex session."""
     model, effort, _ = settings
     with TemporaryDirectory(prefix="aicflow-public-model-") as workspace:
@@ -29,7 +29,7 @@ def public_stage(cli, settings, prompt):
              "-c", f'model_reasoning_effort="{effort}"', "-"],
             cwd=workspace,
             input="Work entirely from the input below. Do not call tools or look up this case.\n\n" + prompt,
-            capture_output=True, text=True, timeout=600,
+            capture_output=True, text=True, timeout=timeout,
         )
     return public_result(response, model, effort)
 

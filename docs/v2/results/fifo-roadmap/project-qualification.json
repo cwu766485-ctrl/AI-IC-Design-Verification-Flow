@@ -1,0 +1,58 @@
+{
+  "cohort": "local interface qualification only",
+  "projects": {
+    "foundation": {
+      "revision": "146a1b3dcdddb960407477d3fe5985993a040462",
+      "source_file": "de_coding/04_memory_and_interfaces/sync_fifo/sync_fifo.sv",
+      "source_sha256": "c65f948f4f427cb9a5f01a1095aaaada36cf2be878cf229a038d479bd25c2b77",
+      "profile": "registered output, active-low reset",
+      "qualification": {
+        "iverilog": {
+          "candidate_sha256": "c65f948f4f427cb9a5f01a1095aaaada36cf2be878cf229a038d479bd25c2b77",
+          "seed": 991,
+          "engine": "iverilog",
+          "bench_sha256": "456d210fee26417e28858fb32fda3de9919791aa074bf06a3ac04782f855b13c",
+          "status": "PASS",
+          "result_line": "EVAL_PASSED samples=294",
+          "wall_seconds": 0.018932
+        },
+        "vcs": {
+          "candidate_sha256": "c65f948f4f427cb9a5f01a1095aaaada36cf2be878cf229a038d479bd25c2b77",
+          "seed": 991,
+          "engine": "vcs",
+          "bench_sha256": "456d210fee26417e28858fb32fda3de9919791aa074bf06a3ac04782f855b13c",
+          "status": "PASS",
+          "result_line": "EVAL_PASSED samples=294",
+          "wall_seconds": 1.253875
+        }
+      }
+    },
+    "uvm-mcdf": {
+      "revision": "06bddbe276f31fcadcbcd297bd272751e2390b66",
+      "source_file": "dut/slave_fifo.v",
+      "source_sha256": "571b81db47bf94fa11f58616534e450615f95ea82a2028bb1c5aeeec14caa281",
+      "profile": "registered output, active-low reset, write-enable held high in adapter",
+      "qualification": {
+        "iverilog": {
+          "candidate_sha256": "e6cb446e068de4f0cd0e6de6db0b425b79e7533f18edd39a2cfe8aa25d2a387b",
+          "seed": 991,
+          "engine": "iverilog",
+          "bench_sha256": "6afcc5346178bb19f70d66e05cc24f8663019ba0fcf9c1ad38a97bf8d5b11414",
+          "status": "PASS",
+          "result_line": "EVAL_PASSED samples=326",
+          "wall_seconds": 0.018119
+        },
+        "vcs": {
+          "candidate_sha256": "e6cb446e068de4f0cd0e6de6db0b425b79e7533f18edd39a2cfe8aa25d2a387b",
+          "seed": 991,
+          "engine": "vcs",
+          "bench_sha256": "6afcc5346178bb19f70d66e05cc24f8663019ba0fcf9c1ad38a97bf8d5b11414",
+          "status": "PASS",
+          "result_line": "EVAL_PASSED samples=326",
+          "wall_seconds": 1.194975
+        }
+      }
+    }
+  },
+  "independent_blind_repairs": 0
+}

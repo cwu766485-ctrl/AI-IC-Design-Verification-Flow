@@ -1,0 +1,23 @@
+{
+  "top": "public_fifo",
+  "width": 8,
+  "depth": 3,
+  "clock_edge": "posedge",
+  "reset": "sync-high",
+  "data": "show-ahead",
+  "full_policy": "replace",
+  "empty_policy": "bypass",
+  "pointer_policy": "advance-on-accept",
+  "ports": {
+    "clock": "clk",
+    "reset": "rst",
+    "push": "push",
+    "pop": "pop",
+    "data_in": "din",
+    "data_out": "dout",
+    "full": "full",
+    "empty": "empty"
+  },
+  "storage": "storage",
+  "taps": {"wr_ptr": "write_ptr", "rd_ptr": "read_ptr", "occupancy": "used"}
+}
