@@ -1,5 +1,7 @@
 # AI IC Design Verification Flow
 
+[AICFlow V2.1](docs/v2/README.md) records the two-model candidate and the independent short-frame result.
+
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
 ## AICFlow V1.1 工程收口 · 2026-12-20
