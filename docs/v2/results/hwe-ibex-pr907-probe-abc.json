@@ -1,0 +1,347 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "candidate_slot_cap": 3,
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 17048,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1132,
+        "reasoning_output_tokens": 599
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 19608,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2285,
+        "reasoning_output_tokens": 1842
+      }
+    }
+  ],
+  "controls": {
+    "buggy": {
+      "status": "FAIL",
+      "measurements": [
+        "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=0 next=0x00000108"
+      ]
+    },
+    "reference": {
+      "status": "PASS",
+      "measurements": [
+        "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+        "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+      ]
+    },
+    "previous_patch": {
+      "status": "FAIL",
+      "measurements": [
+        "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=0 next=0x00000108"
+      ]
+    }
+  },
+  "bench_sha256": "f4d09071c0f60684fe325a67dfa827682c69296a299ccfc8307c3cf4f83d6afb",
+  "arms": {
+    "A": {
+      "attempts": [
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 116,
+              "old": "out_rdata_o     = rdata_unaligned;",
+              "new": "out_rdata_o     = rdata;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 127,
+              "old": "out_rdata_o     = rdata;",
+              "new": "out_rdata_o     = rdata_unaligned;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 117,
+              "old": "out_err_o       = err_unaligned;",
+              "new": "out_err_o       = err;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 128,
+              "old": "out_err_o       = err;",
+              "new": "out_err_o       = err_unaligned;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 118,
+              "old": "out_err_plus2_o = err_plus2;",
+              "new": "out_err_plus2_o = 1'b0;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 129,
+              "old": "out_err_plus2_o = 1'b0;",
+              "new": "out_err_plus2_o = err_plus2;"
+            }
+          ],
+          "rejected": "a candidate must contain 1\u20134 edits"
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 48,
+              "old": "logic [DEPTH-1:0]         lowest_free_entry;",
+              "new": "logic [DEPTH-2:0]         lowest_free_entry;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 204,
+              "old": "assign lowest_free_entry[DEPTH-1] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];",
+              "new": "assign lowest_free_entry[DEPTH-2] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 205,
+              "old": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-1]);",
+              "new": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-2]);"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 208,
+              "old": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-1];",
+              "new": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-2];"
+            }
+          ],
+          "patch_sha256": "9d8711b7e68fcac8a070daac9dbcd359dee867c81ca4e07a261ce56f00b879fa",
+          "probe": {
+            "status": "COMPILE_FAIL"
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 48,
+              "old": "logic [DEPTH-1:0]         lowest_free_entry;",
+              "new": "logic [DEPTH:0]         lowest_free_entry;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 204,
+              "old": "assign lowest_free_entry[DEPTH-1] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];",
+              "new": "assign lowest_free_entry[DEPTH] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 205,
+              "old": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-1]);",
+              "new": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH]);"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 208,
+              "old": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-1];",
+              "new": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH];"
+            }
+          ],
+          "patch_sha256": "47c88a7ee55e44c4c6215e6fa3d321f5d032a0748903318d51e742b331747d38",
+          "probe": {
+            "status": "FAIL",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=0 next=0x00000108"
+            ]
+          }
+        }
+      ],
+      "selected": null
+    },
+    "B": {
+      "attempts": [
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 94,
+              "old": ".in_addr_i             ( addr_i            ),",
+              "new": ".in_addr_i             ( {addr_i[31:1], !(|rdata_outstanding_q) && !valid_req_q} ),"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 62,
+              "old": "logic                     unused_addr_in;",
+              "new": "logic                     tail_spans_word, extra_request_credit;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 159,
+              "old": "// The LSB of the address is unused, since all addresses are halfword aligned",
+              "new": "assign tail_spans_word = valid_q[1] && !(|(valid_q >> 2)) && !err_q[0] && !err_q[1] && (unaligned_is_compressed || (!instr_addr_q[1] && !aligned_is_compressed)) && (rdata_q[1][1:0] != 2'b11) && (rdata_q[1][17:16] == 2'b11);"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 160,
+              "old": "assign unused_addr_in = in_addr_i[0];",
+              "new": "assign extra_request_credit = in_addr_i[0] && !clear_i && !valid_q[DEPTH-1];"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 169,
+              "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+              "new": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS] | (extra_request_credit & tail_spans_word);"
+            }
+          ],
+          "patch_sha256": "7c2d43b6921a6f9d47aa00f1b553fdecddcfb63d7b31438dd39436c24ebe7768",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        }
+      ],
+      "selected": {
+        "slot": 1,
+        "sha256": "7c2d43b6921a6f9d47aa00f1b553fdecddcfb63d7b31438dd39436c24ebe7768",
+        "origin": "llm"
+      }
+    },
+    "C": {
+      "attempts": [
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 116,
+              "old": "out_rdata_o     = rdata_unaligned;",
+              "new": "out_rdata_o     = rdata;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 127,
+              "old": "out_rdata_o     = rdata;",
+              "new": "out_rdata_o     = rdata_unaligned;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 117,
+              "old": "out_err_o       = err_unaligned;",
+              "new": "out_err_o       = err;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 128,
+              "old": "out_err_o       = err;",
+              "new": "out_err_o       = err_unaligned;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 118,
+              "old": "out_err_plus2_o = err_plus2;",
+              "new": "out_err_plus2_o = 1'b0;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 129,
+              "old": "out_err_plus2_o = 1'b0;",
+              "new": "out_err_plus2_o = err_plus2;"
+            }
+          ],
+          "rejected": "a candidate must contain 1\u20134 edits"
+        },
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 94,
+              "old": ".in_addr_i             ( addr_i            ),",
+              "new": ".in_addr_i             ( {addr_i[31:1], !(|rdata_outstanding_q) && !valid_req_q} ),"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 62,
+              "old": "logic                     unused_addr_in;",
+              "new": "logic                     tail_spans_word, extra_request_credit;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 159,
+              "old": "// The LSB of the address is unused, since all addresses are halfword aligned",
+              "new": "assign tail_spans_word = valid_q[1] && !(|(valid_q >> 2)) && !err_q[0] && !err_q[1] && (unaligned_is_compressed || (!instr_addr_q[1] && !aligned_is_compressed)) && (rdata_q[1][1:0] != 2'b11) && (rdata_q[1][17:16] == 2'b11);"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 160,
+              "old": "assign unused_addr_in = in_addr_i[0];",
+              "new": "assign extra_request_credit = in_addr_i[0] && !clear_i && !valid_q[DEPTH-1];"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 169,
+              "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+              "new": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS] | (extra_request_credit & tail_spans_word);"
+            }
+          ],
+          "patch_sha256": "7c2d43b6921a6f9d47aa00f1b553fdecddcfb63d7b31438dd39436c24ebe7768",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 48,
+              "old": "logic [DEPTH-1:0]         lowest_free_entry;",
+              "new": "logic [DEPTH-2:0]         lowest_free_entry;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 204,
+              "old": "assign lowest_free_entry[DEPTH-1] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];",
+              "new": "assign lowest_free_entry[DEPTH-2] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 205,
+              "old": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-1]);",
+              "new": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-2]);"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 208,
+              "old": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-1];",
+              "new": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-2];"
+            }
+          ],
+          "patch_sha256": "9d8711b7e68fcac8a070daac9dbcd359dee867c81ca4e07a261ce56f00b879fa",
+          "probe": {
+            "status": "COMPILE_FAIL"
+          }
+        }
+      ],
+      "selected": {
+        "slot": 2,
+        "sha256": "7c2d43b6921a6f9d47aa00f1b553fdecddcfb63d7b31438dd39436c24ebe7768",
+        "origin": "llm"
+      }
+    }
+  }
+}

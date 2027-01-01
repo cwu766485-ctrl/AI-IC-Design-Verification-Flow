@@ -1,0 +1,59 @@
+{
+  "case": "lowRISC/ibex:pr-54",
+  "image": "hwebench/lowrisc_m_ibex:pr-54",
+  "file": "rtl/ibex_compressed_decoder.sv",
+  "source_sha256": "b2b3ee1349c9c933dc7735ce004ce078cf3732d7b8e29a641e004bd684fd8166",
+  "patch_sha256": "c81a6a3752f31611c3511246e2e1b64787a013dbd58b52cd15299daaab8137cd",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 14076,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 787,
+        "reasoning_output_tokens": 301
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 16552,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1300,
+        "reasoning_output_tokens": 983
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "candidate": 1,
+      "selected": true,
+      "edits": [
+        {
+          "line": 93,
+          "old": "if (instr_i[11:7] == 5'b0)  illegal_instr_o = 1'b1;",
+          "new": "illegal_instr_o = 1'b0;"
+        },
+        {
+          "line": 105,
+          "old": "illegal_instr_o = 1'b1;",
+          "new": "illegal_instr_o = 1'b0;"
+        },
+        {
+          "line": 120,
+          "old": "if (instr_i[6:2] == 5'b0) illegal_instr_o = 1'b1;",
+          "new": "if (instr_i[12] == 1'b0) illegal_instr_o = 1'b0;"
+        },
+        {
+          "line": 197,
+          "old": "if (instr_i[12] == 1'b1 || instr_i[6:2] == 5'b0)  illegal_instr_o = 1'b1;",
+          "new": "if (instr_i[12] == 1'b0 && instr_i[6:2] == 5'b0) illegal_instr_o = 1'b0; else if (instr_i[12] == 1'b1 || instr_i[6:2] == 5'b0) illegal_instr_o = 1'b1;"
+        }
+      ]
+    }
+  ]
+}

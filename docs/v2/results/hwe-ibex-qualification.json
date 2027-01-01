@@ -1,0 +1,37 @@
+{
+  "harness_commit": "bbddb9b4cabb7107a4fd5b90f9cef808e5a69c36",
+  "dataset_revision": "ef3f000",
+  "dataset_sha256": "5b50248eafac404975dd0bbd03192c88405fdf419cbcbd07474d08a02f250ca6",
+  "cohort_sha256": "9220570df309c2f86dace69123e688913cc27c7e49b74eaad4360b5fa61fde1a",
+  "docker_engine": "29.10.2",
+  "harbor": "0.20.0",
+  "image_digests": {
+    "base": "sha256:68d47526abe23065dba109243c6882030e94078ce4cac6d881b3ff9f52ed96e8",
+    "54": "sha256:9ba521df2c63b467815288dadd5cee9ca413594cc39afa1c724b25fc2642f798",
+    "907": "sha256:26b6b5356beb972883fd3e408d6d30aca162a54dc35e8a62275fa083f0afa8dc",
+    "1383": "sha256:f485f92e884acc3f35090e0024e7a149d09372566cadcd161da96184d9ec0191"
+  },
+  "public_task_count": 3,
+  "controls": {
+    "buggy": {
+      "completed_instances": 3,
+      "error_instances": 0,
+      "resolved_ids": [],
+      "unresolved_ids": [
+        "lowRISC/ibex:pr-1383",
+        "lowRISC/ibex:pr-54",
+        "lowRISC/ibex:pr-907"
+      ]
+    },
+    "reference": {
+      "completed_instances": 3,
+      "error_instances": 0,
+      "resolved_ids": [
+        "lowRISC/ibex:pr-1383",
+        "lowRISC/ibex:pr-54",
+        "lowRISC/ibex:pr-907"
+      ],
+      "unresolved_ids": []
+    }
+  }
+}

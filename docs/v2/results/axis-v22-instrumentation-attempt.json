@@ -1,0 +1,128 @@
+{
+  "case": "axis-adapter-s3",
+  "public_simulator": "vcs",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 64863,
+        "cached_input_tokens": 47919,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1520,
+        "reasoning_output_tokens": 797
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 18060,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2245,
+        "reasoning_output_tokens": 1387
+      }
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 65267,
+        "cached_input_tokens": 48186,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1340,
+        "reasoning_output_tokens": 654
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 18066,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2272,
+        "reasoning_output_tokens": 1957
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "round": 0,
+      "sha256": "3437e11e6758db4b3f4673b8a56947bc514d3d1b5a49876abec43a5c5df954f8",
+      "edits": [
+        {
+          "line": 131,
+          "old": "",
+          "new": "wire narrow_word_done = (cycle_count_reg == CYCLE_COUNT-1) || (temp_tlast_reg && ((temp_tkeep_reg >> ((cycle_count_reg + 1) * CYCLE_KEEP_WIDTH)) == 0));"
+        },
+        {
+          "line": 321,
+          "old": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tlast_int = temp_tlast_reg & narrow_word_done;"
+        },
+        {
+          "line": 322,
+          "old": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tuser_int = temp_tuser_reg & narrow_word_done;"
+        },
+        {
+          "line": 329,
+          "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+          "new": "if (narrow_word_done) begin"
+        }
+      ],
+      "public": {
+        "oracle_pass": true,
+        "first_mismatch_row": null
+      },
+      "probe": {
+        "status": "BLOCKED"
+      }
+    },
+    {
+      "round": 1,
+      "candidate": 1,
+      "rejected": "replacement must be a bounded RTL line"
+    },
+    {
+      "round": 1,
+      "candidate": 2,
+      "rejected": "replacement must be a bounded RTL line"
+    },
+    {
+      "round": 2,
+      "candidate": 1,
+      "sha256": "ccd3cd0d1d68b0623ddd58f4ad63130b8a83c08bbbc232149e5e32a60b588959",
+      "edits": [
+        {
+          "line": 226,
+          "old": "input_axis_tready_next = 0;",
+          "new": "input_axis_tready_next = output_axis_tready_int && input_axis_tlast && !(input_axis_tkeep >> CYCLE_KEEP_WIDTH);"
+        },
+        {
+          "line": 227,
+          "old": "state_next = STATE_TRANSFER_OUT;",
+          "new": "state_next = input_axis_tready_next ? STATE_IDLE : STATE_TRANSFER_OUT;"
+        },
+        {
+          "line": 329,
+          "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+          "new": "if (cycle_count_reg == CYCLE_COUNT-1 || (temp_tlast_reg && !(temp_tkeep_reg >> ((cycle_count_reg + 1) * CYCLE_KEEP_WIDTH)))) begin"
+        },
+        {
+          "line": 343,
+          "old": "endcase",
+          "new": "endcase if (!EXPAND_BUS && CYCLE_COUNT > 1) {output_axis_tlast_int, output_axis_tuser_int} = state_next == STATE_IDLE ? {temp_tlast_next, temp_tuser_next} : 2'b0;"
+        }
+      ],
+      "public": {
+        "oracle_pass": false,
+        "first_mismatch_row": 9,
+        "signal": "output_axis_tlast"
+      }
+    }
+  ],
+  "selected_sha256": null
+}

@@ -1,0 +1,100 @@
+{
+  "case": "axis-adapter-s3",
+  "public_simulator": "iverilog",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 64966,
+        "cached_input_tokens": 48021,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1240,
+        "reasoning_output_tokens": 586
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 18054,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1195,
+        "reasoning_output_tokens": 820
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "round": 0,
+      "sha256": "3437e11e6758db4b3f4673b8a56947bc514d3d1b5a49876abec43a5c5df954f8",
+      "edits": [
+        {
+          "line": 131,
+          "old": "",
+          "new": "wire narrow_word_done = (cycle_count_reg == CYCLE_COUNT-1) || (temp_tlast_reg && ((temp_tkeep_reg >> ((cycle_count_reg + 1) * CYCLE_KEEP_WIDTH)) == 0));"
+        },
+        {
+          "line": 321,
+          "old": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tlast_int = temp_tlast_reg & narrow_word_done;"
+        },
+        {
+          "line": 322,
+          "old": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tuser_int = temp_tuser_reg & narrow_word_done;"
+        },
+        {
+          "line": 329,
+          "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+          "new": "if (narrow_word_done) begin"
+        }
+      ],
+      "public": {
+        "oracle_pass": true,
+        "first_mismatch_row": null
+      },
+      "probe": {
+        "status": "FAIL",
+        "detail": "width=4 length=1 byte=0"
+      }
+    },
+    {
+      "round": 1,
+      "candidate": 1,
+      "sha256": "cb6c93fe97eccbf96ef90707140d39a3668a9976fdff6409509b5e67b90520a4",
+      "edits": [
+        {
+          "line": 131,
+          "old": "",
+          "new": "wire narrow_word_done = (state_reg == STATE_IDLE) ? (input_axis_tlast && ((input_axis_tkeep >> CYCLE_KEEP_WIDTH) == 0)) : ((cycle_count_reg == CYCLE_COUNT-1) || (temp_tlast_reg && ((temp_tkeep_reg >> ((cycle_count_reg + 1) * CYCLE_KEEP_WIDTH)) == 0)));"
+        },
+        {
+          "line": 227,
+          "old": "state_next = STATE_TRANSFER_OUT;",
+          "new": "{input_axis_tready_next, state_next} = (output_axis_tready_int && narrow_word_done) ? {1'b1, STATE_IDLE} : {1'b0, STATE_TRANSFER_OUT};"
+        },
+        {
+          "line": 329,
+          "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+          "new": "if (narrow_word_done) begin"
+        },
+        {
+          "line": 343,
+          "old": "endcase",
+          "new": "endcase if (!EXPAND_BUS && (CYCLE_COUNT > 1) && output_axis_tvalid_int) {output_axis_tlast_int, output_axis_tuser_int} = {2{narrow_word_done}} & ((state_reg == STATE_IDLE) ? {input_axis_tlast, input_axis_tuser} : {temp_tlast_reg, temp_tuser_reg});"
+        }
+      ],
+      "public": {
+        "oracle_pass": true,
+        "first_mismatch_row": null
+      },
+      "probe": {
+        "status": "PASS"
+      }
+    }
+  ],
+  "selected_sha256": "cb6c93fe97eccbf96ef90707140d39a3668a9976fdff6409509b5e67b90520a4",
+  "feedback": "structured"
+}

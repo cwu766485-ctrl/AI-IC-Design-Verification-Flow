@@ -1,0 +1,56 @@
+{
+  "case": "openhwgroup/cva6:pr-3059",
+  "dataset_revision": "ef3f000",
+  "harness_commit": "bbddb9b4cabb7107a4fd5b90f9cef808e5a69c36",
+  "dataset_sha256": "ce34b31b8ceebd04ebe93d00ab2c9be4513e3dbb434fbfe576ffbd10aa5eb1f1",
+  "cohort_sha256": "679ad01d8053440979460d1619bc312367c8a2da4a1cad6d636c30d813dbfd7c",
+  "image_digest": "sha256:acb1d693e42d73dcb67b8c1d058abd2bf886cae547991def09befb84de994a09",
+  "controls": {
+    "buggy": {
+      "total_instances": 1,
+      "submitted_instances": 1,
+      "completed_instances": 1,
+      "incomplete_instances": 0,
+      "resolved_instances": 0,
+      "unresolved_instances": 1,
+      "empty_patch_instances": 0,
+      "error_instances": 0,
+      "submitted_ids": [
+        "openhwgroup/cva6:pr-3059"
+      ],
+      "completed_ids": [
+        "openhwgroup/cva6:pr-3059"
+      ],
+      "incomplete_ids": [],
+      "resolved_ids": [],
+      "unresolved_ids": [
+        "openhwgroup/cva6:pr-3059"
+      ],
+      "empty_patch_ids": [],
+      "error_ids": []
+    },
+    "reference": {
+      "total_instances": 1,
+      "submitted_instances": 1,
+      "completed_instances": 1,
+      "incomplete_instances": 0,
+      "resolved_instances": 1,
+      "unresolved_instances": 0,
+      "empty_patch_instances": 0,
+      "error_instances": 0,
+      "submitted_ids": [
+        "openhwgroup/cva6:pr-3059"
+      ],
+      "completed_ids": [
+        "openhwgroup/cva6:pr-3059"
+      ],
+      "incomplete_ids": [],
+      "resolved_ids": [
+        "openhwgroup/cva6:pr-3059"
+      ],
+      "unresolved_ids": [],
+      "empty_patch_ids": [],
+      "error_ids": []
+    }
+  }
+}

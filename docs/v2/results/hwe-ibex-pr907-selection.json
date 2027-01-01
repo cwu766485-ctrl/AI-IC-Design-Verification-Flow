@@ -1,0 +1,44 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "image": "hwebench/lowrisc_m_ibex:pr-907",
+  "file": "rtl/ibex_prefetch_buffer.sv",
+  "source_sha256": "84c98d8aa088b2940d049031def4c0cf988573f6b678e1b1f4e7c6d66c69646d",
+  "patch_sha256": "3ab125731b85781253c07ac698b3726638ad557c3d8eb11031fb8937a5755587",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 13677,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1449,
+        "reasoning_output_tokens": 1005
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 16109,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1706,
+        "reasoning_output_tokens": 1210
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "candidate": 1,
+      "selected": true,
+      "edits": [
+        {
+          "line": 116,
+          "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+          "new": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i | (valid_o && !err_o && !addr_o[1] && (rdata_o[1:0] != 2'b11) && (rdata_o[17:16] == 2'b11) && (fetch_addr_q[31:2] == (addr_o[31:2] + 30'd1)))) &"
+        }
+      ]
+    }
+  ]
+}

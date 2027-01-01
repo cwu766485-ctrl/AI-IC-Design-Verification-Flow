@@ -1,0 +1,19 @@
+{
+  "case": "axis-adapter-s3",
+  "simulator": "iverilog",
+  "candidate_sha256": "03895aea57db30c729a9ccb6df6e48be7b8d6604cb67db9833a16a46f30b1fd1",
+  "bench_sha256": "228f7967c052dc88e46136edcb6f3abd368120e52dfedb9486b4e0cfb99d0839",
+  "results": {
+    "reference": {
+      "status": "PASS"
+    },
+    "buggy": {
+      "status": "FAIL",
+      "detail": "lanes=2 packet=0 index=2"
+    },
+    "candidate": {
+      "status": "PASS"
+    }
+  },
+  "verified": true
+}

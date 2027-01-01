@@ -1,0 +1,48 @@
+{
+  "case": "axi-stream-s2",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 13021,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 794,
+        "reasoning_output_tokens": 352
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 15430,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 578,
+        "reasoning_output_tokens": 406
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "edits": [
+        {
+          "line": 178,
+          "old": "end else begin",
+          "new": "end else if (!M_AXIS_TVALID || M_AXIS_TREADY) begin"
+        },
+        {
+          "line": 203,
+          "old": "tx_done <= 1'b1;",
+          "new": "if (M_AXIS_TVALID && M_AXIS_TREADY) tx_done <= 1'b1;"
+        },
+        {
+          "line": 208,
+          "old": "assign tx_en = M_AXIS_TREADY && axis_tvalid;",
+          "new": "assign tx_en = axis_tvalid && (!M_AXIS_TVALID || M_AXIS_TREADY);"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 17048,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1132,
+        "reasoning_output_tokens": 599
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 19608,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2285,
+        "reasoning_output_tokens": 1842
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "edits": [
+        {
+          "file": "ibex_prefetch_buffer.sv",
+          "line": 94,
+          "old": ".in_addr_i             ( addr_i            ),",
+          "new": ".in_addr_i             ( {addr_i[31:1], !(|rdata_outstanding_q) && !valid_req_q} ),"
+        },
+        {
+          "file": "ibex_fetch_fifo.sv",
+          "line": 62,
+          "old": "logic                     unused_addr_in;",
+          "new": "logic                     tail_spans_word, extra_request_credit;"
+        },
+        {
+          "file": "ibex_fetch_fifo.sv",
+          "line": 159,
+          "old": "// The LSB of the address is unused, since all addresses are halfword aligned",
+          "new": "assign tail_spans_word = valid_q[1] && !(|(valid_q >> 2)) && !err_q[0] && !err_q[1] && (unaligned_is_compressed || (!instr_addr_q[1] && !aligned_is_compressed)) && (rdata_q[1][1:0] != 2'b11) && (rdata_q[1][17:16] == 2'b11);"
+        },
+        {
+          "file": "ibex_fetch_fifo.sv",
+          "line": 160,
+          "old": "assign unused_addr_in = in_addr_i[0];",
+          "new": "assign extra_request_credit = in_addr_i[0] && !clear_i && !valid_q[DEPTH-1];"
+        },
+        {
+          "file": "ibex_fetch_fifo.sv",
+          "line": 169,
+          "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+          "new": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS] | (extra_request_credit & tail_spans_word);"
+        }
+      ]
+    }
+  ]
+}

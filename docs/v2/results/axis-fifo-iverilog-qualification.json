@@ -1,0 +1,23 @@
+{
+  "case": "axis-frame-fifo-d11",
+  "artifact_revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+  "simulator": "iverilog",
+  "qualified": true,
+  "inputs": {
+    "axis_frame_fifo.v": "67ebe2c0a7aca0ceacd79c82f0c57806055218e8fdaaa71dff63b07d867dd312",
+    "axis_frame_fifo_bug_d11.v": "984d5d1a52912f7a3d18759d19bdfcb2a593584976076d1f005f8f9e7582d304",
+    "tb.v": "7439ea758e4e1d1e7a5fd0038636aef056f32b4bbaf0c3b6a84b33106cfbd9a2",
+    "tb.csv": "6bfae0272bef07ce2ef10c91a54f888c5b5ac5acb491c53703e6eb5d325b791a"
+  },
+  "results": {
+    "reference": {
+      "oracle_pass": true,
+      "first_mismatch_row": null
+    },
+    "buggy": {
+      "oracle_pass": false,
+      "first_mismatch_row": 1,
+      "signal": "drop_frame"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "case": "axis-adapter-s3",
+  "artifact_revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+  "simulator": "iverilog",
+  "qualified": true,
+  "inputs": {
+    "axis_adapter.v": "db84e94006678799c0cc4a7e8b51fe57e2ff94351fa3243e021efb8457c523dc",
+    "axis_adapter_bug_s3.v": "8651350d4db3ec2c29589d0ba6a1b2ef1cab1034efbdc6a5ea4f3ca867dff775",
+    "tb.v": "29736d2a017a0fe181274747379e993246aab12e9347e33dd89cdecd9aa87d75",
+    "tb.csv": "dfa54134e3c784597e6aa3160fe6034e67020e7050050b1f5b8df91f8d74c270"
+  },
+  "results": {
+    "reference": {
+      "oracle_pass": true,
+      "first_mismatch_row": null
+    },
+    "buggy": {
+      "oracle_pass": false,
+      "first_mismatch_row": 8,
+      "signal": "input_axis_tready"
+    }
+  }
+}

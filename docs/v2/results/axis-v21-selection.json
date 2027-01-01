@@ -1,0 +1,62 @@
+{
+  "case": "axis-adapter-s3",
+  "public_simulator": "vcs",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 63157,
+        "cached_input_tokens": 46476,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1466,
+        "reasoning_output_tokens": 869
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 17524,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1130,
+        "reasoning_output_tokens": 772
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "round": 1,
+      "candidate": 1,
+      "sha256": "3437e11e6758db4b3f4673b8a56947bc514d3d1b5a49876abec43a5c5df954f8",
+      "edits": [
+        {
+          "line": 131,
+          "old": "",
+          "new": "wire narrow_word_done = (cycle_count_reg == CYCLE_COUNT-1) || (temp_tlast_reg && ((temp_tkeep_reg >> ((cycle_count_reg + 1) * CYCLE_KEEP_WIDTH)) == 0));"
+        },
+        {
+          "line": 321,
+          "old": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tlast_int = temp_tlast_reg & narrow_word_done;"
+        },
+        {
+          "line": 322,
+          "old": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tuser_int = temp_tuser_reg & narrow_word_done;"
+        },
+        {
+          "line": 329,
+          "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+          "new": "if (narrow_word_done) begin"
+        }
+      ],
+      "public": {
+        "oracle_pass": true,
+        "first_mismatch_row": null
+      }
+    }
+  ],
+  "selected_sha256": "3437e11e6758db4b3f4673b8a56947bc514d3d1b5a49876abec43a5c5df954f8"
+}

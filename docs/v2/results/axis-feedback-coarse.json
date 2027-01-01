@@ -1,0 +1,100 @@
+{
+  "case": "axis-adapter-s3",
+  "public_simulator": "iverilog",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 64841,
+        "cached_input_tokens": 47910,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1288,
+        "reasoning_output_tokens": 636
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 18028,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1082,
+        "reasoning_output_tokens": 630
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "round": 0,
+      "sha256": "3437e11e6758db4b3f4673b8a56947bc514d3d1b5a49876abec43a5c5df954f8",
+      "edits": [
+        {
+          "line": 131,
+          "old": "",
+          "new": "wire narrow_word_done = (cycle_count_reg == CYCLE_COUNT-1) || (temp_tlast_reg && ((temp_tkeep_reg >> ((cycle_count_reg + 1) * CYCLE_KEEP_WIDTH)) == 0));"
+        },
+        {
+          "line": 321,
+          "old": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tlast_int = temp_tlast_reg & narrow_word_done;"
+        },
+        {
+          "line": 322,
+          "old": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tuser_int = temp_tuser_reg & narrow_word_done;"
+        },
+        {
+          "line": 329,
+          "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+          "new": "if (narrow_word_done) begin"
+        }
+      ],
+      "public": {
+        "oracle_pass": true,
+        "first_mismatch_row": null
+      },
+      "probe": {
+        "status": "FAIL",
+        "detail": "width=4 length=1 byte=0"
+      }
+    },
+    {
+      "round": 1,
+      "candidate": 1,
+      "sha256": "03895aea57db30c729a9ccb6df6e48be7b8d6604cb67db9833a16a46f30b1fd1",
+      "edits": [
+        {
+          "line": 218,
+          "old": "output_axis_tuser_int = input_axis_tuser & ((CYCLE_COUNT == 1) | (input_axis_tkeep[CYCLE_KEEP_WIDTH-1:0] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tlast_int = input_axis_tlast && ((input_axis_tkeep >> CYCLE_KEEP_WIDTH) == 0); output_axis_tuser_int = input_axis_tuser && output_axis_tlast_int;"
+        },
+        {
+          "line": 227,
+          "old": "state_next = STATE_TRANSFER_OUT;",
+          "new": "if (output_axis_tready_int && output_axis_tlast_int) begin input_axis_tready_next = 1; state_next = STATE_IDLE; end else begin state_next = STATE_TRANSFER_OUT; end"
+        },
+        {
+          "line": 322,
+          "old": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+          "new": "output_axis_tlast_int = temp_tlast_reg && ((cycle_count_reg == CYCLE_COUNT-1) || ((temp_tkeep_reg >> ((cycle_count_reg + 1) * CYCLE_KEEP_WIDTH)) == 0)); output_axis_tuser_int = temp_tuser_reg && ((cycle_count_reg == CYCLE_COUNT-1) || output_axis_tlast_int);"
+        },
+        {
+          "line": 329,
+          "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+          "new": "if ((cycle_count_reg == CYCLE_COUNT-1) || output_axis_tlast_int) begin"
+        }
+      ],
+      "public": {
+        "oracle_pass": true,
+        "first_mismatch_row": null
+      },
+      "probe": {
+        "status": "PASS"
+      }
+    }
+  ],
+  "selected_sha256": "03895aea57db30c729a9ccb6df6e48be7b8d6604cb67db9833a16a46f30b1fd1",
+  "feedback": "coarse"
+}

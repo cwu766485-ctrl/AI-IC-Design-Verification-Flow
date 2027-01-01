@@ -1,0 +1,44 @@
+{
+  "case": "openhwgroup/cva6:pr-3059",
+  "image": "hwebench/openhwgroup_m_cva6:pr-3059",
+  "file": "core/compressed_decoder.sv",
+  "source_sha256": "ad4938c65987a636f127b692c4a00f5116948d11153dba740fe01006c2de67fb",
+  "patch_sha256": "edc2b7216b1e6672dda42f49a2dc03a68867cfcaa1ced2823fc608c78e1b010f",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 19656,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 861,
+        "reasoning_output_tokens": 411
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 22102,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 329,
+        "reasoning_output_tokens": 253
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "candidate": 1,
+      "selected": true,
+      "edits": [
+        {
+          "line": 218,
+          "old": "instr_o = {",
+          "new": "if (instr_i[6]) illegal_instr_o = 1'b1; else instr_o = {"
+        }
+      ]
+    }
+  ]
+}

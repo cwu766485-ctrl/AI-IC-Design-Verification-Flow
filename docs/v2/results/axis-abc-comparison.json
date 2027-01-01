@@ -1,0 +1,292 @@
+{
+  "case": "axis-adapter-s3",
+  "simulator": "iverilog",
+  "candidate_slot_cap": 3,
+  "cohort": "seen-development",
+  "llm_model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 63002,
+        "cached_input_tokens": 46480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1324,
+        "reasoning_output_tokens": 669
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 17566,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1085,
+        "reasoning_output_tokens": 643
+      }
+    }
+  ],
+  "arms": {
+    "A": {
+      "attempts": [
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 187,
+              "old": "input_axis_tready_next = 0;",
+              "new": "input_axis_tready_next = 1;"
+            },
+            {
+              "line": 191,
+              "old": "input_axis_tready_next = 1;",
+              "new": "input_axis_tready_next = 0;"
+            },
+            {
+              "line": 188,
+              "old": "state_next = STATE_TRANSFER_OUT;",
+              "new": "state_next = STATE_TRANSFER_IN;"
+            },
+            {
+              "line": 192,
+              "old": "state_next = STATE_TRANSFER_IN;",
+              "new": "state_next = STATE_TRANSFER_OUT;"
+            }
+          ],
+          "sha256": "3829d0bb3ebbfe0adc255436b3bedaf6a8ff83a9bf79ed47d1451b8d1e13733a",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 8,
+            "signal": "input_axis_tready"
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 250,
+              "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | input_axis_tlast) begin",
+              "new": "if ((cycle_count_reg == CYCLE_COUNT-2) | input_axis_tlast) begin"
+            },
+            {
+              "line": 321,
+              "old": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+              "new": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-2) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));"
+            },
+            {
+              "line": 322,
+              "old": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+              "new": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-2) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));"
+            },
+            {
+              "line": 329,
+              "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+              "new": "if ((cycle_count_reg == CYCLE_COUNT-2) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin"
+            }
+          ],
+          "sha256": "b19b98d3a460cdfc69613ac537474f286e1777a85150d201180ee1eedbbcc98d",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 8,
+            "signal": "input_axis_tready"
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 253,
+              "old": "input_axis_tready_next = output_axis_tready_int_early;",
+              "new": "input_axis_tready_next = 1;"
+            },
+            {
+              "line": 257,
+              "old": "input_axis_tready_next = 1;",
+              "new": "input_axis_tready_next = output_axis_tready_int_early;"
+            },
+            {
+              "line": 254,
+              "old": "state_next = STATE_TRANSFER_OUT;",
+              "new": "state_next = STATE_TRANSFER_IN;"
+            },
+            {
+              "line": 258,
+              "old": "state_next = STATE_TRANSFER_IN;",
+              "new": "state_next = STATE_TRANSFER_OUT;"
+            }
+          ],
+          "sha256": "da329d0c75ae48c163003af9f38e5d5362d585f76c40dcd32166aba453d1b97a",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 8,
+            "signal": "input_axis_tready"
+          }
+        }
+      ],
+      "duplicates": [],
+      "selected": null,
+      "holdout": {
+        "status": "NO_CANDIDATE"
+      }
+    },
+    "B": {
+      "attempts": [
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "line": 227,
+              "old": "state_next = STATE_TRANSFER_OUT;",
+              "new": "output_axis_tlast_int = input_axis_tlast && ((input_axis_tkeep >> CYCLE_KEEP_WIDTH) == 0); output_axis_tuser_int = input_axis_tuser && output_axis_tlast_int; input_axis_tready_next = output_axis_tready_int && output_axis_tlast_int; state_next = input_axis_tready_next ? STATE_IDLE : STATE_TRANSFER_OUT;"
+            },
+            {
+              "line": 321,
+              "old": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+              "new": "output_axis_tlast_int = temp_tlast_reg && ((temp_tkeep_reg >> ((cycle_count_reg + 1) * CYCLE_KEEP_WIDTH)) == 0);"
+            },
+            {
+              "line": 322,
+              "old": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+              "new": "output_axis_tuser_int = temp_tuser_reg && ((cycle_count_reg == CYCLE_COUNT-1) || output_axis_tlast_int);"
+            },
+            {
+              "line": 329,
+              "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+              "new": "if ((cycle_count_reg == CYCLE_COUNT-1) || output_axis_tlast_int) begin"
+            }
+          ],
+          "sha256": "84fefc4c5ebf0481a9031b45cd82dc12df1d3f5626027501b6d0adffc5836916",
+          "public": {
+            "oracle_pass": true,
+            "first_mismatch_row": null
+          }
+        }
+      ],
+      "duplicates": [],
+      "selected": {
+        "sha256": "84fefc4c5ebf0481a9031b45cd82dc12df1d3f5626027501b6d0adffc5836916",
+        "origin": "llm",
+        "slot": 1
+      },
+      "holdout": {
+        "status": "PASS"
+      }
+    },
+    "C": {
+      "attempts": [
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 187,
+              "old": "input_axis_tready_next = 0;",
+              "new": "input_axis_tready_next = 1;"
+            },
+            {
+              "line": 191,
+              "old": "input_axis_tready_next = 1;",
+              "new": "input_axis_tready_next = 0;"
+            },
+            {
+              "line": 188,
+              "old": "state_next = STATE_TRANSFER_OUT;",
+              "new": "state_next = STATE_TRANSFER_IN;"
+            },
+            {
+              "line": 192,
+              "old": "state_next = STATE_TRANSFER_IN;",
+              "new": "state_next = STATE_TRANSFER_OUT;"
+            }
+          ],
+          "sha256": "3829d0bb3ebbfe0adc255436b3bedaf6a8ff83a9bf79ed47d1451b8d1e13733a",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 8,
+            "signal": "input_axis_tready"
+          }
+        },
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "line": 227,
+              "old": "state_next = STATE_TRANSFER_OUT;",
+              "new": "output_axis_tlast_int = input_axis_tlast && ((input_axis_tkeep >> CYCLE_KEEP_WIDTH) == 0); output_axis_tuser_int = input_axis_tuser && output_axis_tlast_int; input_axis_tready_next = output_axis_tready_int && output_axis_tlast_int; state_next = input_axis_tready_next ? STATE_IDLE : STATE_TRANSFER_OUT;"
+            },
+            {
+              "line": 321,
+              "old": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+              "new": "output_axis_tlast_int = temp_tlast_reg && ((temp_tkeep_reg >> ((cycle_count_reg + 1) * CYCLE_KEEP_WIDTH)) == 0);"
+            },
+            {
+              "line": 322,
+              "old": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+              "new": "output_axis_tuser_int = temp_tuser_reg && ((cycle_count_reg == CYCLE_COUNT-1) || output_axis_tlast_int);"
+            },
+            {
+              "line": 329,
+              "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+              "new": "if ((cycle_count_reg == CYCLE_COUNT-1) || output_axis_tlast_int) begin"
+            }
+          ],
+          "sha256": "84fefc4c5ebf0481a9031b45cd82dc12df1d3f5626027501b6d0adffc5836916",
+          "public": {
+            "oracle_pass": true,
+            "first_mismatch_row": null
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 250,
+              "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | input_axis_tlast) begin",
+              "new": "if ((cycle_count_reg == CYCLE_COUNT-2) | input_axis_tlast) begin"
+            },
+            {
+              "line": 321,
+              "old": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+              "new": "output_axis_tlast_int = temp_tlast_reg & ((cycle_count_reg == CYCLE_COUNT-2) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));"
+            },
+            {
+              "line": 322,
+              "old": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));",
+              "new": "output_axis_tuser_int = temp_tuser_reg & ((cycle_count_reg == CYCLE_COUNT-2) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}}));"
+            },
+            {
+              "line": 329,
+              "old": "if ((cycle_count_reg == CYCLE_COUNT-1) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin",
+              "new": "if ((cycle_count_reg == CYCLE_COUNT-2) | (temp_tkeep_reg[cycle_count_reg*CYCLE_KEEP_WIDTH +: CYCLE_KEEP_WIDTH] != {CYCLE_KEEP_WIDTH{1'b1}})) begin"
+            }
+          ],
+          "sha256": "b19b98d3a460cdfc69613ac537474f286e1777a85150d201180ee1eedbbcc98d",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 8,
+            "signal": "input_axis_tready"
+          }
+        }
+      ],
+      "duplicates": [],
+      "selected": {
+        "sha256": "84fefc4c5ebf0481a9031b45cd82dc12df1d3f5626027501b6d0adffc5836916",
+        "origin": "llm",
+        "slot": 2
+      },
+      "holdout": {
+        "status": "PASS"
+      }
+    }
+  },
+  "holdout_qualification": {
+    "reference": {
+      "status": "PASS"
+    },
+    "buggy": {
+      "status": "FAIL",
+      "detail": "lanes=2 packet=0 index=2"
+    }
+  },
+  "holdout_bench_sha256": "228f7967c052dc88e46136edcb6f3abd368120e52dfedb9486b4e0cfb99d0839"
+}

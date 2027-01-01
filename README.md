@@ -2,6 +2,21 @@
 
 Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, verification closure, repository instructions, and RTL/PPA optimization.
 
+## Codex 双模型编排
+
+```bash
+./aicflow orchestrate '检查并修复 RTL 调试运行时的问题，运行相关测试'
+```
+
+第一阶段由 `gpt-6.3-astra`（`ultra`）只读检查项目，形成实施方案和验证步骤。
+第二阶段由 `gpt-6.2-sol`（`medium`）接收原始任务和方案，在当前项目中实施并验证。
+第一阶段调用失败或没有返回方案时，流程退出。最终执行报告写到标准输出。
+入口使用本机 Codex CLI 的认证与模型提供方配置，显式指定两个模型和推理档位。
+
+2.x 研究任务可通过 `./aicflow guard -- ./aicflow orchestrate '任务'` 运行。
+在 WSL 下，守卫监控 F 盘（`/mnt/f`）的可用空间，低于 20 GB 时停止前台任务。
+混合候选、独立验证与真实项目评估见 [AICFlow 2.x 设计](docs/v2/agent-repair.md)。
+
 ## AICFlow V1.1 工程收口 · 2026-12-20
 
 [Phase 17–18 最终验收](docs/v1.1/phase17-18-acceptance.md) · [脱敏回执复核](docs/v1.1/phase18-verdict.json) · [复现实验规程](docs/v1.1/phase17-final-protocol.md)

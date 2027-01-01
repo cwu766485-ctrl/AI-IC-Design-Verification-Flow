@@ -1,0 +1,44 @@
+{
+  "case": "lowRISC/ibex:pr-1383",
+  "image": "hwebench/lowrisc_m_ibex:pr-1383",
+  "file": "rtl/ibex_decoder.sv",
+  "source_sha256": "9b1277ffe1fa3cbf9e8d95a58b123c08c57fbce3cbe94425d060d62b839c77ff",
+  "patch_sha256": "3540cfd1558b2ad03f2ad4b99fac98c022b5fcd0f414d9ba6d73af57d0809848",
+  "model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 25828,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 818,
+        "reasoning_output_tokens": 225
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 28415,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 349,
+        "reasoning_output_tokens": 194
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "candidate": 1,
+      "selected": true,
+      "edits": [
+        {
+          "line": 747,
+          "old": "if (instr_first_cycle_i) begin",
+          "new": "if (instr_first_cycle_i || BranchTargetALU) begin"
+        }
+      ]
+    }
+  ]
+}

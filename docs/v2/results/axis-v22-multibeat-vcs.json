@@ -1,0 +1,19 @@
+{
+  "case": "axis-adapter-s3",
+  "simulator": "vcs",
+  "candidate_sha256": "9941a0ab8145a2d8933fb93641480048ce9796143f56b60df57a9588451496f6",
+  "bench_sha256": "228f7967c052dc88e46136edcb6f3abd368120e52dfedb9486b4e0cfb99d0839",
+  "results": {
+    "reference": {
+      "status": "PASS"
+    },
+    "buggy": {
+      "status": "FAIL",
+      "detail": "lanes=2 packet=0 index=2"
+    },
+    "candidate": {
+      "status": "PASS"
+    }
+  },
+  "verified": true
+}
