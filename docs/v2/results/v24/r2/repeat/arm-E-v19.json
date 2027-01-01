@@ -1,0 +1,380 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "arm": "E",
+  "v19_enabled": true,
+  "structured_receipt": "D",
+  "budget": {
+    "tokens": 350000,
+    "tool_calls": 50,
+    "simulations": 8,
+    "wall_seconds": 420
+  },
+  "model_session": {
+    "status": "ELIGIBLE",
+    "model_stages": [
+      {
+        "input_tokens": 19229,
+        "output_tokens": 1205,
+        "cached_input_tokens": 0,
+        "tool_calls": 0,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 33.117,
+        "event_count": 7,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.3-astra",
+        "effort": "ultra",
+        "exit_code": 0,
+        "prompt_bytes": 37434,
+        "remaining_token_ceiling_at_start": 350000,
+        "public_probes": 0,
+        "tool_free": true
+      },
+      {
+        "input_tokens": 272664,
+        "output_tokens": 2515,
+        "cached_input_tokens": 253855,
+        "tool_calls": 11,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 96.139,
+        "event_count": 30,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "exit_code": 0,
+        "prompt_bytes": 4198,
+        "remaining_token_ceiling_at_start": 329566,
+        "public_probes": 2,
+        "tool_free": false
+      }
+    ],
+    "tokens": 295613,
+    "tool_calls": 11,
+    "model_sessions": 2,
+    "public_tool_simulations": 2,
+    "isolation": {
+      "input_read": true,
+      "input_write": false,
+      "output_write": true,
+      "forbidden_read": [
+        false,
+        false,
+        false
+      ],
+      "loopback_access": false,
+      "credential_env": false,
+      "status": "PASS"
+    },
+    "wall_seconds": 129.257
+  },
+  "status": "ELIGIBLE",
+  "selection": {
+    "attempts": [
+      {
+        "origin": "v19",
+        "edits": [
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 116,
+            "old": "out_rdata_o     = rdata_unaligned;",
+            "new": "out_rdata_o     = rdata;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 127,
+            "old": "out_rdata_o     = rdata;",
+            "new": "out_rdata_o     = rdata_unaligned;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 117,
+            "old": "out_err_o       = err_unaligned;",
+            "new": "out_err_o       = err;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 128,
+            "old": "out_err_o       = err;",
+            "new": "out_err_o       = err_unaligned;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 118,
+            "old": "out_err_plus2_o = err_plus2;",
+            "new": "out_err_plus2_o = 1'b0;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 129,
+            "old": "out_err_plus2_o = 1'b0;",
+            "new": "out_err_plus2_o = err_plus2;"
+          }
+        ],
+        "rejected": "a candidate must contain 1\u20134 edits"
+      },
+      {
+        "origin": "llm",
+        "edits": [
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 26,
+            "old": "output logic        in_ready_o,",
+            "new": "output logic        in_ready_o, full_o,"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 169,
+            "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+            "new": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS]; assign full_o = valid_q[DEPTH-1];"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 63,
+            "old": "logic                fifo_ready;",
+            "new": "logic                fifo_ready, fifo_full;"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 97,
+            "old": ".in_ready_o            ( fifo_ready        ),",
+            "new": ".in_ready_o            ( fifo_ready        ), .full_o ( fifo_full ),"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 116,
+            "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+            "new": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | (~fifo_full & ~(|rdata_outstanding_q)) | branch_i) &"
+          }
+        ],
+        "semantic_checker": {
+          "decision": "RETAIN",
+          "status": "PASS",
+          "simulations": 1,
+          "wall_seconds": 0.085959,
+          "findings": [
+            {
+              "rule_id": "INTERFACE",
+              "status": "INCONCLUSIVE",
+              "severity": "info",
+              "location": {
+                "path": "ibex_prefetch_buffer.sv"
+              },
+              "evidence": {
+                "ports_compared": 20
+              },
+              "explanation": "Declared ports match. Signal roles require a semantic contract.",
+              "assumptions": [
+                "The declared module port contract is frozen for this repair."
+              ]
+            },
+            {
+              "rule_id": "WIDTH",
+              "status": "INCONCLUSIVE",
+              "severity": "info",
+              "location": {
+                "path": "ibex_prefetch_buffer.sv"
+              },
+              "evidence": {
+                "parameters": {}
+              },
+              "explanation": "The selected diagnostic codes did not establish a violation.",
+              "assumptions": []
+            },
+            {
+              "rule_id": "COMBINATIONAL",
+              "status": "INCONCLUSIVE",
+              "severity": "info",
+              "location": {
+                "path": "ibex_prefetch_buffer.sv"
+              },
+              "evidence": {
+                "parameters": {}
+              },
+              "explanation": "The selected diagnostic codes did not establish a violation.",
+              "assumptions": []
+            },
+            {
+              "rule_id": "PARAMETERIZATION",
+              "status": "INCONCLUSIVE",
+              "severity": "info",
+              "location": {
+                "path": "ibex_prefetch_buffer.sv"
+              },
+              "evidence": {
+                "parameters": {}
+              },
+              "explanation": "The selected diagnostic codes did not establish a violation.",
+              "assumptions": []
+            },
+            {
+              "rule_id": "READY_VALID.STABILITY",
+              "status": "INCONCLUSIVE",
+              "severity": "info",
+              "location": {
+                "path": "ibex_prefetch_buffer.sv"
+              },
+              "evidence": {
+                "sample_count": 13,
+                "checks": 3,
+                "violation_count": 0,
+                "first_violation": null,
+                "waveform_sha256": "f5db068fdcb4946b7ff96eea2c3739d4baec1025d39b401c5dd5ab5e66c28638"
+              },
+              "explanation": "No violation was established in the available samples.",
+              "assumptions": [
+                "A transfer occurs on valid and ready.",
+                "The source holds valid and payload across a stall, except during the declared flush."
+              ]
+            },
+            {
+              "rule_id": "RESET.INITIALIZATION",
+              "status": "INCONCLUSIVE",
+              "severity": "info",
+              "location": {
+                "path": "ibex_prefetch_buffer.sv"
+              },
+              "evidence": {
+                "sample_count": 13,
+                "checks": 4,
+                "violation_count": 0,
+                "first_violation": null,
+                "waveform_sha256": "f5db068fdcb4946b7ff96eea2c3739d4baec1025d39b401c5dd5ab5e66c28638"
+              },
+              "explanation": "No violation was established in the available samples.",
+              "assumptions": [
+                "Fields must have the specified initialized values one edge after reset was sampled."
+              ]
+            }
+          ]
+        },
+        "patch_sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+        "probe": {
+          "status": "PASS",
+          "measurements": [
+            "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+            "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+          ]
+        }
+      },
+      {
+        "origin": "v19",
+        "edits": [
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 48,
+            "old": "logic [DEPTH-1:0]         lowest_free_entry;",
+            "new": "logic [DEPTH-2:0]         lowest_free_entry;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 204,
+            "old": "assign lowest_free_entry[DEPTH-1] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];",
+            "new": "assign lowest_free_entry[DEPTH-2] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 205,
+            "old": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-1]);",
+            "new": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-2]);"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 208,
+            "old": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-1];",
+            "new": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-2];"
+          }
+        ],
+        "semantic_checker": {
+          "decision": "REJECT",
+          "status": "COMPILE_FAIL",
+          "simulations": 0,
+          "wall_seconds": 0.087893,
+          "findings": [
+            {
+              "rule_id": "INTERFACE",
+              "status": "INCONCLUSIVE",
+              "severity": "info",
+              "location": {
+                "path": "ibex_prefetch_buffer.sv"
+              },
+              "evidence": {
+                "ports_compared": 20
+              },
+              "explanation": "Declared ports match. Signal roles require a semantic contract.",
+              "assumptions": [
+                "The declared module port contract is frozen for this repair."
+              ]
+            },
+            {
+              "rule_id": "WIDTH",
+              "status": "INCONCLUSIVE",
+              "severity": "info",
+              "location": {
+                "path": "ibex_prefetch_buffer.sv"
+              },
+              "evidence": {
+                "parameters": {}
+              },
+              "explanation": "The selected diagnostic codes did not establish a violation.",
+              "assumptions": []
+            },
+            {
+              "rule_id": "COMBINATIONAL.SLANG",
+              "status": "STATIC_WARNING",
+              "severity": "warning",
+              "location": {
+                "path": "ibex_fetch_fifo.sv",
+                "start_line": 204,
+                "end_line": 204
+              },
+              "evidence": {
+                "code": "DiagCode(MultipleContAssigns)",
+                "error": false,
+                "location": {
+                  "path": "ibex_fetch_fifo.sv",
+                  "start_line": 204,
+                  "end_line": 204
+                }
+              },
+              "explanation": "Review the elaboration diagnostic under the selected parameters.",
+              "assumptions": []
+            },
+            {
+              "rule_id": "PARAMETERIZATION",
+              "status": "INCONCLUSIVE",
+              "severity": "info",
+              "location": {
+                "path": "ibex_prefetch_buffer.sv"
+              },
+              "evidence": {
+                "parameters": {}
+              },
+              "explanation": "The selected diagnostic codes did not establish a violation.",
+              "assumptions": []
+            }
+          ]
+        },
+        "patch_sha256": "9d8711b7e68fcac8a070daac9dbcd359dee867c81ca4e07a261ce56f00b879fa",
+        "rejected": "HARDWARE_CONTRACT"
+      }
+    ],
+    "selected": {
+      "slot": 2,
+      "sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+      "origin": "llm"
+    },
+    "duplicates": 0,
+    "budget_limited": false
+  },
+  "selection_wall_seconds": 0.256431,
+  "public_validation_attempts": 1,
+  "checker_simulations": 1,
+  "rule_generation_seconds_charged": 1.075,
+  "rule_source_simulations": 2,
+  "gateway_simulations": 2
+}

@@ -17,6 +17,10 @@ Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, 
 在 WSL 下，守卫监控 F 盘（`/mnt/f`）的可用空间，低于 20 GB 时停止前台任务。
 混合候选、独立验证与真实项目评估见 [AICFlow 2.x 设计](docs/v2/agent-repair.md)。
 
+## AICFlow V2.4 工程收口 · 2027-01-01
+
+八类硬件 Checker 已接入候选筛选。完整 E 组两次在原预算内通过 Ibex #907 的独立 HWE 评测。跨项目盲评和形式证明仍属研究后续。 [收口说明与回执](docs/v2/V24_RELEASE.md)
+
 ## AICFlow V2.3 工程收口 · 2027-01-01
 
 已在 Ibex #907 完成预算内的原生 Codex、双模型、V1.9 混合及结构化证据对照，四组均通过独立 HWE 评测。验收范围为工程功能和已见开发案例。 [收口说明与回执](docs/v2/V23_RELEASE.md)

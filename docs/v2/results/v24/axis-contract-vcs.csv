@@ -1,0 +1,5 @@
+variant,decision,status,simulations,wall_seconds
+buggy,REJECT,PASS,1,1.28927
+reference,RETAIN_WITH_RISK,PASS,1,1.254261
+v21,REJECT,PASS,1,1.291592
+v22,REJECT,PASS,1,1.297022

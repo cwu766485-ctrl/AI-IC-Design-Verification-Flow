@@ -1,0 +1,1516 @@
+{
+  "case": "axis-adapter-s3",
+  "simulator": "iverilog",
+  "bench_sha256": "98dd84ddb78d5cf3a991e438b18a4e6907ca6878e42f110ac5d2109a34a311d6",
+  "variants": {
+    "buggy": {
+      "candidate_sha256": "8651350d4db3ec2c29589d0ba6a1b2ef1cab1034efbdc6a5ea4f3ca867dff775",
+      "status": "PASS",
+      "simulations": 1,
+      "wall_seconds": 0.14035,
+      "decision": "REJECT",
+      "findings": [
+        {
+          "rule_id": "INTERFACE",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "ports_compared": 14
+          },
+          "explanation": "Declared ports match. Signal roles require a semantic contract.",
+          "assumptions": [
+            "The declared module port contract is frozen for this repair."
+          ]
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 214,
+            "end_line": 214
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 214,
+              "end_line": 214
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 215,
+            "end_line": 215
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 215,
+              "end_line": 215
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 243,
+            "end_line": 243
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 243,
+              "end_line": 243
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 243,
+            "end_line": 243
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 243,
+              "end_line": 243
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 244,
+            "end_line": 244
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 244,
+              "end_line": 244
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 244,
+            "end_line": 244
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 244,
+              "end_line": 244
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 250,
+            "end_line": 250
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 250,
+              "end_line": 250
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 318,
+            "end_line": 318
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 318,
+              "end_line": 318
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 319,
+            "end_line": 319
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 319,
+              "end_line": 319
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 321,
+            "end_line": 321
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 321,
+              "end_line": 321
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 321,
+            "end_line": 321
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 321,
+              "end_line": 321
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 322,
+            "end_line": 322
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 322,
+              "end_line": 322
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 322,
+            "end_line": 322
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 322,
+              "end_line": 322
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 329,
+            "end_line": 329
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 329,
+              "end_line": 329
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 329,
+            "end_line": 329
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 329,
+              "end_line": 329
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "COMBINATIONAL",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "parameters": {
+              "INPUT_DATA_WIDTH": "32",
+              "OUTPUT_DATA_WIDTH": "8"
+            }
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "parameters": {
+              "INPUT_DATA_WIDTH": "32",
+              "OUTPUT_DATA_WIDTH": "8"
+            }
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "READY_VALID.STABILITY",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "sample_count": 38,
+            "checks": 8,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "c92dc8e646983d0824336bbcc67d891485cfbbeaaebb683ff75c808844083e47"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "A transfer occurs on valid and ready.",
+            "The source holds valid and payload across a stall, except during the declared flush."
+          ]
+        },
+        {
+          "rule_id": "READY_VALID.ORDERED_TRANSFERS",
+          "status": "SIMULATION_VIOLATION",
+          "severity": "error",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "sample_count": 38,
+            "checks": 9,
+            "violation_count": 9,
+            "first_violation": {
+              "cycle": 11,
+              "transfer": 0,
+              "expected": [
+                27,
+                1,
+                1
+              ],
+              "actual": [
+                27,
+                0,
+                1
+              ],
+              "fields": [
+                "data",
+                "last",
+                "keep"
+              ]
+            },
+            "waveform_sha256": "c92dc8e646983d0824336bbcc67d891485cfbbeaaebb683ff75c808844083e47"
+          },
+          "explanation": "A sampled observation violated the public contract.",
+          "assumptions": [
+            "The oracle is ordered and scoped to this observation window.",
+            "A missing beat is actionable only after the public drain interval completes."
+          ]
+        }
+      ]
+    },
+    "reference": {
+      "candidate_sha256": "db84e94006678799c0cc4a7e8b51fe57e2ff94351fa3243e021efb8457c523dc",
+      "status": "PASS",
+      "simulations": 1,
+      "wall_seconds": 0.161208,
+      "decision": "RETAIN_WITH_RISK",
+      "findings": [
+        {
+          "rule_id": "INTERFACE",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "ports_compared": 14
+          },
+          "explanation": "Declared ports match. Signal roles require a semantic contract.",
+          "assumptions": [
+            "The declared module port contract is frozen for this repair."
+          ]
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 263,
+            "end_line": 263
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 263,
+              "end_line": 263
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 263,
+            "end_line": 263
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 263,
+              "end_line": 263
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 264,
+            "end_line": 264
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 264,
+              "end_line": 264
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 264,
+            "end_line": 264
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 264,
+              "end_line": 264
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 270,
+            "end_line": 270
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 270,
+              "end_line": 270
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 338,
+            "end_line": 338
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 338,
+              "end_line": 338
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 341,
+            "end_line": 341
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 341,
+              "end_line": 341
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 344,
+            "end_line": 344
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 344,
+              "end_line": 344
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 352,
+            "end_line": 352
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 352,
+              "end_line": 352
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 353,
+            "end_line": 353
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 353,
+              "end_line": 353
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "COMBINATIONAL",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "parameters": {
+              "INPUT_DATA_WIDTH": "32",
+              "OUTPUT_DATA_WIDTH": "8"
+            }
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "parameters": {
+              "INPUT_DATA_WIDTH": "32",
+              "OUTPUT_DATA_WIDTH": "8"
+            }
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "READY_VALID.STABILITY",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "sample_count": 36,
+            "checks": 6,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "c7c17ef04699d961d157b3b62cb0cc7872ee837215ac2eaca6b7f887901d4db0"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "A transfer occurs on valid and ready.",
+            "The source holds valid and payload across a stall, except during the declared flush."
+          ]
+        },
+        {
+          "rule_id": "READY_VALID.ORDERED_TRANSFERS",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "sample_count": 36,
+            "checks": 5,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "c7c17ef04699d961d157b3b62cb0cc7872ee837215ac2eaca6b7f887901d4db0"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "The oracle is ordered and scoped to this observation window.",
+            "A missing beat is actionable only after the public drain interval completes."
+          ]
+        }
+      ]
+    },
+    "v21": {
+      "candidate_sha256": "3437e11e6758db4b3f4673b8a56947bc514d3d1b5a49876abec43a5c5df954f8",
+      "status": "PASS",
+      "simulations": 1,
+      "wall_seconds": 0.15283,
+      "decision": "REJECT",
+      "findings": [
+        {
+          "rule_id": "INTERFACE",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "ports_compared": 14
+          },
+          "explanation": "Declared ports match. Signal roles require a semantic contract.",
+          "assumptions": [
+            "The declared module port contract is frozen for this repair."
+          ]
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 132,
+            "end_line": 132
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 132,
+              "end_line": 132
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 132,
+            "end_line": 132
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 132,
+              "end_line": 132
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 215,
+            "end_line": 215
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 215,
+              "end_line": 215
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 216,
+            "end_line": 216
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 216,
+              "end_line": 216
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 244,
+            "end_line": 244
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 244,
+              "end_line": 244
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 244,
+            "end_line": 244
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 244,
+              "end_line": 244
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 245,
+            "end_line": 245
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 245,
+              "end_line": 245
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 245,
+            "end_line": 245
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 245,
+              "end_line": 245
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 251,
+            "end_line": 251
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 251,
+              "end_line": 251
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 319,
+            "end_line": 319
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 319,
+              "end_line": 319
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 320,
+            "end_line": 320
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 320,
+              "end_line": 320
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "COMBINATIONAL",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "parameters": {
+              "INPUT_DATA_WIDTH": "32",
+              "OUTPUT_DATA_WIDTH": "8"
+            }
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "parameters": {
+              "INPUT_DATA_WIDTH": "32",
+              "OUTPUT_DATA_WIDTH": "8"
+            }
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "READY_VALID.STABILITY",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "sample_count": 37,
+            "checks": 7,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "a02a2d8bd3968d126415d949f2951d939870f241c1074b785d96136a2c14cd5c"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "A transfer occurs on valid and ready.",
+            "The source holds valid and payload across a stall, except during the declared flush."
+          ]
+        },
+        {
+          "rule_id": "READY_VALID.ORDERED_TRANSFERS",
+          "status": "SIMULATION_VIOLATION",
+          "severity": "error",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "sample_count": 37,
+            "checks": 7,
+            "violation_count": 6,
+            "first_violation": {
+              "cycle": 11,
+              "transfer": 1,
+              "expected": [
+                32,
+                0,
+                1
+              ],
+              "actual": [
+                27,
+                0,
+                1
+              ],
+              "fields": [
+                "data",
+                "last",
+                "keep"
+              ]
+            },
+            "waveform_sha256": "a02a2d8bd3968d126415d949f2951d939870f241c1074b785d96136a2c14cd5c"
+          },
+          "explanation": "A sampled observation violated the public contract.",
+          "assumptions": [
+            "The oracle is ordered and scoped to this observation window.",
+            "A missing beat is actionable only after the public drain interval completes."
+          ]
+        }
+      ]
+    },
+    "v22": {
+      "candidate_sha256": "9941a0ab8145a2d8933fb93641480048ce9796143f56b60df57a9588451496f6",
+      "status": "PASS",
+      "simulations": 1,
+      "wall_seconds": 0.144521,
+      "decision": "REJECT",
+      "findings": [
+        {
+          "rule_id": "INTERFACE",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "ports_compared": 14
+          },
+          "explanation": "Declared ports match. Signal roles require a semantic contract.",
+          "assumptions": [
+            "The declared module port contract is frozen for this repair."
+          ]
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 214,
+            "end_line": 214
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 214,
+              "end_line": 214
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 215,
+            "end_line": 215
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 215,
+              "end_line": 215
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 243,
+            "end_line": 243
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 243,
+              "end_line": 243
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 243,
+            "end_line": 243
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 243,
+              "end_line": 243
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 244,
+            "end_line": 244
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 244,
+              "end_line": 244
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 244,
+            "end_line": 244
+          },
+          "evidence": {
+            "code": "DiagCode(WidthTruncate)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 244,
+              "end_line": 244
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 250,
+            "end_line": 250
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 250,
+              "end_line": 250
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 318,
+            "end_line": 318
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 318,
+              "end_line": 318
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 319,
+            "end_line": 319
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 319,
+              "end_line": 319
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 321,
+            "end_line": 321
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 321,
+              "end_line": 321
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 321,
+            "end_line": 321
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 321,
+              "end_line": 321
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 322,
+            "end_line": 322
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 322,
+              "end_line": 322
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 322,
+            "end_line": 322
+          },
+          "evidence": {
+            "code": "DiagCode(ArithOpMismatch)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 322,
+              "end_line": 322
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 322,
+            "end_line": 322
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 322,
+              "end_line": 322
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "axis_adapter.v",
+            "start_line": 329,
+            "end_line": 329
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "axis_adapter.v",
+              "start_line": 329,
+              "end_line": 329
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "COMBINATIONAL",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "parameters": {
+              "INPUT_DATA_WIDTH": "32",
+              "OUTPUT_DATA_WIDTH": "8"
+            }
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "parameters": {
+              "INPUT_DATA_WIDTH": "32",
+              "OUTPUT_DATA_WIDTH": "8"
+            }
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "READY_VALID.STABILITY",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "sample_count": 37,
+            "checks": 7,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "3768fccba7c1abc125223ec5970f9d82835de0295f1097968932b9bff7fb8312"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "A transfer occurs on valid and ready.",
+            "The source holds valid and payload across a stall, except during the declared flush."
+          ]
+        },
+        {
+          "rule_id": "READY_VALID.ORDERED_TRANSFERS",
+          "status": "SIMULATION_VIOLATION",
+          "severity": "error",
+          "location": {
+            "path": "axis_adapter.v"
+          },
+          "evidence": {
+            "sample_count": 37,
+            "checks": 6,
+            "violation_count": 5,
+            "first_violation": {
+              "cycle": 11,
+              "transfer": 1,
+              "expected": [
+                32,
+                0,
+                1
+              ],
+              "actual": [
+                27,
+                1,
+                1
+              ],
+              "fields": [
+                "data",
+                "last",
+                "keep"
+              ]
+            },
+            "waveform_sha256": "3768fccba7c1abc125223ec5970f9d82835de0295f1097968932b9bff7fb8312"
+          },
+          "explanation": "A sampled observation violated the public contract.",
+          "assumptions": [
+            "The oracle is ordered and scoped to this observation window.",
+            "A missing beat is actionable only after the public drain interval completes."
+          ]
+        }
+      ]
+    }
+  }
+}

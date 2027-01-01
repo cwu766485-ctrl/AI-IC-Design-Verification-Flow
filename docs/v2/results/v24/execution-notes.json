@@ -1,0 +1,19 @@
+{
+  "corrected_setup": {
+    "simulator": "VCS V-2023.12-SP1",
+    "error_code": "ITSFM",
+    "affected_case": "Ibex #907",
+    "initial_status": "INFRA_ERROR",
+    "initial_gate_decisions": [
+      "REJECT",
+      "REJECT"
+    ],
+    "fix": "Use -timescale=1ns/1ps for all compilation units",
+    "rerun": "checker-replay-vcs.json"
+  },
+  "unavailable_case": {
+    "case": "openhwgroup/cva6:pr-3107",
+    "status": "INFRA_ERROR",
+    "reason": "Historical instance image download timed out. No local instance image."
+  }
+}

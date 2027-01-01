@@ -1,0 +1,207 @@
+{
+  "case": "axi-stream-s2",
+  "simulator": "iverilog",
+  "candidate_slot_cap": 3,
+  "cohort": "seen-development",
+  "llm_model_stages": [
+    {
+      "model": "gpt-6.3-astra",
+      "effort": "ultra",
+      "usage": {
+        "input_tokens": 13021,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 794,
+        "reasoning_output_tokens": 352
+      }
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "usage": {
+        "input_tokens": 15430,
+        "cached_input_tokens": 10496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 578,
+        "reasoning_output_tokens": 406
+      }
+    }
+  ],
+  "arms": {
+    "A": {
+      "attempts": [
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 190,
+              "old": "end else if (read_pointer <= NUMBER_OF_OUTPUT_WORDS-1)",
+              "new": "end else if ($signed(read_pointer) <= $signed(NUMBER_OF_OUTPUT_WORDS-1))"
+            }
+          ],
+          "sha256": "a50d4dcca0bf221890b858740029cab073555cfc3a803fa192804322e379fec2",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 41,
+            "signal": "M_AXIS_TLAST"
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 67,
+              "old": "localparam integer WAIT_COUNT_BITS = $clog2(C_M_START_COUNT);",
+              "new": "localparam integer WAIT_COUNT_BITS = $clog2(C_M_START_COUNT+1);"
+            }
+          ],
+          "sha256": "703185b9ba3725711fb456b70147c4531d70baa500aa51eac62224d0b8041b7c",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 41,
+            "signal": "M_AXIS_TLAST"
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 71,
+              "old": "localparam bit_num  = $clog2(NUMBER_OF_OUTPUT_WORDS + 1);",
+              "new": "localparam bit_num  = $clog2(NUMBER_OF_OUTPUT_WORDS);"
+            }
+          ],
+          "sha256": "a6a6441154b58de648ae7586b78c6aca19d50ed1a549c1613ea8262235966e62",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 41,
+            "signal": "M_AXIS_TLAST"
+          }
+        }
+      ],
+      "duplicates": [],
+      "selected": null,
+      "holdout": {
+        "status": "NO_CANDIDATE"
+      }
+    },
+    "B": {
+      "attempts": [
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "line": 178,
+              "old": "end else begin",
+              "new": "end else if (!M_AXIS_TVALID || M_AXIS_TREADY) begin"
+            },
+            {
+              "line": 203,
+              "old": "tx_done <= 1'b1;",
+              "new": "if (M_AXIS_TVALID && M_AXIS_TREADY) tx_done <= 1'b1;"
+            },
+            {
+              "line": 208,
+              "old": "assign tx_en = M_AXIS_TREADY && axis_tvalid;",
+              "new": "assign tx_en = axis_tvalid && (!M_AXIS_TVALID || M_AXIS_TREADY);"
+            }
+          ],
+          "sha256": "a0ac82d39c773637960af524d0c95bd5bb8f8433e76047c6ce11db19c0081b37",
+          "public": {
+            "oracle_pass": true,
+            "first_mismatch_row": null
+          }
+        }
+      ],
+      "duplicates": [],
+      "selected": {
+        "sha256": "a0ac82d39c773637960af524d0c95bd5bb8f8433e76047c6ce11db19c0081b37",
+        "origin": "llm",
+        "slot": 1
+      },
+      "holdout": {
+        "status": "PASS"
+      }
+    },
+    "C": {
+      "attempts": [
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 190,
+              "old": "end else if (read_pointer <= NUMBER_OF_OUTPUT_WORDS-1)",
+              "new": "end else if ($signed(read_pointer) <= $signed(NUMBER_OF_OUTPUT_WORDS-1))"
+            }
+          ],
+          "sha256": "a50d4dcca0bf221890b858740029cab073555cfc3a803fa192804322e379fec2",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 41,
+            "signal": "M_AXIS_TLAST"
+          }
+        },
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "line": 178,
+              "old": "end else begin",
+              "new": "end else if (!M_AXIS_TVALID || M_AXIS_TREADY) begin"
+            },
+            {
+              "line": 203,
+              "old": "tx_done <= 1'b1;",
+              "new": "if (M_AXIS_TVALID && M_AXIS_TREADY) tx_done <= 1'b1;"
+            },
+            {
+              "line": 208,
+              "old": "assign tx_en = M_AXIS_TREADY && axis_tvalid;",
+              "new": "assign tx_en = axis_tvalid && (!M_AXIS_TVALID || M_AXIS_TREADY);"
+            }
+          ],
+          "sha256": "a0ac82d39c773637960af524d0c95bd5bb8f8433e76047c6ce11db19c0081b37",
+          "public": {
+            "oracle_pass": true,
+            "first_mismatch_row": null
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "line": 67,
+              "old": "localparam integer WAIT_COUNT_BITS = $clog2(C_M_START_COUNT);",
+              "new": "localparam integer WAIT_COUNT_BITS = $clog2(C_M_START_COUNT+1);"
+            }
+          ],
+          "sha256": "703185b9ba3725711fb456b70147c4531d70baa500aa51eac62224d0b8041b7c",
+          "public": {
+            "oracle_pass": false,
+            "first_mismatch_row": 41,
+            "signal": "M_AXIS_TLAST"
+          }
+        }
+      ],
+      "duplicates": [],
+      "selected": {
+        "sha256": "a0ac82d39c773637960af524d0c95bd5bb8f8433e76047c6ce11db19c0081b37",
+        "origin": "llm",
+        "slot": 2
+      },
+      "holdout": {
+        "status": "PASS"
+      }
+    }
+  },
+  "holdout_qualification": {
+    "reference": {
+      "status": "PASS"
+    },
+    "buggy": {
+      "status": "FAIL",
+      "detail": "start=8 width=16"
+    }
+  },
+  "holdout_bench_sha256": "b34d09af3008f6647bca3d6c176dae434e3ca6b9898329eba4742cba8b553e50"
+}

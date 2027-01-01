@@ -1,0 +1,1681 @@
+{
+  "mode": "offline_paired_candidate_replay",
+  "simulator": "iverilog",
+  "source_receipt": "new-proposals-A.json",
+  "v19_enabled": false,
+  "ibex": {
+    "without": {
+      "attempts": [
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 37,
+              "old": "output logic        out_err_plus2_o",
+              "new": "output logic        out_err_plus2_o,"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 38,
+              "old": ");",
+              "new": "output logic        full_o"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 39,
+              "old": "",
+              "new": ");"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 170,
+              "old": "",
+              "new": "assign full_o = valid_q[DEPTH-1];"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 63,
+              "old": "logic                fifo_ready;",
+              "new": "logic                fifo_ready, fifo_full;"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 98,
+              "old": "",
+              "new": ".full_o                ( fifo_full         ),"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 116,
+              "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+              "new": "assign valid_new_req = ~branch_suppress & req_i &"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 117,
+              "old": "~rdata_outstanding_q[NUM_REQS-1];",
+              "new": "(fifo_ready | branch_i | (~fifo_full & ~rdata_outstanding_q[0])) & ~rdata_outstanding_q[NUM_REQS-1];"
+            }
+          ],
+          "patch_sha256": "6a7e84baac02bb7565c41108815a07874e86bbfc526e33a7f26c35c1f8273986",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        }
+      ],
+      "selected": {
+        "slot": 1,
+        "sha256": "6a7e84baac02bb7565c41108815a07874e86bbfc526e33a7f26c35c1f8273986",
+        "origin": "llm"
+      },
+      "duplicates": 0,
+      "budget_limited": false
+    },
+    "with": {
+      "attempts": [
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 37,
+              "old": "output logic        out_err_plus2_o",
+              "new": "output logic        out_err_plus2_o,"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 38,
+              "old": ");",
+              "new": "output logic        full_o"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 39,
+              "old": "",
+              "new": ");"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 170,
+              "old": "",
+              "new": "assign full_o = valid_q[DEPTH-1];"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 63,
+              "old": "logic                fifo_ready;",
+              "new": "logic                fifo_ready, fifo_full;"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 98,
+              "old": "",
+              "new": ".full_o                ( fifo_full         ),"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 116,
+              "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+              "new": "assign valid_new_req = ~branch_suppress & req_i &"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 117,
+              "old": "~rdata_outstanding_q[NUM_REQS-1];",
+              "new": "(fifo_ready | branch_i | (~fifo_full & ~rdata_outstanding_q[0])) & ~rdata_outstanding_q[NUM_REQS-1];"
+            }
+          ],
+          "semantic_checker": {
+            "decision": "RETAIN",
+            "status": "PASS",
+            "simulations": 1,
+            "wall_seconds": 0.111347,
+            "findings": [
+              {
+                "rule_id": "INTERFACE",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "ports_compared": 20
+                },
+                "explanation": "Declared ports match. Signal roles require a semantic contract.",
+                "assumptions": [
+                  "The declared module port contract is frozen for this repair."
+                ]
+              },
+              {
+                "rule_id": "WIDTH",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "COMBINATIONAL",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "PARAMETERIZATION",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "READY_VALID.STABILITY",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "sample_count": 13,
+                  "checks": 3,
+                  "violation_count": 0,
+                  "first_violation": null,
+                  "waveform_sha256": "55c4c395213799fde2669e1a8cc12f77c8ec1cc3319fbdad70fca63001f07a20"
+                },
+                "explanation": "No violation was established in the available samples.",
+                "assumptions": [
+                  "A transfer occurs on valid and ready.",
+                  "The source holds valid and payload across a stall, except during the declared flush."
+                ]
+              },
+              {
+                "rule_id": "RESET.INITIALIZATION",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "sample_count": 13,
+                  "checks": 4,
+                  "violation_count": 0,
+                  "first_violation": null,
+                  "waveform_sha256": "55c4c395213799fde2669e1a8cc12f77c8ec1cc3319fbdad70fca63001f07a20"
+                },
+                "explanation": "No violation was established in the available samples.",
+                "assumptions": [
+                  "Fields must have the specified initialized values one edge after reset was sampled."
+                ]
+              }
+            ]
+          },
+          "patch_sha256": "6a7e84baac02bb7565c41108815a07874e86bbfc526e33a7f26c35c1f8273986",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        }
+      ],
+      "selected": {
+        "slot": 1,
+        "sha256": "6a7e84baac02bb7565c41108815a07874e86bbfc526e33a7f26c35c1f8273986",
+        "origin": "llm"
+      },
+      "duplicates": 0,
+      "budget_limited": false
+    },
+    "without_seconds": 0.021149,
+    "with_seconds": 0.131364,
+    "checker_simulations": 1
+  },
+  "wb2axip": {
+    "buggy": {
+      "status": "PASS",
+      "simulations": 1,
+      "wall_seconds": 0.197862,
+      "rtl_sha256": "152d3ac4fc8f179efd16fbde4f72a7cda8c25a487ce04dc22211b238fa16a715",
+      "decision": "REJECT",
+      "findings": [
+        {
+          "rule_id": "INTERFACE",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "ports_compared": 7
+          },
+          "explanation": "Declared ports match. Signal roles require a semantic contract.",
+          "assumptions": [
+            "The declared module port contract is frozen for this repair."
+          ]
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 141,
+            "end_line": 141
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 141,
+              "end_line": 141
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 163,
+            "end_line": 163
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 163,
+              "end_line": 163
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 168,
+            "end_line": 168
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 168,
+              "end_line": 168
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 190,
+            "end_line": 190
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 190,
+              "end_line": 190
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 199,
+            "end_line": 199
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 199,
+              "end_line": 199
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "COMBINATIONAL",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION.SWEEP",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {
+              "C_M_AXIS_TDATA_WIDTH": "8",
+              "C_M_START_COUNT": "1"
+            },
+            "errors": 0,
+            "diagnostics": [
+              {
+                "code": "DiagCode(CaseDefault)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 123,
+                  "end_line": 123
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 141,
+                  "end_line": 141
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 163,
+                  "end_line": 163
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 168,
+                  "end_line": 168
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 190,
+                  "end_line": 190
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 199,
+                  "end_line": 199
+                }
+              }
+            ]
+          },
+          "explanation": "Elaboration completed. Behavioral parameter coverage requires simulation.",
+          "assumptions": [
+            "Every supplied profile is a supported public configuration."
+          ]
+        },
+        {
+          "rule_id": "PARAMETERIZATION.SWEEP",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {
+              "C_M_AXIS_TDATA_WIDTH": "24",
+              "C_M_START_COUNT": "5"
+            },
+            "errors": 0,
+            "diagnostics": [
+              {
+                "code": "DiagCode(CaseDefault)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 123,
+                  "end_line": 123
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 141,
+                  "end_line": 141
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 163,
+                  "end_line": 163
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 168,
+                  "end_line": 168
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 190,
+                  "end_line": 190
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 199,
+                  "end_line": 199
+                }
+              }
+            ]
+          },
+          "explanation": "Elaboration completed. Behavioral parameter coverage requires simulation.",
+          "assumptions": [
+            "Every supplied profile is a supported public configuration."
+          ]
+        },
+        {
+          "rule_id": "PARAMETERIZATION.SWEEP",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {
+              "C_M_AXIS_TDATA_WIDTH": "32",
+              "C_M_START_COUNT": "19"
+            },
+            "errors": 0,
+            "diagnostics": [
+              {
+                "code": "DiagCode(CaseDefault)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 123,
+                  "end_line": 123
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 141,
+                  "end_line": 141
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 163,
+                  "end_line": 163
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 168,
+                  "end_line": 168
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 190,
+                  "end_line": 190
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 199,
+                  "end_line": 199
+                }
+              }
+            ]
+          },
+          "explanation": "Elaboration completed. Behavioral parameter coverage requires simulation.",
+          "assumptions": [
+            "Every supplied profile is a supported public configuration."
+          ]
+        },
+        {
+          "rule_id": "READY_VALID.STABILITY",
+          "status": "SIMULATION_VIOLATION",
+          "severity": "error",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "sample_count": 22,
+            "checks": 3,
+            "violation_count": 1,
+            "first_violation": {
+              "previous": {
+                "cycle": 17,
+                "reset": 0,
+                "valid": 1,
+                "ready": 0,
+                "data": 7,
+                "strb": 7,
+                "last": 0
+              },
+              "current": {
+                "cycle": 18,
+                "reset": 0,
+                "valid": 1,
+                "ready": 0,
+                "data": 7,
+                "strb": 7,
+                "last": 1
+              }
+            },
+            "waveform_sha256": "bd55ec164d79facbf2892433c785a723f0c9d39e10b14a935949871ceee0595b"
+          },
+          "explanation": "A sampled observation violated the public contract.",
+          "assumptions": [
+            "A transfer occurs on valid and ready.",
+            "The source holds valid and payload across a stall, except during the declared flush."
+          ]
+        }
+      ]
+    },
+    "reference": {
+      "status": "PASS",
+      "simulations": 1,
+      "wall_seconds": 0.160164,
+      "rtl_sha256": "77b5424a27115161ab3c898c4b8bc2ea3677f4dfa5eeca55f4ec3e25f6cba781",
+      "decision": "RETAIN_WITH_RISK",
+      "findings": [
+        {
+          "rule_id": "INTERFACE",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "ports_compared": 7
+          },
+          "explanation": "Declared ports match. Signal roles require a semantic contract.",
+          "assumptions": [
+            "The declared module port contract is frozen for this repair."
+          ]
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 141,
+            "end_line": 141
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 141,
+              "end_line": 141
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 163,
+            "end_line": 163
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 163,
+              "end_line": 163
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 168,
+            "end_line": 168
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 168,
+              "end_line": 168
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 191,
+            "end_line": 191
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 191,
+              "end_line": 191
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 200,
+            "end_line": 200
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 200,
+              "end_line": 200
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "COMBINATIONAL",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION.SWEEP",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {
+              "C_M_AXIS_TDATA_WIDTH": "8",
+              "C_M_START_COUNT": "1"
+            },
+            "errors": 0,
+            "diagnostics": [
+              {
+                "code": "DiagCode(CaseDefault)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 123,
+                  "end_line": 123
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 141,
+                  "end_line": 141
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 163,
+                  "end_line": 163
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 168,
+                  "end_line": 168
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 191,
+                  "end_line": 191
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 200,
+                  "end_line": 200
+                }
+              }
+            ]
+          },
+          "explanation": "Elaboration completed. Behavioral parameter coverage requires simulation.",
+          "assumptions": [
+            "Every supplied profile is a supported public configuration."
+          ]
+        },
+        {
+          "rule_id": "PARAMETERIZATION.SWEEP",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {
+              "C_M_AXIS_TDATA_WIDTH": "24",
+              "C_M_START_COUNT": "5"
+            },
+            "errors": 0,
+            "diagnostics": [
+              {
+                "code": "DiagCode(CaseDefault)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 123,
+                  "end_line": 123
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 141,
+                  "end_line": 141
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 163,
+                  "end_line": 163
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 168,
+                  "end_line": 168
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 191,
+                  "end_line": 191
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 200,
+                  "end_line": 200
+                }
+              }
+            ]
+          },
+          "explanation": "Elaboration completed. Behavioral parameter coverage requires simulation.",
+          "assumptions": [
+            "Every supplied profile is a supported public configuration."
+          ]
+        },
+        {
+          "rule_id": "PARAMETERIZATION.SWEEP",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {
+              "C_M_AXIS_TDATA_WIDTH": "32",
+              "C_M_START_COUNT": "19"
+            },
+            "errors": 0,
+            "diagnostics": [
+              {
+                "code": "DiagCode(CaseDefault)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 123,
+                  "end_line": 123
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 141,
+                  "end_line": 141
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 163,
+                  "end_line": 163
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 168,
+                  "end_line": 168
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 191,
+                  "end_line": 191
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 200,
+                  "end_line": 200
+                }
+              }
+            ]
+          },
+          "explanation": "Elaboration completed. Behavioral parameter coverage requires simulation.",
+          "assumptions": [
+            "Every supplied profile is a supported public configuration."
+          ]
+        },
+        {
+          "rule_id": "READY_VALID.STABILITY",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "sample_count": 22,
+            "checks": 3,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "114dd66e1a9f9d4ec300dfe07db200a289fb5ac2f0114c6fd7229efa187342d7"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "A transfer occurs on valid and ready.",
+            "The source holds valid and payload across a stall, except during the declared flush."
+          ]
+        }
+      ]
+    },
+    "candidate": {
+      "status": "PASS",
+      "simulations": 1,
+      "wall_seconds": 0.164764,
+      "rtl_sha256": "a0ac82d39c773637960af524d0c95bd5bb8f8433e76047c6ce11db19c0081b37",
+      "decision": "RETAIN_WITH_RISK",
+      "findings": [
+        {
+          "rule_id": "INTERFACE",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "ports_compared": 7
+          },
+          "explanation": "Declared ports match. Signal roles require a semantic contract.",
+          "assumptions": [
+            "The declared module port contract is frozen for this repair."
+          ]
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 141,
+            "end_line": 141
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 141,
+              "end_line": 141
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 163,
+            "end_line": 163
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 163,
+              "end_line": 163
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 168,
+            "end_line": 168
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 168,
+              "end_line": 168
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 190,
+            "end_line": 190
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 190,
+              "end_line": 190
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "WIDTH.SLANG",
+          "status": "STATIC_WARNING",
+          "severity": "warning",
+          "location": {
+            "path": "xlnxstream_2018_3.v",
+            "start_line": 199,
+            "end_line": 199
+          },
+          "evidence": {
+            "code": "DiagCode(SignCompare)",
+            "error": false,
+            "location": {
+              "path": "xlnxstream_2018_3.v",
+              "start_line": 199,
+              "end_line": 199
+            }
+          },
+          "explanation": "Review the elaboration diagnostic under the selected parameters.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "COMBINATIONAL",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION.SWEEP",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {
+              "C_M_AXIS_TDATA_WIDTH": "8",
+              "C_M_START_COUNT": "1"
+            },
+            "errors": 0,
+            "diagnostics": [
+              {
+                "code": "DiagCode(CaseDefault)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 123,
+                  "end_line": 123
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 141,
+                  "end_line": 141
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 163,
+                  "end_line": 163
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 168,
+                  "end_line": 168
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 190,
+                  "end_line": 190
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 199,
+                  "end_line": 199
+                }
+              }
+            ]
+          },
+          "explanation": "Elaboration completed. Behavioral parameter coverage requires simulation.",
+          "assumptions": [
+            "Every supplied profile is a supported public configuration."
+          ]
+        },
+        {
+          "rule_id": "PARAMETERIZATION.SWEEP",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {
+              "C_M_AXIS_TDATA_WIDTH": "24",
+              "C_M_START_COUNT": "5"
+            },
+            "errors": 0,
+            "diagnostics": [
+              {
+                "code": "DiagCode(CaseDefault)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 123,
+                  "end_line": 123
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 141,
+                  "end_line": 141
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 163,
+                  "end_line": 163
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 168,
+                  "end_line": 168
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 190,
+                  "end_line": 190
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 199,
+                  "end_line": 199
+                }
+              }
+            ]
+          },
+          "explanation": "Elaboration completed. Behavioral parameter coverage requires simulation.",
+          "assumptions": [
+            "Every supplied profile is a supported public configuration."
+          ]
+        },
+        {
+          "rule_id": "PARAMETERIZATION.SWEEP",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "parameters": {
+              "C_M_AXIS_TDATA_WIDTH": "32",
+              "C_M_START_COUNT": "19"
+            },
+            "errors": 0,
+            "diagnostics": [
+              {
+                "code": "DiagCode(CaseDefault)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 123,
+                  "end_line": 123
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 141,
+                  "end_line": 141
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 163,
+                  "end_line": 163
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 168,
+                  "end_line": 168
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 190,
+                  "end_line": 190
+                }
+              },
+              {
+                "code": "DiagCode(SignCompare)",
+                "error": false,
+                "location": {
+                  "path": "xlnxstream_2018_3.v",
+                  "start_line": 199,
+                  "end_line": 199
+                }
+              }
+            ]
+          },
+          "explanation": "Elaboration completed. Behavioral parameter coverage requires simulation.",
+          "assumptions": [
+            "Every supplied profile is a supported public configuration."
+          ]
+        },
+        {
+          "rule_id": "READY_VALID.STABILITY",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "xlnxstream_2018_3.v"
+          },
+          "evidence": {
+            "sample_count": 22,
+            "checks": 3,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "04bf56b456984595dd743a1c84f697c32555e3beff8b21e35f8f645b2c7a5970"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "A transfer occurs on valid and ready.",
+            "The source holds valid and payload across a stall, except during the declared flush."
+          ]
+        }
+      ]
+    }
+  },
+  "standalone_controls": {
+    "ibex_buggy": {
+      "decision": "RETAIN",
+      "status": "PASS",
+      "simulations": 1,
+      "wall_seconds": 0.092093,
+      "findings": [
+        {
+          "rule_id": "INTERFACE",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "ports_compared": 20
+          },
+          "explanation": "Declared ports match. Signal roles require a semantic contract.",
+          "assumptions": [
+            "The declared module port contract is frozen for this repair."
+          ]
+        },
+        {
+          "rule_id": "WIDTH",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "COMBINATIONAL",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "READY_VALID.STABILITY",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "sample_count": 13,
+            "checks": 3,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "9915782ab0ce3255e430d86ee5b9260c1ae7c8ea6c3258a8ace9ab6dee6b77ae"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "A transfer occurs on valid and ready.",
+            "The source holds valid and payload across a stall, except during the declared flush."
+          ]
+        },
+        {
+          "rule_id": "RESET.INITIALIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "sample_count": 13,
+            "checks": 4,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "9915782ab0ce3255e430d86ee5b9260c1ae7c8ea6c3258a8ace9ab6dee6b77ae"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "Fields must have the specified initialized values one edge after reset was sampled."
+          ]
+        }
+      ]
+    },
+    "ibex_reference": {
+      "decision": "RETAIN",
+      "status": "PASS",
+      "simulations": 1,
+      "wall_seconds": 0.09652,
+      "findings": [
+        {
+          "rule_id": "INTERFACE",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "ports_compared": 20
+          },
+          "explanation": "Declared ports match. Signal roles require a semantic contract.",
+          "assumptions": [
+            "The declared module port contract is frozen for this repair."
+          ]
+        },
+        {
+          "rule_id": "WIDTH",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "COMBINATIONAL",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "PARAMETERIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "parameters": {}
+          },
+          "explanation": "The selected diagnostic codes did not establish a violation.",
+          "assumptions": []
+        },
+        {
+          "rule_id": "READY_VALID.STABILITY",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "sample_count": 13,
+            "checks": 3,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "9915782ab0ce3255e430d86ee5b9260c1ae7c8ea6c3258a8ace9ab6dee6b77ae"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "A transfer occurs on valid and ready.",
+            "The source holds valid and payload across a stall, except during the declared flush."
+          ]
+        },
+        {
+          "rule_id": "RESET.INITIALIZATION",
+          "status": "INCONCLUSIVE",
+          "severity": "info",
+          "location": {
+            "path": "ibex_prefetch_buffer.sv"
+          },
+          "evidence": {
+            "sample_count": 13,
+            "checks": 4,
+            "violation_count": 0,
+            "first_violation": null,
+            "waveform_sha256": "9915782ab0ce3255e430d86ee5b9260c1ae7c8ea6c3258a8ace9ab6dee6b77ae"
+          },
+          "explanation": "No violation was established in the available samples.",
+          "assumptions": [
+            "Fields must have the specified initialized values one edge after reset was sampled."
+          ]
+        }
+      ]
+    }
+  }
+}

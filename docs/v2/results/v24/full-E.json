@@ -1,0 +1,70 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "arm": "E",
+  "v19_enabled": false,
+  "structured_receipt": "D-repeat",
+  "budget": {
+    "tokens": 350000,
+    "tool_calls": 50,
+    "simulations": 8,
+    "wall_seconds": 420
+  },
+  "model_session": {
+    "status": "OVER_BUDGET",
+    "model_stages": [
+      {
+        "input_tokens": 260882,
+        "output_tokens": 5381,
+        "cached_input_tokens": 229642,
+        "tool_calls": 10,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 130.509,
+        "event_count": 30,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.3-astra",
+        "effort": "ultra",
+        "exit_code": 0
+      },
+      {
+        "input_tokens": 289412,
+        "output_tokens": 2777,
+        "cached_input_tokens": 271097,
+        "tool_calls": 15,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 100.414,
+        "event_count": 40,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "exit_code": 0
+      }
+    ],
+    "tokens": 558452,
+    "tool_calls": 25,
+    "model_sessions": 2,
+    "public_tool_simulations": 3,
+    "isolation": {
+      "input_read": true,
+      "input_write": false,
+      "output_write": true,
+      "forbidden_read": [
+        false,
+        false,
+        false
+      ],
+      "loopback_access": false,
+      "credential_env": false,
+      "status": "PASS"
+    },
+    "wall_seconds": 230.924
+  },
+  "status": "NOT_RUN",
+  "selection": null,
+  "reason": "Structured model stream is ineligible under the registered budget."
+}
