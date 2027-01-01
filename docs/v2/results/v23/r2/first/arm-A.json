@@ -1,0 +1,75 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "arm": "A",
+  "profile": "compact-v1",
+  "budget": {
+    "tokens": 350000,
+    "tool_calls": 50,
+    "simulations": 8,
+    "wall_seconds": 420
+  },
+  "max_model_stages": 2,
+  "inputs": {
+    "rtl_sha256": {
+      "ibex_prefetch_buffer.sv": "84c98d8aa088b2940d049031def4c0cf988573f6b678e1b1f4e7c6d66c69646d",
+      "ibex_fetch_fifo.sv": "fd5547d03f609b3c3582a3e9daad89563d7926406589cd0ed5122265c33727fa"
+    },
+    "public_bench_sha256": "f4d09071c0f60684fe325a67dfa827682c69296a299ccfc8307c3cf4f83d6afb",
+    "issue_sha256": "3e2aa3f98d39f8dc3466000e892e5e9d9e48f03c95d3da82f729c374fc5de749"
+  },
+  "initial_candidate": null,
+  "initial_simulations": 1,
+  "feedback": null,
+  "session": {
+    "status": "OVER_BUDGET",
+    "reason": "stage OVER_BUDGET: TOKEN_BUDGET",
+    "model_stages": [
+      {
+        "input_tokens": 356112,
+        "output_tokens": 3726,
+        "cached_input_tokens": 340086,
+        "tool_calls": 16,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 116.97,
+        "event_count": 42,
+        "budget_violation": "TOKEN_BUDGET",
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "exit_code": 0,
+        "prompt_bytes": 1663,
+        "remaining_token_ceiling_at_start": 350000,
+        "public_probes": 3,
+        "tool_free": false
+      }
+    ],
+    "tokens": 359838,
+    "model_sessions": 1,
+    "public_tool_simulations": 3,
+    "isolation": {
+      "input_read": true,
+      "input_write": false,
+      "output_write": true,
+      "forbidden_read": [
+        false,
+        false,
+        false
+      ],
+      "loopback_access": false,
+      "credential_env": false,
+      "status": "PASS"
+    },
+    "wall_seconds": 116.97
+  },
+  "public_simulations": 3,
+  "selection": {
+    "attempts": [],
+    "selected": null,
+    "duplicates": 0,
+    "budget_limited": false
+  },
+  "selection_status": "OVER_BUDGET",
+  "selection_wall_seconds": 0.000303
+}

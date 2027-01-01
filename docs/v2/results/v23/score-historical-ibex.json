@@ -1,0 +1,30 @@
+{
+    "total_instances": 3,
+    "submitted_instances": 3,
+    "completed_instances": 3,
+    "incomplete_instances": 0,
+    "resolved_instances": 2,
+    "unresolved_instances": 1,
+    "empty_patch_instances": 0,
+    "error_instances": 0,
+    "submitted_ids": [
+        "lowRISC/ibex:pr-1383",
+        "lowRISC/ibex:pr-54",
+        "lowRISC/ibex:pr-907"
+    ],
+    "completed_ids": [
+        "lowRISC/ibex:pr-1383",
+        "lowRISC/ibex:pr-54",
+        "lowRISC/ibex:pr-907"
+    ],
+    "incomplete_ids": [],
+    "resolved_ids": [
+        "lowRISC/ibex:pr-1383",
+        "lowRISC/ibex:pr-54"
+    ],
+    "unresolved_ids": [
+        "lowRISC/ibex:pr-907"
+    ],
+    "empty_patch_ids": [],
+    "error_ids": []
+}

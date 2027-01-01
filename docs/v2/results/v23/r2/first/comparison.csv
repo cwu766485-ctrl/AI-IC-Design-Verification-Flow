@@ -1,0 +1,7 @@
+arm,status,independent_evaluation,usage_inherited_from,tokens,model_sessions,cached_input_tokens,public_validation_events,checker_simulations,model_wall_seconds,selection_wall_seconds,rule_generation_seconds_charged,selected_sha256
+A,OVER_BUDGET,NOT_RUN,,359838,1,340086,3,,116.97,0.000303,,
+B,OVER_BUDGET,NOT_RUN,,451241,2,405934,3,,184.899,0.000307,,
+C,NOT_RUN,NOT_RUN,B,451241,2,405934,,,184.899,,,
+D,ELIGIBLE,PASS,,284999,2,232223,3,,108.872,0.024358,,6af0b5f966c3045968bbc2fa4a515feee96d9e7a6c78604e83ee55825c1dbd23
+E,ELIGIBLE,PASS,D,284999,2,232223,4,1,108.872,0.212411,,6af0b5f966c3045968bbc2fa4a515feee96d9e7a6c78604e83ee55825c1dbd23
+E-v19,ELIGIBLE,PASS,D,284999,2,232223,6,1,108.872,0.257703,,6af0b5f966c3045968bbc2fa4a515feee96d9e7a6c78604e83ee55825c1dbd23

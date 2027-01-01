@@ -6,7 +6,7 @@ import pytest
 from runtime.orchestration import public_result
 from tools.axis_repair_arms import mix, select_arm
 from tools.axis_repair_holdout import classify_log
-from tools.ibex_prefetch_experiment import apply_edits
+from tools.ibex_prefetch_experiment import FILES, apply_edits, select_arm as select_ibex
 from tools.axis_repair_pilot import apply_candidate, parse_candidates
 
 
@@ -83,3 +83,49 @@ def test_ibex_edits_are_bound_to_independent_file_anchors():
     }
     with pytest.raises(ValueError, match="outside public RTL scope"):
         apply_edits(sources, [{**edits[0], "file": "bench.sv"}])
+
+
+def test_ibex_checker_rejects_before_public_probe_and_accounts_for_budget(tmp_path, monkeypatch):
+    sources = {name: "wire flag = 0;\n" for name in FILES}
+    proposals = [("llm", [{"file": FILES[0], "line": 1, "old": "wire flag = 0;",
+                           "new": f"wire flag = {value};"}]) for value in (1, 2, 3)]
+    public_variants = []
+
+    def public_probe(_case, variant, _folder):
+        public_variants.append(variant[FILES[0]])
+        return {"status": "PASS"}
+
+    def checker(variant, _folder, _digest):
+        return {"decision": "REJECT" if variant[FILES[0]].endswith("1;\n") else "RETAIN_WITH_RISK",
+                "simulations": 1}
+
+    monkeypatch.setattr("tools.ibex_prefetch_experiment.public_probe", public_probe)
+    result = select_ibex(tmp_path, sources, tmp_path / "selection", proposals,
+                         checker=checker, probe_budget=3)
+    assert result["attempts"][0]["rejected"] == "HARDWARE_CONTRACT"
+    assert result["attempts"][1]["semantic_checker"]["decision"] == "RETAIN_WITH_RISK"
+    assert result["selected"]["slot"] == 2
+    assert public_variants == ["wire flag = 2;\n"]
+    assert result["budget_limited"]
+
+
+def test_compact_planner_receives_original_anchors_and_structured_evidence():
+    from tools.v23_baseline import compact_plan_input
+
+    prompt = compact_plan_input("public issue", {"a.sv": "module a;\nendmodule\n"},
+                                {"first_mismatch_cycle": 5})
+    payload = json.loads(prompt.splitlines()[-1])
+    assert payload["public_issue"] == "public issue"
+    assert payload["line_numbered_RTL"]["a.sv"] == "1: module a;\n2: endmodule"
+    assert payload["public_evidence"]["first_mismatch_cycle"] == 5
+
+
+def test_dual_model_ledger_charges_cached_input_once_and_reserves_remainder():
+    from tools.v23_baseline import LIMIT, remaining_budget
+
+    planner = {"input_tokens": 260_882, "cached_input_tokens": 229_642,
+               "output_tokens": 5_381, "tool_calls": 11}
+    budget = remaining_budget([planner])
+    assert budget.tokens == 83_737
+    assert budget.tool_calls == 39
+    assert remaining_budget([{**planner, "input_tokens": LIMIT.tokens}]) is None

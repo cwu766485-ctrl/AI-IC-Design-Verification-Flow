@@ -1,0 +1,9 @@
+arm,slot,candidate_source,candidate_hash,selected,compilation,public_simulation,independent_evaluation,failure_category
+A,1,llm,6a7e84baac02bb7565c41108815a07874e86bbfc526e33a7f26c35c1f8273986,True,PASS,PASS,PASS,
+B,1,llm,f7481cef07b390261af84ba025b9fff2daa76c39658631d082c34f94e6a75241,True,PASS,PASS,PASS,
+C,1,v19,,False,NOT_RUN,NOT_RUN,NOT_RUN,a candidate must contain 1–4 edits
+C,2,llm,f7481cef07b390261af84ba025b9fff2daa76c39658631d082c34f94e6a75241,True,PASS,PASS,PASS,
+C,3,v19,9d8711b7e68fcac8a070daac9dbcd359dee867c81ca4e07a261ce56f00b879fa,False,COMPILE_FAIL,NOT_RUN,NOT_RUN,COMPILE_FAIL
+F0,1,llm,1ee42ee957a51ca931861180a8062fb00ba95f528e70d4ec87e0167b0209a073,True,PASS,PASS,PASS,
+F1,1,llm,84324e6227e0edc59d0e7926c9933f537794b4ec5cc1450612f9f55c3786f648,True,PASS,PASS,PASS,
+F2-repeat,1,llm,7fd33efae0cea3da53695d8c6e7a26d26f412c8dd6ae5ffa032184bbcfe01efc,True,PASS,PASS,PASS,

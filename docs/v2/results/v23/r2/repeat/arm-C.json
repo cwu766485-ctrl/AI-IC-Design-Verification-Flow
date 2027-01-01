@@ -1,0 +1,211 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "arm": "C",
+  "profile": "compact-v1",
+  "budget": {
+    "tokens": 350000,
+    "tool_calls": 50,
+    "simulations": 8,
+    "wall_seconds": 420
+  },
+  "model_session": {
+    "status": "ELIGIBLE",
+    "model_stages": [
+      {
+        "input_tokens": 15428,
+        "output_tokens": 1456,
+        "cached_input_tokens": 0,
+        "tool_calls": 0,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 37.794,
+        "event_count": 7,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.3-astra",
+        "effort": "ultra",
+        "exit_code": 0,
+        "prompt_bytes": 23547,
+        "remaining_token_ceiling_at_start": 350000,
+        "public_probes": 0,
+        "tool_free": true
+      },
+      {
+        "input_tokens": 189776,
+        "output_tokens": 2278,
+        "cached_input_tokens": 167251,
+        "tool_calls": 11,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 68.074,
+        "event_count": 30,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "exit_code": 0,
+        "prompt_bytes": 4073,
+        "remaining_token_ceiling_at_start": 333116,
+        "public_probes": 1,
+        "tool_free": false
+      }
+    ],
+    "tokens": 208938,
+    "tool_calls": 11,
+    "model_sessions": 2,
+    "public_tool_simulations": 1,
+    "isolation": {
+      "input_read": true,
+      "input_write": false,
+      "output_write": true,
+      "forbidden_read": [
+        false,
+        false,
+        false
+      ],
+      "loopback_access": false,
+      "credential_env": false,
+      "status": "PASS"
+    },
+    "wall_seconds": 105.869
+  },
+  "usage_inherited_from": "B",
+  "status": "ELIGIBLE",
+  "selection": {
+    "attempts": [
+      {
+        "origin": "v19",
+        "edits": [
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 116,
+            "old": "out_rdata_o     = rdata_unaligned;",
+            "new": "out_rdata_o     = rdata;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 127,
+            "old": "out_rdata_o     = rdata;",
+            "new": "out_rdata_o     = rdata_unaligned;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 117,
+            "old": "out_err_o       = err_unaligned;",
+            "new": "out_err_o       = err;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 128,
+            "old": "out_err_o       = err;",
+            "new": "out_err_o       = err_unaligned;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 118,
+            "old": "out_err_plus2_o = err_plus2;",
+            "new": "out_err_plus2_o = 1'b0;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 129,
+            "old": "out_err_plus2_o = 1'b0;",
+            "new": "out_err_plus2_o = err_plus2;"
+          }
+        ],
+        "rejected": "a candidate must contain 1\u20134 edits"
+      },
+      {
+        "origin": "llm",
+        "edits": [
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 26,
+            "old": "output logic        in_ready_o,",
+            "new": "output logic [NUM_REQS-1:0] busy_o,"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 169,
+            "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+            "new": "assign busy_o = valid_q[DEPTH-1 -: NUM_REQS];"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 63,
+            "old": "logic                fifo_ready;",
+            "new": "logic [NUM_REQS-1:0] fifo_busy;"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 97,
+            "old": ".in_ready_o            ( fifo_ready        ),",
+            "new": ".busy_o                ( fifo_busy         ),"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 116,
+            "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+            "new": "assign valid_new_req = ~branch_suppress & req_i & (branch_i | (~fifo_busy[1] & ~(fifo_busy[0] & rdata_outstanding_q[0]))) &"
+          }
+        ],
+        "patch_sha256": "14f16893a3f5ab2aaa2ce01ade09c4cc8e096fc5de0a9bc85d26bb2b563079b9",
+        "probe": {
+          "status": "PASS",
+          "measurements": [
+            "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+            "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+          ]
+        }
+      },
+      {
+        "origin": "v19",
+        "edits": [
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 48,
+            "old": "logic [DEPTH-1:0]         lowest_free_entry;",
+            "new": "logic [DEPTH-2:0]         lowest_free_entry;"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 204,
+            "old": "assign lowest_free_entry[DEPTH-1] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];",
+            "new": "assign lowest_free_entry[DEPTH-2] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 205,
+            "old": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-1]);",
+            "new": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-2]);"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 208,
+            "old": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-1];",
+            "new": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-2];"
+          }
+        ],
+        "patch_sha256": "9d8711b7e68fcac8a070daac9dbcd359dee867c81ca4e07a261ce56f00b879fa",
+        "probe": {
+          "status": "COMPILE_FAIL"
+        }
+      }
+    ],
+    "selected": {
+      "slot": 2,
+      "sha256": "14f16893a3f5ab2aaa2ce01ade09c4cc8e096fc5de0a9bc85d26bb2b563079b9",
+      "origin": "llm"
+    },
+    "duplicates": 0,
+    "budget_limited": false
+  },
+  "historical_frozen_rules_reused": true,
+  "rule_generation_seconds_charged": 1.075,
+  "selection_wall_seconds": 0.042231,
+  "public_validation_attempts": 2,
+  "rule_source_simulations": 2,
+  "gateway_simulations": 1
+}

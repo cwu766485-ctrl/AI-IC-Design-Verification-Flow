@@ -36,12 +36,12 @@ def write_packet(case, output, source):
     }))
 
 
-def public_probe(case, rtl, work):
+def public_probe(case, rtl, work, *, bench=BENCH):
     work.mkdir()
     for name, content in rtl.items():
         (work / name).write_text(content)
     command = ["iverilog", "-g2012", "-DSYNTHESIS", "-I", str(case), "-s", "tb",
-               "-o", "probe", str(BENCH), *FILES]
+               "-o", "probe", str(bench), *FILES]
     build = subprocess.run(command, cwd=work, capture_output=True, text=True, timeout=20)
     (work / "compile.log").write_text(build.stdout + build.stderr)
     if build.returncode:
@@ -81,11 +81,13 @@ def rule_proposals(candidates):
                        "new": e["after"].strip()} for e in edits]
 
 
-def select_arm(case, sources, folder, proposals):
+def select_arm(case, sources, folder, proposals, *, checker=None, probe_budget=None):
     folder.mkdir()
     verdicts = []
     seen = set()
     passing = []
+    duplicates = 0
+    budget_limited = False
     for origin, edits in proposals:
         if len(verdicts) == CAP:
             break
@@ -103,10 +105,25 @@ def select_arm(case, sources, folder, proposals):
         )
         digest = hashlib.sha256(patch.encode()).hexdigest()
         if digest in seen:
+            duplicates += 1
             continue
         seen.add(digest)
         slot = len(verdicts) + 1
+        worst_case = 2 if checker is not None else 1
+        if probe_budget is not None and probe_budget < worst_case:
+            budget_limited = True
+            break
+        if checker is not None:
+            report = checker(target, folder / f"checker-{slot}", digest)
+            if probe_budget is not None:
+                probe_budget -= report["simulations"]
+            record["semantic_checker"] = report
+            if report["decision"] == "REJECT":
+                verdicts.append({**record, "patch_sha256": digest, "rejected": "HARDWARE_CONTRACT"})
+                continue
         result = public_probe(case, target, folder / f"candidate-{slot}")
+        if probe_budget is not None:
+            probe_budget -= 1
         verdicts.append({**record, "patch_sha256": digest, "probe": result})
         if result["status"] == "PASS":
             passing.append((len(edits), slot, patch, digest))
@@ -116,7 +133,8 @@ def select_arm(case, sources, folder, proposals):
         model_patch = {"org": "lowRISC", "repo": "ibex", "number": NUMBER, "fix_patch": patch}
         (folder / "patches.jsonl").write_text(json.dumps(model_patch) + "\n")
         selected = {"slot": slot, "sha256": digest, "origin": verdicts[slot - 1]["origin"]}
-    return {"attempts": verdicts, "selected": selected}
+    return {"attempts": verdicts, "selected": selected, "duplicates": duplicates,
+            "budget_limited": budget_limited}
 
 
 def run(dataset, prior_path, output, deps, label, llm_receipt=None):

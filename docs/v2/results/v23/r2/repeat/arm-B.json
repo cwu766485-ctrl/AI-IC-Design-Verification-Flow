@@ -1,0 +1,143 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "arm": "B",
+  "profile": "compact-v1",
+  "budget": {
+    "tokens": 350000,
+    "tool_calls": 50,
+    "simulations": 8,
+    "wall_seconds": 420
+  },
+  "max_model_stages": 2,
+  "inputs": {
+    "rtl_sha256": {
+      "ibex_prefetch_buffer.sv": "84c98d8aa088b2940d049031def4c0cf988573f6b678e1b1f4e7c6d66c69646d",
+      "ibex_fetch_fifo.sv": "fd5547d03f609b3c3582a3e9daad89563d7926406589cd0ed5122265c33727fa"
+    },
+    "public_bench_sha256": "f4d09071c0f60684fe325a67dfa827682c69296a299ccfc8307c3cf4f83d6afb",
+    "issue_sha256": "3e2aa3f98d39f8dc3466000e892e5e9d9e48f03c95d3da82f729c374fc5de749"
+  },
+  "initial_candidate": null,
+  "initial_simulations": 1,
+  "feedback": null,
+  "session": {
+    "status": "ELIGIBLE",
+    "model_stages": [
+      {
+        "input_tokens": 15428,
+        "output_tokens": 1456,
+        "cached_input_tokens": 0,
+        "tool_calls": 0,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 37.794,
+        "event_count": 7,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.3-astra",
+        "effort": "ultra",
+        "exit_code": 0,
+        "prompt_bytes": 23547,
+        "remaining_token_ceiling_at_start": 350000,
+        "public_probes": 0,
+        "tool_free": true
+      },
+      {
+        "input_tokens": 189776,
+        "output_tokens": 2278,
+        "cached_input_tokens": 167251,
+        "tool_calls": 11,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 68.074,
+        "event_count": 30,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "exit_code": 0,
+        "prompt_bytes": 4073,
+        "remaining_token_ceiling_at_start": 333116,
+        "public_probes": 1,
+        "tool_free": false
+      }
+    ],
+    "tokens": 208938,
+    "tool_calls": 11,
+    "model_sessions": 2,
+    "public_tool_simulations": 1,
+    "isolation": {
+      "input_read": true,
+      "input_write": false,
+      "output_write": true,
+      "forbidden_read": [
+        false,
+        false,
+        false
+      ],
+      "loopback_access": false,
+      "credential_env": false,
+      "status": "PASS"
+    },
+    "wall_seconds": 105.869
+  },
+  "public_simulations": 2,
+  "selection": {
+    "attempts": [
+      {
+        "origin": "llm",
+        "edits": [
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 26,
+            "old": "output logic        in_ready_o,",
+            "new": "output logic [NUM_REQS-1:0] busy_o,"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 169,
+            "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+            "new": "assign busy_o = valid_q[DEPTH-1 -: NUM_REQS];"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 63,
+            "old": "logic                fifo_ready;",
+            "new": "logic [NUM_REQS-1:0] fifo_busy;"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 97,
+            "old": ".in_ready_o            ( fifo_ready        ),",
+            "new": ".busy_o                ( fifo_busy         ),"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 116,
+            "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+            "new": "assign valid_new_req = ~branch_suppress & req_i & (branch_i | (~fifo_busy[1] & ~(fifo_busy[0] & rdata_outstanding_q[0]))) &"
+          }
+        ],
+        "patch_sha256": "14f16893a3f5ab2aaa2ce01ade09c4cc8e096fc5de0a9bc85d26bb2b563079b9",
+        "probe": {
+          "status": "PASS",
+          "measurements": [
+            "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+            "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+          ]
+        }
+      }
+    ],
+    "selected": {
+      "slot": 1,
+      "sha256": "14f16893a3f5ab2aaa2ce01ade09c4cc8e096fc5de0a9bc85d26bb2b563079b9",
+      "origin": "llm"
+    },
+    "duplicates": 0,
+    "budget_limited": false
+  },
+  "selection_status": "ELIGIBLE",
+  "selection_wall_seconds": 0.016803
+}

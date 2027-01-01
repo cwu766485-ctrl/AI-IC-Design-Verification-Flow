@@ -1,0 +1,1045 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "cohort": "seen-development",
+  "profile": "compact-v1",
+  "budget": {
+    "tokens": 350000,
+    "tool_calls": 50,
+    "simulations": 8,
+    "wall_seconds": 420
+  },
+  "paired_inputs": {
+    "B": {
+      "ibex_prefetch_buffer.sv": "84c98d8aa088b2940d049031def4c0cf988573f6b678e1b1f4e7c6d66c69646d",
+      "ibex_fetch_fifo.sv": "fd5547d03f609b3c3582a3e9daad89563d7926406589cd0ed5122265c33727fa",
+      "bench.sv": "f4d09071c0f60684fe325a67dfa827682c69296a299ccfc8307c3cf4f83d6afb",
+      "issue.md": "3e2aa3f98d39f8dc3466000e892e5e9d9e48f03c95d3da82f729c374fc5de749"
+    },
+    "D": {
+      "ibex_prefetch_buffer.sv": "84c98d8aa088b2940d049031def4c0cf988573f6b678e1b1f4e7c6d66c69646d",
+      "ibex_fetch_fifo.sv": "fd5547d03f609b3c3582a3e9daad89563d7926406589cd0ed5122265c33727fa",
+      "bench.sv": "f4d09071c0f60684fe325a67dfa827682c69296a299ccfc8307c3cf4f83d6afb",
+      "issue.md": "3e2aa3f98d39f8dc3466000e892e5e9d9e48f03c95d3da82f729c374fc5de749"
+    }
+  },
+  "arms": [
+    {
+      "arm": "A",
+      "status": "ELIGIBLE",
+      "independent_evaluation": "PASS",
+      "usage_inherited_from": null,
+      "tokens": 204484,
+      "model_sessions": 1,
+      "cached_input_tokens": 176359,
+      "public_validation_events": 4,
+      "checker_simulations": null,
+      "model_wall_seconds": 107.878,
+      "selection_wall_seconds": 0.017001,
+      "rule_generation_seconds_charged": null,
+      "selected_sha256": "647f2fbc5df699fa043f11cea012b7d1bb95974df01f7507a1f7e6419a7c015a",
+      "model_stages": [
+        {
+          "input_tokens": 200383,
+          "output_tokens": 4101,
+          "cached_input_tokens": 176359,
+          "tool_calls": 11,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 107.878,
+          "event_count": 31,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "exit_code": 0,
+          "prompt_bytes": 1663,
+          "remaining_token_ceiling_at_start": 350000,
+          "public_probes": 3,
+          "tool_free": false
+        }
+      ],
+      "candidate_attempts": [
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 37,
+              "old": "output logic        out_err_plus2_o",
+              "new": "output logic        out_err_plus2_o, full_o"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 169,
+              "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+              "new": "assign {in_ready_o, full_o} = {~valid_q[DEPTH-NUM_REQS], valid_q[DEPTH-1]};"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 63,
+              "old": "logic                fifo_ready;",
+              "new": "logic                fifo_ready, fifo_full;"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 105,
+              "old": ".out_err_plus2_o       ( err_plus2_o       )",
+              "new": ".out_err_plus2_o       ( err_plus2_o       ), .full_o ( fifo_full )"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 116,
+              "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+              "new": "assign valid_new_req = ~branch_suppress & req_i & ~rdata_outstanding_q[NUM_REQS-1] &"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 117,
+              "old": "~rdata_outstanding_q[NUM_REQS-1];",
+              "new": "(branch_i | fifo_ready | (~fifo_full & ~rdata_outstanding_q[0]));"
+            }
+          ],
+          "patch_sha256": "647f2fbc5df699fa043f11cea012b7d1bb95974df01f7507a1f7e6419a7c015a",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "arm": "B",
+      "status": "ELIGIBLE",
+      "independent_evaluation": "PASS",
+      "usage_inherited_from": null,
+      "tokens": 208938,
+      "model_sessions": 2,
+      "cached_input_tokens": 167251,
+      "public_validation_events": 2,
+      "checker_simulations": null,
+      "model_wall_seconds": 105.869,
+      "selection_wall_seconds": 0.016803,
+      "rule_generation_seconds_charged": null,
+      "selected_sha256": "14f16893a3f5ab2aaa2ce01ade09c4cc8e096fc5de0a9bc85d26bb2b563079b9",
+      "model_stages": [
+        {
+          "input_tokens": 15428,
+          "output_tokens": 1456,
+          "cached_input_tokens": 0,
+          "tool_calls": 0,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 37.794,
+          "event_count": 7,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.3-astra",
+          "effort": "ultra",
+          "exit_code": 0,
+          "prompt_bytes": 23547,
+          "remaining_token_ceiling_at_start": 350000,
+          "public_probes": 0,
+          "tool_free": true
+        },
+        {
+          "input_tokens": 189776,
+          "output_tokens": 2278,
+          "cached_input_tokens": 167251,
+          "tool_calls": 11,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 68.074,
+          "event_count": 30,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "exit_code": 0,
+          "prompt_bytes": 4073,
+          "remaining_token_ceiling_at_start": 333116,
+          "public_probes": 1,
+          "tool_free": false
+        }
+      ],
+      "candidate_attempts": [
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 26,
+              "old": "output logic        in_ready_o,",
+              "new": "output logic [NUM_REQS-1:0] busy_o,"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 169,
+              "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+              "new": "assign busy_o = valid_q[DEPTH-1 -: NUM_REQS];"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 63,
+              "old": "logic                fifo_ready;",
+              "new": "logic [NUM_REQS-1:0] fifo_busy;"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 97,
+              "old": ".in_ready_o            ( fifo_ready        ),",
+              "new": ".busy_o                ( fifo_busy         ),"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 116,
+              "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+              "new": "assign valid_new_req = ~branch_suppress & req_i & (branch_i | (~fifo_busy[1] & ~(fifo_busy[0] & rdata_outstanding_q[0]))) &"
+            }
+          ],
+          "patch_sha256": "14f16893a3f5ab2aaa2ce01ade09c4cc8e096fc5de0a9bc85d26bb2b563079b9",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "arm": "C",
+      "status": "ELIGIBLE",
+      "independent_evaluation": "PASS",
+      "usage_inherited_from": "B",
+      "tokens": 208938,
+      "model_sessions": 2,
+      "cached_input_tokens": 167251,
+      "public_validation_events": 5,
+      "checker_simulations": null,
+      "model_wall_seconds": 105.869,
+      "selection_wall_seconds": 0.042231,
+      "rule_generation_seconds_charged": 1.075,
+      "selected_sha256": "14f16893a3f5ab2aaa2ce01ade09c4cc8e096fc5de0a9bc85d26bb2b563079b9",
+      "model_stages": [
+        {
+          "input_tokens": 15428,
+          "output_tokens": 1456,
+          "cached_input_tokens": 0,
+          "tool_calls": 0,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 37.794,
+          "event_count": 7,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.3-astra",
+          "effort": "ultra",
+          "exit_code": 0,
+          "prompt_bytes": 23547,
+          "remaining_token_ceiling_at_start": 350000,
+          "public_probes": 0,
+          "tool_free": true
+        },
+        {
+          "input_tokens": 189776,
+          "output_tokens": 2278,
+          "cached_input_tokens": 167251,
+          "tool_calls": 11,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 68.074,
+          "event_count": 30,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "exit_code": 0,
+          "prompt_bytes": 4073,
+          "remaining_token_ceiling_at_start": 333116,
+          "public_probes": 1,
+          "tool_free": false
+        }
+      ],
+      "candidate_attempts": [
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 116,
+              "old": "out_rdata_o     = rdata_unaligned;",
+              "new": "out_rdata_o     = rdata;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 127,
+              "old": "out_rdata_o     = rdata;",
+              "new": "out_rdata_o     = rdata_unaligned;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 117,
+              "old": "out_err_o       = err_unaligned;",
+              "new": "out_err_o       = err;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 128,
+              "old": "out_err_o       = err;",
+              "new": "out_err_o       = err_unaligned;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 118,
+              "old": "out_err_plus2_o = err_plus2;",
+              "new": "out_err_plus2_o = 1'b0;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 129,
+              "old": "out_err_plus2_o = 1'b0;",
+              "new": "out_err_plus2_o = err_plus2;"
+            }
+          ],
+          "rejected": "a candidate must contain 1\u20134 edits"
+        },
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 26,
+              "old": "output logic        in_ready_o,",
+              "new": "output logic [NUM_REQS-1:0] busy_o,"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 169,
+              "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+              "new": "assign busy_o = valid_q[DEPTH-1 -: NUM_REQS];"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 63,
+              "old": "logic                fifo_ready;",
+              "new": "logic [NUM_REQS-1:0] fifo_busy;"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 97,
+              "old": ".in_ready_o            ( fifo_ready        ),",
+              "new": ".busy_o                ( fifo_busy         ),"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 116,
+              "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+              "new": "assign valid_new_req = ~branch_suppress & req_i & (branch_i | (~fifo_busy[1] & ~(fifo_busy[0] & rdata_outstanding_q[0]))) &"
+            }
+          ],
+          "patch_sha256": "14f16893a3f5ab2aaa2ce01ade09c4cc8e096fc5de0a9bc85d26bb2b563079b9",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 48,
+              "old": "logic [DEPTH-1:0]         lowest_free_entry;",
+              "new": "logic [DEPTH-2:0]         lowest_free_entry;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 204,
+              "old": "assign lowest_free_entry[DEPTH-1] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];",
+              "new": "assign lowest_free_entry[DEPTH-2] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 205,
+              "old": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-1]);",
+              "new": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-2]);"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 208,
+              "old": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-1];",
+              "new": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-2];"
+            }
+          ],
+          "patch_sha256": "9d8711b7e68fcac8a070daac9dbcd359dee867c81ca4e07a261ce56f00b879fa",
+          "probe": {
+            "status": "COMPILE_FAIL"
+          }
+        }
+      ]
+    },
+    {
+      "arm": "D",
+      "status": "ELIGIBLE",
+      "independent_evaluation": "PASS",
+      "usage_inherited_from": null,
+      "tokens": 295613,
+      "model_sessions": 2,
+      "cached_input_tokens": 253855,
+      "public_validation_events": 3,
+      "checker_simulations": null,
+      "model_wall_seconds": 129.257,
+      "selection_wall_seconds": 0.017237,
+      "rule_generation_seconds_charged": null,
+      "selected_sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+      "model_stages": [
+        {
+          "input_tokens": 19229,
+          "output_tokens": 1205,
+          "cached_input_tokens": 0,
+          "tool_calls": 0,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 33.117,
+          "event_count": 7,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.3-astra",
+          "effort": "ultra",
+          "exit_code": 0,
+          "prompt_bytes": 37434,
+          "remaining_token_ceiling_at_start": 350000,
+          "public_probes": 0,
+          "tool_free": true
+        },
+        {
+          "input_tokens": 272664,
+          "output_tokens": 2515,
+          "cached_input_tokens": 253855,
+          "tool_calls": 11,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 96.139,
+          "event_count": 30,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "exit_code": 0,
+          "prompt_bytes": 4198,
+          "remaining_token_ceiling_at_start": 329566,
+          "public_probes": 2,
+          "tool_free": false
+        }
+      ],
+      "candidate_attempts": [
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 26,
+              "old": "output logic        in_ready_o,",
+              "new": "output logic        in_ready_o, full_o,"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 169,
+              "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+              "new": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS]; assign full_o = valid_q[DEPTH-1];"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 63,
+              "old": "logic                fifo_ready;",
+              "new": "logic                fifo_ready, fifo_full;"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 97,
+              "old": ".in_ready_o            ( fifo_ready        ),",
+              "new": ".in_ready_o            ( fifo_ready        ), .full_o ( fifo_full ),"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 116,
+              "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+              "new": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | (~fifo_full & ~(|rdata_outstanding_q)) | branch_i) &"
+            }
+          ],
+          "patch_sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "arm": "E",
+      "status": "ELIGIBLE",
+      "independent_evaluation": "PASS",
+      "usage_inherited_from": "D",
+      "tokens": 295613,
+      "model_sessions": 2,
+      "cached_input_tokens": 253855,
+      "public_validation_events": 4,
+      "checker_simulations": 1,
+      "model_wall_seconds": 129.257,
+      "selection_wall_seconds": 0.229983,
+      "rule_generation_seconds_charged": 0,
+      "selected_sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+      "model_stages": [
+        {
+          "input_tokens": 19229,
+          "output_tokens": 1205,
+          "cached_input_tokens": 0,
+          "tool_calls": 0,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 33.117,
+          "event_count": 7,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.3-astra",
+          "effort": "ultra",
+          "exit_code": 0,
+          "prompt_bytes": 37434,
+          "remaining_token_ceiling_at_start": 350000,
+          "public_probes": 0,
+          "tool_free": true
+        },
+        {
+          "input_tokens": 272664,
+          "output_tokens": 2515,
+          "cached_input_tokens": 253855,
+          "tool_calls": 11,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 96.139,
+          "event_count": 30,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "exit_code": 0,
+          "prompt_bytes": 4198,
+          "remaining_token_ceiling_at_start": 329566,
+          "public_probes": 2,
+          "tool_free": false
+        }
+      ],
+      "candidate_attempts": [
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 26,
+              "old": "output logic        in_ready_o,",
+              "new": "output logic        in_ready_o, full_o,"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 169,
+              "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+              "new": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS]; assign full_o = valid_q[DEPTH-1];"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 63,
+              "old": "logic                fifo_ready;",
+              "new": "logic                fifo_ready, fifo_full;"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 97,
+              "old": ".in_ready_o            ( fifo_ready        ),",
+              "new": ".in_ready_o            ( fifo_ready        ), .full_o ( fifo_full ),"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 116,
+              "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+              "new": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | (~fifo_full & ~(|rdata_outstanding_q)) | branch_i) &"
+            }
+          ],
+          "semantic_checker": {
+            "decision": "RETAIN",
+            "status": "PASS",
+            "simulations": 1,
+            "wall_seconds": 0.108973,
+            "findings": [
+              {
+                "rule_id": "INTERFACE",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "ports_compared": 20
+                },
+                "explanation": "Declared ports match. Signal roles require a semantic contract.",
+                "assumptions": [
+                  "The declared module port contract is frozen for this repair."
+                ]
+              },
+              {
+                "rule_id": "WIDTH",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "COMBINATIONAL",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "PARAMETERIZATION",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "READY_VALID.STABILITY",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "sample_count": 13,
+                  "checks": 3,
+                  "violation_count": 0,
+                  "first_violation": null,
+                  "waveform_sha256": "f5db068fdcb4946b7ff96eea2c3739d4baec1025d39b401c5dd5ab5e66c28638"
+                },
+                "explanation": "No violation was established in the available samples.",
+                "assumptions": [
+                  "A transfer occurs on valid and ready.",
+                  "The source holds valid and payload across a stall, except during the declared flush."
+                ]
+              },
+              {
+                "rule_id": "RESET.INITIALIZATION",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "sample_count": 13,
+                  "checks": 4,
+                  "violation_count": 0,
+                  "first_violation": null,
+                  "waveform_sha256": "f5db068fdcb4946b7ff96eea2c3739d4baec1025d39b401c5dd5ab5e66c28638"
+                },
+                "explanation": "No violation was established in the available samples.",
+                "assumptions": [
+                  "Fields must have the specified initialized values one edge after reset was sampled."
+                ]
+              }
+            ]
+          },
+          "patch_sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "arm": "E-v19",
+      "status": "ELIGIBLE",
+      "independent_evaluation": "PASS",
+      "usage_inherited_from": "D",
+      "tokens": 295613,
+      "model_sessions": 2,
+      "cached_input_tokens": 253855,
+      "public_validation_events": 6,
+      "checker_simulations": 1,
+      "model_wall_seconds": 129.257,
+      "selection_wall_seconds": 0.256431,
+      "rule_generation_seconds_charged": 1.075,
+      "selected_sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+      "model_stages": [
+        {
+          "input_tokens": 19229,
+          "output_tokens": 1205,
+          "cached_input_tokens": 0,
+          "tool_calls": 0,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 33.117,
+          "event_count": 7,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.3-astra",
+          "effort": "ultra",
+          "exit_code": 0,
+          "prompt_bytes": 37434,
+          "remaining_token_ceiling_at_start": 350000,
+          "public_probes": 0,
+          "tool_free": true
+        },
+        {
+          "input_tokens": 272664,
+          "output_tokens": 2515,
+          "cached_input_tokens": 253855,
+          "tool_calls": 11,
+          "simulation_count": 0,
+          "eda_runtime_seconds": 0,
+          "wall_clock_seconds": 96.139,
+          "event_count": 30,
+          "budget_violation": null,
+          "token_budget_enforcement": "post_turn",
+          "tool_budget_enforcement": "post_stage",
+          "model": "gpt-6.2-sol",
+          "effort": "medium",
+          "exit_code": 0,
+          "prompt_bytes": 4198,
+          "remaining_token_ceiling_at_start": 329566,
+          "public_probes": 2,
+          "tool_free": false
+        }
+      ],
+      "candidate_attempts": [
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 116,
+              "old": "out_rdata_o     = rdata_unaligned;",
+              "new": "out_rdata_o     = rdata;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 127,
+              "old": "out_rdata_o     = rdata;",
+              "new": "out_rdata_o     = rdata_unaligned;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 117,
+              "old": "out_err_o       = err_unaligned;",
+              "new": "out_err_o       = err;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 128,
+              "old": "out_err_o       = err;",
+              "new": "out_err_o       = err_unaligned;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 118,
+              "old": "out_err_plus2_o = err_plus2;",
+              "new": "out_err_plus2_o = 1'b0;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 129,
+              "old": "out_err_plus2_o = 1'b0;",
+              "new": "out_err_plus2_o = err_plus2;"
+            }
+          ],
+          "rejected": "a candidate must contain 1\u20134 edits"
+        },
+        {
+          "origin": "llm",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 26,
+              "old": "output logic        in_ready_o,",
+              "new": "output logic        in_ready_o, full_o,"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 169,
+              "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+              "new": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS]; assign full_o = valid_q[DEPTH-1];"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 63,
+              "old": "logic                fifo_ready;",
+              "new": "logic                fifo_ready, fifo_full;"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 97,
+              "old": ".in_ready_o            ( fifo_ready        ),",
+              "new": ".in_ready_o            ( fifo_ready        ), .full_o ( fifo_full ),"
+            },
+            {
+              "file": "ibex_prefetch_buffer.sv",
+              "line": 116,
+              "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+              "new": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | (~fifo_full & ~(|rdata_outstanding_q)) | branch_i) &"
+            }
+          ],
+          "semantic_checker": {
+            "decision": "RETAIN",
+            "status": "PASS",
+            "simulations": 1,
+            "wall_seconds": 0.085959,
+            "findings": [
+              {
+                "rule_id": "INTERFACE",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "ports_compared": 20
+                },
+                "explanation": "Declared ports match. Signal roles require a semantic contract.",
+                "assumptions": [
+                  "The declared module port contract is frozen for this repair."
+                ]
+              },
+              {
+                "rule_id": "WIDTH",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "COMBINATIONAL",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "PARAMETERIZATION",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "READY_VALID.STABILITY",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "sample_count": 13,
+                  "checks": 3,
+                  "violation_count": 0,
+                  "first_violation": null,
+                  "waveform_sha256": "f5db068fdcb4946b7ff96eea2c3739d4baec1025d39b401c5dd5ab5e66c28638"
+                },
+                "explanation": "No violation was established in the available samples.",
+                "assumptions": [
+                  "A transfer occurs on valid and ready.",
+                  "The source holds valid and payload across a stall, except during the declared flush."
+                ]
+              },
+              {
+                "rule_id": "RESET.INITIALIZATION",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "sample_count": 13,
+                  "checks": 4,
+                  "violation_count": 0,
+                  "first_violation": null,
+                  "waveform_sha256": "f5db068fdcb4946b7ff96eea2c3739d4baec1025d39b401c5dd5ab5e66c28638"
+                },
+                "explanation": "No violation was established in the available samples.",
+                "assumptions": [
+                  "Fields must have the specified initialized values one edge after reset was sampled."
+                ]
+              }
+            ]
+          },
+          "patch_sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+          "probe": {
+            "status": "PASS",
+            "measurements": [
+              "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+              "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+            ]
+          }
+        },
+        {
+          "origin": "v19",
+          "edits": [
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 48,
+              "old": "logic [DEPTH-1:0]         lowest_free_entry;",
+              "new": "logic [DEPTH-2:0]         lowest_free_entry;"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 204,
+              "old": "assign lowest_free_entry[DEPTH-1] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];",
+              "new": "assign lowest_free_entry[DEPTH-2] = ~valid_q[DEPTH-1] & valid_q[DEPTH-2];"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 205,
+              "old": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-1]);",
+              "new": "assign valid_pushed     [DEPTH-1] = valid_q[DEPTH-1] | (in_valid_i & lowest_free_entry[DEPTH-2]);"
+            },
+            {
+              "file": "ibex_fetch_fifo.sv",
+              "line": 208,
+              "old": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-1];",
+              "new": "assign entry_en[DEPTH-1]          = in_valid_i & lowest_free_entry[DEPTH-2];"
+            }
+          ],
+          "semantic_checker": {
+            "decision": "REJECT",
+            "status": "COMPILE_FAIL",
+            "simulations": 0,
+            "wall_seconds": 0.087893,
+            "findings": [
+              {
+                "rule_id": "INTERFACE",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "ports_compared": 20
+                },
+                "explanation": "Declared ports match. Signal roles require a semantic contract.",
+                "assumptions": [
+                  "The declared module port contract is frozen for this repair."
+                ]
+              },
+              {
+                "rule_id": "WIDTH",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "COMBINATIONAL.SLANG",
+                "status": "STATIC_WARNING",
+                "severity": "warning",
+                "location": {
+                  "path": "ibex_fetch_fifo.sv",
+                  "start_line": 204,
+                  "end_line": 204
+                },
+                "evidence": {
+                  "code": "DiagCode(MultipleContAssigns)",
+                  "error": false,
+                  "location": {
+                    "path": "ibex_fetch_fifo.sv",
+                    "start_line": 204,
+                    "end_line": 204
+                  }
+                },
+                "explanation": "Review the elaboration diagnostic under the selected parameters.",
+                "assumptions": []
+              },
+              {
+                "rule_id": "PARAMETERIZATION",
+                "status": "INCONCLUSIVE",
+                "severity": "info",
+                "location": {
+                  "path": "ibex_prefetch_buffer.sv"
+                },
+                "evidence": {
+                  "parameters": {}
+                },
+                "explanation": "The selected diagnostic codes did not establish a violation.",
+                "assumptions": []
+              }
+            ]
+          },
+          "patch_sha256": "9d8711b7e68fcac8a070daac9dbcd359dee867c81ca4e07a261ce56f00b879fa",
+          "rejected": "HARDWARE_CONTRACT"
+        }
+      ]
+    }
+  ]
+}

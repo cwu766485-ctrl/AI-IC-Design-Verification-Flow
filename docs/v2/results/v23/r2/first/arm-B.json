@@ -1,0 +1,87 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "arm": "B",
+  "profile": "compact-v1",
+  "budget": {
+    "tokens": 350000,
+    "tool_calls": 50,
+    "simulations": 8,
+    "wall_seconds": 420
+  },
+  "max_model_stages": 2,
+  "initial_candidate": null,
+  "initial_simulations": 1,
+  "feedback": null,
+  "session": {
+    "status": "OVER_BUDGET",
+    "reason": "stage OVER_BUDGET: TOKEN_BUDGET",
+    "model_stages": [
+      {
+        "input_tokens": 15436,
+        "output_tokens": 1383,
+        "cached_input_tokens": 0,
+        "tool_calls": 0,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 33.856,
+        "event_count": 7,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.3-astra",
+        "effort": "ultra",
+        "exit_code": 0,
+        "prompt_bytes": 23547,
+        "remaining_token_ceiling_at_start": 350000,
+        "public_probes": 0,
+        "tool_free": true
+      },
+      {
+        "input_tokens": 428820,
+        "output_tokens": 5602,
+        "cached_input_tokens": 405934,
+        "tool_calls": 21,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 151.043,
+        "event_count": 51,
+        "budget_violation": "TOKEN_BUDGET",
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "exit_code": 0,
+        "prompt_bytes": 4092,
+        "remaining_token_ceiling_at_start": 333181,
+        "public_probes": 3,
+        "tool_free": false
+      }
+    ],
+    "tokens": 451241,
+    "model_sessions": 2,
+    "public_tool_simulations": 3,
+    "isolation": {
+      "input_read": true,
+      "input_write": false,
+      "output_write": true,
+      "forbidden_read": [
+        false,
+        false,
+        false
+      ],
+      "loopback_access": false,
+      "credential_env": false,
+      "status": "PASS"
+    },
+    "wall_seconds": 184.899
+  },
+  "public_simulations": 3,
+  "selection": {
+    "attempts": [],
+    "selected": null,
+    "duplicates": 0,
+    "budget_limited": false
+  },
+  "selection_status": "OVER_BUDGET",
+  "selection_wall_seconds": 0.000307
+}

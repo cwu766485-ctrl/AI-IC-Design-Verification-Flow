@@ -1,0 +1,975 @@
+{
+  "case": "lowRISC/ibex:pr-907",
+  "arm": "D",
+  "profile": "compact-v1",
+  "budget": {
+    "tokens": 350000,
+    "tool_calls": 50,
+    "simulations": 8,
+    "wall_seconds": 420
+  },
+  "max_model_stages": 2,
+  "inputs": {
+    "rtl_sha256": {
+      "ibex_prefetch_buffer.sv": "84c98d8aa088b2940d049031def4c0cf988573f6b678e1b1f4e7c6d66c69646d",
+      "ibex_fetch_fifo.sv": "fd5547d03f609b3c3582a3e9daad89563d7926406589cd0ed5122265c33727fa"
+    },
+    "public_bench_sha256": "f4d09071c0f60684fe325a67dfa827682c69296a299ccfc8307c3cf4f83d6afb",
+    "issue_sha256": "3e2aa3f98d39f8dc3466000e892e5e9d9e48f03c95d3da82f729c374fc5de749"
+  },
+  "initial_candidate": null,
+  "initial_simulations": 1,
+  "feedback": {
+    "status": "FAIL",
+    "first_mismatch_cycle": 5,
+    "cycle_basis": "confirmed rising edges through the failed public check",
+    "expected": {
+      "valid": "1",
+      "addr": "0x00000100",
+      "instr_req": "1",
+      "instr_addr": "0x00000108"
+    },
+    "actual": {
+      "valid": "1",
+      "addr": "0x00000100",
+      "instr_req": "0",
+      "instr_addr": "0x00000108"
+    },
+    "transaction": "Two buffered words at 0x100 and 0x104. Request the word at 0x108 with decode stalled.",
+    "assertion": "request_observation == 3'b111",
+    "dependency_slice": [
+      {
+        "source": "ibex_prefetch_buffer.valid_req",
+        "target": "ibex_prefetch_buffer.instr_req_o",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 257,
+          "end_line": 257
+        },
+        "assignment": 191
+      },
+      {
+        "source": "ibex_prefetch_buffer.valid_req_q",
+        "target": "ibex_prefetch_buffer.valid_req",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 119,
+          "end_line": 119
+        },
+        "assignment": 131
+      },
+      {
+        "source": "ibex_prefetch_buffer.valid_new_req",
+        "target": "ibex_prefetch_buffer.valid_req",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 119,
+          "end_line": 119
+        },
+        "assignment": 131
+      },
+      {
+        "source": "ibex_prefetch_buffer.valid_req_q",
+        "target": "ibex_prefetch_buffer.valid_req_q",
+        "kind": "SEQUENTIAL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 239,
+          "end_line": 239
+        },
+        "clocks": [
+          {
+            "signal": "ibex_prefetch_buffer.clk_i",
+            "edge": "PosEdge"
+          },
+          {
+            "signal": "ibex_prefetch_buffer.rst_ni",
+            "edge": "NegEdge"
+          }
+        ],
+        "conditional_hold": "possible",
+        "assignment": 180
+      },
+      {
+        "source": "ibex_prefetch_buffer.rst_ni",
+        "target": "ibex_prefetch_buffer.valid_req_q",
+        "kind": "CONTROL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 239,
+          "end_line": 239
+        },
+        "polarity": true,
+        "assignment": 180
+      },
+      {
+        "source": "ibex_prefetch_buffer.rst_ni",
+        "target": "ibex_prefetch_buffer.valid_req_q",
+        "kind": "RESET",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 239,
+          "end_line": 239
+        },
+        "polarity": true,
+        "inferred": true,
+        "assignment": 180
+      },
+      {
+        "source": "ibex_prefetch_buffer.valid_req_d",
+        "target": "ibex_prefetch_buffer.valid_req_q",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 245,
+          "end_line": 245
+        },
+        "assignment": 185
+      },
+      {
+        "source": "ibex_prefetch_buffer.valid_req_d",
+        "target": "ibex_prefetch_buffer.valid_req_q",
+        "kind": "SEQUENTIAL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 245,
+          "end_line": 245
+        },
+        "clocks": [
+          {
+            "signal": "ibex_prefetch_buffer.clk_i",
+            "edge": "PosEdge"
+          },
+          {
+            "signal": "ibex_prefetch_buffer.rst_ni",
+            "edge": "NegEdge"
+          }
+        ],
+        "assignment": 185
+      },
+      {
+        "source": "ibex_prefetch_buffer.valid_req_q",
+        "target": "ibex_prefetch_buffer.valid_req_q",
+        "kind": "SEQUENTIAL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 245,
+          "end_line": 245
+        },
+        "clocks": [
+          {
+            "signal": "ibex_prefetch_buffer.clk_i",
+            "edge": "PosEdge"
+          },
+          {
+            "signal": "ibex_prefetch_buffer.rst_ni",
+            "edge": "NegEdge"
+          }
+        ],
+        "conditional_hold": "possible",
+        "assignment": 185
+      },
+      {
+        "source": "ibex_prefetch_buffer.rst_ni",
+        "target": "ibex_prefetch_buffer.valid_req_q",
+        "kind": "CONTROL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 245,
+          "end_line": 245
+        },
+        "polarity": false,
+        "assignment": 185
+      },
+      {
+        "source": "ibex_prefetch_buffer.rst_ni",
+        "target": "ibex_prefetch_buffer.valid_req_q",
+        "kind": "RESET",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 245,
+          "end_line": 245
+        },
+        "polarity": false,
+        "inferred": true,
+        "assignment": 185
+      },
+      {
+        "source": "ibex_prefetch_buffer.branch_suppress",
+        "target": "ibex_prefetch_buffer.valid_new_req",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 116,
+          "end_line": 117
+        },
+        "assignment": 129
+      },
+      {
+        "source": "ibex_prefetch_buffer.req_i",
+        "target": "ibex_prefetch_buffer.valid_new_req",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 116,
+          "end_line": 117
+        },
+        "assignment": 129
+      },
+      {
+        "source": "ibex_prefetch_buffer.fifo_ready",
+        "target": "ibex_prefetch_buffer.valid_new_req",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 116,
+          "end_line": 117
+        },
+        "assignment": 129
+      },
+      {
+        "source": "ibex_prefetch_buffer.branch_i",
+        "target": "ibex_prefetch_buffer.valid_new_req",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 116,
+          "end_line": 117
+        },
+        "assignment": 129
+      },
+      {
+        "source": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "target": "ibex_prefetch_buffer.valid_new_req",
+        "kind": "DATA",
+        "source_select": {
+          "kind": "element",
+          "index": "32'd1"
+        },
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 116,
+          "end_line": 117
+        },
+        "assignment": 129
+      },
+      {
+        "source": "ibex_prefetch_buffer.NUM_REQS",
+        "target": "ibex_prefetch_buffer.valid_new_req",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 116,
+          "end_line": 117
+        },
+        "assignment": 129
+      },
+      {
+        "source": "ibex_prefetch_buffer.valid_req",
+        "target": "ibex_prefetch_buffer.valid_req_d",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 130,
+          "end_line": 130
+        },
+        "assignment": 137
+      },
+      {
+        "source": "ibex_prefetch_buffer.gnt_or_pmp_err",
+        "target": "ibex_prefetch_buffer.valid_req_d",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 130,
+          "end_line": 130
+        },
+        "assignment": 137
+      },
+      {
+        "source": "ibex_prefetch_buffer.branch_spec_i",
+        "target": "ibex_prefetch_buffer.branch_suppress",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 113,
+          "end_line": 113
+        },
+        "assignment": 127
+      },
+      {
+        "source": "ibex_prefetch_buffer.branch_i",
+        "target": "ibex_prefetch_buffer.branch_suppress",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 113,
+          "end_line": 113
+        },
+        "assignment": 127
+      },
+      {
+        "source": "ibex_prefetch_buffer.fifo_i.in_ready_o",
+        "target": "ibex_prefetch_buffer.fifo_ready",
+        "kind": "PORT",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 97,
+          "end_line": 97
+        }
+      },
+      {
+        "source": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "target": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "kind": "SEQUENTIAL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 241,
+          "end_line": 241
+        },
+        "clocks": [
+          {
+            "signal": "ibex_prefetch_buffer.clk_i",
+            "edge": "PosEdge"
+          },
+          {
+            "signal": "ibex_prefetch_buffer.rst_ni",
+            "edge": "NegEdge"
+          }
+        ],
+        "conditional_hold": "possible",
+        "assignment": 182
+      },
+      {
+        "source": "ibex_prefetch_buffer.rst_ni",
+        "target": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "kind": "CONTROL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 241,
+          "end_line": 241
+        },
+        "polarity": true,
+        "assignment": 182
+      },
+      {
+        "source": "ibex_prefetch_buffer.rst_ni",
+        "target": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "kind": "RESET",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 241,
+          "end_line": 241
+        },
+        "polarity": true,
+        "inferred": true,
+        "assignment": 182
+      },
+      {
+        "source": "ibex_prefetch_buffer.rdata_outstanding_s",
+        "target": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "kind": "DATA",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 247,
+          "end_line": 247
+        },
+        "assignment": 187
+      },
+      {
+        "source": "ibex_prefetch_buffer.rdata_outstanding_s",
+        "target": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "kind": "SEQUENTIAL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 247,
+          "end_line": 247
+        },
+        "clocks": [
+          {
+            "signal": "ibex_prefetch_buffer.clk_i",
+            "edge": "PosEdge"
+          },
+          {
+            "signal": "ibex_prefetch_buffer.rst_ni",
+            "edge": "NegEdge"
+          }
+        ],
+        "assignment": 187
+      },
+      {
+        "source": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "target": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "kind": "SEQUENTIAL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 247,
+          "end_line": 247
+        },
+        "clocks": [
+          {
+            "signal": "ibex_prefetch_buffer.clk_i",
+            "edge": "PosEdge"
+          },
+          {
+            "signal": "ibex_prefetch_buffer.rst_ni",
+            "edge": "NegEdge"
+          }
+        ],
+        "conditional_hold": "possible",
+        "assignment": 187
+      },
+      {
+        "source": "ibex_prefetch_buffer.rst_ni",
+        "target": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "kind": "CONTROL",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 247,
+          "end_line": 247
+        },
+        "polarity": false,
+        "assignment": 187
+      },
+      {
+        "source": "ibex_prefetch_buffer.rst_ni",
+        "target": "ibex_prefetch_buffer.rdata_outstanding_q",
+        "kind": "RESET",
+        "source_select": null,
+        "target_select": null,
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 247,
+          "end_line": 247
+        },
+        "polarity": false,
+        "inferred": true,
+        "assignment": 187
+      }
+    ],
+    "related_assignments": [
+      {
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 257,
+          "end_line": 257
+        },
+        "reads": [
+          [
+            "ibex_prefetch_buffer.valid_req",
+            null
+          ]
+        ],
+        "targets": [
+          "ibex_prefetch_buffer.instr_req_o"
+        ],
+        "guards": [],
+        "rtl": "  assign instr_req_o  = valid_req;"
+      },
+      {
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 119,
+          "end_line": 119
+        },
+        "reads": [
+          [
+            "ibex_prefetch_buffer.valid_req_q",
+            null
+          ],
+          [
+            "ibex_prefetch_buffer.valid_new_req",
+            null
+          ]
+        ],
+        "targets": [
+          "ibex_prefetch_buffer.valid_req"
+        ],
+        "guards": [],
+        "rtl": "  assign valid_req = valid_req_q | valid_new_req;"
+      },
+      {
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 239,
+          "end_line": 239
+        },
+        "reads": [],
+        "targets": [
+          "ibex_prefetch_buffer.valid_req_q"
+        ],
+        "guards": [
+          {
+            "expression": {
+              "op": "LogicalNot",
+              "args": [
+                {
+                  "signal": "ibex_prefetch_buffer.rst_ni",
+                  "select": null
+                }
+              ]
+            },
+            "polarity": true,
+            "reads": [
+              [
+                "ibex_prefetch_buffer.rst_ni",
+                null
+              ]
+            ],
+            "source": {
+              "path": "ibex_prefetch_buffer.sv",
+              "start_line": 238,
+              "end_line": 238
+            }
+          }
+        ],
+        "rtl": "      valid_req_q          <= 1'b0;"
+      },
+      {
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 245,
+          "end_line": 245
+        },
+        "reads": [
+          [
+            "ibex_prefetch_buffer.valid_req_d",
+            null
+          ]
+        ],
+        "targets": [
+          "ibex_prefetch_buffer.valid_req_q"
+        ],
+        "guards": [
+          {
+            "expression": {
+              "op": "LogicalNot",
+              "args": [
+                {
+                  "signal": "ibex_prefetch_buffer.rst_ni",
+                  "select": null
+                }
+              ]
+            },
+            "polarity": false,
+            "reads": [
+              [
+                "ibex_prefetch_buffer.rst_ni",
+                null
+              ]
+            ],
+            "source": {
+              "path": "ibex_prefetch_buffer.sv",
+              "start_line": 238,
+              "end_line": 238
+            }
+          }
+        ],
+        "rtl": "      valid_req_q          <= valid_req_d;"
+      },
+      {
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 116,
+          "end_line": 117
+        },
+        "reads": [
+          [
+            "ibex_prefetch_buffer.branch_suppress",
+            null
+          ],
+          [
+            "ibex_prefetch_buffer.req_i",
+            null
+          ],
+          [
+            "ibex_prefetch_buffer.fifo_ready",
+            null
+          ],
+          [
+            "ibex_prefetch_buffer.branch_i",
+            null
+          ],
+          [
+            "ibex_prefetch_buffer.rdata_outstanding_q",
+            {
+              "kind": "element",
+              "index": "32'd1"
+            }
+          ],
+          [
+            "ibex_prefetch_buffer.NUM_REQS",
+            null
+          ]
+        ],
+        "targets": [
+          "ibex_prefetch_buffer.valid_new_req"
+        ],
+        "guards": [],
+        "rtl": "  assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &\n                         ~rdata_outstanding_q[NUM_REQS-1];"
+      },
+      {
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 130,
+          "end_line": 130
+        },
+        "reads": [
+          [
+            "ibex_prefetch_buffer.valid_req",
+            null
+          ],
+          [
+            "ibex_prefetch_buffer.gnt_or_pmp_err",
+            null
+          ]
+        ],
+        "targets": [
+          "ibex_prefetch_buffer.valid_req_d"
+        ],
+        "guards": [],
+        "rtl": "  assign valid_req_d = valid_req & ~gnt_or_pmp_err;"
+      },
+      {
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 113,
+          "end_line": 113
+        },
+        "reads": [
+          [
+            "ibex_prefetch_buffer.branch_spec_i",
+            null
+          ],
+          [
+            "ibex_prefetch_buffer.branch_i",
+            null
+          ]
+        ],
+        "targets": [
+          "ibex_prefetch_buffer.branch_suppress"
+        ],
+        "guards": [],
+        "rtl": "  assign branch_suppress = branch_spec_i & ~branch_i;"
+      },
+      {
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 241,
+          "end_line": 241
+        },
+        "reads": [],
+        "targets": [
+          "ibex_prefetch_buffer.rdata_outstanding_q"
+        ],
+        "guards": [
+          {
+            "expression": {
+              "op": "LogicalNot",
+              "args": [
+                {
+                  "signal": "ibex_prefetch_buffer.rst_ni",
+                  "select": null
+                }
+              ]
+            },
+            "polarity": true,
+            "reads": [
+              [
+                "ibex_prefetch_buffer.rst_ni",
+                null
+              ]
+            ],
+            "source": {
+              "path": "ibex_prefetch_buffer.sv",
+              "start_line": 238,
+              "end_line": 238
+            }
+          }
+        ],
+        "rtl": "      rdata_outstanding_q  <= 'b0;"
+      },
+      {
+        "location": {
+          "path": "ibex_prefetch_buffer.sv",
+          "start_line": 247,
+          "end_line": 247
+        },
+        "reads": [
+          [
+            "ibex_prefetch_buffer.rdata_outstanding_s",
+            null
+          ]
+        ],
+        "targets": [
+          "ibex_prefetch_buffer.rdata_outstanding_q"
+        ],
+        "guards": [
+          {
+            "expression": {
+              "op": "LogicalNot",
+              "args": [
+                {
+                  "signal": "ibex_prefetch_buffer.rst_ni",
+                  "select": null
+                }
+              ]
+            },
+            "polarity": false,
+            "reads": [
+              [
+                "ibex_prefetch_buffer.rst_ni",
+                null
+              ]
+            ],
+            "source": {
+              "path": "ibex_prefetch_buffer.sv",
+              "start_line": 238,
+              "end_line": 238
+            }
+          }
+        ],
+        "rtl": "      rdata_outstanding_q  <= rdata_outstanding_s;"
+      }
+    ],
+    "waveform_window": [
+      {
+        "time_fs": 25000000,
+        "values": {
+          "tb.valid": "0",
+          "tb.addr": "00000000000000000000000100000000",
+          "tb.instr_req": "0",
+          "tb.instr_addr": "00000000000000000000000100001000",
+          "tb.dut.valid_req_q": "0",
+          "tb.dut.rdata_outstanding_q": "11",
+          "tb.dut.fetch_addr_q": "00000000000000000000000100001000",
+          "tb.dut.fifo_ready": "1"
+        }
+      },
+      {
+        "time_fs": 35000000,
+        "values": {
+          "tb.valid": "1",
+          "tb.addr": "00000000000000000000000100000000",
+          "tb.instr_req": "0",
+          "tb.instr_addr": "00000000000000000000000100001000",
+          "tb.dut.valid_req_q": "0",
+          "tb.dut.rdata_outstanding_q": "01",
+          "tb.dut.fetch_addr_q": "00000000000000000000000100001000",
+          "tb.dut.fifo_ready": "1"
+        }
+      },
+      {
+        "time_fs": 45000000,
+        "values": {
+          "tb.valid": "1",
+          "tb.addr": "00000000000000000000000100000000",
+          "tb.instr_req": "0",
+          "tb.instr_addr": "00000000000000000000000100001000",
+          "tb.dut.valid_req_q": "0",
+          "tb.dut.rdata_outstanding_q": "00",
+          "tb.dut.fetch_addr_q": "00000000000000000000000100001000",
+          "tb.dut.fifo_ready": "0"
+        }
+      },
+      {
+        "time_fs": 51000000,
+        "values": {
+          "tb.valid": "1",
+          "tb.addr": "00000000000000000000000100000000",
+          "tb.instr_req": "0",
+          "tb.instr_addr": "00000000000000000000000100001000",
+          "tb.dut.valid_req_q": "0",
+          "tb.dut.rdata_outstanding_q": "00",
+          "tb.dut.fetch_addr_q": "00000000000000000000000100001000",
+          "tb.dut.fifo_ready": "0"
+        }
+      }
+    ],
+    "public_invariants": [
+      "An issued instruction request holds its address until grant.",
+      "A branch invalidates previously fetched instructions.",
+      "Do not exceed the request and response storage capacity."
+    ]
+  },
+  "session": {
+    "status": "ELIGIBLE",
+    "model_stages": [
+      {
+        "input_tokens": 19229,
+        "output_tokens": 1205,
+        "cached_input_tokens": 0,
+        "tool_calls": 0,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 33.117,
+        "event_count": 7,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.3-astra",
+        "effort": "ultra",
+        "exit_code": 0,
+        "prompt_bytes": 37434,
+        "remaining_token_ceiling_at_start": 350000,
+        "public_probes": 0,
+        "tool_free": true
+      },
+      {
+        "input_tokens": 272664,
+        "output_tokens": 2515,
+        "cached_input_tokens": 253855,
+        "tool_calls": 11,
+        "simulation_count": 0,
+        "eda_runtime_seconds": 0,
+        "wall_clock_seconds": 96.139,
+        "event_count": 30,
+        "budget_violation": null,
+        "token_budget_enforcement": "post_turn",
+        "tool_budget_enforcement": "post_stage",
+        "model": "gpt-6.2-sol",
+        "effort": "medium",
+        "exit_code": 0,
+        "prompt_bytes": 4198,
+        "remaining_token_ceiling_at_start": 329566,
+        "public_probes": 2,
+        "tool_free": false
+      }
+    ],
+    "tokens": 295613,
+    "tool_calls": 11,
+    "model_sessions": 2,
+    "public_tool_simulations": 2,
+    "isolation": {
+      "input_read": true,
+      "input_write": false,
+      "output_write": true,
+      "forbidden_read": [
+        false,
+        false,
+        false
+      ],
+      "loopback_access": false,
+      "credential_env": false,
+      "status": "PASS"
+    },
+    "wall_seconds": 129.257
+  },
+  "public_simulations": 3,
+  "selection": {
+    "attempts": [
+      {
+        "origin": "llm",
+        "edits": [
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 26,
+            "old": "output logic        in_ready_o,",
+            "new": "output logic        in_ready_o, full_o,"
+          },
+          {
+            "file": "ibex_fetch_fifo.sv",
+            "line": 169,
+            "old": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];",
+            "new": "assign in_ready_o = ~valid_q[DEPTH-NUM_REQS]; assign full_o = valid_q[DEPTH-1];"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 63,
+            "old": "logic                fifo_ready;",
+            "new": "logic                fifo_ready, fifo_full;"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 97,
+            "old": ".in_ready_o            ( fifo_ready        ),",
+            "new": ".in_ready_o            ( fifo_ready        ), .full_o ( fifo_full ),"
+          },
+          {
+            "file": "ibex_prefetch_buffer.sv",
+            "line": 116,
+            "old": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | branch_i) &",
+            "new": "assign valid_new_req = ~branch_suppress & req_i & (fifo_ready | (~fifo_full & ~(|rdata_outstanding_q)) | branch_i) &"
+          }
+        ],
+        "patch_sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+        "probe": {
+          "status": "PASS",
+          "measurements": [
+            "AICFLOW_PROBE valid=1 head=0x00000100 instr_req=1 next=0x00000108",
+            "AICFLOW_ASSEMBLY valid=1 addr=0x00000106 instruction=0x12340093"
+          ]
+        }
+      }
+    ],
+    "selected": {
+      "slot": 1,
+      "sha256": "de9b00299227d2891aa4a8b6c34307fb5aeb14908e18160ad916aef931250113",
+      "origin": "llm"
+    },
+    "duplicates": 0,
+    "budget_limited": false
+  },
+  "selection_status": "ELIGIBLE",
+  "selection_wall_seconds": 0.017237
+}
