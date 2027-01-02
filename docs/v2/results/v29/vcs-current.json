@@ -1,0 +1,132 @@
+{
+  "status": "INFRA_ERROR",
+  "reason": "license server unreachable; repeated batch stopped after initial attempts",
+  "completed_attempts": [
+    {
+      "case": "isolated-bypass_at_empty",
+      "compile": {
+        "argv": [
+          "vcs",
+          "-full64",
+          "-sverilog",
+          "-timescale=1ns/1ps",
+          "-top",
+          "aic_fifo_tb",
+          "-o",
+          "simv",
+          "dut.sv",
+          "tb.sv"
+        ],
+        "launched": true,
+        "log": "compile.log",
+        "peak_rss_kib": 118368,
+        "reason": "simulator license unavailable",
+        "returncode": 255,
+        "status": "unavailable",
+        "wall_seconds": 40.474157
+      },
+      "simulation": "unrun"
+    },
+    {
+      "case": "isolated-correct",
+      "compile": {
+        "argv": [
+          "vcs",
+          "-full64",
+          "-sverilog",
+          "-timescale=1ns/1ps",
+          "-top",
+          "aic_fifo_tb",
+          "-o",
+          "simv",
+          "dut.sv",
+          "tb.sv"
+        ],
+        "launched": true,
+        "log": "compile.log",
+        "peak_rss_kib": 118080,
+        "reason": "simulator license unavailable",
+        "returncode": 255,
+        "status": "unavailable",
+        "wall_seconds": 41.710736
+      },
+      "simulation": "unrun"
+    },
+    {
+      "case": "isolated-empty_flag",
+      "compile": {
+        "argv": [
+          "vcs",
+          "-full64",
+          "-sverilog",
+          "-timescale=1ns/1ps",
+          "-top",
+          "aic_fifo_tb",
+          "-o",
+          "simv",
+          "dut.sv",
+          "tb.sv"
+        ],
+        "launched": true,
+        "log": "compile.log",
+        "peak_rss_kib": 118512,
+        "reason": "simulator license unavailable",
+        "returncode": 255,
+        "status": "unavailable",
+        "wall_seconds": 40.505168
+      },
+      "simulation": "unrun"
+    },
+    {
+      "case": "isolated-full_flag",
+      "compile": {
+        "argv": [
+          "vcs",
+          "-full64",
+          "-sverilog",
+          "-timescale=1ns/1ps",
+          "-top",
+          "aic_fifo_tb",
+          "-o",
+          "simv",
+          "dut.sv",
+          "tb.sv"
+        ],
+        "launched": true,
+        "log": "compile.log",
+        "peak_rss_kib": 118368,
+        "reason": "simulator license unavailable",
+        "returncode": 255,
+        "status": "unavailable",
+        "wall_seconds": 40.555845
+      },
+      "simulation": "unrun"
+    },
+    {
+      "case": "isolated-replace_at_full",
+      "compile": {
+        "argv": [
+          "vcs",
+          "-full64",
+          "-sverilog",
+          "-timescale=1ns/1ps",
+          "-top",
+          "aic_fifo_tb",
+          "-o",
+          "simv",
+          "dut.sv",
+          "tb.sv"
+        ],
+        "launched": true,
+        "log": "compile.log",
+        "peak_rss_kib": 118512,
+        "reason": "simulator license unavailable",
+        "returncode": 255,
+        "status": "unavailable",
+        "wall_seconds": 40.465981
+      },
+      "simulation": "unrun"
+    }
+  ],
+  "historical_crosscheck": "../fifo-roadmap/cost-vcs.json"
+}

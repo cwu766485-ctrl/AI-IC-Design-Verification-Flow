@@ -1,0 +1,33 @@
+{
+  "case": "fifo-development/replace_at_full",
+  "split": "DEVELOPMENT",
+  "seed": 20270102,
+  "arms": {
+    "A": "Native Sol",
+    "B": "Ultra + Sol",
+    "C": "B + public hardware evidence",
+    "D": "C + generated plan and Checker"
+  },
+  "budgets": {
+    "tokens": 350000,
+    "tool_calls": 50,
+    "simulations": 8,
+    "wall_seconds": 420
+  },
+  "models": {
+    "planner": "gpt-6.3-astra/ultra",
+    "executor": "gpt-6.2-sol/medium"
+  },
+  "source_hash": "c3024c6918dcfb1ee5af3d8e9577227e05f4fba927f51a059dacb01ec8a3d84a",
+  "public_bench_hash": "3e4b057e47deaeb16c907b4c9a9fd8d73de68e96f9c46013c734f90c1421e392",
+  "independent_bench_hash": "82b440743d5caa552194ec6de7c352846e1873e1589b29bbcaa2502f2cd4c088",
+  "requirements_hash": "c2a276fb3c426bdfc20ea6b597eb4caf5a459b6b359d0eb7a2a42cd56d966078",
+  "snapshot": {
+    "tools/v28_fifo_pilot.py": "1d252ff0dca66cf278596546b3629c641f5c8588bcae005d6edef62458c20b68",
+    "tools/v23_baseline.py": "c94033072183495144b38de1c22bfe77611c97214daba4cbb88755f6d5a2e2b4",
+    "runtime/isolation.py": "c71a27591c648382a26eaac6eabaa84945dcf5244bebe0bcdd7309ff594f0da8",
+    "runtime/fifo_sim.py": "f744afefe68fba60577e01616f8d7c2cd91ac72f06ae727b01cadf2e52198dcb",
+    "runtime/fifo_plan.py": "8351bdf32734b89d2780e185ee8226593fb8f3289c29947f1de6de3fc3a4032c"
+  },
+  "stop": "One sealed candidate per arm. No replacement after independent scoring."
+}

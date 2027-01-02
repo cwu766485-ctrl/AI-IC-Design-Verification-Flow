@@ -1,0 +1,783 @@
+[
+  {
+    "case_id": "cirfix/decoder_3_to_8/kgoliya_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "decoder_3to8",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "9efb02c9635480b81d401ade66bcec01adf8e281aafb6e65b6379071d767f61f",
+    "evaluator_hashes": {
+      "decoder_3_to_8_tb_t1.v": "8e6fba4ca8644d31bf52e302eb902dc469f48ec7f50bc5bb6e20ae88a42f58a3",
+      "oracle.txt": "d80cd3ef3cb561de5cb7377f4e4f8d303e35ede32cf2cc9d5613df9c06ee7620"
+    },
+    "qualification_status": "INFRA_ERROR",
+    "reference": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 22,
+      "signals": [
+        "y6"
+      ]
+    },
+    "buggy": {
+      "status": "COMPILE_FAIL",
+      "phase": "compile"
+    }
+  },
+  {
+    "case_id": "cirfix/decoder_3_to_8/wadden_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "decoder_3to8",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "3c729d97d0e66811666659263e2116b231432d04526b32affa8b745a2a17ef0d",
+    "evaluator_hashes": {
+      "decoder_3_to_8_tb_t1.v": "8e6fba4ca8644d31bf52e302eb902dc469f48ec7f50bc5bb6e20ae88a42f58a3",
+      "oracle.txt": "d80cd3ef3cb561de5cb7377f4e4f8d303e35ede32cf2cc9d5613df9c06ee7620"
+    },
+    "qualification_status": "NOT_REPRODUCED",
+    "reference": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 22,
+      "signals": [
+        "y6"
+      ]
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 0,
+      "signals": [
+        "y7"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/first_counter_overflow/wadden_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "first_counter",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "59e6241a4d7dbc084b3724290a3054dee9ed85b7b4a19521dea42e2ae602542a",
+    "evaluator_hashes": {
+      "first_counter_tb_t3.v": "55d38699772c6d5db8f54e3ced962147b25e95bba024d4eb8a5bbce6710a2703",
+      "oracle.txt": "381c87b3998ca34749674b1dc40aef6091912323bcc4eb572640c98a46cac8b2"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 26
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 4,
+      "signals": [
+        "counter_out[0]"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/first_counter_overflow/buggy_counter",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "first_counter",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "25e09a4a770bcc0ccd969bc71b9e65cdd32d6e44149f08a4ae442103d99c9175",
+    "evaluator_hashes": {
+      "first_counter_tb_t3.v": "55d38699772c6d5db8f54e3ced962147b25e95bba024d4eb8a5bbce6710a2703",
+      "oracle.txt": "381c87b3998ca34749674b1dc40aef6091912323bcc4eb572640c98a46cac8b2"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 26
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 5,
+      "signals": [
+        "counter_out[1]",
+        "counter_out[0]"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/first_counter_overflow/buggy_overflow",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "first_counter",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "ec51b36b5bbce80a1e95c5ce28d1b4212bcb3171911ec11902dc5fe2c16121c4",
+    "evaluator_hashes": {
+      "first_counter_tb_t3.v": "55d38699772c6d5db8f54e3ced962147b25e95bba024d4eb8a5bbce6710a2703",
+      "oracle.txt": "381c87b3998ca34749674b1dc40aef6091912323bcc4eb572640c98a46cac8b2"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 26
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 20,
+      "signals": [
+        "overflow_out"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/flip_flop/wadden_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "tff",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "1cfa3ad12d05360ebf009e2e88f6e2ca55830ceb256e4764563287fa95341b86",
+    "evaluator_hashes": {
+      "tff_tb.v": "00c500f2e91624d0df330e5fa23f2b47746875e22898684c70ffc100e2251d29",
+      "oracle.txt": "4cc9d0f945acef27f975aec129ce48b110635e9acdd590e338974c7d679c4658"
+    },
+    "qualification_status": "INFRA_ERROR",
+    "reference": {
+      "status": "INFRA_ERROR",
+      "reason": "empty or different trace length"
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 1,
+      "signals": [
+        "q"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/flip_flop/wadden_buggy2",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "tff",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "16b4b29fd42b4b13eadc7bbb949fc851348aedb13bd3917c1c1029fa6cb6f498",
+    "evaluator_hashes": {
+      "tff_tb.v": "00c500f2e91624d0df330e5fa23f2b47746875e22898684c70ffc100e2251d29",
+      "oracle.txt": "4cc9d0f945acef27f975aec129ce48b110635e9acdd590e338974c7d679c4658"
+    },
+    "qualification_status": "INFRA_ERROR",
+    "reference": {
+      "status": "INFRA_ERROR",
+      "reason": "empty or different trace length"
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 1,
+      "signals": [
+        "q"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/fsm_full/wadden_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "fsm_full",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "b4f49850cfe2dc403ea533cb81a84692cd002dc610a3880722f29741875b0ffb",
+    "evaluator_hashes": {
+      "fsm_full_tb_t1.v": "8f0001472ddbf966f2c9ee794dbe29ac2b6730c1de1096e78385c1ee4fe75f00",
+      "oracle.txt": "f716b5f6274eee8631f9ba42c892c06830712f461e5ed12d2a4dfc006cf5cdff"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 38
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 32,
+      "signals": [
+        "gnt_3"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/fsm_full/ssscrazy_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "fsm_full",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "6138d75f0ca01895b7ca6a07f052e8398cc457c207bd2cd23e49db0d5e62645f",
+    "evaluator_hashes": {
+      "fsm_full_tb_t1.v": "8f0001472ddbf966f2c9ee794dbe29ac2b6730c1de1096e78385c1ee4fe75f00",
+      "oracle.txt": "f716b5f6274eee8631f9ba42c892c06830712f461e5ed12d2a4dfc006cf5cdff"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 38
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 10,
+      "signals": [
+        "gnt_0"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/fsm_full/buggy_num",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "fsm_full",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "a0ff8035d09eeb0856d4836b91343f7a3817e7c36d1500a25c83fd823e2cdce4",
+    "evaluator_hashes": {
+      "fsm_full_tb_t1.v": "8f0001472ddbf966f2c9ee794dbe29ac2b6730c1de1096e78385c1ee4fe75f00",
+      "oracle.txt": "f716b5f6274eee8631f9ba42c892c06830712f461e5ed12d2a4dfc006cf5cdff"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 38
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 11,
+      "signals": [
+        "gnt_0"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/lshift_reg/wadden_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "lshift_reg",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "23f0b38f094f253c2a1382c9062e4e3338df7410a8851fa515a37d2ccc3d0a50",
+    "evaluator_hashes": {
+      "lshift_reg_tb_t1.v": "e318ab47afb0b97696ecc43daba9b864e9a0e894980ff043af261d63925b490c",
+      "oracle.txt": "592d9232635b60ed7edddfc0346fdb11701aa01c7dc500ec0117d43cf409a7a7"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 28
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 7,
+      "signals": [
+        "op[0]"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/lshift_reg/kgoliya_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "lshift_reg",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "6ebcffc3529b4910d9b6488680eb4d3d8a9237e1c82222ebd37ebe4b5d885cd2",
+    "evaluator_hashes": {
+      "lshift_reg_tb_t1.v": "e318ab47afb0b97696ecc43daba9b864e9a0e894980ff043af261d63925b490c",
+      "oracle.txt": "592d9232635b60ed7edddfc0346fdb11701aa01c7dc500ec0117d43cf409a7a7"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 28
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 7,
+      "signals": [
+        "op[0]"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/mux_4_1/wadden_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "mux_4to1_case",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "edef8c2c02d1f92f5bc0a809e72380d5c37f9cc5645e717b84a3b5f0c6917af6",
+    "evaluator_hashes": {
+      "mux_4_1_tb.v": "6737ad4497c15d8e93f69797bc8b5696ac6c8a4a295fdc5aa3b2f66471ce842c",
+      "oracle_new.txt": "53c26f0f9294ec0be1b4a8d693c0eca788857f737714c9692779889c8c65b7a2"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 150
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 10,
+      "signals": [
+        "out[1]",
+        "out[0]"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/mux_4_1/kgoliya_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "mux_4to1_case",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "98752cc9920c28b6e35b9aa3f6b878c9b27d1551a9e9c5cd296cc7f7c56a9d5a",
+    "evaluator_hashes": {
+      "mux_4_1_tb.v": "6737ad4497c15d8e93f69797bc8b5696ac6c8a4a295fdc5aa3b2f66471ce842c",
+      "oracle_new.txt": "53c26f0f9294ec0be1b4a8d693c0eca788857f737714c9692779889c8c65b7a2"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 150
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 10,
+      "signals": [
+        "out[1]"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/sdram_controller/wadden_buggy1",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "sdram_controller",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "fe69dd8d85de5718022cb441f6383bf798f8021040d07f0cbf441443d0366ecf",
+    "evaluator_hashes": {
+      "sdram_controller_tb_t1.v": "e0c54bf087f09c0109cefc6f33b91f59b0de503fa4e5bee138cd6288f0232ba7",
+      "oracle.txt": "89227fd3d807f53796c2ebcd2fd1caa0d7f3468c4ecd3d67cd0de1b635b214e1"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 637
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 2,
+      "signals": [
+        "rd_data[15]",
+        "rd_data[14]",
+        "rd_data[13]",
+        "rd_data[12]",
+        "rd_data[11]",
+        "rd_data[10]",
+        "rd_data[9]",
+        "rd_data[8]",
+        "rd_data[7]",
+        "rd_data[6]",
+        "rd_data[5]",
+        "rd_data[4]",
+        "rd_data[3]",
+        "rd_data[2]",
+        "rd_data[1]",
+        "rd_data[0]"
+      ]
+    }
+  },
+  {
+    "case_id": "cirfix/sdram_controller/buggy_githubbug",
+    "repository": "ekiwi/rtl-repair",
+    "lineage": "CirFix benchmark collection",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "sdram_controller",
+    "functional_requirement": "Published original I/O oracle",
+    "bug_category": "benchmark-seeded RTL change",
+    "public_testbench": null,
+    "independent_evaluation": "CirFix oracle-full qualification",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Public benchmark; V2.x provenance not established for blind enrollment",
+    "source_hash": "424ef5ccdc9f76f730a6cbe5ed071d95701459cb8afeb5371e3e91e045937d2a",
+    "evaluator_hashes": {
+      "sdram_controller_tb_t1.v": "e0c54bf087f09c0109cefc6f33b91f59b0de503fa4e5bee138cd6288f0232ba7",
+      "oracle.txt": "89227fd3d807f53796c2ebcd2fd1caa0d7f3468c4ecd3d67cd0de1b635b214e1"
+    },
+    "qualification_status": "PASS",
+    "reference": {
+      "status": "PASS",
+      "rows": 637
+    },
+    "buggy": {
+      "status": "FUNCTIONAL_FAIL",
+      "first_mismatch_row": 68,
+      "signals": [
+        "addr[10]",
+        "addr[9]"
+      ]
+    }
+  },
+  {
+    "case_id": "axis-adapter-s3",
+    "repository": "alexforencich/verilog-axis",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "axis_adapter",
+    "functional_requirement": "AXI Stream width conversion",
+    "bug_category": "short-frame semantics",
+    "public_testbench": "RTL-Repair author replay",
+    "independent_evaluation": "V2.4 development contract",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.x prior replay and repair",
+    "source_hash": "8651350d4db3ec2c29589d0ba6a1b2ef1cab1034efbdc6a5ea4f3ca867dff775"
+  },
+  {
+    "case_id": "axis-frame-fifo-d11",
+    "repository": "alexforencich/verilog-axis",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "axis_frame_fifo",
+    "functional_requirement": "AXI Stream frame drop",
+    "bug_category": "frame status",
+    "public_testbench": "RTL-Repair author replay",
+    "independent_evaluation": null,
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.x prior replay and repair",
+    "source_hash": "984d5d1a52912f7a3d18759d19bdfcb2a593584976076d1f005f8f9e7582d304"
+  },
+  {
+    "case_id": "axi-stream-s2",
+    "repository": "ZipCPU/wb2axip",
+    "revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "module": "xlnxstream_2018_3",
+    "functional_requirement": "AXI Stream payload stable during stall",
+    "bug_category": "backpressure",
+    "public_testbench": "RTL-Repair CSV",
+    "independent_evaluation": "V2.4 directed stall",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.x prior replay and repair",
+    "source_hash": "152d3ac4fc8f179efd16fbde4f72a7cda8c25a487ce04dc22211b238fa16a715"
+  },
+  {
+    "case_id": "lowRISC/ibex:pr-54",
+    "repository": "lowRISC/ibex",
+    "revision": "cd15ce88beba8ed8496f414af361f664764f47e2",
+    "module": "ibex_compressed_decoder",
+    "functional_requirement": "Public HWE problem statement",
+    "bug_category": "functional implementation",
+    "public_testbench": "V2.2 public task",
+    "independent_evaluation": "Offline official HWE",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.x prior model generation and scoring",
+    "source_hash": "b2b3ee1349c9c933dc7735ce004ce078cf3732d7b8e29a641e004bd684fd8166"
+  },
+  {
+    "case_id": "lowRISC/ibex:pr-907",
+    "repository": "lowRISC/ibex",
+    "revision": "dd39ec0c91d13d6288e4f131a39d049ccfe32173",
+    "module": "ibex_prefetch_buffer",
+    "functional_requirement": "Public HWE problem statement",
+    "bug_category": "functional implementation",
+    "public_testbench": "V2.2 public task",
+    "independent_evaluation": "Offline official HWE",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.x prior model generation and scoring",
+    "source_hash": "84c98d8aa088b2940d049031def4c0cf988573f6b678e1b1f4e7c6d66c69646d"
+  },
+  {
+    "case_id": "lowRISC/ibex:pr-1383",
+    "repository": "lowRISC/ibex",
+    "revision": "2ce6653c65dad0987ff56631694f4f814a14a2b6",
+    "module": "ibex_decoder",
+    "functional_requirement": "Public HWE problem statement",
+    "bug_category": "functional implementation",
+    "public_testbench": "V2.2 public task",
+    "independent_evaluation": "Offline official HWE",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.x prior model generation and scoring",
+    "source_hash": "9b1277ffe1fa3cbf9e8d95a58b123c08c57fbce3cbe94425d060d62b839c77ff"
+  },
+  {
+    "case_id": "openhwgroup/cva6:pr-3059",
+    "repository": "openhwgroup/cva6",
+    "revision": "79701408ff41d1e3f207bc2c05643eba5132dcbc",
+    "module": "compressed_decoder",
+    "functional_requirement": "Public HWE problem statement",
+    "bug_category": "functional implementation",
+    "public_testbench": "V2.2 public task",
+    "independent_evaluation": "Offline official HWE",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.x prior model generation and scoring",
+    "source_hash": "ad4938c65987a636f127b692c4a00f5116948d11153dba740fe01006c2de67fb"
+  },
+  {
+    "case_id": "openhwgroup/cva6:pr-3107",
+    "repository": "openhwgroup/cva6",
+    "revision": "9a266a5521e3c25dd1d887b0a5b68a446a84315f",
+    "module": null,
+    "functional_requirement": "HWE task",
+    "bug_category": "image availability",
+    "public_testbench": null,
+    "independent_evaluation": null,
+    "qualification_status": "INFRA_ERROR",
+    "data_split": "INFRASTRUCTURE_ONLY",
+    "prior_exposure": "Previously attempted image acquisition",
+    "source_hash": null
+  },
+  {
+    "case_id": "fifo-development/correct",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "correct control",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "05ce2246154ebf0c930ca9fecabd7c76ee4f5d2a080d59aced3b6f50d492fbb5"
+  },
+  {
+    "case_id": "fifo-development/full_flag",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "full_flag",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "f16c0a454748afeaf9c004cd2a64c318f8ce3e3a9a25ec0d79bf4959f8cef703"
+  },
+  {
+    "case_id": "fifo-development/empty_flag",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "empty_flag",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "ac6f981d5cb45b22033d30c4b764a29abefaf72168c7534ae7b4dbf6ac4c35e3"
+  },
+  {
+    "case_id": "fifo-development/replace_at_full",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "replace_at_full",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "c3024c6918dcfb1ee5af3d8e9577227e05f4fba927f51a059dacb01ec8a3d84a"
+  },
+  {
+    "case_id": "fifo-development/bypass_at_empty",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "bypass_at_empty",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "a8601beda49da90f1f358be4a05ab5bd095c2d746c5917c0dad86dec199f11fa"
+  },
+  {
+    "case_id": "fifo-development/read_wrapped_index",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "read_wrapped_index",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "2536d160c1c6767184b5f0cb24fe901f5d2bf4f6b4dda72d273f26a7917b23eb"
+  },
+  {
+    "case_id": "fifo-development/write_wrapped_index",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "write_wrapped_index",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "a5dce6ec8d5fa2143fca1138253320bcbe8236a9db67df22b415f6fc264a60cf"
+  },
+  {
+    "case_id": "fifo-development/ordered_payload",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "ordered_payload",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "74e5e87660f92702e8bad8dc1afe30f9f30a009650a6742abfa3cfd5a6b04bf6"
+  },
+  {
+    "case_id": "fifo-development/reset_occupancy",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "reset_occupancy",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "59315ce7e16659e6098e5d41c14f8827cac3698345b6bde09995724c9f4ce164"
+  },
+  {
+    "case_id": "fifo-development/simultaneous_accounting",
+    "repository": "AICFlow synthetic FIFO",
+    "revision": "3def459",
+    "module": "roadmap_fifo",
+    "functional_requirement": "Synchronous FIFO, depth=3",
+    "bug_category": "simultaneous_accounting",
+    "public_testbench": "V2.5 generated I/O oracle",
+    "independent_evaluation": "V2.6 independent bench",
+    "qualification_status": "PASS",
+    "data_split": "DEVELOPMENT",
+    "prior_exposure": "V2.5 through V2.7 synthetic development",
+    "source_hash": "d2671b08b877e457681f8bcde7cd264b16adb15208c8459c1bf8dadcd08f9d62"
+  },
+  {
+    "case_id": "foundation/interface-qualification",
+    "repository": "foundation",
+    "revision": "146a1b3dcdddb960407477d3fe5985993a040462",
+    "module": "sync_fifo",
+    "functional_requirement": "registered output, active-low reset",
+    "bug_category": "passing interface qualification",
+    "public_testbench": null,
+    "independent_evaluation": "Separate registered-output scoreboard",
+    "qualification_status": "PASS",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Reference RTL qualified before V2.8. No sealed defective candidate.",
+    "source_hash": "c65f948f4f427cb9a5f01a1095aaaada36cf2be878cf229a038d479bd25c2b77"
+  },
+  {
+    "case_id": "uvm-mcdf/interface-qualification",
+    "repository": "uvm-mcdf",
+    "revision": "06bddbe276f31fcadcbcd297bd272751e2390b66",
+    "module": "slave_fifo",
+    "functional_requirement": "registered output, active-low reset, write-enable held high in adapter",
+    "bug_category": "passing interface qualification",
+    "public_testbench": null,
+    "independent_evaluation": "Separate registered-output scoreboard",
+    "qualification_status": "PASS",
+    "data_split": "VALIDATION",
+    "prior_exposure": "Reference RTL qualified before V2.8. No sealed defective candidate.",
+    "source_hash": "571b81db47bf94fa11f58616534e450615f95ea82a2028bb1c5aeeec14caa281"
+  }
+]

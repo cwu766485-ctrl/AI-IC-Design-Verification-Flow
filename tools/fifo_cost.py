@@ -65,7 +65,8 @@ def study(root, tool, *, corpus_path=None):
     for arm in ("isolated", "compact"):
         for name, rtl in cases.items():
             start = time.monotonic()
-            report = check_candidate(contract, rtl, root / f"{arm}-{name}", tool=tool, strategy=arm)
+            case_dir = root / f"{arm}-{name}"
+            report = check_candidate(contract, rtl, case_dir, tool=tool, strategy=arm)
             coverage = report["coverage"]
             simulation = report["simulation"]
             results.setdefault(arm, {})[name] = {
@@ -81,6 +82,11 @@ def study(root, tool, *, corpus_path=None):
                 "simulator_launches": int(simulation.get("launched", False)),
                 "cycles": simulation.get("cycles", 0),
                 "wall_seconds": round(time.monotonic() - start, 6),
+                "compile_seconds": report["compile"].get("wall_seconds"),
+                "simulation_seconds": simulation.get("wall_seconds"),
+                "compile_peak_rss_kib": report["compile"].get("peak_rss_kib"),
+                "simulation_peak_rss_kib": simulation.get("peak_rss_kib"),
+                "output_bytes": sum(path.stat().st_size for path in case_dir.rglob("*") if path.is_file()),
             }
     isolated, compact = results["isolated"], results["compact"]
     comparable = all(

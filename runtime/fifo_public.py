@@ -50,7 +50,7 @@ def _retryable(report):
 
 
 def repair(spec, rtl, root, *, model=propose, tool="iverilog",
-           max_model_calls=2, token_budget=MAX_TOKENS):
+           max_model_calls=2, token_budget=MAX_TOKENS, cache=None):
     """Public gate followed by zero or more public-only model proposals."""
     validate_contract(spec)
     if type(max_model_calls) is not int or not 0 <= max_model_calls <= MAX_MODEL_CALLS:
@@ -69,8 +69,13 @@ def repair(spec, rtl, root, *, model=propose, tool="iverilog",
                    "candidate_bytes": MAX_RTL_BYTES},
     }
 
+    seen = {}
     for attempt in range(max_model_calls + 1):
-        report = check_candidate(spec, rtl, root / f"attempt-{attempt}", tool=tool)
+        report = public_check(spec, rtl, root / f"attempt-{attempt}", tool=tool, cache=cache)
+        source_hash = report["rtl_sha256"]
+        if source_hash in seen:
+            report["duplicate_of_attempt"] = seen[source_hash]
+        seen.setdefault(source_hash, attempt)
         result["attempts"].append(report)
         if report["passed"]:
             frozen = freeze(spec, rtl, report)
@@ -127,6 +132,14 @@ def repair(spec, rtl, root, *, model=propose, tool="iverilog",
     return result
 
 
+def public_check(spec, rtl, output, *, tool, strategy="compact", cache=None):
+    if cache is None:
+        return check_candidate(spec, rtl, output, tool=tool, strategy=strategy)
+    from runtime.fifo_cache import cached_check
+
+    return cached_check(spec, rtl, output, cache, tool=tool, strategy=strategy)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -137,6 +150,7 @@ def main(argv=None):
             sub.add_argument("--rtl", type=Path, required=True)
             sub.add_argument("--output", type=Path, required=True, help="new evidence directory")
             sub.add_argument("--tool", choices=("iverilog", "vcs"), default="iverilog")
+            sub.add_argument("--cache", type=Path, help="public-only Icarus trace cache directory")
         if command != "repair":
             sub.add_argument("--strategy", choices=("isolated", "compact"), default="compact")
         if command == "repair":
@@ -150,11 +164,11 @@ def main(argv=None):
             return 0
         rtl = args.rtl.read_bytes().decode()
         if args.command == "check":
-            report = check_candidate(spec, rtl, args.output, tool=args.tool, strategy=args.strategy)
+            report = public_check(spec, rtl, args.output, tool=args.tool, strategy=args.strategy, cache=args.cache)
             print(json.dumps(report, sort_keys=True))
             return 0 if report["passed"] else 1
         report = repair(spec, rtl, args.output, tool=args.tool, max_model_calls=args.model_calls,
-                        token_budget=args.token_budget)
+                        token_budget=args.token_budget, cache=args.cache)
         print(json.dumps(report, sort_keys=True))
         return 0 if report["status"] == "frozen" else 1
     except (OSError, ValueError, DiskGuardError) as error:

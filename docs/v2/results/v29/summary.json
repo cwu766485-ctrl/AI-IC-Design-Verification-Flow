@@ -1,0 +1,216 @@
+{
+  "cohort": "one seen FIFO development case; no formal blind cases",
+  "arms": {
+    "A": {
+      "pilot_n": 1,
+      "formal_blind_n": 0,
+      "module": "FIFO",
+      "repair_pass": 1,
+      "first_candidate_pass": 1,
+      "public_pass": 1,
+      "false_acceptance_rate": 0,
+      "checker_retention_rate": null,
+      "tokens": 48844,
+      "tokens_per_success": 48844,
+      "model_calls": 1,
+      "validation_attempts": 3,
+      "candidate_rounds": 1,
+      "independent_compile_seconds": 0.017166,
+      "independent_simulation_seconds": 0.009315,
+      "wall_seconds": 16.796131,
+      "independent_status": "PASS"
+    },
+    "B": {
+      "pilot_n": 1,
+      "formal_blind_n": 0,
+      "module": "FIFO",
+      "repair_pass": 1,
+      "first_candidate_pass": 1,
+      "public_pass": 1,
+      "false_acceptance_rate": 0,
+      "checker_retention_rate": null,
+      "tokens": 81209,
+      "tokens_per_success": 81209,
+      "model_calls": 2,
+      "validation_attempts": 3,
+      "candidate_rounds": 1,
+      "independent_compile_seconds": 0.018067,
+      "independent_simulation_seconds": 0.009457,
+      "wall_seconds": 45.384021,
+      "independent_status": "PASS"
+    },
+    "C": {
+      "pilot_n": 1,
+      "formal_blind_n": 0,
+      "module": "FIFO",
+      "repair_pass": 1,
+      "first_candidate_pass": 1,
+      "public_pass": 1,
+      "false_acceptance_rate": 0,
+      "checker_retention_rate": null,
+      "tokens": 68624,
+      "tokens_per_success": 68624,
+      "model_calls": 2,
+      "validation_attempts": 3,
+      "candidate_rounds": 1,
+      "independent_compile_seconds": 0.009518,
+      "independent_simulation_seconds": 0.009288,
+      "wall_seconds": 48.816513,
+      "independent_status": "PASS"
+    },
+    "D": {
+      "pilot_n": 1,
+      "formal_blind_n": 0,
+      "module": "FIFO",
+      "repair_pass": 1,
+      "first_candidate_pass": 1,
+      "public_pass": 1,
+      "false_acceptance_rate": 0,
+      "checker_retention_rate": 1,
+      "tokens": 70434,
+      "tokens_per_success": 70434,
+      "model_calls": 2,
+      "validation_attempts": 5,
+      "candidate_rounds": 1,
+      "independent_compile_seconds": 0.017776,
+      "independent_simulation_seconds": 0.009543,
+      "wall_seconds": 50.603336,
+      "independent_status": "PASS"
+    }
+  },
+  "paired": {
+    "B/A": {
+      "win": 0,
+      "loss": 0,
+      "tie": 1,
+      "both_pass": 1,
+      "both_fail": 0
+    },
+    "C/B": {
+      "win": 0,
+      "loss": 0,
+      "tie": 1,
+      "both_pass": 1,
+      "both_fail": 0
+    },
+    "D/C": {
+      "win": 0,
+      "loss": 0,
+      "tie": 1,
+      "both_pass": 1,
+      "both_fail": 0
+    },
+    "D/A": {
+      "win": 0,
+      "loss": 0,
+      "tie": 1,
+      "both_pass": 1,
+      "both_fail": 0
+    }
+  },
+  "qualification": {
+    "attempted": 16,
+    "qualified": 12,
+    "blind_cases": 0,
+    "blind_projects": 0
+  },
+  "cost": {
+    "isolated": {
+      "cycles": {
+        "median": 670,
+        "min": 670,
+        "max": 670
+      },
+      "compile_seconds": {
+        "median": 0.097145,
+        "min": 0.096531,
+        "max": 0.102988
+      },
+      "simulation_seconds": {
+        "median": 0.074301,
+        "min": 0.069551,
+        "max": 0.076666
+      },
+      "wall_seconds": {
+        "median": 0.385886,
+        "min": 0.359534,
+        "max": 0.449886
+      },
+      "output_bytes": {
+        "median": 631517,
+        "min": 631513,
+        "max": 633161
+      },
+      "compile_peak_rss_kib": {
+        "median": 6744,
+        "min": 6744,
+        "max": 6744
+      },
+      "simulation_peak_rss_kib": {
+        "median": 6768,
+        "min": 6768,
+        "max": 6768
+      }
+    },
+    "compact": {
+      "cycles": {
+        "median": 460,
+        "min": 460,
+        "max": 460
+      },
+      "compile_seconds": {
+        "median": 0.127084,
+        "min": 0.106068,
+        "max": 0.141664
+      },
+      "simulation_seconds": {
+        "median": 0.080901,
+        "min": 0.062321,
+        "max": 0.103751
+      },
+      "wall_seconds": {
+        "median": 0.360534,
+        "min": 0.327226,
+        "max": 0.547388
+      },
+      "output_bytes": {
+        "median": 482576,
+        "min": 482155,
+        "max": 482581
+      },
+      "compile_peak_rss_kib": {
+        "median": 6744,
+        "min": 6744,
+        "max": 6744
+      },
+      "simulation_peak_rss_kib": {
+        "median": 6768,
+        "min": 6768,
+        "max": 6768
+      }
+    }
+  },
+  "cache": {
+    "cold": {
+      "median": 0.108297,
+      "min": 0.096458,
+      "max": 0.147477
+    },
+    "warm": {
+      "median": 0.072581,
+      "min": 0.067501,
+      "max": 0.077923
+    }
+  },
+  "rule_increment_unique_hashes_in_R2_repeat": 0,
+  "transfer": {
+    "foundation": {
+      "iverilog": "PASS",
+      "vcs": "PASS"
+    },
+    "uvm-mcdf": {
+      "iverilog": "PASS",
+      "vcs": "PASS"
+    }
+  }
+}

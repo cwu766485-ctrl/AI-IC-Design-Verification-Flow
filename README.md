@@ -17,6 +17,12 @@ Five Codex skills cover AI-native chip repositories, reproducible Synopsys EDA, 
 在 WSL 下，守卫监控 F 盘（`/mnt/f`）的可用空间，低于 20 GB 时停止前台任务。
 混合候选、独立验证与真实项目评估见 [AICFlow 2.x 设计](docs/v2/agent-repair.md)。
 
+## AICFlow V2.9 Engineering RC
+
+The RTL repair workflow includes budgeted public checks, independent scoring, an opt-in Icarus evidence cache, and offline receipt recounting. The current engineering checkpoint has 548 passing Python tests. The four-arm pilot used one seen FIFO development case. A project-disjoint blind evaluation remains open.
+
+[Chinese overview](README_ZH.md) · [Engineering and research gates](docs/v2/V29_RELEASE_CHECKLIST.md) · [Reproduction](docs/v2/V29_REPRODUCE.md)
+
 ## AICFlow V2.5–V2.9 FIFO 扩展
 
 V2.5 从公开契约生成同步 FIFO 验证计划并仿真。V2.6 加入有预算的候选修复、公开验收封存和独立评测入口。复现命令、V2.7 成本实测和 V2.8–V2.9 验收门槛见 [FIFO 扩展](docs/v2/FIFO_ROADMAP.md)。

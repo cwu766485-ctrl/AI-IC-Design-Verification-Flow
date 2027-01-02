@@ -40,11 +40,15 @@ def _launch(root, phase, command):
         return record
 
     # Keep full tool output local. Only structured public observations feed repair.
-    deadline = time.monotonic() + TIMEOUT_SECONDS
+    start = time.monotonic()
+    deadline = start + TIMEOUT_SECONDS
+    rss = root / f"{phase}.rss-kib"
+    timer = Path("/usr/bin/time")
+    measured = [str(timer), "-f", "%M", "-o", str(rss), "--", *command] if timer.is_file() else command
     try:
         with log.open("wb") as output:
             process = subprocess.Popen(
-                command, cwd=root, stdout=output, stderr=subprocess.STDOUT,
+                measured, cwd=root, stdout=output, stderr=subprocess.STDOUT,
                 stdin=subprocess.DEVNULL, start_new_session=True,
             )
             record["launched"] = True
@@ -74,6 +78,12 @@ def _launch(root, phase, command):
     except (OSError, DiskGuardError) as error:
         record["reason"] = type(error).__name__
         record["status"] = "tool_error"
+    finally:
+        record["wall_seconds"] = round(time.monotonic() - start, 6)
+        try:
+            record["peak_rss_kib"] = int(rss.read_text().splitlines()[-1])
+        except (OSError, IndexError, ValueError):
+            record["peak_rss_kib"] = None
     if phase == "compile" and record["status"] == "failed" and log.is_file():
         with log.open("rb") as output:
             message = output.read(MAX_LOG_BYTES)

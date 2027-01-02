@@ -200,3 +200,27 @@ def test_frozen_development_corpus_preserves_all_verdicts(tmp_path):
         assert sum(row["passed"] for row in results.values()) == 1
         assert sum(row["caught"] for row in results.values()) == 9
         assert all(len(row["obligations"]) == 18 for row in results.values())
+
+
+@IVERILOG
+def test_public_cache_revalidates_and_ignores_corrupted_entries(tmp_path):
+    from runtime.fifo_cache import cached_check, identity
+
+    if identity(SPEC, RTL, "compact") is None:
+        pytest.skip("unrecognized Icarus installation layout")
+    cache = tmp_path / "cache"
+    cold = cached_check(SPEC, RTL, tmp_path / "cold", cache)
+    warm = cached_check(SPEC, RTL, tmp_path / "warm", cache)
+    assert cold["cache"]["status"] == "MISS"
+    assert warm["cache"]["status"] == "HIT"
+    assert warm["passed"] is cold["passed"] is True
+    assert warm["observations_sha256"] == cold["observations_sha256"]
+    assert not warm["simulation"]["launched"] and not warm["compile"]["launched"]
+
+    changed = cached_check(SPEC, RTL + "\n", tmp_path / "source-change", cache)
+    other = cached_check(SPEC, RTL, tmp_path / "strategy-change", cache, strategy="isolated")
+    assert changed["cache"]["key"] != cold["cache"]["key"] != other["cache"]["key"]
+    (cache / warm["cache"]["key"] / "observations.json").write_text("{}")
+    recovered = cached_check(SPEC, RTL, tmp_path / "recovered", cache)
+    assert recovered["cache"]["status"] == "MISS"
+    assert recovered["simulation"]["launched"] and recovered["passed"]

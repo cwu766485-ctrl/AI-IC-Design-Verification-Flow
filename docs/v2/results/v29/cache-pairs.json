@@ -1,0 +1,92 @@
+[
+  {
+    "pair": 1,
+    "mode": "cold",
+    "status": "MISS",
+    "compile_launches": 1,
+    "simulation_launches": 1,
+    "wall_seconds": 0.147477,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  },
+  {
+    "pair": 1,
+    "mode": "warm",
+    "status": "HIT",
+    "compile_launches": 0,
+    "simulation_launches": 0,
+    "wall_seconds": 0.072581,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  },
+  {
+    "pair": 2,
+    "mode": "cold",
+    "status": "MISS",
+    "compile_launches": 1,
+    "simulation_launches": 1,
+    "wall_seconds": 0.108297,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  },
+  {
+    "pair": 2,
+    "mode": "warm",
+    "status": "HIT",
+    "compile_launches": 0,
+    "simulation_launches": 0,
+    "wall_seconds": 0.075148,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  },
+  {
+    "pair": 3,
+    "mode": "cold",
+    "status": "MISS",
+    "compile_launches": 1,
+    "simulation_launches": 1,
+    "wall_seconds": 0.107979,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  },
+  {
+    "pair": 3,
+    "mode": "warm",
+    "status": "HIT",
+    "compile_launches": 0,
+    "simulation_launches": 0,
+    "wall_seconds": 0.069162,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  },
+  {
+    "pair": 4,
+    "mode": "cold",
+    "status": "MISS",
+    "compile_launches": 1,
+    "simulation_launches": 1,
+    "wall_seconds": 0.096458,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  },
+  {
+    "pair": 4,
+    "mode": "warm",
+    "status": "HIT",
+    "compile_launches": 0,
+    "simulation_launches": 0,
+    "wall_seconds": 0.067501,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  },
+  {
+    "pair": 5,
+    "mode": "cold",
+    "status": "MISS",
+    "compile_launches": 1,
+    "simulation_launches": 1,
+    "wall_seconds": 0.138126,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  },
+  {
+    "pair": 5,
+    "mode": "warm",
+    "status": "HIT",
+    "compile_launches": 0,
+    "simulation_launches": 0,
+    "wall_seconds": 0.077923,
+    "observations_sha256": "de3f6a313690dea0651fb350bbb7706b40416a79181a98bc77320f7b04d0dd9e"
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "version": "V2.9-RC1",
+  "baseline": "3def459",
+  "date": "2027-01-02",
+  "pytest_passed": 548,
+  "observed": {
+    "declared_fifo_obligations": 18,
+    "development_model_cases": 1,
+    "formal_blind_cases": 0,
+    "cirfix_qualified_variants": 12,
+    "qualification_repeat_byte_identical": true
+  },
+  "release_levels": {
+    "engineering": "PASS",
+    "experimental": "UNMET",
+    "research_claim": "UNMET"
+  },
+  "files_sha256": {
+    "v28/arm-A.json": "bf131c4a3abb96f68f49be2d2d87f174a14bba01df867bcdfb05a94345af8029",
+    "v28/arm-B.json": "0f54ee73fadf2e7b85ceaa64d09b4b272cb905cad611a65e2e16b693fc9f9d80",
+    "v28/arm-C.json": "f85bfc62a4fba620307bd793092ed7e75d8819aae138791510511574f20cd4a8",
+    "v28/arm-D.json": "682401377012ebc3d907851aacf6a2b2b7b530363cb9a2c61fb7bbe445fd696e",
+    "v28/case-registry.json": "1a986385f7c9c9235828c20b5c250b460912c2f17ef3b84e2d8689e861d38ee5",
+    "v28/cirfix-qualification.json": "f84b826f3c33287345c08fa8b5b250792c0794b933e0aced768fd9133d744211",
+    "v28/pilot-frozen.sv": "05ce2246154ebf0c930ca9fecabd7c76ee4f5d2a080d59aced3b6f50d492fbb5",
+    "v28/pilot-independent-development.sv": "82b440743d5caa552194ec6de7c352846e1873e1589b29bbcaa2502f2cd4c088",
+    "v28/pilot-protocol.json": "4c8f3b45815df7d0fd4bb05faed2d4ea5211089ba9c7268ed1cf62d14590e406",
+    "v28/score-A.json": "75b6940c6a0bbb41dd74b2fee3c60fe063edc09516ca6f93180841df85227f4c",
+    "v28/score-B.json": "131ebde3172fcbb93fcaec28fea5b4fc9b175a775506fa5886c5a9b82bbd09c7",
+    "v28/score-C.json": "9a44717ed55b2595c947807b55ad89ad98e4d1dce1964f2afec696e4900bc5ff",
+    "v28/score-D.json": "1301118a05a901cdd2bb328a0e2fbd682455dfed80d2a5f867ed01223fcac664",
+    "v29/cache-pairs.json": "681926e734236c7bb3d78e6a5022eb750793e4319b2cf1727096959dd1568ebf",
+    "v29/charts.csv": "e1c898c55b91f41ea5f413f0abb6eb3a5f8643ff76fd1227d0d276b5d12d5952",
+    "v29/final-regression.json": "2a7cda23f4f9cb4eedfcd387c1aa355f65c7773eed7143d9eda9f0a9381214cc",
+    "v29/icarus-1.json": "df89f866b5bf6ef15d3d6da65314bc4e4d4c60dfe59b6f477bdfc3836d72146a",
+    "v29/icarus-2.json": "6649df985397cde19564b42063d08e5084f8a11def455c3e331101d77524ad2c",
+    "v29/icarus-3.json": "894fe26ae55a41f48b5d89b7c3db3c822bf407c9caf3f28f9694d8916503d4e0",
+    "v29/summary.json": "9ae65248a1331fae23246cb883d84715af55d4b9cb9ec9f4452d17e0315a47c3",
+    "v29/ultra-review.json": "da0fdc5f099a7f4602fab1741b20cd0112929196b7b9dbb404854adf6641d9fd",
+    "v29/vcs-current.json": "cbdd45899e4674563f73d143124c93c59cd0233aac918f5fbc660e04b418d3a6"
+  }
+}

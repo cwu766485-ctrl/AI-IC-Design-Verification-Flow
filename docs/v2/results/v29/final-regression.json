@@ -1,0 +1,95 @@
+{
+  "axis-adapter-s3": {
+    "case": "axis-adapter-s3",
+    "artifact_revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "simulator": "iverilog",
+    "qualified": true,
+    "inputs": {
+      "axis_adapter.v": "db84e94006678799c0cc4a7e8b51fe57e2ff94351fa3243e021efb8457c523dc",
+      "axis_adapter_bug_s3.v": "8651350d4db3ec2c29589d0ba6a1b2ef1cab1034efbdc6a5ea4f3ca867dff775",
+      "tb.v": "29736d2a017a0fe181274747379e993246aab12e9347e33dd89cdecd9aa87d75",
+      "tb.csv": "dfa54134e3c784597e6aa3160fe6034e67020e7050050b1f5b8df91f8d74c270"
+    },
+    "results": {
+      "reference": {
+        "oracle_pass": true,
+        "first_mismatch_row": null
+      },
+      "buggy": {
+        "oracle_pass": false,
+        "first_mismatch_row": 8,
+        "signal": "input_axis_tready"
+      }
+    }
+  },
+  "axis-frame-fifo-d11": {
+    "case": "axis-frame-fifo-d11",
+    "artifact_revision": "71e1afc0b9a2327d008b46acd415cf3f0343a938",
+    "simulator": "iverilog",
+    "qualified": true,
+    "inputs": {
+      "axis_frame_fifo.v": "67ebe2c0a7aca0ceacd79c82f0c57806055218e8fdaaa71dff63b07d867dd312",
+      "axis_frame_fifo_bug_d11.v": "984d5d1a52912f7a3d18759d19bdfcb2a593584976076d1f005f8f9e7582d304",
+      "tb.v": "7439ea758e4e1d1e7a5fd0038636aef056f32b4bbaf0c3b6a84b33106cfbd9a2",
+      "tb.csv": "6bfae0272bef07ce2ef10c91a54f888c5b5ac5acb491c53703e6eb5d325b791a"
+    },
+    "results": {
+      "reference": {
+        "oracle_pass": true,
+        "first_mismatch_row": null
+      },
+      "buggy": {
+        "oracle_pass": false,
+        "first_mismatch_row": 1,
+        "signal": "drop_frame"
+      }
+    }
+  },
+  "frozen_fifo": {
+    "compile": {
+      "argv": [
+        "iverilog",
+        "-g2012",
+        "-s",
+        "aic_fifo_eval_tb",
+        "-o",
+        "simv",
+        "dut.sv",
+        "tb.sv"
+      ],
+      "launched": true,
+      "log": "compile.log",
+      "peak_rss_kib": 7472,
+      "returncode": 0,
+      "status": "passed",
+      "wall_seconds": 0.013289
+    },
+    "evaluator_bench_sha256": "0f8afea9a6b00f45336430919e9666d4fdcdbbbeac8dcb38442cf08c653d7ed4",
+    "freeze_sha256": "f265424f1df8103720801d9826ced297f21d87172fd4aa76392d1125de5b9feb",
+    "passed": true,
+    "simulation": {
+      "argv": [
+        "vvp",
+        "simv"
+      ],
+      "launched": true,
+      "log": "simulation.log",
+      "peak_rss_kib": 6768,
+      "returncode": 0,
+      "status": "passed",
+      "wall_seconds": 0.00898
+    },
+    "tool": "iverilog"
+  },
+  "score_resume": {
+    "status": "PASS",
+    "partial_directory_retained": true,
+    "reused_complete_receipts": true,
+    "evaluation_status": {
+      "A": "PASS",
+      "B": "PASS",
+      "C": "PASS",
+      "D": "PASS"
+    }
+  }
+}

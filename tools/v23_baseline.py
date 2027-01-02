@@ -43,10 +43,12 @@ stage is a JSON object with a candidates list, each entry with its edits array.
 
 
 class PublicCalls:
-    def __init__(self, exchange, public, sources, work):
+    def __init__(self, exchange, public, sources, work, *, probe=public_probe, patch=apply_edits):
         self.exchange, self.public, self.sources, self.work = exchange, public, sources, work
         self.handled = set()
         self.count = 0
+        self.probe = probe
+        self.patch = patch
 
     def poll(self):
         for request in sorted(self.exchange.glob("*.request")):
@@ -61,9 +63,9 @@ class PublicCalls:
                     edits = json.loads(stream.read(8192))
                 if self.count >= GATEWAY_LIMIT:
                     raise ValueError("public request limit reached")
-                candidate = apply_edits(self.sources, edits)
+                candidate = self.patch(self.sources, edits)
                 self.count += 1
-                receipt = public_probe(self.public, candidate, self.work / f"request-{self.count}")
+                receipt = self.probe(self.public, candidate, self.work / f"request-{self.count}")
             except (OSError, ValueError, subprocess.SubprocessError) as error:
                 receipt = {"status": "REJECTED", "reason": type(error).__name__}
             tmp = self.work / f"{request.stem}.reply"
